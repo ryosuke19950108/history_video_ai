@@ -298,5 +298,50 @@
   "surface": "福山敏男",
   "pronunciation": "フクヤマトシオ",
   "accent_type": 0
+ },
+ {
+  "surface": "立切遺跡",
+  "pronunciation": "タチキリイセキ",
+  "accent_type": 4
+ },
+ {
+  "surface": "立切",
+  "pronunciation": "タチキリ",
+  "accent_type": 0
+ },
+ {
+  "surface": "中種子町",
+  "pronunciation": "ナカタネチョウ",
+  "accent_type": 4
+ },
+ {
+  "surface": "南種子町",
+  "pronunciation": "ミナミタネチョウ",
+  "accent_type": 5
+ },
+ {
+  "surface": "岩宿",
+  "pronunciation": "イワジュク",
+  "accent_type": 0
+ },
+ {
+  "surface": "大津保畑",
+  "pronunciation": "オオツボバタ",
+  "accent_type": 4
+ },
+ {
+  "surface": "初音ヶ原",
+  "pronunciation": "ハツネガハラ",
+  "accent_type": 4
+ },
+ {
+  "surface": "東栄町",
+  "pronunciation": "トウエイチョウ",
+  "accent_type": 4
+ },
+ {
+  "surface": "泥浴び場",
+  "pronunciation": "ドロアビバ",
+  "accent_type": 3
  }
 ]

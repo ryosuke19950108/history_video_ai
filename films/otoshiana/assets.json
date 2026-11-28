@@ -1,0 +1,90 @@
+{
+ "tane_z11": {
+  "f": "assets/tane_z11.jpg",
+  "z": 11,
+  "gx0": 452351.99,
+  "gy0": 214784.04,
+  "mpp": 65.8265,
+  "w": 1024,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "sakai_z16": {
+  "f": "assets/sakai_z16.jpg",
+  "z": 16,
+  "gx0": 14488576.04,
+  "gy0": 6895616.03,
+  "mpp": 2.0587,
+  "w": 1536,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "sakai_z14": {
+  "f": "assets/sakai_z14.jpg",
+  "z": 14,
+  "gx0": 3621376.01,
+  "gy0": 1723392.01,
+  "mpp": 8.2347,
+  "w": 1536,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "hatsune_z16": {
+  "f": "assets/hatsune_z16.jpg",
+  "z": 16,
+  "gx0": 14862591.97,
+  "gy0": 6637568.02,
+  "mpp": 1.9537,
+  "w": 1536,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "hakone_z13": {
+  "f": "assets/hakone_z13.jpg",
+  "z": 13,
+  "gx0": 1857279.98,
+  "gy0": 828928.05,
+  "mpp": 15.6246,
+  "w": 1536,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "nojiri_z14": {
+  "f": "assets/nojiri_z14.jpg",
+  "z": 14,
+  "gx0": 3706623.96,
+  "gy0": 1634560.03,
+  "mpp": 7.6481,
+  "w": 1536,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "iwajuku_z15": {
+  "f": "assets/iwajuku_z15.jpg",
+  "z": 15,
+  "gx0": 7439104.05,
+  "gy0": 3281919.96,
+  "mpp": 3.8455,
+  "w": 1536,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "tnsc_z15": {
+  "f": "assets/tnsc_z15.jpg",
+  "z": 15,
+  "gx0": 7245311.99,
+  "gy0": 3449600.0,
+  "mpp": 4.1205,
+  "w": 1536,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ }
+}

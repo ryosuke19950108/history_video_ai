@@ -228,3 +228,4 @@ films/*/raw/
 films/*/stills/
 films/*/voice/*.wav
 films/*/*.mp4
+films/*/assets/clips/
