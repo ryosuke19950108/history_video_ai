@@ -12,6 +12,7 @@
  "credits": [
   "空中写真　出典：国土地理院（地理院タイル）　地図　Natural Earth（パブリックドメイン）をもとに作図",
   "資料　文化庁・鹿児島県・静岡県・三島市郷土資料館・上野原縄文の森の解説、佐藤宏之（2002）、春成秀爾（2001）、佐野勝宏ほか",
+  "写真・映像　Alpsdake、Ffish.asia、Gary Todd、GiveMeMollusks、Saigen Jiro（Wikimedia Commons、パブリックドメイン・CC0）",
   "音声　VOICEVOX:青山龍星",
   "地層・穴・遺跡の図は、資料と台本の数字をもとにした模式図です。点数はAIと制作者がつけた目安です。"
  ],
@@ -34,21 +35,22 @@
    "source": "出典：国土地理院（空中写真）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "獲物に向ける槍の先が",
-    "ほとんど出てこない。"
+   "layout": "photo",
+   "img": "tools",
+   "at": [
+    960.0,
+    866.5,
+    0
    ],
-   "bg": {
-    "img": "sakai_z16",
-    "at": [
-     30.4751,
-     130.9081
-    ],
-    "span": 1800,
-    "a": 0.38
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "立切遺跡（鹿児島県 種子島）",
+    "title": "槍の先が出てこない"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "写真：Saigen Jiro（パブリックドメイン／Wikimedia Commons）"
   },
   {
    "layout": "photo",
@@ -68,11 +70,22 @@
    "source": "出典：国土地理院（空中写真）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "獣を追って、",
-    "移り住む暮らし。"
-   ]
+   "layout": "photo",
+   "img": "naumann",
+   "at": [
+    960.0,
+    640.0,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "教科書の旧石器時代",
+    "title": "獣を追って移り住む"
+   },
+   "source": "写真：Gary Todd（CC0／Wikimedia Commons）"
   },
   {
    "layout": "section",
@@ -378,18 +391,41 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "石を打ち欠いて作った道具で、",
-    "小さな集団で暮らした。"
-   ]
+   "layout": "photo",
+   "img": "tools",
+   "at": [
+    960.0,
+    866.5,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "打ち欠いて作った石の道具",
+    "title": "小さな集団の暮らし"
+   },
+   "source": "写真：Saigen Jiro（パブリックドメイン／Wikimedia Commons）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "ナウマンゾウやオオツノジカを",
-    "追って移り住む。"
-   ]
+   "layout": "photo",
+   "img": "naumann",
+   "at": [
+    960.0,
+    640.0,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "stamp": "ナウマンゾウ",
+   "text": {
+    "kicker": "教科書の旧石器人",
+    "title": "ナウマンゾウを追って"
+   },
+   "source": "写真：Gary Todd（CC0／Wikimedia Commons）"
   },
   {
    "layout": "map",
@@ -1336,11 +1372,23 @@
    "gy": 380
   },
   {
-   "layout": "card",
-   "lines": [
-    "教科書の旧石器人の姿に",
-    "ぴったり合う。"
-   ]
+   "layout": "photo",
+   "img": "naumann",
+   "at": [
+    960.0,
+    640.0,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "stamp": "ナウマンゾウ",
+   "text": {
+    "kicker": "候補2の根拠",
+    "title": "教科書の旧石器人の姿"
+   },
+   "source": "写真：Gary Todd（CC0／Wikimedia Commons）"
   },
   {
    "layout": "valley",
@@ -1413,11 +1461,22 @@
    "hi": 2
   },
   {
-   "layout": "card",
-   "lines": [
-    "残っているのは、",
-    "穴と石器だけ。"
-   ]
+   "layout": "photo",
+   "img": "tools",
+   "at": [
+    960.0,
+    866.5,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "残っているもの",
+    "title": "穴そのものと石器"
+   },
+   "source": "写真：Saigen Jiro（パブリックドメイン／Wikimedia Commons）"
   },
   {
    "layout": "card",
@@ -1589,11 +1648,22 @@
    "gy": 380
   },
   {
-   "layout": "card",
-   "lines": [
-    "木の実を蓄えた穴として",
-    "知られる形。"
-   ]
+   "layout": "photo",
+   "img": "acorns",
+   "at": [
+    900.0,
+    1200.0,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "木の実を蓄えた",
+    "title": "フラスコ形の穴"
+   },
+   "source": "写真：GiveMeMollusks（CC0／Wikimedia Commons）"
   },
   {
    "layout": "section",
@@ -1634,11 +1704,22 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "秋になれば、",
-    "どんぐりはいくらでも。"
-   ]
+   "layout": "photo",
+   "img": "acorns",
+   "at": [
+    900.0,
+    1200.0,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "秋の森",
+    "title": "どんぐりはいくらでも"
+   },
+   "source": "写真：GiveMeMollusks（CC0／Wikimedia Commons）"
   },
   {
    "layout": "valley",
@@ -1773,11 +1854,22 @@
    "sub": "検証2"
   },
   {
-   "layout": "card",
-   "lines": [
-    "大きな獣を",
-    "大勢で囲む。"
-   ]
+   "layout": "photo",
+   "img": "naumann",
+   "at": [
+    960.0,
+    640.0,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "旧石器時代のイメージ",
+    "title": "大きな獣を大勢で囲む"
+   },
+   "source": "写真：Gary Todd（CC0／Wikimedia Commons）"
   },
   {
    "layout": "photo",
@@ -1863,11 +1955,23 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "巨大な獣が",
-    "穴に落ちる場面。"
-   ]
+   "layout": "photo",
+   "img": "naumann",
+   "at": [
+    960.0,
+    640.0,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "stamp": "ナウマンゾウ",
+   "text": {
+    "kicker": "いちばん分かりやすい説",
+    "title": "巨大な獣が落ちる穴"
+   },
+   "source": "写真：Gary Todd（CC0／Wikimedia Commons）"
   },
   {
    "layout": "card",
@@ -2038,11 +2142,22 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "立切遺跡と横峯遺跡の",
-    "古い地層。"
-   ]
+   "layout": "photo",
+   "img": "tools",
+   "at": [
+    960.0,
+    866.5,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "文化庁の説明",
+    "title": "立切遺跡と横峯遺跡"
+   },
+   "source": "写真：Saigen Jiro（パブリックドメイン／Wikimedia Commons）"
   },
   {
    "layout": "card",
@@ -2350,11 +2465,22 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "群れで動く獣に",
-    "向いている。"
-   ]
+   "layout": "photo",
+   "img": "deer",
+   "at": [
+    960.0,
+    960.0,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "列に並ぶ穴",
+    "title": "群れで動く獣に向く"
+   },
+   "source": "写真：Alpsdake（CC0／Wikimedia Commons）"
   },
   {
    "layout": "map",
@@ -2387,11 +2513,22 @@
    "note": "縄文時代 · 細長い溝の形の穴が数十基も列に"
   },
   {
-   "layout": "card",
-   "lines": [
-    "シカを主な相手にした",
-    "仕掛け。"
-   ]
+   "layout": "photo",
+   "img": "deer",
+   "at": [
+    960.0,
+    960.0,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "佐藤宏之さんの見かた",
+    "title": "シカを主な相手に"
+   },
+   "source": "写真：Alpsdake（CC0／Wikimedia Commons）"
   },
   {
    "layout": "card",
@@ -2565,11 +2702,22 @@
    "total": false
   },
   {
-   "layout": "card",
-   "lines": [
-    "シカは森にも草地にも。",
-    "今の種子島にもいる。"
-   ]
+   "layout": "photo",
+   "img": "mageshika",
+   "at": [
+    814.0,
+    1200.0,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "マゲシカ（種子島）",
+    "title": "森にも草地にもすむ"
+   },
+   "source": "写真：Ffish.asia（CC0／Wikimedia Commons）"
   },
   {
    "layout": "grid",
@@ -2975,11 +3123,22 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "足もとには",
-    "どんぐり。"
-   ]
+   "layout": "photo",
+   "img": "acorns",
+   "at": [
+    900.0,
+    1200.0,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "物差し3 · まわりの自然",
+    "title": "どんぐりが転がる森"
+   },
+   "source": "写真：GiveMeMollusks（CC0／Wikimedia Commons）"
   },
   {
    "layout": "card",
@@ -3384,7 +3543,18 @@
     "槍先のような道具が、",
     "ほとんど出ていない。"
    ],
-   "kicker": "思い出してください"
+   "bg": {
+    "img": "tools",
+    "at": [
+     960.0,
+     866.5,
+     0
+    ],
+    "span": 1800,
+    "a": 0.38
+   },
+   "kicker": "思い出してください",
+   "source": "写真：Saigen Jiro（パブリックドメイン／Wikimedia Commons）"
   },
   {
    "layout": "rows",
@@ -3403,11 +3573,22 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "森の木の実を",
-    "加工して食べる暮らし。"
-   ]
+   "layout": "photo",
+   "img": "acorns",
+   "at": [
+    900.0,
+    1200.0,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "文化庁の説明",
+    "title": "木の実を加工して食べる"
+   },
+   "source": "写真：GiveMeMollusks（CC0／Wikimedia Commons）"
   },
   {
    "layout": "card",
@@ -4124,11 +4305,22 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "斜面の穴を",
-    "1つずつのぞく。"
-   ]
+   "layout": "photo",
+   "img": "acorns",
+   "at": [
+    900.0,
+    1200.0,
+    0
+   ],
+   "span": [
+    1500,
+    1350
+   ],
+   "text": {
+    "kicker": "木の実を抱えて",
+    "title": "斜面の穴を1つずつ"
+   },
+   "source": "写真：GiveMeMollusks（CC0／Wikimedia Commons）"
   },
   {
    "layout": "section",

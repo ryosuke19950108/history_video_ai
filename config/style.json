@@ -10,7 +10,7 @@
   "subtitle_baseline": 1000
  },
  "palette": {
-  "ground": "#0D0C0B",
+  "ground": "#2B2926",
   "panel": "#17140F",
   "hairline": "#4A4236",
   "text": "#FFFCF5",
@@ -28,7 +28,7 @@
   "map": "grayscale(1) invert(1) brightness(0.55) contrast(1.2) sepia(0.3)",
   "vignette_edge_alpha": 0.65,
   "grain_alpha": 0.16,
-  "lamp_alpha": 0.12,
+  "lamp_alpha": 0.2,
   "lamp_rgb": [
    214,
    170,
@@ -74,7 +74,7 @@
   "warm_over_cool_min": 1.0,
   "coloured_share_range": [
    0.05,
-   0.3
+   0.7
   ],
   "vignette_range": [
    1.3,
@@ -86,6 +86,6 @@
   ],
   "subtitle_always_on": true,
   "frame_luma_mean_min": 45,
-  "_brighter": "2026-11-28: the owner found the Izumo film too dark (mean luma 33). Grade raised (photo brightness 0.62→0.8, vignette edge 0.85→0.65, exposure 1.3→1.35, backdrop under cards 0.24→0.38); test frames went from 36–76 to 56–109. Conditions below follow."
+  "_brighter": "2026-11-28: the owner found the Izumo film too dark (mean luma 33). Grade raised (photo brightness 0.62→0.8, vignette edge 0.85→0.65, exposure 1.3→1.35, backdrop under cards 0.24→0.38); test frames went from 36–76 to 56–109. Conditions below follow. 2026-11-28 otoshiana: diagram/card scenes were too dark (mean luma 34) → palette.ground #0D0C0B→#2B2926, lamp_alpha 0.12→0.2 (mean 58). The warm lamp over a lighter ground makes most pixels count as coloured, so conditions.coloured_share_range max 0.3→0.7 (measured 0.63)."
  }
 }

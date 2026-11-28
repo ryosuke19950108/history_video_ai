@@ -86,5 +86,60 @@
   "h": 1280,
   "layer": "seamlessphoto",
   "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "tools": {
+  "f": "assets/tools.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1733,
+  "layer": "seamlessphoto",
+  "credit": "写真：Saigen Jiro（Public domain／Wikimedia Commons）"
+ },
+ "acorns": {
+  "f": "assets/acorns.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1800,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "写真：GiveMeMollusks（CC0／Wikimedia Commons）"
+ },
+ "deer": {
+  "f": "assets/deer.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1920,
+  "layer": "seamlessphoto",
+  "credit": "写真：Alpsdake（CC0／Wikimedia Commons）"
+ },
+ "mageshika": {
+  "f": "assets/mageshika.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1628,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "写真：Ffish.asia（CC0／Wikimedia Commons）"
+ },
+ "naumann": {
+  "f": "assets/naumann.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "写真：Gary Todd（CC0／Wikimedia Commons）"
  }
 }
