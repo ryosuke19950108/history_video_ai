@@ -343,5 +343,180 @@
   "surface": "泥浴び場",
   "pronunciation": "ドロアビバ",
   "accent_type": 3
+ },
+ {
+  "surface": "加曽利貝塚",
+  "pronunciation": "カソリカイズカ",
+  "accent_type": 4
+ },
+ {
+  "surface": "加曽利",
+  "pronunciation": "カソリ",
+  "accent_type": 1
+ },
+ {
+  "surface": "オオツタノハ",
+  "pronunciation": "オオツタノハ",
+  "accent_type": 4
+ },
+ {
+  "surface": "忍澤成視",
+  "pronunciation": "オシザワシゲミ",
+  "accent_type": 5
+ },
+ {
+  "surface": "忍澤",
+  "pronunciation": "オシザワ",
+  "accent_type": 0
+ },
+ {
+  "surface": "鉈切洞窟",
+  "pronunciation": "ナタギリドウクツ",
+  "accent_type": 5
+ },
+ {
+  "surface": "鉈切",
+  "pronunciation": "ナタギリ",
+  "accent_type": 0
+ },
+ {
+  "surface": "西広貝塚",
+  "pronunciation": "サイヒロカイズカ",
+  "accent_type": 5
+ },
+ {
+  "surface": "下高洞遺跡",
+  "pronunciation": "シモタカボライセキ",
+  "accent_type": 6
+ },
+ {
+  "surface": "下高洞",
+  "pronunciation": "シモタカボラ",
+  "accent_type": 4
+ },
+ {
+  "surface": "古作貝塚",
+  "pronunciation": "コサクカイズカ",
+  "accent_type": 4
+ },
+ {
+  "surface": "大池遺跡",
+  "pronunciation": "オオイケイセキ",
+  "accent_type": 4
+ },
+ {
+  "surface": "東名遺跡",
+  "pronunciation": "ヒガシミョウイセキ",
+  "accent_type": 6
+ },
+ {
+  "surface": "ココマ遺跡",
+  "pronunciation": "ココマイセキ",
+  "accent_type": 4
+ },
+ {
+  "surface": "ゾウ遺跡",
+  "pronunciation": "ゾウイセキ",
+  "accent_type": 3
+ },
+ {
+  "surface": "大野原島",
+  "pronunciation": "オオノハラジマ",
+  "accent_type": 5
+ },
+ {
+  "surface": "御蔵島",
+  "pronunciation": "ミクラジマ",
+  "accent_type": 3
+ },
+ {
+  "surface": "黒住耐二",
+  "pronunciation": "クロズミタイジ",
+  "accent_type": 5
+ },
+ {
+  "surface": "今橋浩一",
+  "pronunciation": "イマハシコウイチ",
+  "accent_type": 5
+ },
+ {
+  "surface": "金子浩昌",
+  "pronunciation": "カネコヒロマサ",
+  "accent_type": 5
+ },
+ {
+  "surface": "橋口尚武",
+  "pronunciation": "ハシグチナオタケ",
+  "accent_type": 5
+ },
+ {
+  "surface": "イボキサゴ",
+  "pronunciation": "イボキサゴ",
+  "accent_type": 3
+ },
+ {
+  "surface": "威信財",
+  "pronunciation": "イシンザイ",
+  "accent_type": 3
+ },
+ {
+  "surface": "神津島",
+  "pronunciation": "コウヅシマ",
+  "accent_type": 3
+ },
+ {
+  "surface": "貝輪",
+  "pronunciation": "カイワ",
+  "accent_type": 0
+ },
+ {
+  "surface": "大隅諸島",
+  "pronunciation": "オオスミショトウ",
+  "accent_type": 5
+ },
+ {
+  "surface": "伊豆諸島",
+  "pronunciation": "イズショトウ",
+  "accent_type": 3
+ },
+ {
+  "surface": "トカラ列島",
+  "pronunciation": "トカラレットウ",
+  "accent_type": 4
+ },
+ {
+  "surface": "作りかけ",
+  "pronunciation": "ツクリカケ",
+  "accent_type": 0
+ },
+ {
+  "surface": "笠",
+  "pronunciation": "カサ",
+  "accent_type": 1
+ },
+ {
+  "surface": "元町港",
+  "pronunciation": "モトマチコウ",
+  "accent_type": 4
+ },
+ {
+  "surface": "元町",
+  "pronunciation": "モトマチ",
+  "accent_type": 2
+ },
+ {
+  "surface": "若葉区",
+  "pronunciation": "ワカバク",
+  "accent_type": 3
+ },
+ {
+  "surface": "三宅島",
+  "pronunciation": "ミヤケジマ",
+  "accent_type": 3
+ },
+ {
+  "surface": "東日本",
+  "pronunciation": "ヒガシニホン",
+  "accent_type": 3
  }
 ]
