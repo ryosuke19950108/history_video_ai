@@ -7,14 +7,15 @@ recs = {json.loads(l)['name']: json.loads(l) for l in open('SOURCES.jsonl', enco
 meta = {}
 for name, r in recs.items():
     key = name.split('/')[-1].rsplit('.', 1)[0]
-    if r['source'].startswith('Wikimedia') and not name.endswith('.jpg'):   # a film clip: frames at 30 fps (this film's clip layout); clips.json gives start and length
+    photo = not r['source'].startswith('GSI')   # Wikimedia Commons, the Met, the Art Institute of Chicago: pictures without geography
+    if photo and not name.endswith('.jpg'):   # a film clip: frames at 30 fps (this film's clip layout); clips.json gives start and length
         import subprocess, glob, shutil
         c = (json.load(open('clips.json')) if os.path.exists('clips.json') else {}).get(key, {}); d = f'assets/clips/{key}'
         shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
         subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(c.get('ss', 0)), '-i', name, '-t', str(c.get('dur', 12)), '-vf', 'fps=30,scale=1920:-2', '-q:v', '3', f'{d}/%04d.jpg'], check=True)
         meta['clip:' + key] = {'fps': 30, 'n': len(glob.glob(f'{d}/*.jpg')), 'credit': r['credit'].replace('Public domain', 'パブリックドメイン')}
         continue
-    if r['source'].startswith('Wikimedia'):   # a photograph, not a map: no geography, 1 px = 1 "metre" so span = source pixels across
+    if photo:   # a photograph, not a map: no geography, 1 px = 1 "metre" so span = source pixels across
         im = Image.open(name).convert('RGB'); im.thumbnail((2400, 2400)); im.save(f'assets/{key}.jpg', quality=88)
         bw = max(abs(a - b) for px in im.resize((64, 64)).getdata() for a, b in ((px[0], px[1]), (px[1], px[2]))) < 24
         meta[key] = {'f': f'assets/{key}.jpg', 'z': None, 'gx0': 0, 'gy0': 0, 'mpp': 1, 'w': im.width, 'h': im.height,

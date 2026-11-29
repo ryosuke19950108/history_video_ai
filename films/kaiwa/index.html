@@ -214,11 +214,11 @@ const L = {
       if (REC) REC.push({ id: 'doc' + i, text: col, x0: cx - fs / 2, y0: yt - fs, x1: cx + fs / 2, y1: yt + ch.length * fs * 1.12 }); });
     x.restore();
   },
-  theories(u, s, d) { backdrop(s.bg, u, d); const n = s.items.length, bw = n === 3 ? 480 : 720, gap = 40, X0 = (W - (n * bw + (n - 1) * gap)) / 2; kicker(s.kicker, X0, 230, rise(u, .05), C.gold, 'k');
+  theories(u, s, d) { backdrop(s.bg, u, d); const n = s.items.length, gap = 40, bw = n === 3 ? 480 : Math.min(720, Math.floor((W - 240 - (n - 1) * gap) / n)), X0 = (W - (n * bw + (n - 1) * gap)) / 2; kicker(s.kicker, X0, 230, rise(u, .05), C.gold, 'k');
     s.items.forEach((it, i) => { const X = X0 + i * (bw + gap), hi = (s.hi || []).includes(i), dim = s.hi && !hi, kk = (s.show ? (s.show.includes(i) ? rise(u, .2 + .3 * s.show.indexOf(i)) : 1) : rise(u, .2 + i * .3)) * (dim ? .65 : 1);
       if (s.hide && s.hide.includes(i)) return; alpha(kk, () => { fill(X, 290, bw, 480, hi ? 'rgba(200,162,78,.10)' : 'rgba(23,20,15,.78)'); box(X, 290, bw, 480, hi ? C.gold : C.hairline, hi ? 2.5 : 1.5, it.dashed ? [10, 8] : null); });
       txt(it.k, X + 40, 360, { s: 22, f: F.mono, c: hi ? C.gold : C.dim, ls: 2, a: kk, id: 'k' + i }); const lines = it.name.split('\n');
-      const fz = n === 3 ? 52 : 64, lh = Math.max(74, PX({ s: fz }) * 1.22); lines.forEach((ln, j) => txt(ln, X + 38, 470 + j * lh, { s: fz, w: 700, f: F.serif, a: kk, id: 'n' + i + j })); if (it.sub) txt(it.sub, X + 40, 470 + (lines.length - 1) * lh + 80, { s: 26, c: C.dim, a: kk, id: 's' + i }); });
+      const fz = n === 3 ? 52 : bw < 360 ? 44 : 64, lh = Math.max(74, PX({ s: fz }) * 1.22); lines.forEach((ln, j) => txt(ln, X + 38, 470 + j * lh, { s: fz, w: 700, f: F.serif, a: kk, id: 'n' + i + j })); if (it.sub) txt(it.sub, X + 40, 470 + (lines.length - 1) * lh + 80, { s: 26, c: C.dim, a: kk, id: 's' + i }); });
   },
   rows(u, s, d) { backdrop(s.bg, u, d); kicker(s.kicker, 300, 240, rise(u, .05), C.gold, 'k');
     s.rows.forEach((r, i) => { const y = 360 + i * (s.gap || 130), kk = rise(u, .1 + i * (s.dt || .3)); alpha(kk, () => line(300, y + 30, 1620, y + 30, C.hairline, 1));
@@ -313,20 +313,45 @@ const L = {
       if (it.sub) txt(it.sub, cx, it.d ? gy + it.d * ppm + 44 : gy + 44, { s: 24, f: F.mono, c: hi ? C.gold : C.dim, al: 'center', a: kk, id: 'ps' + i }); });
     if (s.note) txt(s.note, W - 160, 300, { s: 22, f: F.mono, c: C.faint, al: 'right', a: rise(u, .6), id: 'note', pass: true });
   },
-  grid(u, s, d) { // this film: four candidates × four measures, 5 points each (total 20); cells filled as the script reads them
+  grid(u, s, d) { // candidates × four measures (rows/cols from film.json grid, else the otoshiana film's), 5 points each (total 20); cells filled as the script reads them
     backdrop(s.bg, u, d); kicker(s.kicker || '採点表 · 各5点・合計20点', 200, 220, rise(u, .05), C.gold, 'k');
-    const R = ['蓄えの穴', '大きな獣', 'シカ', 'イノシシ'], Cc = ['形と大きさ', '並びと場所', 'まわりの自然', '道具と暮らし'], X0 = 200, X1 = 1720, cw0 = 340, cw = (X1 - X0 - cw0) / 5, Y0 = 290, rh = 118, ka = rise(u, 0, .5);
-    alpha(ka, () => { for (let r = 0; r <= 4; r++) line(X0, Y0 + 60 + r * rh, X1, Y0 + 60 + r * rh, C.hairline || C.faint, 1.5); });
-    Cc.concat(['合計']).forEach((c, j) => txt(c, X0 + cw0 + cw * (j + .5), Y0 + 36, { s: 24, f: F.mono, c: s.col === j ? C.gold : C.dim, al: 'center', a: ka, id: 'c' + j }));
+    const GR = FILM.grid || {}, R = GR.rows || ['蓄えの穴', '大きな獣', 'シカ', 'イノシシ'], Cc = GR.cols || ['形と大きさ', '並びと場所', 'まわりの自然', '道具と暮らし'], X0 = 200, X1 = 1720, cw0 = GR.cw0 || 340, cw = (X1 - X0 - cw0) / 5, Y0 = R.length > 4 ? 270 : 290, rh = R.length > 4 ? 104 : 118, ka = rise(u, 0, .5);
+    alpha(ka, () => { for (let r = 0; r <= R.length; r++) line(X0, Y0 + 60 + r * rh, X1, Y0 + 60 + r * rh, C.hairline || C.faint, 1.5); });
+    Cc.concat(['合計']).forEach((c, j) => txt(c, X0 + cw0 + cw * (j + .5), Y0 + 36, { s: GR.cs || 24, f: F.mono, c: s.col === j ? C.gold : C.dim, al: 'center', a: ka, id: 'c' + j }));
     const V = s.cells || {}, NEW = new Set(s.new || []);
     R.forEach((r, i) => { const y = Y0 + 60 + i * rh, hi = s.hi === i, kr = ka; if (hi) alpha(kr, () => fill(X0, y + 4, X1 - X0, rh - 8, 'rgba(247,212,126,.10)'));
-      txt(r, X0 + 20, y + rh / 2 + 14, { s: 40, w: 700, f: F.serif, c: hi ? C.gold : C.text, a: kr, id: 'r' + i }); let tot = 0, any = false;
+      txt(r, X0 + 20, y + rh / 2 + 14, { s: GR.rs || 40, w: 700, f: F.serif, c: hi ? C.gold : C.text, a: kr, id: 'r' + i }); let tot = 0, any = false;
       for (let j = 0; j < 4; j++) { const key = i + ',' + j, v = V[key]; if (v == null) { txt('·', X0 + cw0 + cw * (j + .5), y + rh / 2 + 14, { s: 36, f: F.mono, c: C.faint, al: 'center', a: kr, id: 'v' + key, pass: true }); continue; }
         tot += v; any = true; const kn = NEW.has(key) ? rise(u, .25 + [...NEW].indexOf(key) * (s.dt || .45), .4) : kr;
         txt(String(v), X0 + cw0 + cw * (j + .5), y + rh / 2 + 20, { s: 56, w: 700, f: F.serif, c: NEW.has(key) ? C.gold : C.text, al: 'center', a: kn, id: 'v' + key });
         alpha(kn, () => { const bx = X0 + cw0 + cw * j + 30, bw = cw - 60; fill(bx, y + rh - 22, bw, 6, 'rgba(232,224,210,.12)'); fill(bx, y + rh - 22, bw * v / 5, 6, NEW.has(key) ? C.gold : C.dim); }); }
       if (any && s.total !== false) { const kt = s.total_at != null ? rise(u, s.total_at) : kr; txt(String(tot), X0 + cw0 + cw * 4.5, y + rh / 2 + 20, { s: 60, w: 700, f: F.serif, c: hi ? C.gold : C.text, al: 'center', a: kt, id: 't' + i });
-        if (s.rank && s.rank[i]) txt(s.rank[i] + '位', X1 + 20, y + rh / 2 + 14, { s: 30, w: 700, f: F.serif, c: s.rank[i] === 1 ? C.gold : C.dim, a: rise(u, .3 + (4 - s.rank[i]) * .3), id: 'rk' + i }); } });
+        if (s.rank && s.rank[i]) txt(s.rank[i] + '位', X1 + 20, y + rh / 2 + 14, { s: 30, w: 700, f: F.serif, c: s.rank[i] === 1 ? C.gold : C.dim, a: rise(u, .3 + (R.length - s.rank[i]) * .3), id: 'rk' + i }); } });
+  },
+  shell(u, s, d) { // this film: the オオツタノハ limpet as a schematic (not a photograph). mode 'top' (whole shell from above), 'inner' (inside, with the purple-brown rim),
+    // 'cut' (the apex is knocked out and falls away as offcuts), 'ring' (the polished bracelet). Sizes are drawn to one scale when s.cm is given (px per cm).
+    backdrop(s.bg, u, d); kicker(s.kicker || 'オオツタノハ（模式図）', 200, 220, rise(u, .05), C.gold, 'k');
+    const cx = s.cx || 960, cy = s.cy || 560, rx = s.rx || 330, ry = s.ry || 250, k0 = rise(u, .1, .6), mode = s.mode || 'top', r = rnd(11);
+    const shellPath = (sx, sy) => { x.beginPath(); for (let i = 0; i <= 72; i++) { const a = i / 72 * Math.PI * 2, w = 1 + .018 * Math.sin(a * 9) + .012 * Math.sin(a * 23); x.lineTo(cx + Math.cos(a) * rx * sx * w, cy + Math.sin(a) * ry * sy * w); } x.closePath(); };
+    const ax = cx - rx * .12, ay = cy - ry * .05, hr = s.hole || .42;   // apex (a little toward the front, as on a limpet)
+    const cut = mode === 'cut' ? rise(u, s.cut_at ?? .5, .5) : mode === 'ring' ? 1 : 0;
+    alpha(k0, () => { x.save(); shellPath(1, 1);
+      const g = x.createRadialGradient(ax, ay, 10, cx, cy, rx * 1.05);
+      if (mode === 'top') { g.addColorStop(0, '#CDBB98'); g.addColorStop(.6, '#9C8664'); g.addColorStop(1, '#6E5B42'); }
+      else { g.addColorStop(0, '#8A806C'); g.addColorStop(.6, '#9A8D76'); g.addColorStop(.8, '#7A5260'); g.addColorStop(1, '#4E323C'); }
+      x.fillStyle = g; x.fill(); x.lineWidth = 2.5; x.strokeStyle = C.text; x.stroke();
+      if (mode === 'top') { x.clip(); x.strokeStyle = 'rgba(60,45,30,.28)'; x.lineWidth = 2; for (let i = 0; i < 36; i++) { const a = i / 36 * Math.PI * 2; x.beginPath(); x.moveTo(ax, ay); x.lineTo(cx + Math.cos(a) * rx * 1.1, cy + Math.sin(a) * ry * 1.1); x.stroke(); }
+        x.strokeStyle = 'rgba(60,45,30,.25)'; x.lineWidth = 2; for (let j = 1; j < 6; j++) { x.beginPath(); x.ellipse(ax + (cx - ax) * j / 6, ay + (cy - ay) * j / 6, rx * j / 6, ry * j / 6, 0, 0, Math.PI * 2); x.stroke(); } }
+      x.restore();
+      if (cut > 0) { x.save(); x.beginPath(); x.ellipse(cx, cy, rx * hr, ry * hr, 0, 0, Math.PI * 2); x.fillStyle = C.ground; x.globalAlpha = cut; x.fill(); x.globalAlpha = 1; x.strokeStyle = mode === 'ring' ? C.gold : C.text; x.lineWidth = 2.5; x.stroke(); x.restore(); }
+      if (mode === 'cut') for (let i = 0; i < 9; i++) { const a = r() * Math.PI * 2, rr = r() * .8, fx = cx + Math.cos(a) * rx * hr * rr, fy = cy + Math.sin(a) * ry * hr * rr, t = cut;
+        const px = fx + (fx - cx) * .2 * t + (i % 2 ? 1 : -1) * 300 * t * (.6 + r() * .4), py = fy + 200 * t * t, sz = 26 + r() * 26;
+        alpha(t < 1 ? 1 : .9, () => { x.save(); x.translate(px, py); x.rotate(t * (r() - .5) * 3); x.beginPath(); x.moveTo(-sz, -sz * .5); x.lineTo(sz * .7, -sz * .7); x.lineTo(sz, sz * .4); x.lineTo(-sz * .4, sz * .7); x.closePath(); x.fillStyle = '#D9CCB2'; x.fill(); x.strokeStyle = C.dim; x.lineWidth = 1.5; x.stroke(); x.restore(); }); }
+    });
+    (s.labels || []).forEach((l, i) => { const kk = rise(u, l.t ?? (.6 + i * .35)); const X = cx + l.dx, Y = cy + l.dy; alpha(kk, () => line(l.lx != null ? cx + l.lx : X, l.ly != null ? cy + l.ly : Y, X, Y, C.dim, 1.5));
+      txt(l.text, X + (l.al === 'right' ? -12 : 12), Y + 10, { s: l.s || 32, w: 700, f: F.serif, c: l.hi ? C.gold : C.text, al: l.al || 'left', a: kk, shadow: 8, id: 'sl' + i });
+      if (l.sub) txt(l.sub, X + (l.al === 'right' ? -12 : 12), Y + 48, { s: 22, f: F.mono, c: C.dim, al: l.al || 'left', a: kk, id: 'ss' + i }); });
+    if (s.note) txt(s.note, 216, 290, { s: 30, c: C.text, a: rise(u, .4), id: 'nt' });
   },
   valley(u, s, d) { // this film: schematic site plans. mode 'tachikiri' (pits on the north slope, hearths on the south flat) / 'row' (初音ヶ原: a long row with a fence)
     backdrop(s.bg, u, d); kicker(s.kicker, 200, 220, rise(u, .05), C.gold, 'k'); const r0 = rnd(7);
