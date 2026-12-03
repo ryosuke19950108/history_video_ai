@@ -518,5 +518,260 @@
   "surface": "東日本",
   "pronunciation": "ヒガシニホン",
   "accent_type": 3
+ },
+ {
+  "surface": "蓼藍",
+  "pronunciation": "タデアイ",
+  "accent_type": 0
+ },
+ {
+  "surface": "下池山古墳",
+  "pronunciation": "シモイケヤマコフン",
+  "accent_type": 0
+ },
+ {
+  "surface": "下池山",
+  "pronunciation": "シモイケヤマ",
+  "accent_type": 0
+ },
+ {
+  "surface": "縹",
+  "pronunciation": "ハナダ",
+  "accent_type": 0
+ },
+ {
+  "surface": "葉藍",
+  "pronunciation": "ハアイ",
+  "accent_type": 0
+ },
+ {
+  "surface": "寝せ込み",
+  "pronunciation": "ネセコミ",
+  "accent_type": 0
+ },
+ {
+  "surface": "寝床",
+  "pronunciation": "ネドコ",
+  "accent_type": 0
+ },
+ {
+  "surface": "切り返し",
+  "pronunciation": "キリカエシ",
+  "accent_type": 0
+ },
+ {
+  "surface": "水師",
+  "pronunciation": "ミズシ",
+  "accent_type": 0
+ },
+ {
+  "surface": "紺屋",
+  "pronunciation": "コウヤ",
+  "accent_type": 0
+ },
+ {
+  "surface": "灰汁",
+  "pronunciation": "アク",
+  "accent_type": 0
+ },
+ {
+  "surface": "藍建て",
+  "pronunciation": "アイダテ",
+  "accent_type": 0
+ },
+ {
+  "surface": "藍の華",
+  "pronunciation": "アイノハナ",
+  "accent_type": 0
+ },
+ {
+  "surface": "藍師",
+  "pronunciation": "アイシ",
+  "accent_type": 0
+ },
+ {
+  "surface": "阿波藍",
+  "pronunciation": "アワアイ",
+  "accent_type": 0
+ },
+ {
+  "surface": "阿波",
+  "pronunciation": "アワ",
+  "accent_type": 0
+ },
+ {
+  "surface": "蜂須賀家政",
+  "pronunciation": "ハチスカイエマサ",
+  "accent_type": 0
+ },
+ {
+  "surface": "四国三郎",
+  "pronunciation": "シコクサブロウ",
+  "accent_type": 0
+ },
+ {
+  "surface": "筑後川",
+  "pronunciation": "チクゴガワ",
+  "accent_type": 0
+ },
+ {
+  "surface": "藍住町",
+  "pronunciation": "アイズミチョウ",
+  "accent_type": 0
+ },
+ {
+  "surface": "上板町",
+  "pronunciation": "カミイタチョウ",
+  "accent_type": 0
+ },
+ {
+  "surface": "町歩",
+  "pronunciation": "チョウブ",
+  "accent_type": 0
+ },
+ {
+  "surface": "天然灰汁発酵建て",
+  "pronunciation": "テンネンアクハッコウダテ",
+  "accent_type": 0
+ },
+ {
+  "surface": "作務衣",
+  "pronunciation": "サムエ",
+  "accent_type": 0
+ },
+ {
+  "surface": "法被",
+  "pronunciation": "ハッピ",
+  "accent_type": 0
+ },
+ {
+  "surface": "箪笥",
+  "pronunciation": "タンス",
+  "accent_type": 0
+ },
+ {
+  "surface": "大青",
+  "pronunciation": "タイセイ",
+  "accent_type": 0
+ },
+ {
+  "surface": "市松模様",
+  "pronunciation": "イチマツモヨウ",
+  "accent_type": 0
+ },
+ {
+  "surface": "小泉八雲",
+  "pronunciation": "コイズミヤクモ",
+  "accent_type": 0
+ },
+ {
+  "surface": "天理市",
+  "pronunciation": "テンリシ",
+  "accent_type": 0
+ },
+ {
+  "surface": "開眼",
+  "pronunciation": "カイゲン",
+  "accent_type": 0
+ },
+ {
+  "surface": "大安",
+  "pronunciation": "タイアン",
+  "accent_type": 0
+ },
+ {
+  "surface": "野良着",
+  "pronunciation": "ノラギ",
+  "accent_type": 0
+ },
+ {
+  "surface": "甕",
+  "pronunciation": "カメ",
+  "accent_type": 0
+ },
+ {
+  "surface": "大坂",
+  "pronunciation": "オオサカ",
+  "accent_type": 0
+ },
+ {
+  "surface": "鼠色",
+  "pronunciation": "ネズミイロ",
+  "accent_type": 0
+ },
+ {
+  "surface": "白袴",
+  "pronunciation": "シロバカマ",
+  "accent_type": 0
+ },
+ {
+  "surface": "藍色",
+  "pronunciation": "アイイロ",
+  "accent_type": 0
+ },
+ {
+  "surface": "藍染め",
+  "pronunciation": "アイゾメ",
+  "accent_type": 0
+ },
+ {
+  "surface": "藍作り",
+  "pronunciation": "アイヅクリ",
+  "accent_type": 0
+ },
+ {
+  "surface": "藍商人",
+  "pronunciation": "アイショウニン",
+  "accent_type": 0
+ },
+ {
+  "surface": "1番刈り",
+  "pronunciation": "イチバンガリ",
+  "accent_type": 0
+ },
+ {
+  "surface": "2番刈り",
+  "pronunciation": "ニバンガリ",
+  "accent_type": 0
+ },
+ {
+  "surface": "正倉院",
+  "pronunciation": "ショウソウイン",
+  "accent_type": 0
+ },
+ {
+  "surface": "吉野川",
+  "pronunciation": "ヨシノガワ",
+  "accent_type": 0
+ },
+ {
+  "surface": "暴れ川",
+  "pronunciation": "アバレガワ",
+  "accent_type": 0
+ },
+ {
+  "surface": "手わざ",
+  "pronunciation": "テワザ",
+  "accent_type": 0
+ },
+ {
+  "surface": "紺色",
+  "pronunciation": "コンイロ",
+  "accent_type": 0
+ },
+ {
+  "surface": "インジゴ",
+  "pronunciation": "インジゴ",
+  "accent_type": 0
+ },
+ {
+  "surface": "ジャパンブルー",
+  "pronunciation": "ジャパンブルー",
+  "accent_type": 0
+ },
+ {
+  "surface": "アトキンソン",
+  "pronunciation": "アトキンソン",
+  "accent_type": 0
  }
 ]
