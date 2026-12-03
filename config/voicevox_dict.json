@@ -773,5 +773,90 @@
   "surface": "アトキンソン",
   "pronunciation": "アトキンソン",
   "accent_type": 0
+ },
+ {
+  "surface": "縁付金箔",
+  "pronunciation": "エンツケキンパク",
+  "accent_type": 5
+ },
+ {
+  "surface": "縁付",
+  "pronunciation": "エンツケ",
+  "accent_type": 0
+ },
+ {
+  "surface": "縁取る",
+  "pronunciation": "フチドル",
+  "accent_type": 3
+ },
+ {
+  "surface": "金色堂",
+  "pronunciation": "コンジキドウ",
+  "accent_type": 4
+ },
+ {
+  "surface": "澄工程",
+  "pronunciation": "ズミコウテイ",
+  "accent_type": 3
+ },
+ {
+  "surface": "澄屋",
+  "pronunciation": "ズミヤ",
+  "accent_type": 0
+ },
+ {
+  "surface": "澄",
+  "pronunciation": "ズミ",
+  "accent_type": 1
+ },
+ {
+  "surface": "箔打紙",
+  "pronunciation": "ハクウチガミ",
+  "accent_type": 4
+ },
+ {
+  "surface": "箔打機",
+  "pronunciation": "ハクウチキ",
+  "accent_type": 4
+ },
+ {
+  "surface": "前田家",
+  "pronunciation": "マエダケ",
+  "accent_type": 0
+ },
+ {
+  "surface": "百万石",
+  "pronunciation": "ヒャクマンゴク",
+  "accent_type": 5
+ },
+ {
+  "surface": "断切",
+  "pronunciation": "タチキリ",
+  "accent_type": 0
+ },
+ {
+  "surface": "あぶらとり紙",
+  "pronunciation": "アブラトリガミ",
+  "accent_type": 5
+ },
+ {
+  "surface": "二俣",
+  "pronunciation": "フタマタ",
+  "accent_type": 0
+ },
+ {
+  "surface": "加賀奉書",
+  "pronunciation": "カガボウショ",
+  "accent_type": 3
+ },
+ {
+  "surface": "御細工所",
+  "pronunciation": "オサイクショ",
+  "accent_type": 4
+ },
+ {
+  "surface": "雁皮",
+  "pronunciation": "ガンピ",
+  "accent_type": 0
  }
 ]
