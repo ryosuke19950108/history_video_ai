@@ -90,7 +90,7 @@ S = [
  MAP(JAPAN, places=[PL(TOKUSHIMA, '徳島県', -1, col='gold', sub='阿波藍')], note='手がかりは徳島の阿波藍'),
  P('yoshino_z12', YOSHINO, (56000, 44000), text=T('徳島 · 吉野川', '阿波藍のふるさと')),
  P('yoshino_z12', YOSHINO, (44000, 36000)),
- CARD('気に入ったら、', 'チャンネル登録を。', bg=BG_YOSHINO),
+ CARD('気に入っていただけましたら、', 'チャンネル登録をお願いします。', bg=BG_YOSHINO),
  # 01 ジャパンブルーという言葉 (20-49)
  CH('01', 'ジャパンブルーという言葉', 'まず、藍とは何か', BG_KONYA),
  AZ('plant', '蓼藍（模式図）', labels=[LB('蓼藍', 1360, 420, 'タデの仲間の草', hi=1)]),

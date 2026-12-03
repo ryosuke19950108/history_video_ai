@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """scenes.json + lines.json + voice/dur.json (+ voice/timing.json) + config/style.json → film.json and cues.json.
 
-  python tools/build_timeline.py <film_dir> [--end 5.0]
+  python tools/build_timeline.py <film_dir> [--end 5.0] [--max-hold 0.4]
+
+--max-hold S: the reading-time hold may lengthen a scene by at most S seconds of silence (default: no limit).
 
 One sentence = one scene; the scene lasts exactly as long as its voice plus the lead-in and tail from config/style.json
 (handbook 6-2: "the real length of the audio is the length of the scene"). Subtitles: one line per cue, never wider than
@@ -11,6 +13,7 @@ import json, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 film = sys.argv[1]
 END = float(sys.argv[sys.argv.index('--end') + 1]) if '--end' in sys.argv else 5.0
+MAXHOLD = float(sys.argv[sys.argv.index('--max-hold') + 1]) if '--max-hold' in sys.argv else None
 ST = json.load(open(os.path.join(ROOT, 'config/style.json')))
 SC = json.load(open(os.path.join(film, 'scenes.json'), encoding='utf-8'))
 LN = json.load(open(os.path.join(film, 'lines.json'), encoding='utf-8'))
@@ -66,6 +69,7 @@ for i, (sc, ln) in enumerate(zip(SC['scenes'], LN)):
     next_same = i + 1 < len(LN) and gin is not None and LN[i + 1].get('para') == ln.get('para') is not None
     t0 = t; v = t0 + (0.3 if i == 0 else (gin / 2 if prev_same else lead)); t1 = v + d + (gin / 2 if next_same else tail)
     if HOLD: t1 = max(t1, t0 + need(sc) + ST['motion']['transition_s'] / 2)   # never cut away before the screen text can be read
+    if HOLD and MAXHOLD is not None: t1 = min(t1, v + d + (gin / 2 if next_same else tail) + MAXHOLD)   # but no long silences
     scenes.append({**sc, 'id': ln['id'], 'line': ln['text'], 't0': round(t0, 3), 't1': round(t1, 3), 'voice': round(v, 3), 'vdur': d})
     parts = split(ln['text']); tot = sum(len(p) for p in parts); a = v
     for j, p in enumerate(parts):
