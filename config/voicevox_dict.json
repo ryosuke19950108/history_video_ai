@@ -858,5 +858,140 @@
   "surface": "雁皮",
   "pronunciation": "ガンピ",
   "accent_type": 0
+ },
+ {
+  "surface": "熊野町",
+  "pronunciation": "クマノチョウ",
+  "accent_type": 3
+ },
+ {
+  "surface": "熊野筆",
+  "pronunciation": "クマノフデ",
+  "accent_type": 4
+ },
+ {
+  "surface": "熊野",
+  "pronunciation": "クマノ",
+  "accent_type": 1
+ },
+ {
+  "surface": "穂首",
+  "pronunciation": "ホクビ",
+  "accent_type": 0
+ },
+ {
+  "surface": "画筆",
+  "pronunciation": "ガヒツ",
+  "accent_type": 0
+ },
+ {
+  "surface": "化粧筆",
+  "pronunciation": "ケショウフデ",
+  "accent_type": 3
+ },
+ {
+  "surface": "毛筆",
+  "pronunciation": "モウヒツ",
+  "accent_type": 0
+ },
+ {
+  "surface": "佐々木為次",
+  "pronunciation": "ササキタメジ",
+  "accent_type": 4
+ },
+ {
+  "surface": "為次",
+  "pronunciation": "タメジ",
+  "accent_type": 1
+ },
+ {
+  "surface": "井上治平",
+  "pronunciation": "イノウエジヘイ",
+  "accent_type": 4
+ },
+ {
+  "surface": "治平",
+  "pronunciation": "ジヘイ",
+  "accent_type": 1
+ },
+ {
+  "surface": "音丸常太",
+  "pronunciation": "オトマルツネタ",
+  "accent_type": 4
+ },
+ {
+  "surface": "音丸",
+  "pronunciation": "オトマル",
+  "accent_type": 0
+ },
+ {
+  "surface": "常太",
+  "pronunciation": "ツネタ",
+  "accent_type": 1
+ },
+ {
+  "surface": "井上弥助",
+  "pronunciation": "イノウエヤスケ",
+  "accent_type": 4
+ },
+ {
+  "surface": "弥助",
+  "pronunciation": "ヤスケ",
+  "accent_type": 1
+ },
+ {
+  "surface": "学制",
+  "pronunciation": "ガクセイ",
+  "accent_type": 0
+ },
+ {
+  "surface": "湯治客",
+  "pronunciation": "トウジキャク",
+  "accent_type": 3
+ },
+ {
+  "surface": "摂津",
+  "pronunciation": "セッツ",
+  "accent_type": 1
+ },
+ {
+  "surface": "穂先",
+  "pronunciation": "ホサキ",
+  "accent_type": 0
+ },
+ {
+  "surface": "毛先",
+  "pronunciation": "ケサキ",
+  "accent_type": 0
+ },
+ {
+  "surface": "筆まつり",
+  "pronunciation": "フデマツリ",
+  "accent_type": 3
+ },
+ {
+  "surface": "伝統工芸士",
+  "pronunciation": "デントウコウゲイシ",
+  "accent_type": 6
+ },
+ {
+  "surface": "呉市",
+  "pronunciation": "クレシ",
+  "accent_type": 1
+ },
+ {
+  "surface": "書き初め",
+  "pronunciation": "カキゾメ",
+  "accent_type": 0
+ },
+ {
+  "surface": "夜なべ",
+  "pronunciation": "ヨナベ",
+  "accent_type": 0
+ },
+ {
+  "surface": "筆の都",
+  "pronunciation": "フデノミヤコ",
+  "accent_type": 3
  }
 ]
