@@ -993,5 +993,65 @@
   "surface": "筆の都",
   "pronunciation": "フデノミヤコ",
   "accent_type": 3
+ },
+ {
+  "surface": "撚り",
+  "pronunciation": "ヨリ",
+  "accent_type": 1
+ },
+ {
+  "surface": "撚らない",
+  "pronunciation": "ヨラナイ",
+  "accent_type": 2
+ },
+ {
+  "surface": "撚りのない",
+  "pronunciation": "ヨリノナイ",
+  "accent_type": 1
+ },
+ {
+  "surface": "無撚糸",
+  "pronunciation": "ムネンシ",
+  "accent_type": 2
+ },
+ {
+  "surface": "地機",
+  "pronunciation": "ジバタ",
+  "accent_type": 1
+ },
+ {
+  "surface": "高機",
+  "pronunciation": "タカハタ",
+  "accent_type": 1
+ },
+ {
+  "surface": "織り手",
+  "pronunciation": "オリテ",
+  "accent_type": 2
+ },
+ {
+  "surface": "生産反数",
+  "pronunciation": "セイサンタンスウ",
+  "accent_type": 5
+ },
+ {
+  "surface": "絣くくり",
+  "pronunciation": "カスリククリ",
+  "accent_type": 3
+ },
+ {
+  "surface": "亀甲絣",
+  "pronunciation": "キッコウガスリ",
+  "accent_type": 5
+ },
+ {
+  "surface": "たたき染め",
+  "pronunciation": "タタキゾメ",
+  "accent_type": 3
+ },
+ {
+  "surface": "手くくり",
+  "pronunciation": "テククリ",
+  "accent_type": 2
  }
 ]
