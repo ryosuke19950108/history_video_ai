@@ -1053,5 +1053,195 @@
   "surface": "手くくり",
   "pronunciation": "テククリ",
   "accent_type": 2
+ },
+ {
+  "surface": "楮",
+  "pronunciation": "コウゾ",
+  "accent_type": 1
+ },
+ {
+  "surface": "三椏",
+  "pronunciation": "ミツマタ",
+  "accent_type": 2
+ },
+ {
+  "surface": "簀桁",
+  "pronunciation": "スゲタ",
+  "accent_type": 0
+ },
+ {
+  "surface": "簀",
+  "pronunciation": "ス",
+  "accent_type": 1
+ },
+ {
+  "surface": "漉き舟",
+  "pronunciation": "スキブネ",
+  "accent_type": 2
+ },
+ {
+  "surface": "溜め漉き",
+  "pronunciation": "タメズキ",
+  "accent_type": 0
+ },
+ {
+  "surface": "流し漉き",
+  "pronunciation": "ナガシズキ",
+  "accent_type": 0
+ },
+ {
+  "surface": "手漉き",
+  "pronunciation": "テスキ",
+  "accent_type": 0
+ },
+ {
+  "surface": "紙漉き",
+  "pronunciation": "カミスキ",
+  "accent_type": 2
+ },
+ {
+  "surface": "漉き方",
+  "pronunciation": "スキカタ",
+  "accent_type": 0
+ },
+ {
+  "surface": "漉き上げ",
+  "pronunciation": "スキアゲ",
+  "accent_type": 0
+ },
+ {
+  "surface": "漉き上がった",
+  "pronunciation": "スキアガッタ",
+  "accent_type": 0
+ },
+ {
+  "surface": "蔡倫",
+  "pronunciation": "サイリン",
+  "accent_type": 1
+ },
+ {
+  "surface": "曇徴",
+  "pronunciation": "ドンチョウ",
+  "accent_type": 1
+ },
+ {
+  "surface": "高句麗",
+  "pronunciation": "コウクリ",
+  "accent_type": 3
+ },
+ {
+  "surface": "紙屋院",
+  "pronunciation": "カミヤイン",
+  "accent_type": 3
+ },
+ {
+  "surface": "延喜式",
+  "pronunciation": "エンギシキ",
+  "accent_type": 3
+ },
+ {
+  "surface": "敦煌",
+  "pronunciation": "トンコウ",
+  "accent_type": 1
+ },
+ {
+  "surface": "写経所",
+  "pronunciation": "シャキョウジョ",
+  "accent_type": 0
+ },
+ {
+  "surface": "石州半紙",
+  "pronunciation": "セキシュウバンシ",
+  "accent_type": 5
+ },
+ {
+  "surface": "細川紙",
+  "pronunciation": "ホソカワシ",
+  "accent_type": 3
+ },
+ {
+  "surface": "本美濃紙",
+  "pronunciation": "ホンミノシ",
+  "accent_type": 3
+ },
+ {
+  "surface": "三隅町",
+  "pronunciation": "ミスミチョウ",
+  "accent_type": 3
+ },
+ {
+  "surface": "東秩父村",
+  "pronunciation": "ヒガシチチブムラ",
+  "accent_type": 5
+ },
+ {
+  "surface": "トロロアオイ",
+  "pronunciation": "トロロアオイ",
+  "accent_type": 4
+ },
+ {
+  "surface": "筑前",
+  "pronunciation": "チクゼン",
+  "accent_type": 0
+ },
+ {
+  "surface": "豊前",
+  "pronunciation": "ブゼン",
+  "accent_type": 1
+ },
+ {
+  "surface": "大宝律令",
+  "pronunciation": "タイホウリツリョウ",
+  "accent_type": 5
+ },
+ {
+  "surface": "下張り",
+  "pronunciation": "シタバリ",
+  "accent_type": 0
+ },
+ {
+  "surface": "上澄み",
+  "pronunciation": "ウワズミ",
+  "accent_type": 0
+ },
+ {
+  "surface": "のし紙",
+  "pronunciation": "ノシガミ",
+  "accent_type": 2
+ },
+ {
+  "surface": "一代",
+  "pronunciation": "イチダイ",
+  "accent_type": 2
+ },
+ {
+  "surface": "何層",
+  "pronunciation": "ナンソウ",
+  "accent_type": 1
+ },
+ {
+  "surface": "漉かれ",
+  "pronunciation": "スカレ",
+  "accent_type": 0
+ },
+ {
+  "surface": "漉ける",
+  "pronunciation": "スケル",
+  "accent_type": 0
+ },
+ {
+  "surface": "漉いた",
+  "pronunciation": "スイタ",
+  "accent_type": 0
+ },
+ {
+  "surface": "漉く",
+  "pronunciation": "スク",
+  "accent_type": 1
+ },
+ {
+  "surface": "漉き",
+  "pronunciation": "スキ",
+  "accent_type": 0
  }
 ]
