@@ -1243,5 +1243,210 @@
   "surface": "漉き",
   "pronunciation": "スキ",
   "accent_type": 0
+ },
+ {
+  "surface": "砥石",
+  "pronunciation": "トイシ",
+  "accent_type": 0
+ },
+ {
+  "surface": "合砥",
+  "pronunciation": "アワセド",
+  "accent_type": 0
+ },
+ {
+  "surface": "荒砥",
+  "pronunciation": "アラト",
+  "accent_type": 0
+ },
+ {
+  "surface": "中砥",
+  "pronunciation": "ナカト",
+  "accent_type": 0
+ },
+ {
+  "surface": "仕上げ砥",
+  "pronunciation": "シアゲド",
+  "accent_type": 0
+ },
+ {
+  "surface": "青砥",
+  "pronunciation": "アオト",
+  "accent_type": 0
+ },
+ {
+  "surface": "砥汁",
+  "pronunciation": "トジル",
+  "accent_type": 0
+ },
+ {
+  "surface": "一丁",
+  "pronunciation": "イッチョウ",
+  "accent_type": 1
+ },
+ {
+  "surface": "1丁",
+  "pronunciation": "イッチョウ",
+  "accent_type": 1
+ },
+ {
+  "surface": "和包丁",
+  "pronunciation": "ワボウチョウ",
+  "accent_type": 2
+ },
+ {
+  "surface": "コティキュール",
+  "pronunciation": "コティキュール",
+  "accent_type": 4
+ },
+ {
+  "surface": "アーカンソー",
+  "pronunciation": "アーカンソー",
+  "accent_type": 3
+ },
+ {
+  "surface": "放散虫",
+  "pronunciation": "ホウサンチュウ",
+  "accent_type": 3
+ },
+ {
+  "surface": "鳴滝砥石",
+  "pronunciation": "ナルタキトイシ",
+  "accent_type": 5
+ },
+ {
+  "surface": "三畳紀",
+  "pronunciation": "サンジョウキ",
+  "accent_type": 3
+ },
+ {
+  "surface": "コノドント",
+  "pronunciation": "コノドント",
+  "accent_type": 3
+ },
+ {
+  "surface": "亀岡市",
+  "pronunciation": "カメオカシ",
+  "accent_type": 3
+ },
+ {
+  "surface": "亀岡",
+  "pronunciation": "カメオカ",
+  "accent_type": 0
+ },
+ {
+  "surface": "天然砥石館",
+  "pronunciation": "テンネントイシカン",
+  "accent_type": 7
+ },
+ {
+  "surface": "天然砥石",
+  "pronunciation": "テンネントイシ",
+  "accent_type": 5
+ },
+ {
+  "surface": "正倉院文書",
+  "pronunciation": "ショウソウインモンジョ",
+  "accent_type": 7
+ },
+ {
+  "surface": "楔",
+  "pronunciation": "クサビ",
+  "accent_type": 0
+ },
+ {
+  "surface": "珪質頁岩",
+  "pronunciation": "ケイシツケツガン",
+  "accent_type": 6
+ },
+ {
+  "surface": "珪質",
+  "pronunciation": "ケイシツ",
+  "accent_type": 0
+ },
+ {
+  "surface": "石英",
+  "pronunciation": "セキエイ",
+  "accent_type": 0
+ },
+ {
+  "surface": "大突",
+  "pronunciation": "オオツク",
+  "accent_type": 0
+ },
+ {
+  "surface": "奥殿",
+  "pronunciation": "オクドノ",
+  "accent_type": 0
+ },
+ {
+  "surface": "菖蒲",
+  "pronunciation": "ショウブ",
+  "accent_type": 0
+ },
+ {
+  "surface": "仏師",
+  "pronunciation": "ブッシ",
+  "accent_type": 1
+ },
+ {
+  "surface": "宮大工",
+  "pronunciation": "ミヤダイク",
+  "accent_type": 3
+ },
+ {
+  "surface": "坑道",
+  "pronunciation": "コウドウ",
+  "accent_type": 0
+ },
+ {
+  "surface": "刃先",
+  "pronunciation": "ハサキ",
+  "accent_type": 0
+ },
+ {
+  "surface": "掘り口",
+  "pronunciation": "ホリクチ",
+  "accent_type": 0
+ },
+ {
+  "surface": "人造",
+  "pronunciation": "ジンゾウ",
+  "accent_type": 0
+ },
+ {
+  "surface": "研ぎ上げた",
+  "pronunciation": "トギアゲタ",
+  "accent_type": 0
+ },
+ {
+  "surface": "研ぎ直す",
+  "pronunciation": "トギナオス",
+  "accent_type": 0
+ },
+ {
+  "surface": "割り取る",
+  "pronunciation": "ワリトル",
+  "accent_type": 0
+ },
+ {
+  "surface": "割り取れる",
+  "pronunciation": "ワリトレル",
+  "accent_type": 0
+ },
+ {
+  "surface": "砂岩",
+  "pronunciation": "サガン",
+  "accent_type": 1
+ },
+ {
+  "surface": "硯",
+  "pronunciation": "スズリ",
+  "accent_type": 0
+ },
+ {
+  "surface": "槌",
+  "pronunciation": "ツチ",
+  "accent_type": 2
  }
 ]
