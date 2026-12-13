@@ -220,7 +220,7 @@ const L = {
     s.items.forEach((it, i) => { const X = X0 + i * (bw + gap), hi = (s.hi || []).includes(i), dim = s.hi && !hi, kk = (s.show ? (s.show.includes(i) ? rise(u, .2 + .3 * s.show.indexOf(i)) : 1) : rise(u, .2 + i * .3)) * (dim ? .65 : 1);
       if (s.hide && s.hide.includes(i)) return; alpha(kk, () => { fill(X, 290, bw, 480, hi ? 'rgba(200,162,78,.10)' : 'rgba(23,20,15,.78)'); box(X, 290, bw, 480, hi ? C.gold : C.hairline, hi ? 2.5 : 1.5, it.dashed ? [10, 8] : null); });
       txt(it.k, X + 40, 360, { s: 22, f: F.mono, c: hi ? C.gold : C.dim, ls: 2, a: kk, id: 'k' + i }); const lines = it.name.split('\n');
-      const fz = n === 3 ? 52 : bw < 360 ? 44 : 64, lh = Math.max(74, PX({ s: fz }) * 1.22); lines.forEach((ln, j) => txt(ln, X + 38, 470 + j * lh, { s: fz, w: 700, f: F.serif, a: kk, id: 'n' + i + j })); if (it.sub) txt(it.sub, X + 40, 470 + (lines.length - 1) * lh + 80, { s: 26, c: C.dim, a: kk, id: 's' + i }); });
+      const fz = n === 3 ? 52 : bw < 360 ? 44 : bw < 420 ? 54 : 64, lh = Math.max(74, PX({ s: fz }) * 1.22); lines.forEach((ln, j) => txt(ln, X + 38, 470 + j * lh, { s: fz, w: 700, f: F.serif, a: kk, id: 'n' + i + j })); if (it.sub) txt(it.sub, X + 40, 470 + (lines.length - 1) * lh + 80, { s: 26, c: C.dim, a: kk, id: 's' + i }); });
     if (s.note) txt(s.note, W / 2, 850, { s: 30, c: C.dim, al: 'center', a: rise(u, .8), id: 'tn' });
   },
   rows(u, s, d) { backdrop(s.bg, u, d); kicker(s.kicker, 300, 240, rise(u, .05), C.gold, 'k');
