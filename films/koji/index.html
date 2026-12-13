@@ -33,6 +33,7 @@ async function boot() {
   for (let g = 0; g < 6; g++) { const c = document.createElement('canvas'); c.width = c.height = 256; const gx = c.getContext('2d'); const d = gx.createImageData(256, 256); const r = rnd(g * 131 + 5);
     for (let i = 0; i < d.data.length; i += 4) { const v = 128 + (r() + r() + r() - 1.5) * 110; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } gx.putImageData(d, 0, 0); GRAIN.push(c); }
   let g = null; for (const s of FILM.scenes) { if (!s.cont || !g) g = { t0: s.t0, first: s }; g.t1 = s.t1; g.last = s; s.g = g; }
+  let pk = null, pr = 0, pe = 0; const played = {}; for (const s of FILM.scenes) { const k = clipKey(s); if (k !== pk && pk) played[pk] = pe - pr; if (k) { if (k !== pk) pr = s.t0 - (played[k] || 0); s.crun = pr; pe = s.t1; } pk = k; }   // each run of a clip plays on from where its last run stopped
   LAYER = [mk(), mk()]; window.READY = true;
 }
 function mk() { const c = document.createElement('canvas'); c.width = W; c.height = H; return c; }
@@ -73,7 +74,7 @@ function scaleFor(k, span, w = W) { return w * A[k].mpp / span; } // span = metr
 function shade(X0, X1, a) { const g = x.createLinearGradient(X0, 0, X1, 0); g.addColorStop(0, `rgba(13,12,11,${a})`); g.addColorStop(1, 'rgba(13,12,11,0)'); x.fillStyle = g; x.fillRect(Math.min(X0, X1), 0, Math.abs(X1 - X0), H); }
 function ring(cx, cy, r, k, col = C.red, lw = 3, dash) { if (k <= 0) return; x.save(); x.strokeStyle = col; x.lineWidth = lw; if (dash) x.setLineDash(dash); x.beginPath(); x.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * eo(k)); x.stroke(); x.restore(); }
 function kicker(s, X, Y, a, col = C.red, id) { if (!s) return 0; alpha(a, () => fill(X, Y - 15, 4, 18, col)); return txt(s, X + 16, Y, { s: 24, f: F.mono, c: col, ls: 2, a, id }); }
-function backdrop(b, u, d) { if (!b) return; const k = b.img; const f = geo(k, b.at); const sc = scaleFor(k, b.span || 1500) * lerp(1, 1.04, ss(seg(GT, 0, GD))); view(k, f, sc, { a: b.a ?? .14 }); }
+function backdrop(b, u, d) { if (!b) return; if (b.clip) { clipDraw(CUR, b.clip, b.a ?? .32); return; } const k = b.img; const f = geo(k, b.at); const sc = scaleFor(k, b.span || 1500) * lerp(1, 1.04, ss(seg(GT, 0, GD))); view(k, f, sc, { a: b.a ?? .14 }); }
 function lamp() {
   const [r, g, b] = G.lamp_rgb; const l = x.createRadialGradient(W / 2, H * .44, 0, W / 2, H * .44, H * .62);
   l.addColorStop(0, `rgba(${r},${g},${b},${G.lamp_alpha})`); l.addColorStop(1, `rgba(${r},${g},${b},0)`); x.save(); x.globalCompositeOperation = 'screen'; x.fillStyle = l; x.fillRect(0, 0, W, H); x.restore();
@@ -383,7 +384,7 @@ const L = {
     if (s.trail) { const kt = eio(seg(u, s.trail_at ?? .6, 2)); x.save(); x.globalAlpha *= .9; x.strokeStyle = C.gold; x.lineWidth = 4; x.setLineDash([12, 10]); x.beginPath(); x.moveTo(250, 290); x.bezierCurveTo(500, 420, 800, 330, 1000, 430); x.bezierCurveTo(1200, 520, 1500, 360, 1700, 450); x.stroke(); x.restore(); txt(s.trail, 1700, 300, { s: 26, f: F.mono, c: C.gold, al: 'right', a: kt, id: 'tr' }); }
   },
   clip(u, s, d) { // this film: a short public-domain / CC0 film clip, frames pre-extracted (assets/clips/<key>/), graded like a photograph
-    const f = CLIP[s.clip] && CLIP[s.clip][clipFrame(s)]; if (f) { const sc = Math.max(W / f.width, H / f.height) * lerp(1, 1.04, ss(seg(GT, 0, GD))); x.save(); x.filter = G.photo; x.drawImage(f, (W - f.width * sc) / 2, (H - f.height * sc) / 2, f.width * sc, f.height * sc); x.restore(); }
+    clipDraw(s, s.clip, 1);
     if (s.text) shade(0, 1150, .9); if (s.stamp) { const ka = rise(u, .2); alpha(ka, () => box(W - 470, 96, 350, 54, C.gold, 1.5, [6, 5])); txt(s.stamp, W - 295, 132, { s: 24, f: F.mono, c: C.gold, al: 'center', a: ka, id: 'stamp' }); } title(s, u);
   },
   heights(u, s, d) { // heights to one scale, metres; optional floor lines (1 floor ≈ 3 m)
@@ -788,15 +789,18 @@ function endCard(u) { const k = rise(u, .3, .6);
   (FILM.credits || []).forEach((c, i) => txt(c, 124, 560 + i * 40, { s: 22, c: i === FILM.credits.length - 1 ? C.dim : C.text, a: rise(u, .8 + i * .06), id: 'cr' + i, pass: true })); }
 function subs(t) { for (const [a, b, s] of FILM.subs) if (t >= a && t < b) { const o = { s: S.type.subtitle_px, raw: 1, w: 700, al: 'center', shadow: 14 }; txt(s, W / 2, S.frame.subtitle_baseline, o); LAST.push([s, W / 2, S.frame.subtitle_baseline, o, 1]); } }
 function drawScene(i, t) { x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1; fill(0, 0, W, H, C.ground); if (i >= FILM.scenes.length) { endCard(t - FILM.end.t0); return; }
-  const s = FILM.scenes[i]; GT = t - (s.g ? s.g.t0 : s.t0); GD = (s.g ? s.g.t1 - s.g.t0 : s.t1 - s.t0); L[s.layout](t - s.t0 + (s.cont ? 30 : 0), s, s.t1 - s.t0); if (s.source) txt(s.source, W - 80, 1062, { s: 19, f: F.mono, c: C.dim, al: 'right' }); }
+  const s = FILM.scenes[i]; CUR = s; GT = t - (s.g ? s.g.t0 : s.t0); GD = (s.g ? s.g.t1 - s.g.t0 : s.t1 - s.t0); L[s.layout](t - s.t0 + (s.cont ? 30 : 0), s, s.t1 - s.t0); if (s.source) txt(s.source, W - 80, 1062, { s: 19, f: F.mono, c: C.dim, al: 'right' }); }
 const CLIP = {};   // key → {frame number → Image}; clip frames are loaded before render(t) draws
-function clipFrame(s) { const g = s.g || { t0: s.t0 }; const fps = (A['clip:' + s.clip] || {}).fps || 30, n = (A['clip:' + s.clip] || {}).n || 1; const fr = Math.floor(((FR / FILM.fps) - g.t0) * fps * (s.rate || 1)) + Math.round((s.start || 0) * fps); return Math.max(1, Math.min(n, fr + 1)); }
+// this film: a clip may also sit behind a card (bg: {clip}); neighbouring scenes on the same clip play on from one start (s.crun), and a clip shorter than its run loops
+const clipKey = s => s && (s.clip || (s.bg && s.bg.clip)); let CUR = null;
+function clipFrame(s, key = clipKey(s)) { const fps = (A['clip:' + key] || {}).fps || 30, n = (A['clip:' + key] || {}).n || 1, st = (s.start ?? (s.bg && s.bg.start)) || 0; const t0 = s.crun ?? (s.g || s).t0; const fr = Math.floor(((FR / FILM.fps) - t0) * fps * (s.rate || 1)) + Math.round(st * fps); return ((Math.max(0, fr) % n) + n) % n + 1; }
+function clipDraw(s, key, a) { const f = CLIP[key] && CLIP[key][clipFrame(s, key)]; if (!f) return; const sc = Math.max(W / f.width, H / f.height) * lerp(1, 1.04, ss(seg(GT, 0, GD))); x.save(); x.globalAlpha *= a; x.filter = G.photo; x.drawImage(f, (W - f.width * sc) / 2, (H - f.height * sc) / 2, f.width * sc, f.height * sc); x.restore(); }
 async function needClips(t) { const sc = FILM.scenes, T = M.transition_s, want = [];
-  for (const s of sc) if (s.layout === 'clip' && t >= s.t0 - T && t < s.t1 + T) want.push(s);
-  for (const s of want) { const c = CLIP[s.clip] = CLIP[s.clip] || {}; const n = clipFrame(s); if (!c[n]) { const im = await load(`assets/clips/${s.clip}/${String(n).padStart(4, '0')}.jpg`); if (im) c[n] = im; }
+  for (const s of sc) if (clipKey(s) && t >= s.t0 - T && t < s.t1 + T) want.push(s);
+  for (const s of want) { const key = clipKey(s), c = CLIP[key] = CLIP[key] || {}; const n = clipFrame(s); if (!c[n]) { const im = await load(`assets/clips/${key}/${String(n).padStart(4, '0')}.jpg`); if (im) c[n] = im; }
     for (const k of Object.keys(c)) if (Math.abs(+k - n) > 4) delete c[k]; } }
 let IDX = 0; function sceneAt(t) { const sc = FILM.scenes; if (!(sc[IDX] && t >= sc[IDX].t0 && t < sc[IDX].t1)) { IDX = sc.findIndex(s => t >= s.t0 && t < s.t1); if (IDX < 0) { IDX = 0; return sc.length; } } return IDX; }
-window.render = async function (t) { FR = Math.floor(t * FILM.fps); if (FILM.scenes.some(s => s.layout === 'clip')) await needClips(t); const T = M.transition_s; let b; const i = sceneAt(t);
+window.render = async function (t) { FR = Math.floor(t * FILM.fps); if (FILM.scenes.some(clipKey)) await needClips(t); const T = M.transition_s; let b; const i = sceneAt(t);
   const sc = FILM.scenes; const cand = [sc[i - 1], sc[i]].filter(Boolean).map(s => s.t1).concat(i >= sc.length ? [sc[sc.length - 1].t1] : []); b = cand.find(bt => Math.abs(t - bt) < T / 2);
   let texts;
   if (b === undefined) { x = x0; TQ = []; drawScene(i, t); texts = TQ.map(q => [q, 1]); }

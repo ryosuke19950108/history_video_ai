@@ -22,7 +22,7 @@ for l in open('SOURCES.jsonl', encoding='utf-8'):
         c = r['credit']
         for en, ja in JA.items(): c = c.replace(en, ja)
         c = re.sub(r'(Unknown|Unidentified)[^・]*・', '', c)
-        PHOTO[r['name'].split('/')[-1].rsplit('.', 1)[0]] = c
+        PHOTO[r['name'].split('/')[-1].rsplit('.', 1)[0]] = c.replace('Public domain', 'パブリックドメイン')
 
 A = json.load(open('assets.json', encoding='utf-8')) if os.path.exists('assets.json') else {}
 NE = '出典：Natural Earth（地図データ、パブリックドメイン）'
@@ -30,6 +30,7 @@ NE = '出典：Natural Earth（地図データ、パブリックドメイン）'
 def MAP(view, **kw): return {'layout': 'map', 'view': view, 'source': NE, **kw}
 def P(img, at=None, span=(1500, 1350), **kw): return {'layout': 'photo', 'img': img, 'at': at, 'span': list(span), **kw}
 def FULL(k): return min(A[k]['w'] * .98, A[k]['h'] * 16 / 9 * .98) if k in A and A[k]['z'] is None else 1500
+def CLIP(key, start=0, **kw): return {'layout': 'clip', 'clip': key, 'start': start, **kw}   # a public-domain / CC0 film clip (assets/clips/<key>/)
 def PF(img, z0=1.0, z1=.86, **kw): f = FULL(img); return P(img, None, (int(f * z0), int(f * z1)), **kw)
 def T(kicker=None, title=None, number=None, unit=None, caption=None, **kw): return {k: v for k, v in dict(kicker=kicker, title=title, number=number, unit=unit, caption=caption, **kw).items() if v is not None}
 def CARD(*lines, bg=None, **kw): return {'layout': 'card', 'lines': list(lines), 'bg': bg, **kw}
@@ -91,13 +92,15 @@ ST_HARIMA = '二代広重 · 播磨 滝野 · 1862年'; ST_RICEBOAT = '北斎 ·
 ST_MICRO = 'パスマン · 顕微鏡 · 1750年ごろ'; ST_MICRO2 = '顕微鏡 · 19世紀初めごろ'; ST_KITANO = '狩野派 · 北野の遊楽（屏風）· 1610年代'
 ST_EMAKI = '北野天神縁起絵巻（部分）· 1300年ごろ'; ST_ALBUM = '1870年代の写真'
 
+ST_HARVEST, ST_WHEEL, ST_BRIDGE, ST_MEAL = '稲刈り・1898年ごろ', '水車・1898年ごろ', '京都の橋・1897年', '京都の家族・1897年'
+ST_THRESH, ST_CANDLE, ST_RICEUS = '参考映像・ネパール', '参考映像・灯り', '参考映像・米国2020年'
 S = [
  # はじめに (1-19)
  PF('hoksake', 1.0, .7, stamp=ST_HOK, text=T('猛毒のカビの仲間を', 'なぜ食べ続けてこられたのか')),
  PF('kitchen', 1.0, .8, stamp=ST_KITCHEN, text=T('カビが生えれば', '誰でも捨てる')),
  CARD('カビは', '食べ物を傷めるもの。'),
  CARD('ときには', '毒まで作り出す。'),
- PF('kitchen', .9, .7, stamp=ST_KITCHEN, text=T('ところが日本の台所には', 'わざわざカビを生やした食べ物')),
+ CLIP('clip_meal', stamp=ST_MEAL, text=T('ところが日本の台所には', 'わざわざカビを生やした食べ物')),
  foods(),
  PF('nysake', 1.0, .8, stamp=ST_NY, text=T('味噌汁も、煮物も、晩酌も', '元は同じカビの働き')),
  mold(),
@@ -116,7 +119,7 @@ S = [
  CH('01', '米に咲く花', '麹とは何か', B('riceboat', None, 1600, .4)),
  rice(grow=.8, labels=[LB('蒸した米・麦・大豆に', LX - 100, 860, s=34), LB('麹菌を育てたもの', LX - 100, 920, hi=1)]),
  rice(grow=1, anim=1, **{'from': .2}, labels=[LB('米に花', LX - 100, 860, hi=1, s=56), LB('こうじと読ませる字（糀）', LX - 100, 920, s=30)]),
- PF('riceboat', 1.0, .75, stamp=ST_RICEBOAT, text=T('米を水に漬けても', '酒にはならない')),
+ CLIP('clip_wheel', stamp=ST_WHEEL, text=T('米を水に漬けても', '酒にはならない')),
  brk(yeast=1, labels=[LB('大きすぎて', 300, 800), LB('酵母が食べられない', 300, 860, hi=1)]),
  rice(grow=.6, labels=[LB('そこで', LX - 100, 860), LB('麹菌の出番', LX - 100, 920, hi=1)]),
  brk(cut=1, yeast=1),
@@ -161,9 +164,9 @@ S = [
  CARD('普通なら', '捨てるはずの飯だった。'),
  rice(grow=.7, seed=1, k='濡れてカビが生えた飯（想像の模式図）', labels=[LB('立ちのぼる', LX - 100, 860), LB('甘い香り', LX - 100, 920, hi=1)]),
  CARD('失敗を失敗のまま', '終わらせなかった人がいた。'),
- PF('taue2', 1.0, .7, stamp=ST_TAUE, text=T('米は当時', 'とても貴重なもの')),
+ CLIP('clip_harvest', stamp=ST_HARVEST, text=T('米は当時', 'とても貴重なもの')),
  CARD('まして', '神に供えた飯である。'),
- PF('taue2', .8, .6, stamp=ST_TAUE, text=T('あっさり捨てるわけには', 'いかなかったのかもしれない')),
+ CLIP('clip_harvest', stamp=ST_HARVEST, text=T('あっさり捨てるわけには', 'いかなかったのかもしれない')),
  CARD('もったいないという思いが', '新しい味への扉を開いた。'),
  P('harimaair', None, (HM, 18000), text=T('遠い時代の人々が', '少し身近に')),
  CARD('このカビが今の麹菌と同じか', 'どうかはわからない。'),
@@ -222,7 +225,7 @@ S = [
  PF('st_men', .9, .75, stamp=ST_ALBUM, text=T('日本の醸造に関わる人々が', '青ざめた')),
  mold(twin=1, toxin=1, k='麹菌と、その親戚（模式図）', labels=[LB('麹菌と', 1240, 420), LB('そっくりの仲間', 1240, 490, hi=1)]),
  foods(),
- PF('kitchen', .8, .65, stamp=ST_KITCHEN, text=T('日本の食卓そのものが', '揺らぎかねない')),
+ CLIP('clip_meal', stamp=ST_MEAL, text=T('日本の食卓そのものが', '揺らぎかねない')),
  PF('micro2', .9, .7, stamp=ST_MICRO2, text=T('各地の麹菌を集め', '1つずつ確かめる')),
  CARD('毒を作る証拠は', '見つからなかった。', gold=1),
  mtl([E1960, E2005]),
@@ -237,8 +240,8 @@ S = [
  th4(),
  # 04 人が選び続けたという説 (140-163)
  CH('04', '人が選び続けたという説', '説 1', B('taue2', None, 1600, .4)),
- PF('st_farm', .9, .75, stamp=ST_ALBUM, text=T('人は生き物を', '暮らしに合う姿へ変えてきた')),
- PF('taue2', 1.0, .7, stamp=ST_TAUE, text=T('稲も選び続けて', '今の形に')),
+ CLIP('clip_thresh', stamp=ST_THRESH, text=T('人は生き物を', '暮らしに合う姿へ変えてきた')),
+ CLIP('clip_harvest', stamp=ST_HARVEST, text=T('稲も選び続けて', '今の形に')),
  CARD('同じことが', 'カビでも起きたのではないか。'),
  rice(grow=1, k='よい麹を残す（模式図）', labels=[LB('よい香りは残し', LX - 100, 860), LB('具合の悪い麹は捨てる', LX - 100, 920, hi=1)]),
  tree(k='選び分けの筋書き（模式図）', labels=[LB('何百年もくり返し', 1300, 560, s=34), LB('毒のないカビだけが', 1300, 620, s=34, hi=1), LB('残った？', 1300, 680, s=34, hi=1)]),
@@ -254,7 +257,7 @@ S = [
  rice(grow=1, green=1, k='むしろに広げた麹（情景の模式図）', labels=[LB('1つの山には首を振り', LX - 100, 860), LB('もう1つにはうなずく', LX - 100, 920, hi=1)]),
  PF('st_village', 1.0, .85, stamp=ST_ALBUM, text=T('どこが違うのか', None)),
  rice(grow=1, k='むしろに広げた麹（情景の模式図）', labels=[LB('答える代わりに', LX - 100, 860), LB('両方の香りをかがせる', LX - 100, 920, hi=1)]),
- PF('st_village', .85, .7, stamp=ST_ALBUM, text=T('小さな選び分けが', '村の数だけ')),
+ CLIP('clip_wheel', stamp=ST_WHEEL, text=T('小さな選び分けが', '村の数だけ')),
  CARD('だが、', 'この説には大きな弱点が見つかった。', kicker='説 1 · 人が選び続けた'),
  tree(k='82株の家系（模式図）', labels=[LB('国内5社の種麹屋から', 1300, 560, s=34), LB('82株を比べた', 1300, 620, s=34, hi=1), LB('2019年', 1300, 680, s=28)]),
  tree(k='82株の家系（模式図）', mismatch=1, labels=[LB('壊れ方と家系が', 1300, 560, s=34), LB('重ならなかった', 1300, 620, s=34, hi=1)]),
@@ -272,7 +275,7 @@ S = [
  CARD('毒を持たないカビを見いだし、', '離さずにいた。', gold=1),
  CARD('変えたのではなく、', '選んで守った。', gold=1),
  CARD('似ているようで、', '話の意味は大きく変わる。'),
- PF('taue2', .9, .65, stamp=ST_TAUE, text=T('湿った夏と', '稲の実る田んぼ')),
+ CLIP('clip_riceus', stamp=ST_RICEUS, text=T('湿った夏と', '稲の実る田んぼ')),
  mold(twin=1, k='稲穂の陰のカビ（情景の模式図）', rel='毒を作るカビ'),
  mold(twin=1, toxin=1, k='稲穂の陰のカビ（情景の模式図）', labels=[LB('作るものもいれば', 1240, 420), LB('作らないものもいる', 1240, 490, hi=1)]),
  rice(seed=1, grow=.2, k='軒先の飯（情景の模式図）', labels=[LB('風に乗った胞子が', LX - 100, 860), LB('軒先の飯の上に', LX - 100, 920, hi=1)]),
@@ -322,13 +325,13 @@ S = [
  CARD('種麹屋が', '大切な性質を守ってきた結果。', gold=1),
  CARD('店にとって、', '種は信用そのもの。', gold=1),
  PF('utasake', .8, .55, stamp=ST_UTA, text=T('麹が腐れば', '蔵はひと冬の酒を失う')),
- PF('st_street1', 1.0, .85, stamp=ST_ALBUM, text=T('評判はたちまち広がる', None)),
+ CLIP('clip_bridge', stamp=ST_BRIDGE, text=T('評判はたちまち広がる', None)),
  shelf(labels=[LB('何より大事にしたのは', 1290, 420), LB('確かさ', 1290, 490, hi=1, s=50)]),
  CARD('商いの厳しさが、', 'そのまま安全の仕組みに。'),
  PF('micro', 1.0, .78, stamp=ST_MICRO, text=T('顕微鏡の下で', '胞子をたった1つ拾い上げる')),
  shelf(pick=1, labels=[LB('力をはかり', 1290, 420), LB('優れたものだけを残す', 1290, 480, hi=1)]),
  CARD('気の遠くなるような', '仕事である。'),
- PF('st_shop', .85, .7, stamp=ST_ALBUM, text=T('夜の種麹屋を', 'のぞいてみよう')),
+ CLIP('clip_candle', stamp=ST_CANDLE, text=T('夜の種麹屋を', 'のぞいてみよう')),
  shelf(k='棚の木箱（情景の模式図）'),
  shelf(k='棚の木箱（情景の模式図）', labels=[LB('灯りを近づけ', 1290, 420), LB('緑の濃さを見比べる', 1290, 480, hi=1)]),
  shelf(pick=1, k='棚の木箱（情景の模式図）'),
@@ -367,12 +370,12 @@ S = [
  shelf(),
  shop(0),
  shop(1),
- P('kyotoair', None, (KM, 20000), text=T('かつて麹座で栄えた京都', '残るのは1軒だけとされる')),
+ CLIP('clip_bridge', stamp=ST_BRIDGE, text=T('かつて麹座で栄えた京都', '残るのは1軒だけとされる')),
  PF('st_women', 1.0, .85, stamp=ST_ALBUM, text=T('種麹屋に生まれた人の', '思い出話')),
  CARD('子どもの頃、', '納豆を食べることを許されなかった。'),
  CARD('納豆菌は', '熱にも乾きにもとても強い。'),
  gate(kin=1, k='持ち込まれると（模式図）'),
- PF('kitchen', .75, .6, stamp=ST_KITCHEN, text=T('家族の食卓まで', '麹菌を中心に')),
+ CLIP('clip_meal', stamp=ST_MEAL, text=T('家族の食卓まで', '麹菌を中心に')),
  MAP(JAPAN, places=[PL(KYOTO, '種麹屋', 1, col='gold')], note='10軒ほどの店が、日本中の酒蔵・味噌蔵・醤油蔵に種を届けている'),
  CARD('求められる性質は', '蔵ごとに違う。'),
  foods(),
@@ -394,7 +397,7 @@ S = [
  mold(twin=1, k='紙一重（模式図）', rel='毒を作るカビ'),
  CARD('名もない人々が', '1000年以上も踏み外さずに。', gold=1),
  PF('nysake', .8, .6, stamp=ST_NY, text=T('すごいと声高に', '言う必要はない')),
- PF('kitchen', 1.0, .85, stamp=ST_KITCHEN, text=T('今朝の味噌汁が', 'いつも通りおいしかった')),
+ CLIP('clip_meal', stamp=ST_MEAL, text=T('今朝の味噌汁が', 'いつも通りおいしかった')),
  CARD('それだけで、', '十分に伝わること。'),
  th4('あなたはどの説？'),
  th4('あなたはどの説？', hi=[0]),
@@ -418,6 +421,7 @@ for n, num in CHK.items(): assert S[n - 1].get('num') == num, (n, num, S[n - 1])
 last = None
 for s in S:
     if s.get('layout') == 'photo': last = B(s['img'], s.get('at'), s['span'][0], .3)
+    elif s.get('layout') == 'clip': last = {'clip': s['clip'], 'a': .34}
     elif s.get('bg'): last = s['bg']
     elif s.get('layout') == 'card' and last: s['bg'] = dict(last, a=.3)
 
@@ -429,7 +433,7 @@ def fit(k, sp):
     return min(sp, int(A[k]['w'] * .98), int(A[k]['h'] * 16 / 9 * .98))
 def resolve(s):
     if s.get('layout') == 'photo' and s.get('at') is None: s['at'] = ctr(s['img'])
-    if s.get('bg') and s['bg'].get('at') is None: s['bg'] = dict(s['bg'], at=ctr(s['bg']['img']))
+    if s.get('bg') and 'img' in s['bg'] and s['bg'].get('at') is None: s['bg'] = dict(s['bg'], at=ctr(s['bg']['img']))
     return s
 for i, (s, l) in enumerate(zip(S, lines)):
     s = S[i] = resolve(dict(s))
@@ -437,8 +441,9 @@ for i, (s, l) in enumerate(zip(S, lines)):
     if s.get('layout') == 'photo':
         assert s['img'] in A, s['img']
         s['span'] = [fit(s['img'], v) for v in s['span']]
-    if s.get('bg'): s['bg'] = dict(s['bg'], span=fit(s['bg']['img'], s['bg']['span']))
-    imgs = [i for i in [s.get('img')] + ([s['bg']['img']] if s.get('bg') else []) if i]
+    if s.get('layout') == 'clip': assert 'clip:' + s['clip'] in A, s['clip']
+    if s.get('bg') and 'img' in s['bg']: s['bg'] = dict(s['bg'], span=fit(s['bg']['img'], s['bg']['span']))
+    imgs = [i for i in [s.get('img'), s.get('clip')] + ([s['bg'].get('img') or s['bg'].get('clip')] if s.get('bg') else []) if i]
     if imgs:
         c = credit(imgs); keep = s.get('source', '')
         s['source'] = (keep + '・' + c) if keep and not keep.startswith('出典：国土地理院') else c
@@ -448,6 +453,7 @@ ALWAYS = {'timeline', 'bars', 'aizome', 'koji'}
 def same_picture(a, b):
     if a['layout'] != b['layout']: return False
     if a['layout'] == 'photo': return a['img'] == b['img']
+    if a['layout'] == 'clip': return a['clip'] == b['clip']
     if a['layout'] == 'map': return a['view'] == b['view']
     if a['layout'] in ALWAYS: return a.get('axis') == b.get('axis') and a.get('mode') == b.get('mode') and a.get('kicker', '') == b.get('kicker', '')
     if a['layout'] in ('rows', 'theories'): return a.get('kicker') == b.get('kicker')
@@ -458,13 +464,14 @@ for a, b in zip(S, S[1:]):
         if 'bg' in a: b['bg'] = a['bg']
         elif 'bg' in b: b.pop('bg')
         if a.get('source') and not b.get('source'): b['source'] = a['source']
-used = sorted({PHOTO[s['img']] for s in S if s.get('img') in PHOTO} | {PHOTO[s['bg']['img']] for s in S if s.get('bg') and s['bg']['img'] in PHOTO})
+used = sorted({PHOTO[s['img']] for s in S if s.get('img') in PHOTO} | {PHOTO[s['bg']['img']] for s in S if s.get('bg') and s['bg'].get('img') in PHOTO})
 artists = sorted({re.sub(r'^(画像|写真)：(.*?)・.*', r'\2', c) for c in used if '：' in c and '・' in c and not c.startswith('画像：メトロ')})
 out = {'_about': 'One entry per sentence (same order as script.txt); generated by tools/make_scenes.py (Claude Code). Layouts: index.html L.*.',
        'title': '毒を作らない麹菌の謎', 'title_en': 'Koji: The Mold That Makes No Poison', 'chapter_label': 'CHAPTER',
        'credits': ['空中写真　出典：国土地理院（地理院タイル）　地図　Natural Earth（パブリックドメイン）をもとに作図',
                    '浮世絵・絵画・版画・顕微鏡・写真　' + '、'.join(artists) + 'ほか（メトロポリタン美術館、シカゴ美術館のオープンアクセス、CC0）',
                    '写真は Stillfried & Co.「Views and Costumes of Japan」（1870年代）より。浮世絵・絵画・写真は参考の資料で、麹作りの現場そのものではありません',
+                   '映像　ガブリエル・ヴェール、コンスタン・ジレル（リュミエール社、1897〜99年）ほか（パブリックドメイン／CC0、Wikimedia Commons）。映像は参考の資料で、麹作りの現場ではありません',
                    '音声　VOICEVOX:青山龍星',
                    '米粒と麹菌・でんぷんの分解・カビの姿・遺伝子・麹室・灰・家系・種麹の棚の図は、台本をもとにした模式図です。色や形は目安です。'],
        'scenes': S}
