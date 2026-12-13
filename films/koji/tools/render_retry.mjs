@@ -42,3 +42,4 @@ const list = segs.sort().map(s => `file '${s}'`).join('\n'); fs.writeFileSync(pa
 execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', 'list.txt', '-c', 'copy', out], { cwd: segDir, stdio: 'inherit' });
 fs.rmSync(segDir, { recursive: true, force: true });
 console.log(`✓ ${out}  ${TOTAL} frames  ${((Date.now() - t0) / 1000).toFixed(0)} s`);
+process.exit(0); // openDemo leaves a server handle open; exit explicitly
