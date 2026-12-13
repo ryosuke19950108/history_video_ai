@@ -20,7 +20,7 @@ for l in open('SOURCES.jsonl', encoding='utf-8'):
     if not r['source'].startswith('GSI'):
         c = r['credit']
         for en, ja in JA.items(): c = c.replace(en, ja)
-        c = re.sub(r'(Unknown|Unidentified)[^・]*・', '', c)
+        c = re.sub(r'(Unknown|Unidentified)[^・]*・', '', c.replace('／', '・').replace('作者不詳・', ''))
         PHOTO[r['name'].split('/')[-1].rsplit('.', 1)[0]] = c.replace('Public domain', 'パブリックドメイン')
 
 A = json.load(open('assets.json', encoding='utf-8')) if os.path.exists('assets.json') else {}
@@ -79,7 +79,7 @@ def ovl(hi=None, **kw): return AZ('chain', '重なりとして見ると', steps=
 LIFE = [{'label': '若い頃\n手伝う', 'col': '#8FD0E8'}, {'label': '働き盛り\n中心に', 'col': '#C9A46A'}, {'label': '年を重ね\n教える', 'col': '#E08A3A'}]
 def life(hi=None, **kw): return AZ('chain', '20年に1度の仕事', steps=LIFE, hi=hi, dt=.3, **kw)
 TH4 = [{'k': '説 1', 'name': '混じりけの\n少ない鉄'}, {'k': '説 2', 'name': '目に\n見えない膜'}, {'k': '説 3', 'name': 'ヒノキの\n懐'}, {'k': '説 4', 'name': '残った釘\nだけを見る'}]
-def th4(kicker='4つの見方', hi=None, **kw): return THEO(kicker, TH4, hi=hi, **kw)
+def th4(kicker='4つの見方', hi=None, **kw): return THEO(kicker, TH4, hi=[hi] if isinstance(hi, int) else hi, **kw)
 def ev(y, label, sub, side, hi=False): return {'y': y, 'label': label, 'sub': sub, 'side': side, 'hi': hi}
 def hi_(e): return dict(e, hi=True)
 E607 = ev(607, '完成と伝わる', '聖徳太子ゆかり', 1); E670 = ev(670, '火災で焼け落ちる', '日本書紀', -1); E667 = ev(667, '金堂の天井板の木', '667・668年に伐採', 1)
@@ -107,7 +107,7 @@ S = [
  nail(('手で打たれた鉄の釘', 0), ('和釘', 1)),
  CARD('昔の鉄なのだから、', '今の鉄より質が悪いはず？'),
  CARD('そう考えるのが', '自然だろう。'),
- forge('工場も温度計もない', ('炭の火と槌だけ', 1), heat=.75, strike=1, shape='bar'),
+ CL('smith2', text=T('工場も温度計もない時代', '炭の火と槌だけで作られた鉄')),
  CARD('だが、現代の分析装置で', 'のぞいてみると……', gold=1),
  PH('horyuold', text=T('法隆寺の釘を手がかりに', '古代の鍛冶が鉄に残したものの謎')),
  CARD('少し長い話になる。'),
@@ -174,7 +174,7 @@ S = [
  # 03 炎と槌の仕事 (75-131)
  CH('03', '炎と槌の仕事', '和釘ができるまで', {'clip': 'X_forge', 'a': .4}),
  steps(),
- steps(hi=0),
+ CL('smith', text=T('始まりは', '鉄を取り出す仕事')),
  tatara(('砂鉄と炭を', 0), ('炉で熱する', 1), feed=1),
  tatara('砂鉄を集め、炭を焼き', ('何日も風を送る', 1), feed=1, wind=1),
  tatara('火が弱ければ生まれず', ('強すぎれば扱いにくい', 1), wind=1),
@@ -197,7 +197,7 @@ S = [
  forge('余熱の残るうちに', ('全体をもう一度叩く', 1), shape='nail', heat=.4, strike=1),
  forge(('叩き締め', 1), shape='nail', heat=.4, strike=1),
  forge(('槌に水をつけて打つ', 1), shape='nail', heat=.5, strike=1, wet=1, steam=1),
- forge('一瞬で湯気に', ('もろい皮が吹き飛ぶ', 1), shape='nail', heat=.5, strike=1, wet=1, steam=1, slag=1),
+ CL('forge', text=T('水が一瞬で湯気になり', 'もろい皮が吹き飛ぶ')),
  CL('forge', text=T('1000年もたせるには', 'この何秒かの仕事が大切')),
  CARD('記事を書いた学生も、', '釘を打たせてもらった。'),
  CARD('だが先がつぶれて、', 'さじのような形に。'),
@@ -242,11 +242,11 @@ S = [
  ROWS('説1 · 燃料と硫黄', [('今の製鉄', 'コークス · 硫黄を取り除く工夫'), ('昔の製鉄', '木炭 · 硫黄がほとんどない', 1)]),
  CARD('古い作り方だったからこそ、', '混じりけの少ない鉄が生まれた？'),
  CL('smith', text=T('純度の高い鉄を手に入れることが', '何より大事（松山の鍛冶屋）')),
- CL('river', text=T('川べりの風景を', '思い浮かべてみたい')),
- CL('river', text=T('水の底にたまった', '黒い砂をすくう')),
+ PH('river', text=T('川べりの風景を', '思い浮かべてみたい')),
+ PH('river', text=T('水の底にたまった', '黒い砂をすくう')),
  tatara(k='砂鉄を選ぶ（模式図）', feed=1, labels=[LB('軽い砂は流れ', 1180, 420), LB('重い粒だけが残る', 1180, 484, hi=1)]),
- CL('river', text=T('どの川の砂が', 'よい鉄になるのか')),
- CL('river', text=T('見分けは', '手の感触から覚えたのかもしれない')),
+ PH('river', text=T('どの川の砂が', 'よい鉄になるのか')),
+ PH('river', text=T('見分けは', '手の感触から覚えたのかもしれない')),
  PH('smithphoto', text=T('売られている鉄で', '間に合わせようとはしなかった')),
  PH('smithphoto', text=T('昔の釘に近い鉄を', '探すところから')),
  CARD('形をまねるだけでは、', '長い時間に耐える釘にはならない。'),
@@ -386,9 +386,9 @@ S = [
  life(),
  life(labels=[LB('1人の職人が、生涯に何度か同じ仕事に出会う', 300, 880, s=34)]),
  P('sanjoair', SANJO + [0], (3000, 2400), text=T(number='800', unit='人以上', caption='三条の鍛冶道場で和釘作りを体験する小学生（毎年）')),
- forge('赤く焼けた鉄を台に載せ', ('重い槌を振り下ろす', 1), shape='bar', heat=.75, strike=1),
+ CL('smith2', text=T('赤く焼けた鉄を台に載せ', '重い槌を振り下ろす')),
  forge('曲がってばかりの釘が', ('やがて角のある形に', 1), shape='nail', heat=.6, strike=1),
- forge(('火の色を見て', 0), ('冷める前に叩く', 1), shape='point', heat=.7, strike=1, scale=1),
+ CL('smith', text=T('火の色を見て', '冷める前に叩く')),
  CL('smith2', text=T('その手順は', '飛鳥の鍛冶とそれほど変わらない')),
  CARD('考えてみれば、', '私たちの家の中にも釘はある。'),
  PH('tansu', text=T('壁の裏、床の下', '古い箪笥の背にも')),
@@ -420,8 +420,25 @@ S = [
 ]
 
 # roles → pictures and film clips actually found (public domain / CC0); see SOURCES.jsonl
-R = {}
-STAMP = {}
+R = {'rust': 'met_iron_nails_european', 'oldnails': 'met_iron_nails_european', 'oldnails2': 'met_iron_plates_nails',
+     'kondo': 'horyuji_kondo_dad7565', 'kondo2': 'horyuji_kondo_dad7568', 'pagoda': 'horyuji_pagoda_dad7559', 'pagoda2': 'horyuji_kondo_pagoda_2022',
+     'eaves': 'horyuji_kondo_tou_2019', 'roof': 'horyuji_lumo_7615', 'corridor': 'horyuji_lumo_7615', 'repair': 'horyuji_kondo_dad7568', 'temple': 'horyuji_kondo_tou_2019',
+     'horyuold': 'horyuji_tamamushi_brackets', 'horyuold2': 'met_hyakumanto',
+     'smithprint': 'met_hokusai_swordsmith', 'smithphoto': 'ironforge', 'smithphoto2': 'smithshop', 'smithmeiji': 'aic_hokusai_munechika', 'tools': 'whistlersmith',
+     'tataraart': 'tatara_sankai_meibutsu_tetsuzan', 'river': 'tatara_sankai_meibutsu_tetsuzan',
+     'wood': 'met_hokusai_totomi_sawyers', 'carpenter': 'met_hokusai_totomi_sawyers', 'hinoki': 'aic_hokusai_honjo_lumberyard', 'carpenter2': 'aic_hokusai_honjo_lumberyard',
+     'forest': 'aic_hiroshige_fukagawa_kiba', 'riverboat': 'aic_hiroshige_fukagawa_kiba', 'tetsubin': 'met_tenmyo_kettle', 'yakushi': 'yakushiair', 'ise': 'iseair',
+     'delhi': 'delhi_pillar_rijks_1870s', 'rainprint': 'shower',
+     'smith': 'clip_nailwork', 'smith2': 'clip_edison_blacksmith_1893', 'forge': 'clip_lumiere_forgerons_1895', 'forge2': 'clip_nailwork', 'rain': 'clip_nps_rain_trace'}
+STAMP = {'met_iron_nails_european': '参考：ヨーロッパの手打ちの鉄釘 · 15〜16世紀', 'met_iron_plates_nails': '参考：手打ちの釘を打った鉄の飾り金具 · 15〜16世紀',
+         'horyuji_tamamushi_brackets': '法隆寺の玉虫厨子 · 古い写真', 'met_hyakumanto': '百万塔 · 764〜770年ごろ（法隆寺に多く伝わる）',
+         'met_hokusai_swordsmith': '北斎 · 刀鍛冶（摺物）· 1802年', 'ironforge': 'ライト原画 · 鉄の鍛冶場（版画）· 1773年', 'smithshop': '鍛冶屋の仕事場（版画）· 1771年',
+         'aic_hokusai_munechika': '北斎 · 刀鍛冶 宗近 · 1805年ごろ', 'whistlersmith': 'ホイッスラー · 鍛冶屋 · 1895年', 'tatara_sankai_meibutsu_tetsuzan': '日本山海名物図会「鉄山」· 1754年',
+         'met_hokusai_totomi_sawyers': '北斎 · 遠江山中（大木を挽く）· 1831年ごろ', 'aic_hokusai_honjo_lumberyard': '北斎 · 本所立川（材木置場）· 1831年ごろ',
+         'aic_hiroshige_fukagawa_kiba': '広重 · 深川木場 · 1856年', 'met_tenmyo_kettle': '参考：鉄の茶釜（天明釜）· 16世紀', 'shower': '広重 · 大はしあたけの夕立 · 1857年',
+         'delhi_pillar_rijks_1870s': 'デリーの鉄柱 · 19世紀の写真',
+         'clip_nailwork': '米国国立公園局 · ソーガス製鉄所で釘を打つ', 'clip_edison_blacksmith_1893': 'エジソン社 · 鍛冶屋の場面 · 1893年',
+         'clip_lumiere_forgerons_1895': 'リュミエール · 鍛冶屋 · 1895年', 'clip_nps_rain_trace': '参考映像 · 雨の森（米国）'}
 def pick(role):
     k = R.get(role, role)
     while k in R and R[k] != k: k = R[k]
@@ -434,6 +451,13 @@ for i, s in enumerate(S):
         k = pick(s.pop('_clip')); S[i] = CLIP(k, stamp=STAMP.get(k), **s) if 'clip:' + k in A else CARD(*(s['text'].get(f) for f in ('title', 'caption') if s['text'].get(f)))
     if isinstance(S[i].get('bg'), dict) and str(S[i]['bg'].get('clip', '')).startswith('X_'): S[i]['bg'] = dict(S[i]['bg'], clip=pick(S[i]['bg']['clip'][2:])) if 'clip:' + pick(S[i]['bg']['clip'][2:]) in A else None
     if isinstance(S[i].get('bg'), dict) and S[i]['bg'].get('img') and S[i]['bg']['img'] not in A: S[i]['bg'] = dict(S[i]['bg'], img=pick(S[i]['bg']['img'])) if pick(S[i]['bg']['img']) in A else None
+# cards over moving film (owner's note: real footage, not only stills) — line number → clip role
+BGCLIP = {11: 'smith2', 12: 'smith2', 14: 'forge2', 16: 'forge', 17: 'forge', 96: 'forge', 102: 'smith', 103: 'smith', 106: 'smith2', 165: 'forge2', 170: 'forge2',
+          186: 'rain', 195: 'rain', 266: 'smith2', 269: 'forge', 271: 'forge', 290: 'smith', 292: 'smith', 300: 'forge2', 301: 'forge2', 304: 'smith', 306: 'smith'}
+for n, role in BGCLIP.items():
+    assert S[n - 1]['layout'] in ('card', 'rows'), (n, S[n - 1]['layout'])
+    if 'clip:' + pick(role) in A: S[n - 1]['bg'] = {'clip': pick(role), 'a': .34}
+
 lines = json.load(open('lines.json', encoding='utf-8'))
 assert len(S) == len(lines), (len(S), len(lines))
 CHK = {19: '01', 46: '02', 75: '03', 132: '04', 158: '05', 182: '06', 216: '07', 240: '08', 260: '09'}

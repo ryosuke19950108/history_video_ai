@@ -53,5 +53,267 @@
   "h": 1280,
   "layer": "seamlessphoto",
   "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "ironforge": {
+  "f": "assets/ironforge.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 843,
+  "h": 700,
+  "layer": "seamlessphoto",
+  "credit": "画像：Richard Earlom・シカゴ美術館（CC0）"
+ },
+ "smithshop": {
+  "f": "assets/smithshop.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 843,
+  "h": 1179,
+  "layer": "seamlessphoto",
+  "credit": "画像：Richard Earlom・シカゴ美術館（CC0）"
+ },
+ "whistlersmith": {
+  "f": "assets/whistlersmith.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 2085,
+  "layer": "seamlessphoto",
+  "credit": "画像：James McNeill Whistler・シカゴ美術館（CC0）"
+ },
+ "shower": {
+  "f": "assets/shower.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1648,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "shono": {
+  "f": "assets/shono.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1628,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "met_hokusai_swordsmith": {
+  "f": "assets/met_hokusai_swordsmith.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1774,
+  "layer": "seamlessphoto",
+  "credit": "画像：葛飾北斎／メトロポリタン美術館（CC0）"
+ },
+ "met_hokusai_totomi_sawyers": {
+  "f": "assets/met_hokusai_totomi_sawyers.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1976,
+  "h": 1318,
+  "layer": "seamlessphoto",
+  "credit": "画像：葛飾北斎／メトロポリタン美術館（CC0）"
+ },
+ "met_iron_nails_european": {
+  "f": "assets/met_iron_nails_european.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1596,
+  "layer": "seamlessphoto",
+  "credit": "画像：作者不詳／メトロポリタン美術館（CC0）"
+ },
+ "met_iron_plates_nails": {
+  "f": "assets/met_iron_plates_nails.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2118,
+  "h": 2148,
+  "layer": "seamlessphoto",
+  "credit": "画像：作者不詳／メトロポリタン美術館（CC0）"
+ },
+ "met_tenmyo_kettle": {
+  "f": "assets/met_tenmyo_kettle.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1799,
+  "layer": "seamlessphoto",
+  "credit": "画像：作者不詳／メトロポリタン美術館（CC0）"
+ },
+ "clip:clip_nps_rain_trace": {
+  "fps": 30,
+  "n": 1470,
+  "credit": "映像：米国国立公園局（パブリックドメイン）"
+ },
+ "aic_hokusai_munechika": {
+  "f": "assets/aic_hokusai_munechika.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 885,
+  "layer": "seamlessphoto",
+  "credit": "画像：葛飾北斎／シカゴ美術館（CC0）"
+ },
+ "horyuji_kondo_pagoda_2022": {
+  "f": "assets/horyuji_kondo_pagoda_2022.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1282,
+  "layer": "seamlessphoto",
+  "credit": "画像：Wikimedia Commons（CC0）"
+ },
+ "horyuji_lumo_7615": {
+  "f": "assets/horyuji_lumo_7615.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "画像：lumoplank（CC0）"
+ },
+ "horyuji_kondo_tou_2019": {
+  "f": "assets/horyuji_kondo_tou_2019.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1265,
+  "layer": "seamlessphoto",
+  "credit": "画像：Saigen Jiro（CC0）"
+ },
+ "met_hyakumanto": {
+  "f": "assets/met_hyakumanto.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1724,
+  "h": 2000,
+  "layer": "seamlessphoto",
+  "credit": "画像：作者不詳／メトロポリタン美術館（CC0）"
+ },
+ "aic_hokusai_honjo_lumberyard": {
+  "f": "assets/aic_hokusai_honjo_lumberyard.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1674,
+  "layer": "seamlessphoto",
+  "credit": "画像：葛飾北斎／シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_fukagawa_kiba": {
+  "f": "assets/aic_hiroshige_fukagawa_kiba.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1678,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：歌川広重／シカゴ美術館（CC0）"
+ },
+ "clip:clip_edison_blacksmith_1893": {
+  "fps": 30,
+  "n": 780,
+  "credit": "映像：トーマス・エジソン社（1893年、パブリックドメイン）"
+ },
+ "clip:clip_lumiere_forgerons_1895": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：リュミエール兄弟（1895年、パブリックドメイン）"
+ },
+ "horyuji_kondo_dad7568": {
+  "f": "assets/horyuji_kondo_dad7568.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "画像：Daderot（CC0）"
+ },
+ "horyuji_kondo_dad7565": {
+  "f": "assets/horyuji_kondo_dad7565.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "画像：Daderot（CC0）"
+ },
+ "horyuji_pagoda_dad7559": {
+  "f": "assets/horyuji_pagoda_dad7559.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1600,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Daderot（CC0）"
+ },
+ "horyuji_tamamushi_brackets": {
+  "f": "assets/horyuji_tamamushi_brackets.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1855,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：玉虫厨子（パブリックドメイン）"
+ },
+ "tatara_sankai_meibutsu_tetsuzan": {
+  "f": "assets/tatara_sankai_meibutsu_tetsuzan.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1194,
+  "layer": "seamlessphoto",
+  "credit": "画像：『日本山海名物図会』長谷川光信画（1797年刊、パブリックドメイン）"
+ },
+ "clip:clip_nailwork": {
+  "fps": 30,
+  "n": 3645,
+  "credit": "映像：米国国立公園局 ソーガス製鉄所（パブリックドメイン）"
  }
 }
