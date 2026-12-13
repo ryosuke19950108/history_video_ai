@@ -33,4 +33,4 @@ import os
 for k, v in (json.load(open('assets.json')) if os.path.exists('assets.json') else {}).items():   # entries copied from another film (daisen_z17, mozu_z15) have no record here: keep them
     if k not in meta and os.path.exists(v.get('f', '')): meta[k] = v
 json.dump(meta, open('assets.json', 'w'), ensure_ascii=False, indent=1)
-print('\n'.join(f'{k}: z{v["z"]} {v["w"]}x{v["h"]} {v["layer"]}' for k, v in meta.items()))
+print("\n".join(f"{k}: z{v['z']} {v['w']}x{v['h']} {v['layer']}" for k, v in meta.items() if "z" in v))

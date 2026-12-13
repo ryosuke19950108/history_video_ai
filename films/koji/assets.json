@@ -262,5 +262,40 @@
   "h": 1280,
   "layer": "seamlessphoto",
   "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "clip:clip_harvest": {
+  "fps": 30,
+  "n": 1574,
+  "credit": "映像：ガブリエル・ヴェール（1898〜99年、パブリックドメイン）"
+ },
+ "clip:clip_wheel": {
+  "fps": 30,
+  "n": 1542,
+  "credit": "映像：ガブリエル・ヴェール（1898〜99年、パブリックドメイン）"
+ },
+ "clip:clip_meal": {
+  "fps": 30,
+  "n": 1444,
+  "credit": "映像：コンスタン・ジレル（1897年、パブリックドメイン）"
+ },
+ "clip:clip_thresh": {
+  "fps": 30,
+  "n": 180,
+  "credit": "映像：Wikimedia Commons（パブリックドメイン）"
+ },
+ "clip:clip_candle": {
+  "fps": 30,
+  "n": 1230,
+  "credit": "映像：Wikimedia Commons（CC0）"
+ },
+ "clip:clip_riceus": {
+  "fps": 30,
+  "n": 1230,
+  "credit": "映像：アメリカ農務省（パブリックドメイン）"
+ },
+ "clip:clip_bridge": {
+  "fps": 30,
+  "n": 1484,
+  "credit": "映像：コンスタン・ジレル（1897年、パブリックドメイン）"
  }
 }

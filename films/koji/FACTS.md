@@ -32,6 +32,15 @@ They are period references, not pictures of koji making:
 - The Stillfried photographs are not koji shops or the people mentioned.
 - The camellia print does not show ash making.
 
+## Film clips (added after the first delivery)
+All public domain or CC0, from Wikimedia Commons (SOURCES.jsonl, clips.json for the cut points). They are period or reference footage, not koji making:
+- Gabriel Veyre (Lumière), Japan 1898–99: rice harvest; a human-powered waterwheel watering paddies. The exact places are not known.
+- Constant Girel (Lumière), Kyoto 1897: a bridge and street; a family having tea at the Inabata residence. Not a koji shop or the 麹座.
+- Rice threshing by hand in Nepal (reference only).
+- A US rice harvest by combine, Texas 2020 (USDA NRCS) — reference for a ripe rice field, not Japan.
+- A tea-light candle (CC0) — stands in for the lamp of the imagined night shop.
+Short black leader frames at the start and end of the Lumière films were cut.
+
 ## Schematics
 The mold, rice, gene bar, family tree, room, gate, ancestry and shelf diagrams are simplified illustrations. Counts, colours and positions are approximate; no human figures are drawn.
 

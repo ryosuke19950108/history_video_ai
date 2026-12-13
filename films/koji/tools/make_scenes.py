@@ -30,6 +30,7 @@ NE = '出典：Natural Earth（地図データ、パブリックドメイン）'
 def MAP(view, **kw): return {'layout': 'map', 'view': view, 'source': NE, **kw}
 def P(img, at=None, span=(1500, 1350), **kw): return {'layout': 'photo', 'img': img, 'at': at, 'span': list(span), **kw}
 def FULL(k): return min(A[k]['w'] * .98, A[k]['h'] * 16 / 9 * .98) if k in A and A[k]['z'] is None else 1500
+def CB(key, a=.34): return {'clip': key, 'a': a}   # a film clip faintly behind a card
 def CLIP(key, start=0, **kw): return {'layout': 'clip', 'clip': key, 'start': start, **kw}   # a public-domain / CC0 film clip (assets/clips/<key>/)
 def PF(img, z0=1.0, z1=.86, **kw): f = FULL(img); return P(img, None, (int(f * z0), int(f * z1)), **kw)
 def T(kicker=None, title=None, number=None, unit=None, caption=None, **kw): return {k: v for k, v in dict(kicker=kicker, title=title, number=number, unit=unit, caption=caption, **kw).items() if v is not None}
@@ -132,7 +133,7 @@ S = [
  CARD('麹は食べ物の', '姿そのものを変えていく。'),
  PF('st_farm', 1.0, .85, stamp=ST_ALBUM, text=T('冷蔵庫のない時代', 'ありがたい力')),
  brk(kind='protein', cut=1, labels=[LB('大豆は味噌になって', 300, 300, s=34), LB('体にやさしく、長くもつ', 300, 360, hi=1)]),
- PF('utasake', 1.0, .7, stamp=ST_UTA, text=T('米は酒になり', '祝いの席を彩った')),
+ CLIP('clip_harvest', stamp=ST_HARVEST, text=T('米は酒になり', '祝いの席を彩った')),
  PF('nysake', .9, .7, stamp=ST_NY, text=T('日々の暮らしと', '特別な日の両方を支えた')),
  MAP(EA, places=[PL(KYOTO, '日本', 1, col='gold'), PL(CHINA, '中国', -1)], note='酒造りの道は、土地ごとに違った'),
  CARD('西アジアから西では', '麦の芽の力で酒を造る。'),
@@ -252,13 +253,13 @@ S = [
  mold(twin=1, k='長く考えられてきた筋書き（模式図）', rel='毒を作るカビ（祖先？）'),
  room(heat=.5, grow=.8, labels=[LB('暗く暖かい麹室で', LX - 60, 400), LB('人に守られて育つ', LX - 60, 460, hi=1)]),
  CARD('外敵と戦うための毒は、', 'もう要らなくなった？'),
- PF('st_farm', 1.0, .85, stamp=ST_ALBUM, text=T('秋の終わりの', '農家を思い浮かべる')),
+ CLIP('clip_harvest', stamp=ST_HARVEST, text=T('秋の終わりの', '農家を思い浮かべる')),
  rice(grow=1, k='むしろに広げた麹（情景の模式図）', labels=[LB('土間にむしろを広げ', LX - 100, 860), LB('麹の出来を確かめる', LX - 100, 920, hi=1)]),
  rice(grow=1, green=1, k='むしろに広げた麹（情景の模式図）', labels=[LB('1つの山には首を振り', LX - 100, 860), LB('もう1つにはうなずく', LX - 100, 920, hi=1)]),
  PF('st_village', 1.0, .85, stamp=ST_ALBUM, text=T('どこが違うのか', None)),
  rice(grow=1, k='むしろに広げた麹（情景の模式図）', labels=[LB('答える代わりに', LX - 100, 860), LB('両方の香りをかがせる', LX - 100, 920, hi=1)]),
  CLIP('clip_wheel', stamp=ST_WHEEL, text=T('小さな選び分けが', '村の数だけ')),
- CARD('だが、', 'この説には大きな弱点が見つかった。', kicker='説 1 · 人が選び続けた'),
+ CARD('だが、', 'この説には大きな弱点が見つかった。', kicker='説 1 · 人が選び続けた', bg=CB('clip_wheel')),
  tree(k='82株の家系（模式図）', labels=[LB('国内5社の種麹屋から', 1300, 560, s=34), LB('82株を比べた', 1300, 620, s=34, hi=1), LB('2019年', 1300, 680, s=28)]),
  tree(k='82株の家系（模式図）', mismatch=1, labels=[LB('壊れ方と家系が', 1300, 560, s=34), LB('重ならなかった', 1300, 620, s=34, hi=1)]),
  CARD('飼いならして無毒に、', 'という見方を否定。', gold=1),
@@ -300,7 +301,7 @@ S = [
  rice(grow=1, ash=1, green=1, anim=1, **{'from': .3}, k='灰を混ぜた米（模式図）', labels=[LB('麹菌は育ち', LX - 100, 860), LB('胞子をよくつける', LX - 100, 920, hi=1)]),
  gate(labels=[LB('麹菌だけを通す', 260, 320, s=32), LB('関所', 260, 375, s=40, hi=1)]),
  PF('st_farm', .85, .7, stamp=ST_ALBUM, text=T('灰は', 'いつでも手に入るもの')),
- PF('st_village', .9, .75, stamp=ST_ALBUM, text=T('洗い物にも染め物にも', '畑にも')),
+ CLIP('clip_wheel', stamp=ST_WHEEL, text=T('洗い物にも染め物にも', '畑にも')),
  CARD('山菜のあくを抜くのにも', '灰を使う。'),
  rice(grow=.4, ash=1, k='灰を麹に（模式図）', labels=[LB('身近な灰を', LX - 100, 860), LB('麹にも試してみた', LX - 100, 920, hi=1)]),
  CARD('決して突飛な', '思いつきではない。'),
@@ -356,7 +357,7 @@ S = [
  ovl(),
  mtl([E2005, E2019]),
  rice(grow=.7, k='1300年前の米（模式図）', labels=[LB('今から取り出して', LX - 100, 860), LB('調べるのは難しい', LX - 100, 920, hi=1)]),
- CARD('最初の1粒に、', '何が生えていたのか。'),
+ CARD('最初の1粒に、', '何が生えていたのか。', bg=CB('clip_bridge')),
  CARD('それを見た人は、', 'もうどこにもいない。'),
  CARD('諸説あり、', 'まだ解明されていない。', gold=1),
  CARD('これが今、', '誠実に言えることの全て。'),
@@ -392,10 +393,10 @@ S = [
  PF('st_farm', .85, .7, stamp=ST_ALBUM, text=T('家で味噌を仕込む', '光景')),
  brk(kind='protein', k='大豆と麹（模式図）', labels=[LB('大豆を煮る匂い', 300, 780, s=34), LB('家じゅうに広がる', 300, 835, hi=1)]),
  PF('st_village', .8, .65, stamp=ST_ALBUM, text=T('樽に詰めて重しを載せ', 'あとは待つ')),
- CARD('母の味噌、祖母の味噌。', 'それぞれに違う味。'),
+ CARD('母の味噌、祖母の味噌。', 'それぞれに違う味。', bg=CB('clip_meal')),
  PF('st_women', .8, .65, stamp=ST_ALBUM, text=T('そんな冬の日を', '覚えているかたも')),
  mold(twin=1, k='紙一重（模式図）', rel='毒を作るカビ'),
- CARD('名もない人々が', '1000年以上も踏み外さずに。', gold=1),
+ CARD('名もない人々が', '1000年以上も踏み外さずに。', gold=1, bg=CB('clip_harvest')),
  PF('nysake', .8, .6, stamp=ST_NY, text=T('すごいと声高に', '言う必要はない')),
  CLIP('clip_meal', stamp=ST_MEAL, text=T('今朝の味噌汁が', 'いつも通りおいしかった')),
  CARD('それだけで、', '十分に伝わること。'),
