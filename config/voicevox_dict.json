@@ -1448,5 +1448,20 @@
   "surface": "槌",
   "pronunciation": "ツチ",
   "accent_type": 2
+ },
+ {
+  "surface": "和釘",
+  "pronunciation": "ワクギ",
+  "accent_type": 0
+ },
+ {
+  "surface": "洋釘",
+  "pronunciation": "ヨウクギ",
+  "accent_type": 0
+ },
+ {
+  "surface": "厄介者",
+  "pronunciation": "ヤッカイモノ",
+  "accent_type": 0
  }
 ]

@@ -1,0 +1,57 @@
+{
+ "horyuair": {
+  "f": "assets/horyuair.jpg",
+  "z": 15,
+  "gx0": 7356160.04,
+  "gy0": 3333120.04,
+  "mpp": 3.9317,
+  "w": 1792,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "horyuwide": {
+  "f": "assets/horyuwide.jpg",
+  "z": 13,
+  "gx0": 1838592.02,
+  "gy0": 832768.0,
+  "mpp": 15.7257,
+  "w": 1792,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "yakushiair": {
+  "f": "assets/yakushiair.jpg",
+  "z": 16,
+  "gx0": 14715648.05,
+  "gy0": 6663679.98,
+  "mpp": 1.9646,
+  "w": 1792,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "sanjoair": {
+  "f": "assets/sanjoair.jpg",
+  "z": 14,
+  "gx0": 3715328.04,
+  "gy0": 1622528.01,
+  "mpp": 7.5667,
+  "w": 1792,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "iseair": {
+  "f": "assets/iseair.jpg",
+  "z": 15,
+  "gx0": 7379455.96,
+  "gy0": 3337471.99,
+  "mpp": 3.9392,
+  "w": 1792,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ }
+}
