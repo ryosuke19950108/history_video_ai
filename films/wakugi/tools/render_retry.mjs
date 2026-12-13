@@ -2,7 +2,7 @@
 // Same output as video.mjs (JPEG screenshots → libx264 crf 14 segments → lossless concat), but when the browser fails a
 // screenshot ("Unable to capture screenshot", seen intermittently with the film-clip scenes), the worker reopens its browser
 // and carries on from the frame that failed, in a new segment. The segments are joined in order at the end.
-//   node films/koji/tools/render_retry.mjs <film dir> [--fps 30] [--workers 3] --out <video.mp4>
+//   node films/<name>/tools/render_retry.mjs <film dir> [--fps 30] [--workers 3] --out <video.mp4>
 // Run from the Lemo-Opuscar library folder (LIB) so the import below resolves.
 import fs from 'fs'; import path from 'path'; import { spawn, execFileSync } from 'child_process';
 const LIB = process.env.LIB || path.join(process.env.HOME, 'lemo-opuscar');

@@ -29,7 +29,7 @@ for key, title in zip(a[::2], a[1::2]):
     ext = video.group(1).lower() if video else 'jpg'
     data = get(url, raw=True)
     if video:   # big film files live on tmpfs; raw/ keeps a symlink (this film: the disk is nearly full)
-        import os; tgt = f'/dev/shm/koji/clipraw/{key}.{ext}'; open(tgt, 'wb').write(data)
+        import os; tgt = f'/dev/shm/wakugi/clipraw/{key}.{ext}'; open(tgt, 'wb').write(data)
         if os.path.lexists(f'raw/{key}.{ext}'): os.remove(f'raw/{key}.{ext}')
         os.symlink(tgt, f'raw/{key}.{ext}')
     else: open(f'raw/{key}.{ext}', 'wb').write(data)
