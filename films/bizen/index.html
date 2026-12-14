@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><title>法隆寺の和釘の謎</title>
+<html lang="ja"><head><meta charset="utf-8"><title>備前焼の赤い線の謎</title>
 <style>
 @font-face{font-family:SerifJP;src:url(fonts/serif700.woff2) format('woff2');font-weight:700}
 @font-face{font-family:SerifJP;src:url(fonts/serif500.woff2) format('woff2');font-weight:500}
@@ -697,138 +697,140 @@ const L = {
       const ka = rise(u, .6); alpha(ka, () => { line(X0, Y + 290, X0 + n * (bw + gap) - gap, Y + 290, C.dim, 2); }); txt(s.left || '軽い', X0, Y + 340, { s: 28, w: 700, c: C.text, a: ka, id: 'rl' }); txt(s.right || '重い', X0 + n * (bw + gap) - gap, Y + 340, { s: 28, w: 700, c: C.text, al: 'right', a: ka, id: 'rr' });
       if (s.note) txt(s.note, W / 2, Y + 420, { s: 26, c: C.dim, al: 'center', a: ka, id: 'note' }); (s.labels || []).forEach(lab); return; }
   },
-  wakugi(u, s, d) { // this film: schematics of hand-forged nails (no figures). modes 'nail' (a wakugi: square shank tapering to the point; heads = flat / rolled, compare = beside a round wire nail with cross-sections, ruler = 20 cm),
-    // 'grip' (cross-sections in wood: a round nail turns, a square one bites the fibres), 'forge' (anvil, a hammer block, the bar's heat colour, shape = bar|square|head|point, sparks, steam, die, slag),
-    // 'tatara' (a clay furnace fed with iron sand and charcoal, wind; bloom = the mottled lump it gives), 'film' (the nail surface magnified: film = black oxide skin, rust = red rust eating in, oxy = oxygen dissolved in the iron, ox10 = ×10 bars),
-    // 'wood' (a hall in section: stone base, pillar, beam with a nail, deep eaves, rain; damp = moisture and rust inside), 'drive' (a pilot hole and the nail driven in; ring = a clear note), 'sieve' (old nails thinned by each repair; passes),
-    // 'pillar' (the Delhi iron pillar with a thin film), 'hoard' (a pit of Roman nails: outer ones rusted into a crust, inner ones kept), 'price' (bars: 1875 wakugi = 1, 1885 wire nails 1/21, late Meiji 1/50)
+  bizen(u, s, d) { // this film: schematics of Bizen ware (no figures). modes 'pot' (a vessel: kind jar|vase|kame|bowl|plate|suribachi; hida = red straw lines, straw = wrapped straw, burn = straw burning away,
+    // goma = ash drops on the shoulder, sangiri = grey-blue where buried in ash, bota = round marks on a plate, shine = the sheen of use, glow = red heat, compare = a second vessel), 'glaze' (glazed vs yakishime in section; shrink = glaze cracking),
+    // 'kiln' (a long climbing kiln on a slope in section: flames, ash, pots, air; len = the 53 m dimension; cool = fire out), 'curve' (kiln temperature over the days; hi = slow|hold|cool, fast = a quick cooling beside),
+    // 'strata' (a rice field in section: plough soil, sand, the black clay hiyose; dig, sea = the Jomon inlet with mud settling), 'micro' (the surface magnified: k = potassium from straw, melt, plate = corundum plates, red = hematite grains),
+    // 'stack' (a big jar holding a bowl holding a plate, straw between; red = the marks; saya = a box keeping the ash off)
     backdrop(s.bg, u, d); const k0 = rise(u, .05); if (s.kicker) kicker(s.kicker, 200, 200, k0, C.gold, 'k');
     const lab = (l, i) => { const ka = rise(u, l.t ?? (.5 + i * .35)); txt(l.text, l.x, l.y, { s: l.s || 40, w: 700, f: F.serif, c: l.hi ? C.gold : C.text, al: l.al || 'left', a: ka, shadow: 10, id: 'lb' + i }); if (l.sub) txt(l.sub, l.x, l.y + 46, { s: 27, c: C.dim, al: l.al || 'left', a: ka, shadow: 8, id: 'ls' + i }); };
-    const kk = rise(u, .1, .6), t = GT, IRON = '#7A746C', IRON2 = '#9A948A', WIRE = '#A9ACAE', WOOD = '#C79A62', WOOD2 = '#A87A45', RUST = '#B5532B', WATER = '#7FB3D0';
-    const poly = (pts, col, st, lw = 2) => { x.beginPath(); pts.forEach((p, i) => i ? x.lineTo(p[0], p[1]) : x.moveTo(p[0], p[1])); x.closePath(); if (col) { x.fillStyle = col; x.fill(); } if (st) { x.strokeStyle = st; x.lineWidth = lw; x.stroke(); } };
+    const kk = rise(u, .1, .6), t = GT, CLAY = '#D2AE84', CLAYP = '#E2C7A2', BROWN = '#8A5636', BROWN2 = '#6E4029', HIDA = '#C8462A', STRAW = '#DCC679', ASH = '#D9C35C', SAN = '#6C7480', GLASS = 'rgba(150,200,215,.55)';
     const ell = (cx, cy, rx, ry, col, rot = 0) => { x.fillStyle = col; x.beginPath(); x.ellipse(cx, cy, rx, ry, rot, 0, Math.PI * 2); x.fill(); };
-    const heat = h => { const S = [[0, [58, 56, 54]], [.35, [120, 30, 20]], [.6, [205, 60, 30]], [.8, [240, 140, 50]], [1, [250, 220, 110]]]; for (let i = 1; i < S.length; i++) if (h <= S[i][0]) { const [a, ca] = S[i - 1], [b, cb] = S[i], q = (h - a) / (b - a); return `rgb(${ca.map((v, j) => Math.round(lerp(v, cb[j], q))).join(',')})`; } return 'rgb(250,220,110)'; };
-    const wakugi = (X0, Y, L, W, head = 'flat', grow = 1, col = IRON, marks = true) => { // head at X0, point at X0 + L
-      x.save(); x.beginPath(); x.rect(X0 - 80, Y - 200, (L + 90) * grow + 80, 400); x.clip();
-      poly([[X0, Y - W / 2], [X0 + L * .82, Y - W * .3], [X0 + L, Y], [X0 + L * .82, Y + W * .3], [X0, Y + W / 2]], col);
-      poly([[X0, Y - W / 2], [X0 + L * .82, Y - W * .3], [X0 + L, Y], [X0 + L * .6, Y - W * .05], [X0, Y - W * .12]], 'rgba(255,255,255,.10)');
-      if (marks) { const R = rnd(L | 0); for (let q = 0; q < 26; q++) { const px = X0 + 20 + R() * L * .75, w = W * (1 - (px - X0) / L * .7); x.fillStyle = `rgba(${R() < .5 ? '255,255,255,.07' : '0,0,0,.25'})`; x.fillRect(px, Y - w * .45 + R() * w * .7, 10 + R() * 26, 3 + R() * 4); } }
-      if (head === 'flat') poly([[X0 - 26, Y - W * 1.25], [X0 + 4, Y - W * 1.1], [X0 + 4, Y + W * 1.1], [X0 - 26, Y + W * 1.25]], col);
-      if (head === 'roll') { x.strokeStyle = col; x.lineWidth = W * .55; x.beginPath(); x.arc(X0 - W * .55, Y - W * .2, W * .7, -.2, Math.PI * 1.6); x.stroke(); }
-      x.restore(); };
-    const wire = (X0, Y, L, W, grow = 1) => { x.save(); x.beginPath(); x.rect(X0 - 40, Y - 100, (L + 50) * grow + 40, 200); x.clip(); fill(X0, Y - W / 2, L * .93, W, WIRE); poly([[X0 + L * .93, Y - W / 2], [X0 + L, Y], [X0 + L * .93, Y + W / 2]], WIRE);
-      fill(X0, Y - W / 2, L * .93, W * .3, 'rgba(255,255,255,.25)'); fill(X0 - 12, Y - W * 1.5, 12, W * 3, '#C4C7C9'); x.restore(); };
-    const wood = (X, Y, w, h, seed = 3, col = WOOD) => { fill(X, Y, w, h, col); const R = rnd(seed); x.save(); x.strokeStyle = 'rgba(90,55,25,.45)'; x.lineWidth = 1.5; for (let q = 0; q < h / 9; q++) { const yy = Y + 4 + q * 9 + R() * 3; x.beginPath(); x.moveTo(X, yy); for (let k = 0; k <= 8; k++) x.lineTo(X + k * w / 8, yy + Math.sin(k * 1.3 + q) * 2.5); x.stroke(); } x.restore(); };
-    const sparks = (cx, cy, n, k, seed = 5) => { if (k <= 0) return; const R = rnd(seed); for (let q = 0; q < n; q++) { const a = -Math.PI * (.1 + R() * .8), sp = 120 + R() * 260, ph = (t * (1.2 + R()) + R()) % 1; alpha(k * (1 - ph), () => ell(cx + Math.cos(a) * sp * ph, cy + Math.sin(a) * sp * ph + 160 * ph * ph, 3.2, 3.2, R() < .3 ? '#FFF2B0' : '#F5A742')); } };
-    const steam = (cx, cy, k) => { if (k <= 0) return; for (let q = 0; q < 9; q++) { const ph = (t * .5 + q / 9) % 1; alpha(k * .55 * Math.sin(ph * Math.PI), () => ell(cx + Math.sin(q * 2.1 + t) * 50, cy - ph * 240, 30 + ph * 50, 22 + ph * 36, '#E9ECEE')); } };
-    if (s.mode === 'nail') {
-      if (s.compare) { const g = eo(seg(u, .2, 1.4)), g2 = eo(seg(u, .8, 2));
-        alpha(kk, () => wire(300, 430, 720, 26, g)); alpha(rise(u, .8), () => wakugi(320, 680, 700, 44, 'flat', g2));
-        txt('今の釘（洋釘）', 300, 360, { s: 32, c: C.dim, a: kk, id: 'n1' }); txt('和釘', 300, 600, { s: 38, w: 700, f: F.serif, c: C.gold, a: rise(u, .8), id: 'n2' });
-        if (s.xsec) { const kx = rise(u, 1.4); alpha(kx, () => { ell(1180, 430, 30, 30, WIRE); fill(1150, 650, 60, 60, IRON); box(1150, 650, 60, 60, IRON2, 2); });
-          txt('断面', 1180, 330, { s: 28, c: C.dim, al: 'center', a: kx, id: 'n3' }); txt('丸', 1180, 510, { s: 30, c: C.text, al: 'center', a: kx, id: 'n4' }); txt('四角', 1180, 770, { s: 30, w: 700, c: C.gold, al: 'center', a: kx, id: 'n5' }); }
-        (s.labels || []).forEach(lab); return; }
-      if (s.heads) { alpha(kk, () => wakugi(380, 420, 760, 46, 'flat', eo(seg(u, .2, 1.4)))); alpha(rise(u, .7), () => wakugi(380, 700, 760, 46, 'roll', eo(seg(u, .7, 1.9))));
-        txt('頭を平たくつぶす', 380, 330, { s: 32, c: C.text, a: kk, id: 'h1' }); txt('巻き込むように丸める', 380, 610, { s: 32, c: C.text, a: rise(u, .7), id: 'h2' }); (s.labels || []).forEach(lab); return; }
-      const L = s.short ? 620 : 860, X0 = 330, g = s.anim === false ? 1 : eo(seg(u, .2, 1.6));
-      alpha(kk, () => wakugi(X0, 560, L, 60, s.head || 'flat', g, s.hot ? heat(s.hot) : IRON));
-      if (s.ruler) { const kr = rise(u, 1.2); alpha(kr, () => { line(X0, 700, X0 + L, 700, C.gold, 3); for (let q = 0; q <= 20; q++) line(X0 + q * L / 20, 700, X0 + q * L / 20, q % 5 ? 714 : 728, C.gold, 2); }); txt('20センチ以上', X0 + L / 2, 790, { s: 44, w: 700, f: F.serif, c: C.gold, al: 'center', a: kr, shadow: 10, id: 'nr' }); }
-      if (s.glow) alpha(rise(u, .8) * (.5 + .5 * Math.sin(t * 2)), () => { x.save(); x.shadowColor = C.gold; x.shadowBlur = 40; wakugi(X0, 560, L, 60, s.head || 'flat', 1, 'rgba(0,0,0,0)', false); x.restore(); });
+    const poly = (pts, col, st, lw = 2) => { x.beginPath(); pts.forEach((p, i) => i ? x.lineTo(p[0], p[1]) : x.moveTo(p[0], p[1])); x.closePath(); if (col) { x.fillStyle = col; x.fill(); } if (st) { x.strokeStyle = st; x.lineWidth = lw; x.stroke(); } };
+    const heat = h => { const S = [[0, [70, 62, 56]], [.35, [130, 40, 24]], [.6, [210, 70, 30]], [.8, [240, 150, 60]], [1, [252, 226, 140]]]; for (let i = 1; i < S.length; i++) if (h <= S[i][0]) { const [a, ca] = S[i - 1], [b, cb] = S[i], q = (h - a) / (b - a); return `rgb(${ca.map((v, j) => Math.round(lerp(v, cb[j], q))).join(',')})`; } return 'rgb(252,226,140)'; };
+    // a vessel outline (Path2D) standing on (cx, by), height h
+    const body = (kind, cx, by, h) => { const p = new Path2D(), w = h * ({ jar: .78, kame: .8, vase: .42, bowl: 1.5, suribachi: 1.5, plate: 1.9 }[kind] || .7);
+      if (kind === 'jar' || kind === 'kame') { const m = w * (kind === 'kame' ? .42 : .3), sh = by - h * .72; p.moveTo(cx - w * .32, by); p.bezierCurveTo(cx - w * .62, by - h * .2, cx - w * .62, sh + h * .05, cx - w * .5, sh); p.bezierCurveTo(cx - w * .4, by - h * .9, cx - m * .5, by - h * .93, cx - m * .5, by - h * .94);
+        p.lineTo(cx - m * .62, by - h); p.lineTo(cx + m * .62, by - h); p.lineTo(cx + m * .5, by - h * .94); p.bezierCurveTo(cx + m * .5, by - h * .93, cx + w * .4, by - h * .9, cx + w * .5, sh); p.bezierCurveTo(cx + w * .62, sh + h * .05, cx + w * .62, by - h * .2, cx + w * .32, by); p.closePath(); }
+      else if (kind === 'vase') { p.moveTo(cx - w * .42, by); p.bezierCurveTo(cx - w * .55, by - h * .4, cx - w * .4, by - h * .7, cx - w * .3, by - h * .86); p.lineTo(cx - w * .38, by - h); p.lineTo(cx + w * .38, by - h); p.lineTo(cx + w * .3, by - h * .86); p.bezierCurveTo(cx + w * .4, by - h * .7, cx + w * .55, by - h * .4, cx + w * .42, by); p.closePath(); }
+      else if (kind === 'bowl' || kind === 'suribachi') { const hh = h * .5; p.moveTo(cx - w * .5, by - hh); p.lineTo(cx + w * .5, by - hh); p.bezierCurveTo(cx + w * .46, by - hh * .3, cx + w * .3, by, cx + w * .16, by); p.lineTo(cx - w * .16, by); p.bezierCurveTo(cx - w * .3, by, cx - w * .46, by - hh * .3, cx - w * .5, by - hh); p.closePath(); }
+      else if (kind === 'plate') { p.ellipse(cx, by - h * .5, w * .5, h * .5, 0, 0, Math.PI * 2); }
+      return { p, w }; };
+    const pot = (kind, cx, by, h, o = {}) => { const { p, w } = body(kind, cx, by, h), top = by - h, a = o.a ?? 1; x.save(); x.globalAlpha *= a;
+      const base = o.tone === 'brown' ? BROWN : o.tone === 'pale' ? CLAYP : CLAY, g = x.createLinearGradient(cx - w * .6, 0, cx + w * .6, 0);
+      g.addColorStop(0, o.glow ? heat(o.glow * .9) : base); g.addColorStop(.38, o.glow ? heat(o.glow) : base); g.addColorStop(1, o.glow ? heat(o.glow * .7) : (o.tone === 'brown' ? BROWN2 : '#A98460')); x.fillStyle = g; x.fill(p);
+      x.save(); x.clip(p);
+      if (o.grain !== false) { const r = rnd(cx | 0); x.fillStyle = 'rgba(70,45,30,.16)'; for (let i = 0; i < 420; i++) { x.fillRect(cx - w * .6 + r() * w * 1.2, top + r() * h, 2, 2); } }
+      if (o.sangiri) { const gs = x.createLinearGradient(0, by - h * .5, 0, by); gs.addColorStop(0, 'rgba(108,116,128,0)'); gs.addColorStop(1, `rgba(80,88,100,${.85 * o.sangiri})`); x.fillStyle = gs; x.fillRect(cx - w, by - h * .5, w * 2, h * .5); }
+      if (o.bota) { const kb = o.bota; [[-.22, -.05], [.2, .08], [-.02, .22]].forEach(([dx, dy], i) => { ell(cx + dx * w, by - h * .5 + dy * h, h * .17, h * .1, `rgba(232,204,168,${kb})`); }); }
+      if (o.straw || o.hida) { const lines = o.lines || [[-.55, .28, .55, .05], [-.6, .55, .6, .32], [-.5, .8, .45, .62]];
+        lines.forEach(([ax, ay, bx, by2], i) => { const X1 = cx + ax * w, Y1 = top + ay * h, X2 = cx + bx * w, Y2 = top + by2 * h, mx = (X1 + X2) / 2, my = (Y1 + Y2) / 2 + h * .05;
+          const curve = (kq) => { x.beginPath(); x.moveTo(X1, Y1); const steps = 40; for (let j = 1; j <= steps * kq; j++) { const q = j / steps, px = (1 - q) * (1 - q) * X1 + 2 * (1 - q) * q * mx + q * q * X2, py = (1 - q) * (1 - q) * Y1 + 2 * (1 - q) * q * my + q * q * Y2; x.lineTo(px, py); } };
+          if (o.hida) { const kq = clamp(o.hida * 1.2 - i * .15); if (kq > 0) { x.save(); x.lineCap = 'round'; x.filter = 'blur(10px)'; x.strokeStyle = 'rgba(200,70,42,.55)'; x.lineWidth = h * .07; curve(kq); x.stroke(); x.filter = 'blur(3px)'; x.strokeStyle = 'rgba(190,58,34,.85)'; x.lineWidth = h * .028; curve(kq); x.stroke(); x.restore(); } }
+          if (o.straw) { const sa = o.straw; x.save(); x.lineCap = 'round'; for (let j = -2; j <= 2; j++) { x.strokeStyle = o.burnt ? `rgba(40,34,30,${sa})` : `rgba(220,198,121,${sa})`; x.lineWidth = 3; x.beginPath(); x.moveTo(X1, Y1 + j * 5); x.quadraticCurveTo(mx, my + j * 5, X2, Y2 + j * 5); x.stroke(); } x.restore(); }
+        }); }
+      if (o.goma) { const r = rnd(7); for (let i = 0; i < 70; i++) { const q = r(), px = cx + (q - .5) * w * .9, py = top + h * (.12 + r() * .16) + Math.abs(q - .5) * h * .12, kq = clamp(o.goma * 1.6 - r() * .6); if (kq > 0) ell(px, py, 4 + r() * 6, 3 + r() * 4, `rgba(217,195,92,${.9 * kq})`); } }
+      if (kind === 'suribachi') { x.strokeStyle = 'rgba(60,35,22,.5)'; x.lineWidth = 2; for (let i = -6; i <= 6; i++) { x.beginPath(); x.moveTo(cx + i * w * .07, by - h * .5); x.lineTo(cx + i * w * .025, by); x.stroke(); } }
+      if (o.shine) { const gs = x.createRadialGradient(cx - w * .18, top + h * .38, 4, cx - w * .18, top + h * .38, h * .35); gs.addColorStop(0, `rgba(255,240,215,${.45 * o.shine})`); gs.addColorStop(1, 'rgba(255,240,215,0)'); x.fillStyle = gs; x.fillRect(cx - w, top, w * 2, h); }
+      x.restore(); x.strokeStyle = 'rgba(40,26,18,.55)'; x.lineWidth = 2; x.stroke(p);
+      if (kind === 'plate') { x.strokeStyle = 'rgba(40,26,18,.35)'; x.beginPath(); x.ellipse(cx, by - h * .5, w * .38, h * .36, 0, 0, Math.PI * 2); x.stroke(); }
+      x.restore(); return { w, top }; };
+    if (s.mode === 'pot') { const kind = s.kind || 'jar', H0 = s.h || 560, cx = s.cx || 720, by = s.by || 900, kp = rise(u, .05, .5);
+      const burn = s.burn ? seg(u, .3, 1.6) : 0, hid = s.hida === true ? eo(seg(u, s.burn ? .9 : .3, s.burn ? 2.2 : 1.6)) : (s.hida || 0);
+      const glow = s.glow ? (s.glow === true ? .85 : s.glow) * (s.burn ? 1 - .2 * burn : 1) : 0;
+      alpha(kp, () => { ell(cx, by + 6, (kind === 'plate' ? H0 * .95 : H0 * .4), 16, 'rgba(0,0,0,.35)');
+        pot(kind, cx, by, H0, { tone: s.tone, hida: hid, straw: s.straw ? (s.burn ? clamp(1 - burn * 1.4) : 1) : 0, burnt: s.burn && burn > .3, goma: s.goma === true ? eo(seg(u, .3, 1.5)) : (s.goma || 0), sangiri: s.sangiri ? eo(seg(u, .3, 1.2)) : 0,
+          bota: s.bota ? eo(seg(u, .3, 1.2)) : 0, shine: s.shine ? eo(seg(u, .3, 2)) : 0, glow, lines: s.lines });
+        if (s.burn && burn > 0 && burn < 1) { const r = rnd(FR % 97); for (let i = 0; i < 40; i++) { const px = cx + (r() - .5) * H0 * .7, py = by - H0 * (.2 + r() * .7) - r() * 120 * burn; ell(px, py, 3, 3, `rgba(255,${150 + r() * 80 | 0},60,${(1 - burn) * r()})`); } } });
+      if (s.compare) { const c2 = s.compare; alpha(rise(u, .4), () => pot(c2.kind || 'vase', c2.cx || 1250, by, c2.h || 480, { tone: c2.tone, hida: c2.hida ? 1 : 0, goma: c2.goma ? 1 : 0, sangiri: c2.sangiri ? 1 : 0, bota: c2.bota ? 1 : 0 }));
+        if (c2.label) txt(c2.label, c2.cx || 1250, by + 70, { s: 32, w: 700, f: F.serif, c: C.text, al: 'center', a: rise(u, .6), shadow: 8, id: 'cl2' }); if (s.label) txt(s.label, cx, by + 70, { s: 32, w: 700, f: F.serif, c: C.text, al: 'center', a: rise(u, .5), shadow: 8, id: 'cl1' }); }
       (s.labels || []).forEach(lab); return; }
-    if (s.mode === 'grip') { const ka = rise(u, .1), kb = rise(u, .7);
-      alpha(ka, () => { wood(260, 330, 480, 440, 3); x.save(); x.translate(500, 550); x.rotate(t * 1.6); ell(0, 0, 46, 46, WIRE); fill(-4, -46, 8, 20, '#7E8183'); x.restore();
-        x.save(); x.strokeStyle = C.red; x.lineWidth = 4; x.beginPath(); x.arc(500, 550, 80, t * 1.6, t * 1.6 + 4.2); x.stroke(); x.restore(); });
-      alpha(kb, () => { wood(820, 330, 480, 440, 9); x.save(); x.translate(1060, 550); x.rotate(Math.PI / 4); fill(-44, -44, 88, 88, IRON); x.restore();
-        x.save(); x.strokeStyle = 'rgba(90,55,25,.9)'; x.lineWidth = 3; [[-1, -1], [1, -1], [-1, 1], [1, 1]].forEach(([a, b]) => { x.beginPath(); x.moveTo(1060 + a * 40, 550 + b * 70); x.quadraticCurveTo(1060 + a * 60, 550 + b * 30, 1060 + a * 100, 550 + b * 40); x.stroke(); }); x.restore(); });
-      txt('丸い釘', 500, 830, { s: 36, w: 700, f: F.serif, c: C.text, al: 'center', a: ka, id: 'g1' }); txt('回りやすい', 500, 880, { s: 28, c: C.dim, al: 'center', a: ka, id: 'g1s' });
-      txt('角のある釘', 1060, 830, { s: 36, w: 700, f: F.serif, c: C.gold, al: 'center', a: kb, id: 'g2' }); txt('繊維をとらえて動きにくい', 1060, 880, { s: 28, c: C.dim, al: 'center', a: kb, id: 'g2s' });
+    if (s.mode === 'glaze') { const Y = 640, PW = 560, panels = s.side === 'yaki' ? [['yaki', 680]] : s.side === 'glaze' ? [['glaze', 680]] : [['glaze', 380], ['yaki', 1060]];
+      panels.forEach(([kind, X], pi) => { const kp = rise(u, .1 + pi * .4); alpha(kp, () => { x.save(); x.beginPath(); x.rect(X, Y - 220, PW, 380); x.clip(); fill(X, Y - 220, PW, 380, 'rgba(23,20,15,.6)');
+        const r = rnd(11 + pi); const fuse = kind === 'yaki' ? eo(seg(u, .4, 1.6)) : 0;
+        for (let gy = Y - 40; gy < Y + 170; gy += 26) for (let gx = X - 10; gx < X + PW + 20; gx += 30) { const jx = gx + (r() - .5) * 10, jy = gy + (r() - .5) * 8, rr = lerp(11, 17, fuse); ell(jx, jy, rr, rr * .8, kind === 'yaki' ? (r() < .3 ? '#9B6A45' : '#B8875F') : (r() < .3 ? '#B8956F' : '#CFAE88'), r() * 3); }
+        if (kind === 'glaze') { const sh = s.shrink ? eo(seg(u, .6, 1.8)) : 0; fill(X, Y - 70, PW, 34, GLASS); line(X, Y - 70, X + PW, Y - 70, 'rgba(210,235,240,.8)', 2);
+          if (sh > 0) { x.strokeStyle = `rgba(30,24,20,${sh})`; x.lineWidth = 3; for (let i = 1; i < 6; i++) { const cxk = X + i * PW / 6; x.beginPath(); x.moveTo(cxk, Y - 72); x.lineTo(cxk + 8, Y - 55); x.lineTo(cxk - 4, Y - 38); x.stroke(); } } }
+        x.restore(); box(X, Y - 220, PW, 380, C.hairline, 1.5); });
+        txt(kind === 'glaze' ? 'うわぐすりの器' : '焼き締め（備前焼）', X + PW / 2, Y - 250, { s: 34, w: 700, f: F.serif, c: kind === 'yaki' ? C.gold : C.text, al: 'center', a: kp, id: 'gt' + pi });
+        txt(kind === 'glaze' ? 'ガラスの膜が土をおおう' : '膜はなく、土の粒どうしが固く結びつく', X + PW / 2, Y + 210, { s: 28, c: C.dim, al: 'center', a: rise(u, .5 + pi * .4), id: 'gs' + pi }); });
+      if (s.shrink) { const ks = rise(u, .5); panels.forEach(([kind, X], i) => { alpha(ks, () => { line(X - 20, Y + 40, X - 70, Y + 40, C.gold, 4); line(X + PW + 20, Y + 40, X + PW + 70, Y + 40, C.gold, 4); }); }); txt('焼くと土が大きく縮む', W / 2, Y + 270, { s: 30, w: 700, f: F.serif, c: C.gold, al: 'center', a: ks, id: 'gk' }); }
       (s.labels || []).forEach(lab); return; }
-    if (s.mode === 'forge') { const h = s.anim ? lerp(s.from ?? 0, s.heat ?? .7, eo(seg(u, .3, 2.5))) : (s.heat ?? .7), AX = 760, AY = 640, shape = s.shape || 'bar';
-      alpha(kk, () => { poly([[AX - 300, AY], [AX + 300, AY], [AX + 240, AY + 60], [AX + 160, AY + 60], [AX + 180, AY + 230], [AX - 180, AY + 230], [AX - 160, AY + 60], [AX - 240, AY + 60]], '#2B2A29', 'rgba(200,190,170,.35)');
-        fill(AX - 300, AY, 600, 10, '#4A4845');
-        if (s.die) { fill(AX + 330, AY - 40, 160, 270, '#2F2E2C'); box(AX + 330, AY - 40, 160, 270, 'rgba(200,190,170,.35)', 2); fill(AX + 395, AY - 22, 30, 30, '#0D0C0C'); txt('穴の開いた台', AX + 410, AY + 290, { s: 26, c: C.dim, al: 'center', a: 1, id: 'fd' }); }
-        const col = heat(h); x.save(); x.shadowColor = h > .3 ? col : 'transparent'; x.shadowBlur = 30 * h;
-        if (shape === 'bar') { x.fillStyle = col; x.beginPath(); x.roundRect(AX - 250, AY - 34, 520, 34, 12); x.fill(); }
-        else if (shape === 'square') { fill(AX - 260, AY - 26, 560, 26, col); }
-        else if (shape === 'lump') { const R = rnd(4); poly(Array.from({ length: 14 }, (_, q) => { const a = q / 14 * Math.PI * 2, r = 90 + R() * 30; return [AX + Math.cos(a) * r * 1.4, AY - 70 + Math.sin(a) * r * .6]; }), col); }
-        else { const head = shape !== 'square', pt = shape === 'point' || shape === 'nail'; poly([[AX - 240, AY - 30], [AX + (pt ? 200 : 270), AY - 20], [AX + (pt ? 290 : 270), AY - 12], [AX + (pt ? 200 : 270), AY - 4], [AX - 240, AY - 2]], col);
-          if (head) poly([[AX - 262, AY - 48], [AX - 236, AY - 44], [AX - 236, AY + 0], [AX - 262, AY + 0]], col); }
-        x.restore(); });
-      const hit = s.strike ? (t * 1.25) % 1 : 1, hy = s.strike ? AY - 60 - 260 * Math.abs(Math.cos(hit * Math.PI)) : AY - 330, HX = AX + (s.hx ?? -40);
-      if (s.strike || s.hammer) alpha(kk, () => { line(HX + 60, hy - 40, HX + 300, hy - 180, '#7A5A36', 16); fill(HX - 60, hy - 80, 130, 80, '#4E4C49'); box(HX - 60, hy - 80, 130, 80, 'rgba(220,210,190,.4)', 2); if (s.wet) fill(HX - 60, hy - 6, 130, 6, WATER); });
-      if (s.strike && h > .3) { const pk = hit < .12 || hit > .94 ? 1 : 0; if (pk || s.sparks) sparks(HX, AY - 30, s.sparks ? 40 : 18, kk * (s.sparks ? 1 : .9), (t * 1.25 | 0) + 3); }
-      if (s.slag) { const R = rnd(33); for (let q = 0; q < 16; q++) { const ph = (t * .9 + R()) % 1, a = -Math.PI * (.15 + R() * .7); alpha(kk * (1 - ph), () => ell(AX - 80 + Math.cos(a) * 340 * ph, AY - 40 + Math.sin(a) * 260 * ph + 200 * ph * ph, 6, 5, '#1A1918')); } }
-      if (s.steam) steam(HX, AY - 80, kk * (s.strike ? (hit < .3 ? 1 : .5) : 1));
-      if (s.temp) txt(s.temp, AX + 300, 300, { s: 48, w: 700, f: F.serif, c: heat(Math.max(.6, h)), al: 'center', a: rise(u, .6), shadow: 12, id: 'ft' });
-      if (s.scale) { const ks = rise(u, .5); ['黒', '赤', '黄'].forEach((c, i) => { alpha(ks, () => fill(320 + i * 150, 300, 120, 40, heat([0, .6, 1][i]))); txt(c, 380 + i * 150, 390, { s: 30, c: C.text, al: 'center', a: ks, id: 'fs' + i }); }); line(320, 360, 740, 360, 'rgba(230,220,200,.3)', 1); }
+    if (s.mode === 'kiln') { const X0 = 230, Y0 = 860, X1 = 1650, Y1 = 400, TH = 150, fire = s.cool ? 1 - seg(u, 0, 2) * .7 : (s.fire ?? 1), kf = rise(u, .1, .6);
+      const at = q => [lerp(X0, X1, q), lerp(Y0, Y1, q)], ang = Math.atan2(Y1 - Y0, X1 - X0);
+      alpha(kf, () => { // ground slope
+        poly([[0, Y0 + 120], [X0 - 60, Y0 + 60], [X1 + 60, Y1 + 30], [W, Y1 + 20], [W, H], [0, H]], 'rgba(60,48,36,.85)');
+        x.save(); x.translate(X0, Y0); x.rotate(ang); const Lk = Math.hypot(X1 - X0, Y1 - Y0);
+        x.beginPath(); x.moveTo(0, 0); x.lineTo(Lk, 0); x.lineTo(Lk, -TH * .85); x.quadraticCurveTo(Lk / 2, -TH * 1.25, 0, -TH); x.closePath(); x.fillStyle = s.cool ? `rgba(40,30,26,.95)` : '#3A2A20'; x.fill(); x.lineWidth = 14; x.strokeStyle = '#8B6B4E'; x.stroke();
+        const g = x.createLinearGradient(0, 0, Lk, 0); g.addColorStop(0, `rgba(255,170,60,${.75 * fire})`); g.addColorStop(.6, `rgba(220,80,30,${.45 * fire})`); g.addColorStop(1, `rgba(120,40,20,${.2 * fire})`); x.fillStyle = g; x.fill();
+        // pots inside
+        const r = rnd(5); for (let i = 0; i < 16; i++) { const q = .1 + i * .052, px = q * Lk, hh = 40 + r() * 46, ww = hh * (.5 + r() * .4); const sang = s.sangiri && i < 5;
+          x.fillStyle = sang ? '#4E5560' : fire > .5 && !s.cool ? heat(.55 + .3 * fire * (1 - q)) : '#7C563A'; x.beginPath(); x.ellipse(px, -hh / 2 - 4, ww / 2, hh / 2, 0, 0, Math.PI * 2); x.fill();
+          if (s.stackpots) { x.fillStyle = '#8A6040'; x.beginPath(); x.ellipse(px, -hh - 20, ww / 2.6, 16, 0, 0, Math.PI * 2); x.fill(); } }
+        if (s.sangiri) { x.fillStyle = 'rgba(150,150,150,.55)'; x.beginPath(); x.moveTo(.06 * Lk, 0); x.quadraticCurveTo(.2 * Lk, -50, .34 * Lk, 0); x.fill(); }
+        // flames / gas flowing up the kiln
+        if (fire > .05 && !s.cool) { const r2 = rnd(FR % 211 + 3); for (let i = 0; i < 70; i++) { const q = ((r2() + t * .35 * (0.6 + r2() * .5)) % 1), px = q * Lk, py = -20 - r2() * (TH - 30); x.fillStyle = `rgba(255,${120 + (1 - q) * 110 | 0},50,${(1 - q) * .8 * fire})`; x.beginPath(); x.ellipse(px, py, 14 + r2() * 20, 6, 0, 0, Math.PI * 2); x.fill(); } }
+        if (s.ash) { const r3 = rnd(41); for (let i = 0; i < 90; i++) { const q = r3(), px = q * Lk, ph = ((r3() + t * .25) % 1), py = -TH * .9 + ph * (TH * .9 - 30); x.fillStyle = `rgba(230,214,120,${.85 * (1 - q * .7)})`; x.beginPath(); x.arc(px, py, 3, 0, Math.PI * 2); x.fill(); } }
+        if (s.air) { const ka = rise(u, .4); x.strokeStyle = `rgba(143,208,232,${ka})`; x.lineWidth = 4; for (let i = 0; i < 4; i++) { const px = ((i * .25 + t * .3) % 1) * Lk; x.beginPath(); x.moveTo(px - 40, -TH * .5); x.lineTo(px + 40, -TH * .5); x.lineTo(px + 26, -TH * .5 - 12); x.stroke(); } }
+        x.restore();
+        // firebox + chimney
+        poly([[X0 - 110, Y0 + 20], [X0 + 10, Y0 + 30], [X0 + 10, Y0 - TH - 10], [X0 - 110, Y0 - TH + 20]], '#5A4232', '#8B6B4E', 6);
+        if (!s.cool) { const fl = .7 + .3 * Math.sin(t * 9) * Math.sin(t * 3.7); const gf = x.createRadialGradient(X0 - 50, Y0 - 50, 5, X0 - 50, Y0 - 50, 110); gf.addColorStop(0, `rgba(255,220,120,${fl * fire})`); gf.addColorStop(1, 'rgba(255,90,30,0)'); x.fillStyle = gf; x.fillRect(X0 - 170, Y0 - 170, 240, 240); }
+        poly([[X1 - 10, Y1 + 5], [X1 + 50, Y1 + 5], [X1 + 50, Y1 - 260], [X1 - 10, Y1 - 260]], '#6A4E3A', '#8B6B4E', 4);
+        if (!s.cool) { const r4 = rnd(FR % 53 + 1); for (let i = 0; i < 14; i++) { const ph = (i / 14 + t * .2) % 1; ell(X1 + 20 + Math.sin(ph * 6 + i) * 30 * ph, Y1 - 270 - ph * 200, 20 + ph * 50, 14 + ph * 30, `rgba(170,165,160,${.35 * (1 - ph)})`); } }
+      });
+      if (s.len) { const kl = rise(u, .5); alpha(kl, () => { x.save(); x.translate(X0, Y0 + 60); x.rotate(ang); const Lk = Math.hypot(X1 - X0, Y1 - Y0) * eo(seg(u, .5, 1.5)); line(0, 0, Lk, 0, C.gold, 3); line(0, -14, 0, 14, C.gold, 3); line(Lk, -14, Lk, 14, C.gold, 3); x.restore(); });
+        txt(s.len, (X0 + X1) / 2 + 60, (Y0 + Y1) / 2 + 150, { s: 64, w: 700, f: F.serif, c: C.gold, al: 'center', a: kl, shadow: 12, id: 'len' }); }
       (s.labels || []).forEach(lab); return; }
-    if (s.mode === 'tatara') { const FX = 700, FY = 820, fl = .75 + .25 * Math.sin(t * 7) * Math.sin(t * 3.1);
-      if (s.bloom) { const R = rnd(8); alpha(kk, () => { poly(Array.from({ length: 18 }, (_, q) => { const a = q / 18 * Math.PI * 2, r = 210 + R() * 50; return [FX + Math.cos(a) * r * 1.3, 560 + Math.sin(a) * r * .8]; }), '#4A4744');
-          const R2 = rnd(12); for (let q = 0; q < 26; q++) ell(FX - 250 + R2() * 500, 440 + R2() * 240, 20 + R2() * 40, 14 + R2() * 26, R2() < .5 ? 'rgba(160,160,165,.55)' : 'rgba(30,28,26,.8)', R2() * 3);
-          for (let q = 0; q < 40; q++) ell(FX - 260 + R2() * 520, 420 + R2() * 280, 4, 4, '#8A6A4A'); });
-        txt('硬い所と軟らかい所がまだら', FX, 900, { s: 30, c: C.dim, al: 'center', a: kk, id: 'tb' }); (s.labels || []).forEach(lab); return; }
-      alpha(kk, () => { poly([[FX - 320, FY], [FX + 320, FY], [FX + 250, 360], [FX - 250, 360]], '#7A5B40', 'rgba(230,210,180,.4)', 3);
-        x.save(); x.shadowColor = '#F59A3A'; x.shadowBlur = 50 * fl; poly([[FX - 200, FY - 30], [FX + 200, FY - 30], [FX + 150, 460], [FX - 150, 460]], `rgba(245,${Math.round(120 + 60 * fl)},50,${.55 + .3 * fl})`); x.restore();
-        const R = rnd(2); for (let q = 0; q < 60; q++) { const X = FX - 140 + R() * 280, Y = 480 + R() * 300; if (R() < .5) fill(X, Y, 22, 14, '#1F1C1A'); else ell(X, Y, 3, 3, '#141312'); } });
-      if (s.feed) { const R = rnd(19); for (let q = 0; q < 30; q++) { const ph = (t * .35 + R()) % 1, sand = q % 2; alpha(kk * Math.sin(ph * Math.PI), () => { const X = FX - 120 + R() * 240, Y = lerp(220, 470, ph); sand ? ell(X, Y, 3, 3, '#111') : fill(X, Y, 20, 12, '#2A2522'); }); } }
-      if (s.wind) [-1, 1].forEach(sd => { for (let q = 0; q < 3; q++) { const ph = (t * .8 + q / 3) % 1, X = FX + sd * lerp(560, 320, ph), Y = 720 - q * 50; alpha(kk * Math.sin(ph * Math.PI), () => { line(X, Y, X - sd * 60, Y, '#BFD6E0', 4); line(X - sd * 60, Y, X - sd * 44, Y - 10, '#BFD6E0', 4); line(X - sd * 60, Y, X - sd * 44, Y + 10, '#BFD6E0', 4); }); } });
-      txt('炉（模式図）', FX, 890, { s: 28, c: C.dim, al: 'center', a: kk, id: 'tt' }); (s.labels || []).forEach(lab); return; }
-    if (s.mode === 'film') { const Y0 = 600, kf = s.film ? eo(seg(u, .4, 1.6)) : 0, kr = s.rust ? eo(seg(u, .4, 3)) : 0, W0 = 260, W1 = 1180;
-      alpha(kk, () => { fill(W0, Y0, W1 - W0, 300, '#6E6962'); const R = rnd(4); for (let q = 0; q < 90; q++) fill(W0 + R() * (W1 - W0), Y0 + 10 + R() * 280, 2 + R() * 30, 2, 'rgba(255,255,255,.05)'); });
-      if (s.oxy) { const R = rnd(14), n = s.oxy === 'few' ? 10 : 70; for (let q = 0; q < n; q++) alpha(rise(u, .5 + q * .006), () => ell(W0 + 20 + R() * (W1 - W0 - 40), Y0 + 30 + R() * 250, 5, 5, '#8FD0E8')); }
-      if (s.film) alpha(kk, () => { x.save(); x.beginPath(); x.rect(W0, Y0 - 30, (W1 - W0) * kf, 40); x.clip(); fill(W0, Y0 - 22, W1 - W0, 22, '#151414'); const R = rnd(6); for (let q = 0; q < 160; q++) fill(W0 + R() * (W1 - W0), Y0 - 22 + R() * 18, 5, 4, 'rgba(90,110,130,.45)'); x.restore(); });
-      if (s.rust) { const R = rnd(9); alpha(kk, () => { for (let q = 0; q < 46; q++) { const X = W0 + 20 + R() * (W1 - W0 - 40), dep = (14 + R() * 90) * kr, w = 10 + R() * 16; x.fillStyle = RUST; x.beginPath(); x.moveTo(X - w, Y0); x.quadraticCurveTo(X - w * .6, Y0 + dep, X, Y0 + dep * 1.1); x.quadraticCurveTo(X + w * .6, Y0 + dep, X + w, Y0); x.fill(); } fill(W0, Y0 - 8 * kr, W1 - W0, 8 * kr, '#9A4A28'); }); }
-      const R = rnd(21); for (let q = 0; q < 26; q++) { const ph = (t * .25 + R()) % 1, X = W0 + 30 + R() * (W1 - W0 - 60), water = q % 2, top = 300, stop = s.film ? Y0 - 40 : Y0;
-        const Y = ph < .7 ? lerp(top, stop, ph / .7) : (s.film ? stop - (ph - .7) * 300 : stop); alpha(kk * (ph < .9 ? 1 : (1 - ph) * 10), () => water ? ell(X, Y, 7, 10, WATER) : ell(X, Y, 6, 6, '#CFE7F0')); }
-      txt('鉄', W0 + 20, Y0 + 270, { s: 30, c: C.dim, a: kk, id: 'f1' }); txt('水・酸素', W0 + 20, 290, { s: 28, c: C.dim, a: kk, id: 'f2' });
-      if (s.film) txt(s.thick || '黒い膜', W1 - 10, Y0 - 50, { s: 32, w: 700, f: F.serif, c: C.gold, al: 'right', a: rise(u, 1.2), shadow: 10, id: 'f3' });
-      if (s.rust) txt('赤い錆', W1 - 10, Y0 + 270, { s: 32, w: 700, f: F.serif, c: '#E6906A', al: 'right', a: rise(u, 1.2), shadow: 10, id: 'f4' });
-      if (s.oxy) txt('鉄に溶け込んだ酸素', W1 - 10, Y0 + 270, { s: 30, w: 700, f: F.serif, c: '#8FD0E8', al: 'right', a: rise(u, 1), shadow: 10, id: 'f5' });
+    if (s.mode === 'curve') { const AX = 300, AY = 860, AW = 1300, AH = 540, D = 21, TM = 1300, X = dd => AX + dd / D * AW, Y = c => AY - c / TM * AH;
+      const curve = dd => dd < 4 ? 650 * dd / 4 : dd < 6.5 ? 650 + 570 * (dd - 4) / 2.5 : dd < 13 ? 1220 + 25 * Math.sin(dd * 7) : 1220 * Math.exp(-(dd - 13) * .32) + 20;
+      const fast = dd => dd < 13 ? curve(dd) : 1220 * Math.exp(-(dd - 13) * 1.4) + 20;
+      line(AX, AY, AX + AW, AY, 'rgba(230,220,200,.6)', 2); line(AX, AY, AX, AY - AH - 20, 'rgba(230,220,200,.6)', 2);
+      [0, 400, 800, 1200].forEach(c => { txt(c + '℃', AX - 20, Y(c) + 10, { s: 24, f: F.mono, c: C.dim, al: 'right', a: kk, id: 'cy' + c }); line(AX, Y(c), AX + AW, Y(c), 'rgba(230,220,200,.12)', 1); });
+      [0, 5, 10, 15, 20].forEach(dd => txt(dd + '日', X(dd), AY + 40, { s: 24, f: F.mono, c: C.dim, al: 'center', a: kk, id: 'cx' + dd }));
+      const zones = { slow: [0, 4, 'ゆっくり温める'], hold: [6.5, 13, '1200度前後で焚き続ける'], cool: [13, 21, '閉じたまま自然に冷ます'] };
+      if (s.hi && zones[s.hi]) { const [a, b, l] = zones[s.hi], kz = rise(u, .4); alpha(kz, () => fill(X(a), AY - AH - 20, X(b) - X(a), AH + 20, 'rgba(200,162,78,.12)')); txt(l, (X(a) + X(b)) / 2, AY - AH - 40, { s: 32, w: 700, f: F.serif, c: C.gold, al: 'center', a: kz, shadow: 8, id: 'cz' }); }
+      const p = eo(seg(u, .2, s.dur ?? 2.2)), draw = (fn, col, lw, dash) => { x.save(); x.strokeStyle = col; x.lineWidth = lw; if (dash) x.setLineDash(dash); x.beginPath(); for (let dd = 0; dd <= D * p; dd += .1) { const px = X(dd), py = Y(fn(dd)); dd ? x.lineTo(px, py) : x.moveTo(px, py); } x.stroke(); x.restore(); };
+      if (s.fast) draw(fast, 'rgba(143,208,232,.9)', 4, [12, 10]); draw(curve, C.red, 6);
+      if (s.fast) { txt('ゆっくり冷ます → 赤い', X(17), Y(500), { s: 30, w: 700, f: F.serif, c: C.red, a: rise(u, 1.2), shadow: 8, id: 'cf1' }); txt('速く冷ます → 色が弱い', X(14.2), Y(80), { s: 30, w: 700, f: F.serif, c: '#8FD0E8', a: rise(u, 1.4), shadow: 8, id: 'cf2' }); }
+      if (s.title) txt(s.title, AX, AY - AH - 90, { s: 26, c: C.dim, a: kk, id: 'ct' });
       (s.labels || []).forEach(lab); return; }
-    if (s.mode === 'ox10') { const kb = eo(seg(u, .4, 1.8)), Y = 820;
-      [['今の鉄', 1, '#9AA0A4', 420], ['調べた和釘', 10, '#8FD0E8', 820]].concat(s.horyu ? [['法隆寺の釘（論文の表）', s.horyu, '#C9A46A', 1180]] : []).forEach(([n, v, c, X], i) => { const kq = rise(u, .2 + i * .4), hh = 40 * v * kb;
-        alpha(kq, () => fill(X - 70, Y - hh, 140, hh, c)); txt(n, X, Y + 50, { s: 30, w: 700, f: F.serif, c: C.text, al: 'center', a: kq, id: 'o' + i }); });
-      line(300, Y, 1340, Y, 'rgba(230,220,200,.5)', 2); txt('約10倍', 820, Y - 400 * kb - 30, { s: 52, w: 700, f: F.serif, c: C.gold, al: 'center', a: rise(u, 1.6), shadow: 12, id: 'ox' });
-      txt('鉄に溶け込んだ酸素の量（模式図）', 300, 300, { s: 28, c: C.dim, a: kk, id: 'oc' }); (s.labels || []).forEach(lab); return; }
-    if (s.mode === 'wood') { const kr = rise(u, .3), dm = s.damp ? eo(seg(u, .6, 2.6)) : 0;
-      alpha(kk, () => { for (let r = 0; r < 3; r++) for (let c = 0; c < 7; c++) { const X = 330 + c * 130 + (r % 2) * 40, Y = 760 + r * 46; fill(X, Y, 124, 42, '#8E8A82'); box(X, Y, 124, 42, 'rgba(40,38,36,.6)', 2); }
-        wood(470, 420, 64, 340, 5, WOOD2); wood(1000, 420, 64, 340, 6, WOOD2); wood(400, 380, 760, 60, 7);
-        poly([[220, 380], [1340, 380], [1200, 250], [360, 250]], '#3F3A35', 'rgba(200,190,170,.35)'); poly([[200, 380], [1360, 380], [1360, 392], [200, 392]], '#2C2926'); });
-      alpha(kk, () => { const NX = 700, NY = 410; x.save(); x.beginPath(); x.rect(NX - 40, 384, 220, 52); x.clip(); fill(NX - 40, 384, 220, 52, 'rgba(255,240,210,.25)'); x.restore(); wakugi(NX, NY, 150, 14, 'flat', 1); box(NX - 40, 384, 220, 52, C.gold, 2, [6, 5]); });
-      if (dm > 0) alpha(dm, () => { const g = x.createRadialGradient(775, 410, 10, 775, 410, 140); g.addColorStop(0, 'rgba(127,179,208,.6)'); g.addColorStop(1, 'rgba(127,179,208,0)'); x.fillStyle = g; x.fillRect(620, 300, 320, 220); const R = rnd(3); for (let q = 0; q < 10; q++) ell(720 + R() * 120, 404 + R() * 12, 6, 4, RUST); });
-      if (s.rain !== false) { const R = rnd(29); for (let q = 0; q < 70; q++) { const X = R() < .5 ? 120 + R() * 90 : 1370 + R() * 90, ph = (t * .9 + R()) % 1; alpha(kr * .8, () => line(X, lerp(200, 900, ph), X - 6, lerp(200, 900, ph) + 26, WATER, 2)); } }
-      txt('深い軒', 780, 230, { s: 30, w: 700, f: F.serif, c: C.text, al: 'center', a: kr, id: 'w1' }); txt('石の高い土台', 780, 920, { s: 28, c: C.dim, al: 'center', a: kr, id: 'w2' });
+    if (s.mode === 'strata') { const X0 = 260, X1 = 1500, YT = 380, kf = rise(u, .1, .6), sea = s.sea;
+      const L0 = sea ? [] : [['耕した土', 90, '#6B4E36'], ['砂の層', 70, '#B9A27A'], ['黒い粘土（ひよせ）', 80, '#2B2622'], ['砂や礫', 160, '#7A6A55']];
+      if (!sea) { let y = YT; alpha(kf, () => { // paddy surface with stubble
+          fill(X0, YT - 16, X1 - X0, 16, 'rgba(120,150,110,.35)'); x.strokeStyle = '#C9B26A'; x.lineWidth = 3; for (let px = X0 + 20; px < X1; px += 46) { line(px, YT - 16, px - 6, YT - 44, '#C9B26A', 3); line(px + 8, YT - 16, px + 12, YT - 40, '#BFA75E', 3); } });
+        L0.forEach(([n, hh, col], i) => { const ki = rise(u, .15 + i * .2); const y0 = y; alpha(ki, () => { fill(X0, y0, X1 - X0, hh, col); if (i === 1 || i === 3) { const r = rnd(i); for (let j = 0; j < 260; j++) fill(X0 + r() * (X1 - X0), y0 + r() * hh, 3, 3, 'rgba(255,240,210,.25)'); } });
+          const hi = s.hi === i || (i === 2 && s.hi == null); txt(n, X1 + 40, y0 + hh / 2 + 12, { s: 34, w: 700, f: F.serif, c: hi ? C.gold : C.text, a: ki, shadow: 8, id: 'sl' + i }); y += hh; });
+        if (s.dig) { const kd = eo(seg(u, .5, 1.6)), dx0 = 640, dx1 = 1060, top = YT, bot = YT + 90 + 70 + 80 * kd; alpha(kd, () => { fill(dx0, top - 16, dx1 - dx0, 16 + 160 + 80 * kd, 'rgba(23,20,15,.92)'); box(dx0, top - 16, dx1 - dx0, 176 + 80 * kd, C.gold, 2, [8, 6]); }); }
+        if (s.thick) { const kt = rise(u, .6); alpha(kt, () => { line(X0 - 40, YT + 160, X0 - 40, YT + 240, C.gold, 3); line(X0 - 54, YT + 160, X0 - 26, YT + 160, C.gold, 3); line(X0 - 54, YT + 240, X0 - 26, YT + 240, C.gold, 3); }); txt('数十cm', X0 - 60, YT + 212, { s: 30, w: 700, f: F.serif, c: C.gold, al: 'right', a: kt, shadow: 8, id: 'th' }); } }
+      else { // the Jomon inlet: calm water over a deepening bed of fine mud
+        const ks = rise(u, .1, .6), fillk = eo(seg(u, .3, s.dur ?? 2.6)); alpha(ks, () => { poly([[X0 - 140, 300], [X0 + 60, 300], [X0 + 200, 820], [X0 - 140, 820]], '#5C6B4A'); poly([[X1 + 140, 300], [X1 - 60, 300], [X1 - 200, 820], [X1 + 140, 820]], '#5C6B4A');
+          const g = x.createLinearGradient(0, 300, 0, 820); g.addColorStop(0, 'rgba(110,160,180,.55)'); g.addColorStop(1, 'rgba(50,80,100,.75)'); x.fillStyle = g; x.beginPath(); x.moveTo(X0 + 60, 300); x.lineTo(X1 - 60, 300); x.lineTo(X1 - 200, 820); x.lineTo(X0 + 200, 820); x.fill();
+          const mh = 30 + 140 * fillk; fill(X0 + 200, 820 - mh, X1 - X0 - 400, mh, '#2B2622');
+          const r = rnd(FR % 300 + 9); for (let i = 0; i < 120; i++) { const q = (r() + t * .08) % 1; ell(X0 + 220 + r() * (X1 - X0 - 440), 310 + q * (510 - mh), 3, 3, `rgba(60,50,40,${.8 * (1 - q * .4)})`); }
+          for (let i = 0; i < 3; i++) line(X0 + 120 + i * 30, 300 + i * 0, X1 - 120 - i * 30, 300, 'rgba(220,235,240,.35)', 2); });
+        txt(s.age || '5500年〜1万年ほど前', W / 2, 260, { s: 34, w: 700, f: F.serif, c: C.gold, al: 'center', a: rise(u, .4), shadow: 8, id: 'age' }); }
       (s.labels || []).forEach(lab); return; }
-    if (s.mode === 'drive') { const kd = eo(seg(u, .5, 2.6)), BX = 360, BY = 420, BW = 800, BH = 280;
-      alpha(kk, () => { wood(BX, BY, BW, BH, 11); fill(BX + 300, BY + BH / 2 - 7, 380, 14, '#2A1E12'); });
-      const nx = lerp(BX - 420, BX + 280, kd); alpha(kk, () => { x.save(); x.beginPath(); x.rect(BX - 500, 300, 2000, 600); x.clip(); wakugi(nx, BY + BH / 2, 400, 34, 'flat', 1); x.restore(); });
-      if (s.hit) { const hp = (t * 1.3) % 1; alpha(kk * (kd < .98 ? 1 : 0), () => { const HX = nx - 90 - 60 * Math.abs(Math.sin(hp * Math.PI)); fill(HX - 60, BY + BH / 2 - 60, 60, 120, '#4E4C49'); line(HX - 30, BY + BH / 2 + 60, HX - 30, BY + BH / 2 + 260, '#7A5A36', 14); }); }
-      if (s.ring && kd > .9) for (let q = 0; q < 3; q++) { const ph = (t * .7 + q / 3) % 1; alpha((1 - ph) * .8, () => { x.save(); x.strokeStyle = C.gold; x.lineWidth = 3; x.beginPath(); x.arc(BX + 280, BY + BH / 2, 60 + ph * 260, -Math.PI * .8, -Math.PI * .2); x.stroke(); x.restore(); }); }
-      txt('釘より少し狭い下穴', BX + 490, BY + BH + 60, { s: 28, c: C.dim, al: 'center', a: kk * (1 - kd * .6), id: 'dh' }); (s.labels || []).forEach(lab); return; }
-    if (s.mode === 'sieve') { const n = s.passes ?? 3, kp = s.anim ? eo(seg(u, .5, 3.2)) * n : n, cols = 12, rows = 5;
-      for (let q = 0; q < cols * rows; q++) { const c = q % cols, r = q / cols | 0, X = 300 + c * 82, Y = 330 + r * 110, R = rnd(q * 13 + 7), weak = R(), out = weak < Math.min(.85, kp * .22), kq = rise(u, .05 + q * .006);
-        const fade = out ? Math.max(0, 1 - (kp * .22 - weak) * 8) : 1; alpha(kq * Math.max(fade, 0), () => { x.save(); x.translate(X, Y); x.rotate(Math.PI / 2); wakugi(-38, 0, 86, 13, 'flat', 1, out ? RUST : IRON, false); x.restore(); });
-        if (out && s.fresh) alpha(kq * (1 - fade) * .7, () => { x.save(); x.translate(X, Y); x.rotate(Math.PI / 2); wakugi(-38, 0, 86, 13, 'flat', 1, '#5C5852', false); x.restore(); });
-        if (!out && s.end && weak > .9) alpha(rise(u, 1.6), () => ring(X, Y, 44, 1, C.gold, 3)); }
-      if (s.years) txt(s.years, 300, 900, { s: 32, c: C.dim, a: kk, id: 'sy' }); (s.labels || []).forEach(lab); return; }
-    if (s.mode === 'pillar') { const PX = 700, kf = rise(u, .8);
-      alpha(kk, () => { fill(PX - 34, 330, 68, 560, '#77706A'); fill(PX - 34, 330, 18, 560, 'rgba(255,255,255,.08)'); poly([[PX - 60, 330], [PX + 60, 330], [PX + 44, 280], [PX - 44, 280]], '#77706A'); ell(PX, 270, 40, 18, '#77706A'); fill(PX - 120, 890, 240, 20, '#6E6A62'); });
-      alpha(kf, () => { x.save(); x.strokeStyle = C.gold; x.lineWidth = 3; x.shadowColor = C.gold; x.shadowBlur = 16; x.strokeRect(PX - 38, 326, 76, 566); x.restore(); });
-      const R = rnd(23); for (let q = 0; q < 60; q++) { const X = 380 + R() * 640, ph = (t * .8 + R()) % 1; alpha(rise(u, .3) * .6, () => line(X, lerp(220, 900, ph), X - 5, lerp(220, 900, ph) + 24, WATER, 2)); }
-      txt('約1600年前・6トン超', 900, 330, { s: 30, c: C.dim, al: 'left', a: kk, id: 'p1' }); (s.labels || []).forEach(lab); return; }
-    if (s.mode === 'hoard') { const kc = eo(seg(u, .6, 2.6)), CX = 760, CY = 600;
-      alpha(kk, () => { fill(260, 330, 1000, 560, '#5B4632'); const R = rnd(2); for (let q = 0; q < 200; q++) fill(260 + R() * 1000, 330 + R() * 560, 4, 3, 'rgba(0,0,0,.2)'); fill(CX - 300, CY - 200, 600, 400, '#3F3124'); });
-      const R = rnd(31); for (let q = 0; q < 130; q++) { const X = CX - 280 + R() * 560, Y = CY - 180 + R() * 360, a = R() * Math.PI, edge = Math.max(Math.abs(X - CX) / 280, Math.abs(Y - CY) / 180) > .62;
-        alpha(kk, () => { x.save(); x.translate(X, Y); x.rotate(a); wakugi(-28, 0, 56, 7, 'flat', 1, edge ? (kc > .3 ? RUST : IRON) : IRON, false); x.restore(); }); }
-      if (kc > 0) alpha(kc * .45, () => { x.save(); x.strokeStyle = '#8A4A2A'; x.lineWidth = 60; x.strokeRect(CX - 265, CY - 165, 530, 330); x.restore(); });
-      txt('錆の殻', CX + 340, CY - 140, { s: 34, w: 700, f: F.serif, c: '#E6906A', a: rise(u, 1.4), shadow: 10, id: 'hd1' }); txt('内側の釘は形を保つ', CX, CY + 250, { s: 30, w: 700, f: F.serif, c: C.text, al: 'center', a: rise(u, 1.8), shadow: 10, id: 'hd2' });
+    if (s.mode === 'micro') { const X0 = 260, X1 = 1180, YS = 640, kf = rise(u, .1, .6), st = s.stage ?? 4, r = rnd(17);
+      alpha(kf, () => { x.save(); x.beginPath(); x.rect(X0, 300, X1 - X0, 560); x.clip(); fill(X0, 300, X1 - X0, 560, 'rgba(23,20,15,.7)');
+        for (let gy = YS + 20; gy < 880; gy += 30) for (let gx = X0; gx < X1 + 30; gx += 34) ell(gx + (r() - .5) * 12, gy + (r() - .5) * 10, 16, 12, r() < .25 ? '#A9805C' : '#C8A57E', r() * 3);
+        if (st >= 1) { const k1 = s.stage === 1 ? eo(seg(u, .3, 1.6)) : 1; const r2 = rnd(3); for (let i = 0; i < 60; i++) { const px = X0 + r2() * (X1 - X0), py = lerp(330 + r2() * 120, YS - 6 - r2() * 20, k1); ell(px, py, 6, 6, 'rgba(176,140,220,.9)'); } }
+        if (st >= 2) { const k2 = s.stage === 2 ? eo(seg(u, .3, 1.4)) : 1; fill(X0, YS - 18 * k2, X1 - X0, 18 * k2 + 14, 'rgba(225,200,150,.75)'); line(X0, YS - 18 * k2, X1, YS - 18 * k2, 'rgba(255,240,210,.8)', 2); }
+        if (st >= 3) { const k3 = s.stage === 3 ? eo(seg(u, .3, 1.8)) : 1; const r3 = rnd(9); for (let i = 0; i < 9; i++) { const px = X0 + 70 + i * (X1 - X0 - 140) / 8 + (r3() - .5) * 40, sz = 34 * k3 * (.7 + r3() * .5); x.save(); x.translate(px, YS - 34); x.rotate((r3() - .5) * .5);
+            x.beginPath(); for (let j = 0; j < 6; j++) { const a = j * Math.PI / 3; j ? x.lineTo(Math.cos(a) * sz, Math.sin(a) * sz * .32) : x.moveTo(Math.cos(a) * sz, Math.sin(a) * sz * .32); } x.closePath(); x.fillStyle = 'rgba(235,245,250,.5)'; x.fill(); x.strokeStyle = 'rgba(255,255,255,.9)'; x.lineWidth = 2; x.stroke();
+            if (st >= 4) { const k4 = (s.stage === 4 ? eo(seg(u, .4, 2)) : 1) * (s.fastcool ? .35 : 1); for (let j = 0; j < 18; j++) { const a = j / 18 * Math.PI * 2, q = clamp(k4 * 1.4 - (j % 3) * .2); if (q > 0) ell(Math.cos(a) * (sz + 6), Math.sin(a) * (sz * .32 + 5), 4 * q, 4 * q, `rgba(205,50,30,${q})`); } }
+            x.restore(); } }
+        x.restore(); box(X0, 300, X1 - X0, 560, C.hairline, 1.5); });
+      if (s.scale) { const ks = rise(u, .5); alpha(ks, () => { line(X1 - 220, YS - 30, X1 - 220, YS + 2, C.gold, 3); }); txt('1ミリの20分の1ほど', X1 - 240, YS - 50, { s: 26, c: C.gold, al: 'right', a: ks, shadow: 8, id: 'msc' }); }
       (s.labels || []).forEach(lab); return; }
-    if (s.mode === 'price') { const kb = eo(seg(u, .4, 2.2)), Y = 820, H = 420;
-      const B = [['1875年', '和釘', 1, '#C9A46A'], ['1885年', '洋釘', 1 / 21, WIRE], ['明治の末', '洋釘', 1 / 50, WIRE]].slice(0, s.n ?? 3);
-      B.forEach(([yr, n, v, c], i) => { const X = 420 + i * 340, kq = rise(u, .2 + i * .5), hh = Math.max(4, H * v * (i ? eo(seg(u, .6 + i * .5, 1.6 + i * .5)) : kb));
-        alpha(kq, () => fill(X - 80, Y - hh, 160, hh, c)); txt(yr, X, Y + 50, { s: 30, c: C.dim, al: 'center', a: kq, id: 'py' + i }); txt(n, X, Y + 96, { s: 34, w: 700, f: F.serif, c: C.text, al: 'center', a: kq, id: 'pn' + i });
-        txt(i ? (i === 1 ? '21分の1' : '50分の1') : '1', X, Y - hh - 24, { s: 44, w: 700, f: F.serif, c: i ? C.gold : C.text, al: 'center', a: kq, shadow: 10, id: 'pv' + i }); });
-      line(300, Y, 1300, Y, 'rgba(230,220,200,.5)', 2); txt('釘の値段（1875年の和釘＝1）', 300, 270, { s: 28, c: C.dim, a: kk, id: 'pc' }); (s.labels || []).forEach(lab); return; }
+    if (s.mode === 'stack') { const cx = 760, by = 900, kr = s.red ? eo(seg(u, .5, 1.8)) : 0, kp = rise(u, .1, .6);
+      alpha(kp, () => { // the big jar cut open
+        x.save(); const big = body('kame', cx, by, 620).p; x.fillStyle = '#5E3B26'; x.fill(big); x.strokeStyle = 'rgba(40,26,18,.6)'; x.lineWidth = 3; x.stroke(big);
+        x.clip(big); fill(cx - 220, by - 560, 440, 540, 'rgba(25,18,13,.85)'); x.restore();
+        const kb = rise(u, .3), kc = rise(u, .5); alpha(kb, () => pot('bowl', cx, by - 40, 220, { tone: 'pale', hida: kr, lines: [[-.45, .15, .45, .05]] })); alpha(kc, () => pot('plate', cx, by - 160, 70, { tone: 'pale', hida: kr, lines: [[-.4, .3, .4, .55]] }));
+        if (!s.red || kr < .6) { x.save(); x.strokeStyle = `rgba(220,198,121,${1 - kr})`; x.lineWidth = 3; for (let i = 0; i < 6; i++) { x.beginPath(); x.moveTo(cx - 150, by - 150 - i * 4); x.quadraticCurveTo(cx, by - 120 + i * 3, cx + 150, by - 160 - i * 4); x.stroke(); x.beginPath(); x.moveTo(cx - 210, by - 40 - i * 4); x.quadraticCurveTo(cx, by - 10 + i * 3, cx + 210, by - 46 - i * 4); x.stroke(); } x.restore(); }
+        if (s.saya) { const ka = rise(u, .4); box(cx - 330, by - 680, 660, 700, `rgba(230,214,170,${ka})`, 3, [10, 8]); const r = rnd(FR % 50 + 2); for (let i = 0; i < 50; i++) { const q = (r() + t * .2) % 1, px = r() < .5 ? cx - 330 - 20 - r() * 160 : cx + 350 + r() * 160; ell(px, 300 + q * 560, 3, 3, `rgba(230,214,120,${ka})`); } } });
+      (s.labels || []).forEach(lab); return; }
   },
   comment(u, s, d) { backdrop(s.bg, u, d); const k = rise(u, .05, .4); alpha(k, () => { x.save(); x.strokeStyle = C.gold; x.lineWidth = 3; x.beginPath(); x.roundRect(560, 300, 800, 300, 26); x.moveTo(700, 600); x.lineTo(660, 680); x.lineTo(780, 600); x.stroke(); x.restore(); });
     const fs = Math.min(60, Math.floor(60 * 700 / Math.max(700, tw(s.text, { s: 60, w: 700, f: F.serif })))); txt(s.text, W / 2, 470, { s: fs, w: 700, f: F.serif, al: 'center', a: k, id: 't' }); if (s.sub) txt(s.sub, W / 2, 540, { s: 28, c: C.dim, al: 'center', a: rise(u, .15), id: 's' }); },
