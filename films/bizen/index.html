@@ -795,7 +795,7 @@ const L = {
       if (s.fast) { txt('ゆっくり冷ます → 赤い', X(17), Y(500), { s: 30, w: 700, f: F.serif, c: C.red, a: rise(u, 1.2), shadow: 8, id: 'cf1' }); txt('速く冷ます → 色が弱い', X(14.2), Y(80), { s: 30, w: 700, f: F.serif, c: '#8FD0E8', a: rise(u, 1.4), shadow: 8, id: 'cf2' }); }
       if (s.title) txt(s.title, AX, AY - AH - 90, { s: 26, c: C.dim, a: kk, id: 'ct' });
       (s.labels || []).forEach(lab); return; }
-    if (s.mode === 'strata') { const X0 = 260, X1 = 1500, YT = 380, kf = rise(u, .1, .6), sea = s.sea;
+    if (s.mode === 'strata') { const X0 = 260, X1 = 1500, YT = s.sea ? 380 : 420, kf = rise(u, .1, .6), sea = s.sea;
       const L0 = sea ? [] : [['耕した土', 90, '#6B4E36'], ['砂の層', 70, '#B9A27A'], ['黒い粘土（ひよせ）', 80, '#2B2622'], ['砂や礫', 160, '#7A6A55']];
       if (!sea) { let y = YT; alpha(kf, () => { // paddy surface with stubble
           fill(X0, YT - 16, X1 - X0, 16, 'rgba(120,150,110,.35)'); x.strokeStyle = '#C9B26A'; x.lineWidth = 3; for (let px = X0 + 20; px < X1; px += 46) { line(px, YT - 16, px - 6, YT - 44, '#C9B26A', 3); line(px + 8, YT - 16, px + 12, YT - 40, '#BFA75E', 3); } });

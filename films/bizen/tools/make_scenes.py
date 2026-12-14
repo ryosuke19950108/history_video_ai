@@ -63,7 +63,7 @@ def pot(*l, k='備前焼（模式図）', **kw): return BZ('pot', k, labels=_L(l
 def glaze(*l, k='器の表面（断面の模式図）', **kw): return BZ('glaze', k, labels=_L(l, kw, 200, 300, 34), **kw)
 def kiln(*l, k='窯（断面の模式図）', **kw): return BZ('kiln', k, labels=_L(l, kw, 200, 300, 38), **kw)
 def curve(*l, k='窯の温度（模式図）', **kw): return BZ('curve', k, labels=_L(l, kw, 1300, 150, 34), **kw)
-def strata(*l, k='田んぼの下（断面の模式図）', **kw): return BZ('strata', k, labels=_L(l, kw, 260, 860, 34), **kw)
+def strata(*l, k='田んぼの下（断面の模式図）', **kw): return BZ('strata', k, labels=_L(l, kw, 260, 900, 34), **kw)
 def jomon(*l, k='縄文の入り江（模式図）', **kw): return BZ('strata', k, sea=1, labels=_L(l, kw, 260, 900, 34), **kw)
 def micro(st, *l, k='器の表面（拡大の模式図）', **kw): return BZ('micro', k, stage=st, labels=_L(l, kw, 1260, 420, 36), **kw)
 def stack(*l, k='窯詰め（断面の模式図）', **kw): return BZ('stack', k, labels=_L(l, kw), **kw)
@@ -185,9 +185,9 @@ S = [
  CH('03', '縄文の海の泥', '赤い線ができるまで', BG_IM),
  steps(),
  steps(hi=0),
- strata(hi=2, labels=[LB('備前焼の土 ひよせ', 260, 250, s=40, hi=1)]),
- strata(dig=1, labels=[LB('冬の田を掘り返し、砂の層を除くと黒い粘土', 260, 860, s=34)]),
- strata(thick=1, labels=[LB('厚さはわずか数十センチ', 260, 860, s=34, hi=1)]),
+ strata(hi=2, labels=[LB('備前焼の土 ひよせ', 260, 272, s=40, hi=1)]),
+ strata(dig=1, labels=[LB('冬の田を掘り返し、砂の層を除くと黒い粘土', 260, 900, s=34)]),
+ strata(thick=1, labels=[LB('厚さはわずか数十センチ', 260, 900, s=34, hi=1)]),
  CL('rice', text=T('埋め戻し', '春にはまた田植え')),
  CARD('この粘土の生い立ちが', '驚くほど古い。'),
  jomon(),
@@ -296,10 +296,10 @@ S = [
  glaze(shrink=1, labels=[LB('備前の土は焼くと大きく縮み、熱にも弱い', 200, 300, s=34)]),
  glaze(side='glaze', shrink=1, labels=[LB('ガラスの膜がついていけず、はがれたりひびが入る', 200, 300, s=34, hi=1)]),
  PH('jar2', text=T('人間国宝を紹介した記事も', '土の扱いの難しさに触れる')),
- strata(hi=2, labels=[LB('「決して品質のよい土とはいえない」', 260, 250, s=40, hi=1), LB('地質の専門家', 260, 310, s=28)]),
+ strata(hi=2, labels=[LB('「決して品質のよい土とはいえない」', 260, 272, s=40, hi=1), LB('地質の専門家', 260, 330, s=28)]),
  PH('seto', text=T('瀬戸には瀬戸の', '有田には有田の土や石')),
  PH('arita', text=T('白い器に', '絵を描ける土地も')),
- strata(hi=2, labels=[LB('備前の足もとにあったのは', 260, 250, s=40), LB('縮みやすく気難しい黒い泥', 260, 310, s=40, hi=1)]),
+ strata(hi=2, labels=[LB('備前の足もとにあったのは', 260, 272, s=40), LB('縮みやすく気難しい黒い泥', 260, 330, s=40, hi=1)]),
  glaze(side='yaki', labels=[LB('それならば、塗らずに焼き締めるしかない', 200, 300, s=34, hi=1)]),
  curve(hi='slow', labels=[LB('長く焼く方法も', 1300, 150, s=34), LB('土を割らずに仕上げる工夫', 1300, 214, s=34, hi=1)]),
  CL('wheel', text=T('土をこねる手を', '描いてみよう')),
@@ -309,7 +309,7 @@ S = [
  pot('失敗した茶碗を裏返し', ('そっと脇へ置いた', 1), kind='bowl', tone='brown', h=420, by=820),
  CARD('土がいやだと', '言っている。', gold=1),
  CARD('そう思ったのかも', 'しれない。'),
- strata(hi=2, labels=[LB('扱いにくい土は', 260, 250, s=40), LB('個性の強い土でもあった', 260, 310, s=40, hi=1)]),
+ strata(hi=2, labels=[LB('扱いにくい土は', 260, 272, s=40), LB('個性の強い土でもあった', 260, 330, s=40, hi=1)]),
  glaze(side='yaki', labels=[LB('低めの温度で締まり始め、塗らなくても水を通しにくい', 200, 300, s=34)]),
  pot('鉄分を含むから', ('炎の具合で色が変わる', 1), kind='jar', tone='brown', goma=True, sangiri=1),
  CARD('欠点だと思われた性質が、', 'かえって向いていた。', gold=1),
@@ -399,8 +399,8 @@ S = [
  PH('kame', text=T('器を手に取り', '肌の景色を見比べる')),
  PH('hida3', text=T('同じものが2つとない', '選ぶ時間もまた長く')),
  CARD('それでも先行きは', '平らではない。'),
- strata(hi=2, labels=[LB('よい粘土は限られている', 260, 250, s=40, hi=1)]),
- strata(hi=2, labels=[LB('埋蔵量は決して豊富ではない', 260, 250, s=40), LB('地質の専門家', 260, 310, s=28)]),
+ strata(hi=2, labels=[LB('よい粘土は限られている', 260, 272, s=40, hi=1)]),
+ strata(hi=2, labels=[LB('埋蔵量は決して豊富ではない', 260, 272, s=40), LB('地質の専門家', 260, 330, s=28)]),
  jomon(labels=[LB('縄文の海が残した泥は、使えば減るばかり', 260, 900, s=34, hi=1)]),
  PH('jar2', text=T('性質の違う土を合わせ', '先人の肌に近づける工夫')),
  pot('ひだすきは今では', ('電気の窯でも焼ける', 1), **HIDA),
