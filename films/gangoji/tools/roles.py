@@ -8,7 +8,12 @@ R = {
     'kiln1': 'aic_print_kuniyoshi_asakusa_imado_kilns_c1832', 'potters': 'aic_print_hokusai_potters_at_work_imado_c1808',
     'snowroof': 'aic_print_hiroshige_kinryuzan_asakusa_snow_1856', 'sangawara': 'aic_print_hiroshige_kanbara_evening_snow_c1833', 'sangawara2': 'met_print_hokkei_roof_tile_sparrows_imado_19c',
     'castle': 'met_photo_stillfried_kawasaki_daishi_hall_c1872', 'todaiji': 'met_photo_stillfried_kyoto_yasaka_pagoda_c1872', 'asukadera2': 'met_japan_shotoku_taishi_eden_14c_a',
-    'heijo': 'met_japan_shotoku_taishi_eden_14c_b', 'shotoku': 'met_japan_shotoku_taishi_eden_14c_a', 'roofrepair': 'met_photo_thomson_kamakura_temple_b_1865',
+    'heijo': 'met_japan_shotoku_taishi_eden_14c_b', 'shotoku': 'met_japan_shotoku_taishi_eden_14c_a', 'roofrepair': 'met_photo_thomson_kamakura_temple_b_1865', 'snowroof2': 'aic_print_hiroshige_kanbara_evening_snow_c1833',
+    # film clips
+    'roofs': 'clip_kyoto_tiled_roofscape_1946', 'roofs2': 'clip_kyoto_roofs_closeup_1946', 'honganji': 'clip_kyoto_higashi_honganji_roofs_1946', 'chionin': 'clip_kyoto_chionin_monks_1946',
+    'toji': 'clip_kyoto_toji_pagoda_1946', 'eaves': 'clip_kyoto_heian_shrine_roof_eaves_1946', 'timber': 'clip_maizuru_sawmill_timber_frame_1946', 'cart': 'clip_hiroshima_ox_carts_road_1946',
+    'fire': 'clip_hiroshima_wooden_building_fire_1946', 'todaiji_c': 'clip_nara_todaiji_1959', 'deer': 'clip_nara_deer_kasuga_1959', 'plough': 'clip_ox_plough_ricefield_1959',
+    'roofwork': 'clip_purisima_roof_tiles_1936', 'adobe': 'clip_purisima_adobe_roofframe_1936', 'clay': 'clip_brick_clay_extrusion_1922', 'kiln': 'clip_brick_kiln_1922', 'saggar': 'clip_pottery_kiln_saggers_1919',
 }
 STAMP = {
     'met_japan_nara_temple_eave_tile_lotus_8c': '奈良時代の軒丸瓦 · 8世紀', 'met_korea_unified_silla_roof_end_tile_8c': '参考：統一新羅の軒丸瓦 · 8世紀',
@@ -23,4 +28,10 @@ STAMP = {
     'met_photo_stillfried_kawasaki_daishi_hall_c1872': '寺の瓦屋根 · 1872年頃', 'met_photo_stillfried_kyoto_yasaka_pagoda_c1872': '参考：京都の瓦屋根 · 1872年頃',
     'met_japan_shotoku_taishi_eden_14c_a': '聖徳太子絵伝 · 14世紀', 'met_japan_shotoku_taishi_eden_14c_b': '聖徳太子絵伝 · 14世紀',
     'met_photo_thomson_kamakura_temple_b_1865': '屋根の手入れ · 1865年',
+    'clip_kyoto_tiled_roofscape_1946': '参考映像：京都の瓦屋根 · 1946年', 'clip_kyoto_roofs_closeup_1946': '参考映像：京都の瓦屋根 · 1946年', 'clip_kyoto_higashi_honganji_roofs_1946': '参考映像：東本願寺 · 1946年',
+    'clip_kyoto_chionin_monks_1946': '参考映像：知恩院 · 1946年', 'clip_kyoto_toji_pagoda_1946': '参考映像：東寺の塔 · 1946年', 'clip_kyoto_heian_shrine_roof_eaves_1946': '参考映像：平安神宮の軒 · 1946年',
+    'clip_maizuru_sawmill_timber_frame_1946': '参考映像：木の骨組み · 1946年', 'clip_hiroshima_ox_carts_road_1946': '参考映像：牛車 · 1946年', 'clip_hiroshima_wooden_building_fire_1946': '参考映像：木造の火事 · 1946年',
+    'clip_nara_todaiji_1959': '参考映像：東大寺 · 1959年', 'clip_nara_deer_kasuga_1959': '参考映像：奈良 · 1959年', 'clip_ox_plough_ricefield_1959': '参考映像：牛と田 · 1959年',
+    'clip_purisima_roof_tiles_1936': '参考映像：米国の瓦葺き · 1936年', 'clip_purisima_adobe_roofframe_1936': '参考映像：米国の土の建物 · 1936年', 'clip_brick_clay_extrusion_1922': '参考映像：米国の煉瓦づくり · 1922年',
+    'clip_brick_kiln_1922': '参考映像：米国の煉瓦窯 · 1922年', 'clip_pottery_kiln_saggers_1919': '参考映像：米国の窯 · 1919年',
 }

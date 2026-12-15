@@ -7,7 +7,7 @@
   "空中写真　出典：国土地理院（地理院タイル）",
   "写真・絵画・版画　Totoya Hokkei、Utagawa Hiroshige、シュティルフリート、葛飾北斎ほか",
   "　（パブリックドメイン・CC0：Wikimedia Commons、メトロポリタン美術館、シカゴ美術館）",
-  "映像　—",
+  "映像　米国国立公文書館",
   "　（いずれもパブリックドメイン）",
   "　写真・映像は参考の資料で、元興寺や飛鳥の瓦そのものではないものを含みます",
   "音声　VOICEVOX:青山龍星",
@@ -88,20 +88,15 @@
    "say": "国宝のごくらくどうとぜんしつには、あすかの時代に作られたとされるかわらが今もふかれている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "去年の台風も"
-   ],
-   "bg": {
-    "img": "gangoair",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 700,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto_roofs_closeup_1946",
+   "start": 0,
+   "stamp": "参考映像：京都の瓦屋根 · 1946年",
+   "text": {
+    "kicker": "昨日の雨も",
+    "title": "去年の台風も"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "昨日の雨も去年の台風も、そのかわらは屋根の上で受けてきた。"
   },
   {
@@ -184,16 +179,10 @@
     "立派なもの。"
    ],
    "bg": {
-    "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
-    "at": [
-     843.0,
-     547.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -202,17 +191,11 @@
     "1400年を越えた。"
    ],
    "bg": {
-    "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
-    "at": [
-     843.0,
-     547.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "それなのに、このかわらは1400年という時間を越えてしまった。"
   },
   {
@@ -221,16 +204,10 @@
     "ずっと同じ場所にいたわけではない"
    ],
    "bg": {
-    "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
-    "at": [
-     843.0,
-     547.0,
-     0
-    ],
-    "span": 1652,
+    "clip": "clip_kyoto_tiled_roofscape_1946",
     "a": 0.3
    },
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -351,15 +328,10 @@
     "いくらでもあった。"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 6000,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -367,15 +339,10 @@
     "元興寺の飛鳥瓦の謎"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 6000,
+    "clip": "clip_kyoto_tiled_roofscape_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "今回はがんごうじの屋根を手がかりに、あすかのかわらが生き残った謎に迫っていく。"
   },
   {
@@ -384,15 +351,10 @@
     "少し長い話になる。"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 6000,
-    "a": 0.3
+    "clip": "clip_kyoto_chionin_monks_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -401,15 +363,10 @@
     "お聞きいただけると嬉しいです。"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 6000,
-    "a": 0.3
+    "clip": "clip_kyoto_chionin_monks_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "comment",
@@ -429,15 +386,10 @@
     "屋根を見上げると"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 6000,
+    "clip": "clip_kyoto_chionin_monks_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "がんごうじの境内に立って屋根を見上げると、不思議なことに気づく。"
   },
   {
@@ -540,15 +492,10 @@
     "禅室の南側の東寄り"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 6000,
+    "clip": "clip_kyoto_chionin_monks_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "寺の説明によれば、ごくらくどうの西側やぜんしつの南側のひがしよりで、その姿がよくわかるという。"
   },
   {
@@ -557,15 +504,10 @@
     "違いは色だけではない。"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 6000,
-    "a": 0.3
+    "clip": "clip_kyoto_higashi_honganji_roofs_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -574,15 +516,10 @@
     "違っている。"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 6000,
-    "a": 0.3
+    "clip": "clip_kyoto_higashi_honganji_roofs_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "kawara",
@@ -755,15 +692,10 @@
     "葺き方はその前からあった"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 6000,
+    "clip": "clip_kyoto_higashi_honganji_roofs_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "行基とは奈良時代の名高い僧の名だが、このふきかたそのものは行基が生まれる前からあった。"
   },
   {
@@ -812,15 +744,10 @@
     "見上げていた屋根"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 6000,
+    "clip": "clip_kyoto_higashi_honganji_roofs_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "あすかの人々が見上げていた屋根も、きっとこんな表情をしていたのだろう。"
   },
   {
@@ -1062,15 +989,10 @@
     "いつ、どこから来たのか。"
    ],
    "bg": {
-    "img": "asukaair",
-    "at": [
-     34.4787,
-     135.8202
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_kyoto_toji_pagoda_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "では、このかわらはいつ、どこから来たのか。"
   },
   {
@@ -1149,15 +1071,10 @@
     "瓦で葺く習慣はなかった"
    ],
    "bg": {
-    "img": "asukaair",
-    "at": [
-     34.4787,
-     135.8202
-    ],
-    "span": 1600,
+    "clip": "clip_kyoto_toji_pagoda_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "それまでのにほんには、屋根をかわらでふく習慣がなかった。"
   },
   {
@@ -1166,15 +1083,10 @@
     "葺かれていた"
    ],
    "bg": {
-    "img": "asukaair",
-    "at": [
-     34.4787,
-     135.8202
-    ],
-    "span": 1600,
+    "clip": "clip_kyoto_toji_pagoda_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "家も宮殿も、草やいたやきのかわでふかれていたと考えられている。"
   },
   {
@@ -1312,21 +1224,15 @@
    "say": "そのあいだ、あすかの里では窯の煙が上がり続けていたはずだ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "薪を割る人"
-   ],
-   "bg": {
-    "img": "met_japan_nara_temple_eave_tile_lotus_8c",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_purisima_adobe_roofframe_1936",
+   "start": 0,
+   "stamp": "参考映像：米国の土の建物 · 1936年",
+   "text": {
+    "kicker": "土を運ぶ人",
+    "title": "薪を割る人"
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "aizome",
@@ -1359,16 +1265,10 @@
     "どんなに驚いただろう"
    ],
    "bg": {
-    "img": "met_japan_nara_temple_eave_tile_lotus_8c",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
+    "clip": "clip_purisima_adobe_roofframe_1936",
     "a": 0.3
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "初めてかわらの屋根を見た人々は、どんなに驚いただろう。"
   },
   {
@@ -1391,21 +1291,15 @@
    "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "雨もしみ込みにくい"
-   ],
-   "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto_tiled_roofscape_1946",
+   "start": 0,
+   "stamp": "参考映像：京都の瓦屋根 · 1946年",
+   "text": {
+    "kicker": "火の粉でも燃えず",
+    "title": "雨もしみ込みにくい"
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "ひのこが飛んできても燃えず、雨が降ってもしみ込みにくい。"
   },
   {
@@ -1435,16 +1329,10 @@
     "さらに長い。"
    ],
    "bg": {
-    "img": "met_korea_pensive_bodhisattva_gilt_bronze_7c",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_roofs_closeup_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "世界を見渡せば、かわらの歴史はさらに長い。"
   },
   {
@@ -1513,16 +1401,10 @@
     "技ではない。"
    ],
    "bg": {
-    "img": "met_china_han_roof_tile_end_inscription",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_toji_pagoda_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "にほんが初めて生み出したわざではない。"
   },
   {
@@ -1531,16 +1413,10 @@
     "今も屋根で働く瓦は多くない"
    ],
    "bg": {
-    "img": "met_china_han_roof_tile_end_inscription",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
+    "clip": "clip_kyoto_toji_pagoda_1946",
     "a": 0.3
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "けれども、焼かれてから1400年たったかわらが今も寺の屋根で働いている例となると、そう多くは聞かない。"
   },
   {
@@ -1661,23 +1537,15 @@
    "say": "このとき、あすかの建物の一部が解かれ、かわらも一緒に運ばれたとされている。"
   },
   {
-   "layout": "photo",
-   "img": "met_photo_stillfried_kyoto_yasaka_pagoda_c1872",
-   "at": [
-    1157.5,
-    920.5,
-    0
-   ],
-   "span": [
-    2268,
-    1951
-   ],
-   "stamp": "参考：京都の瓦屋根 · 1872年頃",
+   "layout": "clip",
+   "clip": "clip_nara_todaiji_1959",
+   "start": 0,
+   "stamp": "参考映像：東大寺 · 1959年",
    "text": {
     "kicker": "大仏が造られるより",
     "title": "30年以上も前"
    },
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -1686,16 +1554,10 @@
     "新しく焼けばよさそうなものだ。"
    ],
    "bg": {
-    "img": "met_photo_stillfried_kyoto_yasaka_pagoda_c1872",
-    "at": [
-     1157.5,
-     920.5,
-     0
-    ],
-    "span": 2268,
-    "a": 0.3
+    "clip": "clip_nara_todaiji_1959",
+    "a": 0.34
    },
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "寺を移すなら、かわらは新しく焼けばよさそうなものだ。"
   },
   {
@@ -1725,17 +1587,11 @@
     "飛鳥の古い瓦を捨てなかった。"
    ],
    "bg": {
-    "img": "met_korea_unified_silla_roof_end_tile_8c",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_nara_deer_kasuga_1959",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "それでも人々は、あすかの古いかわらを捨てなかった。"
   },
   {
@@ -1799,15 +1655,10 @@
     "そこまでしたのだろうか。"
    ],
    "bg": {
-    "img": "routewide",
-    "at": [
-     34.578,
-     135.825
-    ],
-    "span": 36000,
-    "a": 0.3
+    "clip": "clip_nara_deer_kasuga_1959",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chapter",
@@ -1913,21 +1764,15 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "水を加えてよく練る"
-   ],
-   "bg": {
-    "img": "aic_print_kuniyoshi_asakusa_imado_kilns_c1832",
-    "at": [
-     600.0,
-     419.0,
-     0
-    ],
-    "span": 1176,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_brick_clay_extrusion_1922",
+   "start": 0,
+   "stamp": "参考映像：米国の煉瓦づくり · 1922年",
+   "text": {
+    "kicker": "ほどよい土を探し",
+    "title": "水を加えてよく練る"
    },
-   "source": "画像：シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "kawara",
@@ -2148,38 +1993,26 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "ゆっくりと乾かす"
-   ],
-   "bg": {
-    "img": "aic_print_kuniyoshi_asakusa_imado_kilns_c1832",
-    "at": [
-     600.0,
-     419.0,
-     0
-    ],
-    "span": 1176,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_brick_clay_extrusion_1922",
+   "start": 18,
+   "stamp": "参考映像：米国の煉瓦づくり · 1922年",
+   "text": {
+    "kicker": "日陰で、風を見ながら",
+    "title": "ゆっくりと乾かす"
    },
-   "source": "画像：シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "何日も待った"
-   ],
-   "bg": {
-    "img": "aic_print_kuniyoshi_asakusa_imado_kilns_c1832",
-    "at": [
-     600.0,
-     419.0,
-     0
-    ],
-    "span": 1176,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto_roofs_closeup_1946",
+   "start": 6,
+   "stamp": "参考映像：京都の瓦屋根 · 1946年",
+   "text": {
+    "kicker": "雨の多い季節には",
+    "title": "何日も待った"
    },
-   "source": "画像：シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "kawara",
@@ -2387,21 +2220,15 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "頼りは炎の色だけ"
-   ],
-   "bg": {
-    "img": "aic_print_kuniyoshi_asakusa_imado_kilns_c1832",
-    "at": [
-     600.0,
-     419.0,
-     0
-    ],
-    "span": 1176,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_brick_kiln_1922",
+   "start": 20,
+   "stamp": "参考映像：米国の煉瓦窯 · 1922年",
+   "text": {
+    "kicker": "温度計のない時代",
+    "title": "頼りは炎の色だけ"
    },
-   "source": "画像：シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -2593,16 +2420,10 @@
     "瓦は長くもたない。"
    ],
    "bg": {
-    "img": "met_china_han_roof_tile_end_inscription",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_brick_kiln_1922",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "どこかいっかしょでも手を抜けば、かわらは長くもたない。"
   },
   {
@@ -2612,16 +2433,10 @@
     "何十年もたった後。"
    ],
    "bg": {
-    "img": "met_china_han_roof_tile_end_inscription",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "そしてかわらの出来が本当にわかるのは、ふいてから何十年もたったあとである。"
   },
   {
@@ -2631,16 +2446,10 @@
     "その答えを見届けられない。"
    ],
    "bg": {
-    "img": "met_china_han_roof_tile_end_inscription",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -2649,17 +2458,11 @@
     "何を信じていたのだろう。"
    ],
    "bg": {
-    "img": "met_china_han_roof_tile_end_inscription",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "では、あすかの職人は何を信じて仕事をしていたのだろう。"
   },
   {
@@ -2699,19 +2502,21 @@
    "say": "かわらにとって、いちばん怖いものは何か。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "冬の寒さ"
+   "layout": "photo",
+   "img": "aic_print_hiroshige_kinryuzan_asakusa_snow_1856",
+   "at": [
+    814.5,
+    1200.0,
+    0
    ],
-   "bg": {
-    "img": "aic_print_hiroshige_kinryuzan_asakusa_snow_1856",
-    "at": [
-     814.5,
-     1200.0,
-     0
-    ],
-    "span": 1500,
-    "a": 0.3
+   "span": [
+    1596,
+    1372
+   ],
+   "stamp": "広重 · 雪の瓦屋根 · 1856年",
+   "text": {
+    "kicker": "雨でも風でもなく",
+    "title": "冬の寒さ"
    },
    "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
   },
@@ -2904,7 +2709,7 @@
      1200.0,
      0
     ],
-    "span": 1500,
+    "span": 1596,
     "a": 0.3
    },
    "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
@@ -3101,20 +2906,23 @@
    "source": "出典：国土地理院（空中写真）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "かなり冷え込む"
+   "layout": "photo",
+   "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
+   "at": [
+    843.0,
+    547.0,
+    0
    ],
-   "bg": {
-    "img": "narawide",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 14000,
-    "a": 0.3
+   "span": [
+    1652,
+    1420
+   ],
+   "stamp": "広重 · 蒲原 夜之雪 · 1833年頃",
+   "text": {
+    "kicker": "冬の朝は",
+    "title": "かなり冷え込む"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
   },
   {
    "layout": "card",
@@ -3123,15 +2931,16 @@
     "何度凍りかけただろう。"
    ],
    "bg": {
-    "img": "narawide",
+    "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
     "at": [
-     34.6778,
-     135.8306
+     843.0,
+     547.0,
+     0
     ],
-    "span": 14000,
+    "span": 1652,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）",
    "say": "1400年のあいだに、屋根の上のかわらはいったいなんど凍りかけただろうか。"
   },
   {
@@ -3140,17 +2949,18 @@
     "ひと冬に20回でも"
    ],
    "bg": {
-    "img": "narawide",
+    "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
     "at": [
-     34.6778,
-     135.8306
+     843.0,
+     547.0,
+     0
     ],
-    "span": 14000,
+    "span": 1652,
     "a": 0.3
    },
    "number": "2万",
    "unit": "回を超える",
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）",
    "say": "ひとふゆに20回としても、2万回を超えてしまう。"
   },
   {
@@ -3160,15 +2970,16 @@
     "現代の科学が教えてくれたこと。"
    ],
    "bg": {
-    "img": "narawide",
+    "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
     "at": [
-     34.6778,
-     135.8306
+     843.0,
+     547.0,
+     0
     ],
-    "span": 14000,
+    "span": 1652,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）",
    "say": "もうひとつ、現代の科学が教えてくれたことがある。"
   },
   {
@@ -3177,15 +2988,16 @@
     "木の古さ"
    ],
    "bg": {
-    "img": "narawide",
+    "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
     "at": [
-     34.6778,
-     135.8306
+     843.0,
+     547.0,
+     0
     ],
-    "span": 14000,
+    "span": 1652,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）",
    "say": "屋根の下にあるきのふるさだ。"
   },
   {
@@ -3312,15 +3124,16 @@
     "瓦だけではなかった？"
    ],
    "bg": {
-    "img": "narawide",
+    "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
     "at": [
-     34.6778,
-     135.8306
+     843.0,
+     547.0,
+     0
     ],
-    "span": 14000,
+    "span": 1652,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）",
    "say": "それでも、あすかから来たのがかわらだけではなかった可能性は高まった。"
   },
   {
@@ -3387,15 +3200,10 @@
     "耐えられたのか。"
    ],
    "bg": {
-    "img": "gangoair",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 900,
-    "a": 0.3
+    "clip": "clip_kyoto_roofs_closeup_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "では、かわらはなぜ耐えられたのか。"
   },
   {
@@ -3470,16 +3278,10 @@
     "証拠がある。"
    ],
    "bg": {
-    "img": "met_japan_nara_temple_eave_tile_lotus_8c",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 1500,
-    "a": 0.3
+    "clip": "clip_kyoto_higashi_honganji_roofs_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "kawara",
@@ -3552,16 +3354,10 @@
     "想像がつく。"
    ],
    "bg": {
-    "img": "met_korea_unified_silla_roof_end_tile_8c",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_brick_kiln_1922",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -3588,32 +3384,22 @@
     "いくらあっても足りない。"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.69,
-     135.8
-    ],
-    "span": 14000,
-    "a": 0.3
+    "clip": "clip_brick_kiln_1922",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "かわらはいくらあっても足りない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "大量に焼くしかない"
-   ],
-   "bg": {
-    "img": "narawide",
-    "at": [
-     34.69,
-     135.8
-    ],
-    "span": 14000,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_brick_kiln_1922",
+   "start": 0,
+   "stamp": "参考映像：米国の煉瓦窯 · 1922年",
+   "text": {
+    "kicker": "急いで",
+    "title": "大量に焼くしかない"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -3621,15 +3407,10 @@
     "日本最初の寺の晴れ舞台"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.69,
-     135.8
-    ],
-    "span": 14000,
+    "clip": "clip_brick_kiln_1922",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "これに対してあすかのかわらは、にほんで最初の寺のための、いわば晴れの舞台のかわらだった。"
   },
   {
@@ -3694,49 +3475,35 @@
     "思い描いてみたい。"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.69,
-     135.8
-    ],
-    "span": 14000,
+    "clip": "clip_brick_kiln_1922",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "乾きかけた瓦を膝に"
-   ],
-   "bg": {
-    "img": "narawide",
-    "at": [
-     34.69,
-     135.8
-    ],
-    "span": 14000,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_pottery_kiln_saggers_1919",
+   "start": 0,
+   "stamp": "参考映像：米国の窯 · 1919年",
+   "text": {
+    "kicker": "海を渡ってきた老いた職人",
+    "title": "乾きかけた瓦を膝に"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "海を渡ってきた老いた職人が、乾きかけたかわらを膝に載せている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "表面を何度もこする"
-   ],
-   "bg": {
-    "img": "narawide",
-    "at": [
-     34.69,
-     135.8
-    ],
-    "span": 14000,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_pottery_kiln_saggers_1919",
+   "start": 14,
+   "stamp": "参考映像：米国の窯 · 1919年",
+   "text": {
+    "kicker": "手にした小石で",
+    "title": "表面を何度もこする"
    },
-   "source": "出典：国土地理院（空中写真）",
-   "say": "手にした小石で、表面をなんどもこする。"
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "手にした小石で、表面をなんどもこする。",
+   "cont": true
   },
   {
    "layout": "card",
@@ -3745,15 +3512,10 @@
     "その意味がわからない。"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.69,
-     135.8
-    ],
-    "span": 14000,
-    "a": 0.3
+    "clip": "clip_pottery_kiln_saggers_1919",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -3762,15 +3524,10 @@
     "誰にも見えなくなる所なのに。"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.69,
-     135.8
-    ],
-    "span": 14000,
-    "a": 0.3
+    "clip": "clip_pottery_kiln_saggers_1919",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -3779,15 +3536,10 @@
     "水を1滴落としてみせる。"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.69,
-     135.8
-    ],
-    "span": 14000,
-    "a": 0.3
+    "clip": "clip_pottery_kiln_saggers_1919",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "老いた職人は何も言わず、磨き終えたかわらに水を1滴落としてみせる。"
   },
   {
@@ -3797,16 +3549,11 @@
     "すべり落ちていった。"
    ],
    "bg": {
-    "img": "narawide",
-    "at": [
-     34.69,
-     135.8
-    ],
-    "span": 14000,
-    "a": 0.3
+    "clip": "clip_pottery_kiln_saggers_1919",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -3914,18 +3661,12 @@
     "そちらも"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_roofs_closeup_1946",
+    "a": 0.34
    },
    "number": "1300",
    "unit": "年ほど",
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -3934,16 +3675,10 @@
     "残った訳を説明できない。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_roofs_closeup_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "丁寧さだけが長生きの理由だとすれば、急いで作られたかわらまで残った訳を説明できない。"
   },
   {
@@ -4263,52 +3998,35 @@
     "想像してみよう。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
+    "clip": "clip_kyoto_roofs_closeup_1946",
     "a": 0.3
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "葺き手が瓦を据える"
-   ],
-   "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_purisima_roof_tiles_1936",
+   "start": 20,
+   "stamp": "参考映像：米国の瓦葺き · 1936年",
+   "text": {
+    "kicker": "夏の初め",
+    "title": "葺き手が瓦を据える"
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "夏の初め、ふきてが腰をかがめてかわらを据えている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "手渡されてくる"
-   ],
-   "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_purisima_roof_tiles_1936",
+   "start": 28,
+   "stamp": "参考映像：米国の瓦葺き · 1936年",
+   "text": {
+    "kicker": "下から次の瓦が",
+    "title": "手渡されてくる"
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
-   "say": "下から次のかわらが手渡されてくる。"
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "下から次のかわらが手渡されてくる。",
+   "cont": true
   },
   {
    "layout": "card",
@@ -4317,16 +4035,10 @@
     "音を聞く。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
+    "clip": "clip_purisima_roof_tiles_1936",
     "a": 0.3
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -4335,17 +4047,11 @@
     "濁った音なら脇へ。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "澄んだ音なら使い、濁った音ならわきへよける。"
   },
   {
@@ -4461,16 +4167,10 @@
     "屋根の上では頼もしい味方。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "重たいかわらは運ぶときには厄介だが、屋根の上では頼もしい味方になる。"
   },
   {
@@ -4480,17 +4180,11 @@
     "この説にも疑問は残る。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
+    "clip": "clip_purisima_roof_tiles_1936",
     "a": 0.3
    },
    "kicker": "説 2 · 重なりが守った",
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -4498,16 +4192,10 @@
     "かつて各地の寺に"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "ぎょうきぶきの屋根は、かつて各地の寺にあった。"
   },
   {
@@ -4517,16 +4205,10 @@
     "ほとんど残っていない。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "それでもあすかのかわらをそのまま載せている屋根は、ほとんど残っていない。"
   },
   {
@@ -4536,16 +4218,10 @@
     "もっと残っていてよいはず。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "ふきかたが優れていたのなら、もっと多くの寺に残っていてもよいはずだ。"
   },
   {
@@ -4573,16 +4249,10 @@
     "新しい葺き方に利点を見ていた。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_higashi_honganji_roofs_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "職人たちは、新しいふきかたのほうに利点を見ていたのである。"
   },
   {
@@ -4624,16 +4294,10 @@
     "固定されたままではない。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "かわらは屋根に固定されたままではない。"
   },
   {
@@ -4643,16 +4307,10 @@
     "下ろされ、葺き直される。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "100年か200年に1度はおろされ、したじのきや土を直してからふき直される。"
   },
   {
@@ -4730,16 +4388,10 @@
     "まだ使える古い瓦を集めて葺いた"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
+    "clip": "clip_purisima_roof_tiles_1936",
     "a": 0.3
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "寺の説明によれば、解体修理のときに、まだ使える古いかわらが集められてふかれたことがわかっている。"
   },
   {
@@ -4796,18 +4448,12 @@
     "奈良時代以前の瓦"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
+    "clip": "clip_purisima_roof_tiles_1936",
     "a": 0.3
    },
    "number": "5000",
    "unit": "枚ほど",
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "案内の記事の中には、奈良時代以前のかわらが丸いものと平たいものを合わせて5000枚ほど使われていると紹介するものもある。"
   },
   {
@@ -4817,16 +4463,10 @@
     "飛鳥のものではない。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "その全てがあすかのものではない。"
   },
   {
@@ -4836,17 +4476,11 @@
     "選別の結果。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -4855,16 +4489,10 @@
     "思い浮かべてみたい。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "kawara",
@@ -4890,16 +4518,10 @@
     "木の槌で軽く叩く。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "とうりょうがいちまいずつ取り上げ、きのつちで軽く叩く。"
   },
   {
@@ -4909,16 +4531,10 @@
     "と若い者。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "新しいかわらに替えたほうが早いと、若い者が言う。"
   },
   {
@@ -5056,16 +4672,10 @@
     "届かない所がある。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
+    "clip": "clip_purisima_roof_tiles_1936",
     "a": 0.3
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5074,16 +4684,10 @@
     "なければ始まらない。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_roofs_closeup_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "選ぶ人がいても、選ばれるだけのかわらがなければ始まらない。"
   },
   {
@@ -5093,16 +4697,10 @@
     "澄んだ音のする瓦。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_roofs_closeup_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "1400年たってなお澄んだ音のするかわらが、確かにあった。"
   },
   {
@@ -5112,16 +4710,10 @@
     "選別の話だけではわからない。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_roofs_closeup_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chapter",
@@ -5162,17 +4754,11 @@
     "残したかったから。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_chionin_monks_1946",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "かわらが残ったのは丈夫だったからではなく、人々が残したかったからだというものである。"
   },
   {
@@ -5181,16 +4767,10 @@
     "日本最初の本格的な寺"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_a",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
+    "clip": "clip_kyoto_chionin_monks_1946",
     "a": 0.3
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "がんごうじの前身は、にほんで最初の本格的な寺だった。"
   },
   {
@@ -5312,16 +4892,10 @@
     "長い苦しい時期を"
    ],
    "bg": {
-    "img": "met_japan_asuka_clay_tile_buddha_triad_7c",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_chionin_monks_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "がんごうじはその後、長い苦しい時期を過ごした。"
   },
   {
@@ -5417,16 +4991,10 @@
     "傾いた頃の瓦が大切に？"
    ],
    "bg": {
-    "img": "met_japan_hyakumanto_pagoda_764",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_chionin_monks_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "寺がさかえていたころのかわらより、寺がかたむいたころのかわらのほうが大切にされたとも考えられる。"
   },
   {
@@ -5436,16 +5004,10 @@
     "古いものを使い続ける。"
    ],
    "bg": {
-    "img": "met_japan_hyakumanto_pagoda_764",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_ox_plough_ricefield_1959",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5454,17 +5016,11 @@
     "瓦を守る側に働いた。"
    ],
    "bg": {
-    "img": "met_japan_hyakumanto_pagoda_764",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_chionin_monks_1946",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "貧しさと信心が、どちらもかわらを守る側に働いたことになる。"
   },
   {
@@ -5474,51 +5030,34 @@
     "思い描いてみよう。"
    ],
    "bg": {
-    "img": "met_japan_hyakumanto_pagoda_764",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_hiroshima_ox_carts_road_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "藁で包んだ瓦"
-   ],
-   "bg": {
-    "img": "met_japan_hyakumanto_pagoda_764",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_hiroshima_ox_carts_road_1946",
+   "start": 0,
+   "stamp": "参考映像：牛車 · 1946年",
+   "text": {
+    "kicker": "牛の引く車",
+    "title": "藁で包んだ瓦"
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "牛の引く車の上に、藁で包んだかわらが積まれている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "両側から荷を押さえる"
-   ],
-   "bg": {
-    "img": "met_japan_hyakumanto_pagoda_764",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_hiroshima_ox_carts_road_1946",
+   "start": 6,
+   "stamp": "参考映像：牛車 · 1946年",
+   "text": {
+    "kicker": "坂にさしかかると",
+    "title": "両側から荷を押さえる"
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true
   },
   {
    "layout": "card",
@@ -5527,16 +5066,10 @@
     "働いていた者もいただろう。"
    ],
    "bg": {
-    "img": "met_japan_hyakumanto_pagoda_764",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_hiroshima_ox_carts_road_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "中には、自分の祖父があすかの寺で働いていたという者もいただろう。"
   },
   {
@@ -5566,17 +5099,11 @@
     "この説を裏づける言葉は残っていない。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_b",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_hiroshima_ox_carts_road_1946",
+    "a": 0.34
    },
    "kicker": "説 4 · 捨てられなかった祈り",
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5585,16 +5112,10 @@
     "見つかっていない。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_b",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_hiroshima_ox_carts_road_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "かわらを運んだ理由を書いた記録は見つかっていないのだ。"
   },
   {
@@ -5604,16 +5125,10 @@
     "と言われれば言い返せない。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_b",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_hiroshima_ox_carts_road_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5622,16 +5137,10 @@
     "使い回すのは当たり前。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_b",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_hiroshima_ox_carts_road_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "当時のかわらは貴重な建材で、使い回すのはごく当たり前のことでもあった。"
   },
   {
@@ -5775,16 +5284,10 @@
     "正しいのではない。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_b",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "おそらく、どれかひとつだけが正しいのではない。"
   },
   {
@@ -5904,16 +5407,10 @@
     "国宝の屋根の現役の瓦"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_b",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
+    "clip": "clip_kyoto_tiled_roofscape_1946",
     "a": 0.3
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "だが相手は、国宝の屋根で今も働いている現役のかわらである。"
   },
   {
@@ -5923,16 +5420,10 @@
     "傷つけるわけにはいかない。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_b",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_toji_pagoda_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5940,16 +5431,10 @@
     "屋根の上に置いておく"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_b",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
+    "clip": "clip_kyoto_toji_pagoda_1946",
     "a": 0.3
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5958,17 +5443,11 @@
     "瓦を敬う1つの形。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_b",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_toji_pagoda_1946",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "それもまた、かわらを敬うひとつの形なのだと思う。"
   },
   {
@@ -5978,16 +5457,10 @@
     "まだ解明されていない。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_b",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_toji_pagoda_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5996,16 +5469,10 @@
     "誠実に言えることの全て。"
    ],
    "bg": {
-    "img": "met_japan_shotoku_taishi_eden_14c_b",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_toji_pagoda_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chapter",
@@ -6081,23 +5548,15 @@
    "cont": true
   },
   {
-   "layout": "photo",
-   "img": "aic_print_hiroshige_tile_kilns_sumida_1857",
-   "at": [
-    810.5,
-    1200.0,
-    0
-   ],
-   "span": [
-    1588,
-    1366
-   ],
-   "stamp": "広重 · 瓦窯の煙 · 1857年",
+   "layout": "clip",
+   "clip": "clip_hiroshima_wooden_building_fire_1946",
+   "start": 0,
+   "stamp": "参考映像：木造の火事 · 1946年",
    "text": {
     "kicker": "火事に強い屋根",
     "title": "町の家にも広がる"
    },
-   "source": "画像：シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -6188,16 +5647,10 @@
     "家の形も変わった。"
    ],
    "bg": {
-    "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
-    "at": [
-     843.0,
-     547.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -6226,17 +5679,11 @@
     "奈良県生駒市に本拠"
    ],
    "bg": {
-    "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
-    "at": [
-     1106.5,
-     952.5,
-     0
-    ],
-    "span": 2168,
-    "a": 0.3
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
    },
    "kicker": "国の認定する保存団体",
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "奈良県のいこまに本拠を置くにほん伝統かわら技術保存会は、ほんがわらぶきのわざの保存団体として国に認定されている。"
   },
   {
@@ -6246,16 +5693,10 @@
     "実物大の図面で教える"
    ],
    "bg": {
-    "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
-    "at": [
-     1106.5,
-     952.5,
-     0
-    ],
-    "span": 2168,
+    "clip": "clip_purisima_roof_tiles_1936",
     "a": 0.3
    },
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "会では時代ごとのかわらの実物大の図面を使い、若い職人に教えているという。"
   },
   {
@@ -6278,6 +5719,11 @@
      "hi": false
     }
    ],
+   "bg": {
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "あすかの形、奈良の形、鎌倉の形。"
   },
   {
@@ -6287,16 +5733,10 @@
     "葺き方の勘どころが違う。"
    ],
    "bg": {
-    "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
-    "at": [
-     1106.5,
-     952.5,
-     0
-    ],
-    "span": 2168,
-    "a": 0.3
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
    },
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "それぞれにふきかたのかんどころが違うのだ。"
   },
   {
@@ -6355,17 +5795,11 @@
     "使い続けるための知恵。"
    ],
    "bg": {
-    "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
-    "at": [
-     1106.5,
-     952.5,
-     0
-    ],
-    "span": 2168,
-    "a": 0.3
+    "clip": "clip_maizuru_sawmill_timber_frame_1946",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -6374,34 +5808,22 @@
     "行く手は楽ではない。"
    ],
    "bg": {
-    "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
-    "at": [
-     1106.5,
-     952.5,
-     0
-    ],
-    "span": 2168,
-    "a": 0.3
+    "clip": "clip_maizuru_sawmill_timber_frame_1946",
+    "a": 0.34
    },
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "とはいえ、ゆくては楽ではない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "腕を磨く場も減る"
-   ],
-   "bg": {
-    "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
-    "at": [
-     1106.5,
-     952.5,
-     0
-    ],
-    "span": 2168,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_purisima_roof_tiles_1936",
+   "start": 0,
+   "stamp": "参考映像：米国の瓦葺き · 1936年",
+   "text": {
+    "kicker": "葺く仕事が減れば",
+    "title": "腕を磨く場も減る"
    },
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "かわらをふく仕事そのものが減れば、腕を磨く場も減っていく。"
   },
   {
@@ -6411,34 +5833,22 @@
     "100年に1度あるかどうか。"
    ],
    "bg": {
-    "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
-    "at": [
-     1106.5,
-     952.5,
-     0
-    ],
-    "span": 2168,
-    "a": 0.3
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
    },
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "寺の屋根のふきかえは、同じ建物では100年に1度あるかどうかだ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "何度も瓦を並べる"
-   ],
-   "bg": {
-    "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
-    "at": [
-     1106.5,
-     952.5,
-     0
-    ],
-    "span": 2168,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_maizuru_sawmill_timber_frame_1946",
+   "start": 0,
+   "stamp": "参考映像：木の骨組み · 1946年",
+   "text": {
+    "kicker": "木で組んだ屋根の模型で",
+    "title": "何度も瓦を並べる"
    },
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "だから職人たちは、きでくんだ屋根の模型の上でなんどもかわらを並べ、次の機会に備えている。"
   },
   {
@@ -6465,16 +5875,10 @@
     "指でひびを探す。"
    ],
    "bg": {
-    "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
-    "at": [
-     1106.5,
-     952.5,
-     0
-    ],
-    "span": 2168,
-    "a": 0.3
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
    },
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -6483,17 +5887,11 @@
     "手と耳。"
    ],
    "bg": {
-    "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
-    "at": [
-     1106.5,
-     952.5,
-     0
-    ],
-    "span": 2168,
-    "a": 0.3
+    "clip": "clip_purisima_roof_tiles_1936",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -6501,52 +5899,33 @@
     "音を聞いた人がいた"
    ],
    "bg": {
-    "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
-    "at": [
-     1106.5,
-     952.5,
-     0
-    ],
-    "span": 2168,
+    "clip": "clip_purisima_roof_tiles_1936",
     "a": 0.3
    },
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "あすかのかわらががんごうじの屋根に戻されたときも、同じように音を聞いた人がいたに違いない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "聞きながら眠った夜"
-   ],
-   "bg": {
-    "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
-    "at": [
-     1106.5,
-     952.5,
-     0
-    ],
-    "span": 2168,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto_tiled_roofscape_1946",
+   "start": 20,
+   "stamp": "参考映像：京都の瓦屋根 · 1946年",
+   "text": {
+    "kicker": "瓦屋根に雨の落ちる音",
+    "title": "聞きながら眠った夜"
    },
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "こどものころ、かわらやねに雨の落ちる音を聞きながら眠った覚えのあるかたもいるだろう。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "軒先から落ちるしずく"
-   ],
-   "bg": {
-    "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
-    "at": [
-     1106.5,
-     952.5,
-     0
-    ],
-    "span": 2168,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto_heian_shrine_roof_eaves_1946",
+   "start": 0,
+   "stamp": "参考映像：平安神宮の軒 · 1946年",
+   "text": {
+    "title": "軒先から落ちるしずく"
    },
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "のきさきから落ちるしずく。"
   },
   {
@@ -6574,16 +5953,10 @@
     "ふだん気にも留めない。"
    ],
    "bg": {
-    "img": "aic_print_hiroshige_kinryuzan_asakusa_snow_1856",
-    "at": [
-     814.5,
-     1200.0,
-     0
-    ],
-    "span": 1596,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -6592,17 +5965,11 @@
     "屋根が働いている証。"
    ],
    "bg": {
-    "img": "aic_print_hiroshige_kinryuzan_asakusa_snow_1856",
-    "at": [
-     814.5,
-     1200.0,
-     0
-    ],
-    "span": 1596,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -6610,16 +5977,10 @@
     "作った人の名は刻まれていない"
    ],
    "bg": {
-    "img": "aic_print_hiroshige_kinryuzan_asakusa_snow_1856",
-    "at": [
-     814.5,
-     1200.0,
-     0
-    ],
-    "span": 1596,
+    "clip": "clip_kyoto_tiled_roofscape_1946",
     "a": 0.3
    },
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "がんごうじの古いかわらにも、作った人の名は刻まれていない。"
   },
   {
@@ -6649,17 +6010,11 @@
     "1400年の雨を防いできた。"
    ],
    "bg": {
-    "img": "met_korea_pensive_bodhisattva_gilt_bronze_7c",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_chionin_monks_1946",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -6668,16 +6023,10 @@
     "声高に言うことはない。"
    ],
    "bg": {
-    "img": "met_korea_pensive_bodhisattva_gilt_bronze_7c",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_chionin_monks_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "すごいとこわだかに言うことはない。"
   },
   {
@@ -6686,16 +6035,10 @@
     "雨宿りをさせてもらう"
    ],
    "bg": {
-    "img": "met_korea_pensive_bodhisattva_gilt_bronze_7c",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
+    "clip": "clip_kyoto_chionin_monks_1946",
     "a": 0.3
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "屋根の下に立ち、あまやどりをさせてもらう。"
   },
   {
@@ -6705,16 +6048,10 @@
     "伝わるものがある。"
    ],
    "bg": {
-    "img": "met_korea_pensive_bodhisattva_gilt_bronze_7c",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+    "clip": "clip_kyoto_chionin_monks_1946",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -6913,15 +6250,10 @@
     "次の謎でお会いしましょう。"
    ],
    "bg": {
-    "img": "gangoair",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 700,
-    "a": 0.3
+    "clip": "clip_kyoto_tiled_roofscape_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   }
  ]
 }

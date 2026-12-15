@@ -548,5 +548,90 @@
   "h": 1587,
   "layer": "seamlessphoto",
   "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "clip:clip_kyoto_tiled_roofscape_1946": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto_higashi_honganji_roofs_1946": {
+  "fps": 30,
+  "n": 510,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto_roofs_closeup_1946": {
+  "fps": 30,
+  "n": 780,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto_chionin_monks_1946": {
+  "fps": 30,
+  "n": 870,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto_toji_pagoda_1946": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto_heian_shrine_roof_eaves_1946": {
+  "fps": 30,
+  "n": 330,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_maizuru_sawmill_timber_frame_1946": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_hiroshima_ox_carts_road_1946": {
+  "fps": 30,
+  "n": 720,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_hiroshima_wooden_building_fire_1946": {
+  "fps": 30,
+  "n": 539,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nara_todaiji_1959": {
+  "fps": 30,
+  "n": 389,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nara_deer_kasuga_1959": {
+  "fps": 30,
+  "n": 869,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_ox_plough_ricefield_1959": {
+  "fps": 30,
+  "n": 360,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_purisima_roof_tiles_1936": {
+  "fps": 30,
+  "n": 1560,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_purisima_adobe_roofframe_1936": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_brick_clay_extrusion_1922": {
+  "fps": 30,
+  "n": 990,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_brick_kiln_1922": {
+  "fps": 30,
+  "n": 1320,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_kiln_saggers_1919": {
+  "fps": 30,
+  "n": 930,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
  }
 }
