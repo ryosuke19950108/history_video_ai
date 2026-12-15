@@ -108,6 +108,8 @@ const L = {
       ring(cx, cy, rad, kk, r.col ? C[r.col] : C.red, 2.5, r.dashed ? [8, 6] : null); if (!r.label) return; const ka = rise(u, .35 + i * .3); const side = r.side || 1, lx = cx + side * (rad + 18);
       txt(r.label, lx, cy - 4, { s: r.ls || 34, w: 700, f: F.serif, al: side > 0 ? 'left' : 'right', a: ka, shadow: 10, id: 'r' + i });
       if (r.sub) txt(r.sub, lx, cy + 30, { s: 21, f: F.mono, c: C.dim, al: side > 0 ? 'left' : 'right', a: ka, shadow: 8, id: 'rs' + i, pass: true }); });
+    (s.routes || []).forEach((r, i) => { const [ax, ay] = mp(...geo(k, r.pts[0])), [bx, by] = mp(...geo(k, r.pts[1])), kk = eio(seg(u, .6 + i * .3, 1.8 + i * .3)); if (kk <= 0) return;   // this film: a dashed line between two places
+      line(ax, ay, lerp(ax, bx, kk), lerp(ay, by, kk), C[r.col || 'gold'], 4, [14, 10]); if (r.label) txt(r.label, (ax + bx) / 2 + 30, (ay + by) / 2, { s: 34, w: 700, f: F.serif, c: C.gold, a: rise(u, 1.2), shadow: 10, id: 'rt' + i }); });
     if (s.scale) { const m = s.scale, len = m / A[k].mpp * sc, ka = rise(u, .4); alpha(ka, () => { line(W - 120 - len, 880, W - 120, 880, C.dim, 2); line(W - 120 - len, 872, W - 120 - len, 888, C.dim, 2); line(W - 120, 872, W - 120, 888, C.dim, 2); });
       txt(m >= 1000 ? `${m / 1000} km` : `${m} m`, W - 120, 862, { s: 20, f: F.mono, c: C.dim, al: 'right', a: ka, id: 'sc', pass: true }); }
     if (s.stamp) { const ka = rise(u, .2); alpha(ka, () => box(W - 470, 96, 350, 54, C.gold, 1.5, [6, 5])); txt(s.stamp, W - 295, 132, { s: 24, f: F.mono, c: C.gold, al: 'center', a: ka, id: 'stamp' }); }

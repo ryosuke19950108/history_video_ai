@@ -104,7 +104,7 @@ OLD = dict(kind='mixed', patch=PATCH)
 S = [
  # はじめに (1-19)
  PH('oldroof', text=T('1400年も前に焼かれた瓦', 'なぜ今も雨を防いでいるのか')),
- PH('tileend', text=T(None, '博物館のガラスケースの中の話ではない')),
+ PH('tileend', text=T('博物館の', 'ガラスケースの中ではない')),
  P('gangoair', GANGO, (700, 470), rings=[PL(GANGO, '元興寺', 1, r=60)], text=T('奈良の町なか', '元興寺の屋根')),
  PH('goku', text=T('国宝 極楽堂と禅室', '飛鳥時代の瓦が今も')),
  CL('roofs2', text=T('昨日の雨も', '去年の台風も')),
@@ -114,7 +114,7 @@ S = [
  CARD('100年もてば', '立派なもの。'),
  CARD('この瓦は', '1400年を越えた。', gold=1),
  PH('zen', text=T('しかも', 'ずっと同じ場所にいたわけではない')),
- P('routewide', [34.578, 135.825], (36000, 24000), rings=[PL(ASUKA, '飛鳥', -1, r=40), PL(GANGO, '奈良', 1, r=40)], routes=[RT(ASUKA, GANGO, '20キロほど', col='gold', dashed=1)], text=T('もとは飛鳥の寺', '20キロほど離れて')),
+ P('routewide', [34.57, 135.83], (62000, 58000), rings=[PL(ASUKA, '飛鳥', -1, r=40), PL(GANGO, '奈良', 1, r=40)], routes=[RT(ASUKA, GANGO, '20キロほど', col='gold', dashed=1)], text=T('もとは飛鳥の寺', '20キロほど離れた所')),
  P('narawide', GANGO, (6000, 4000), rings=[PL(GANGO, '元興寺', 1, r=50)], text=T('都が移るとき', '奈良へ運ばれ、載せ直された')),
  side(('下ろされ、運ばれ', 0), ('また葺かれた', 1), kind='gyoki', old=1),
  CARD('割れる機会なら、', 'いくらでもあった。'),
@@ -163,7 +163,7 @@ S = [
  P('asukaair', ASUKA, (700, 470), rings=[PL(ASUKA, '飛鳥寺', 1, r=60)], text=T('瓦博士の技で建てられた', '法興寺')),
  PH('asukadera', text=T('今の飛鳥寺', '日本で最初の本格的な寺')),
  PH('daibutsu', text=T('蘇我馬子が力を注いだ寺', '日本で初めて瓦が並ぶ')),
- PH('tileend', text=T('国土交通省の解説', '1400年以上前に百済の職人が作った')),
+ PH('oldroof', text=T('国土交通省の解説', '1400年以上前に百済の職人が作った')),
  atl([hi_(E588)], note='金堂などが整うまで何年も'),
  kiln(('飛鳥の里で', 0), ('窯の煙が上がり続けた', 1), temp='ok'),
  CL('adobe', text=T('土を運ぶ人', '薪を割る人')),
@@ -180,12 +180,12 @@ S = [
  PH('oldroof', text=T('それでも1400年たって', '今も屋根で働く瓦は多くない')),
  atl([E588, hi_(E710)]),
  atl([E588, E710, hi_(E718)]),
- P('routewide', [34.578, 135.825], (36000, 24000), rings=[PL(ASUKA, '飛鳥', -1, r=40), PL(GANGO, '奈良', 1, r=40)], routes=[RT(ASUKA, GANGO, None, col='gold', dashed=1)], text=T('飛鳥の建物の一部が解かれ', '瓦も一緒に運ばれた')),
+ P('routewide', [34.57, 135.83], (62000, 58000), rings=[PL(ASUKA, '飛鳥', -1, r=40), PL(GANGO, '奈良', 1, r=40)], routes=[RT(ASUKA, GANGO, None, col='gold', dashed=1)], text=T('飛鳥の建物の一部が解かれ', '瓦も一緒に運ばれた')),
  CL('todaiji_c', text=T('大仏が造られるより', '30年以上も前')),
  CARD('寺を移すなら、', '新しく焼けばよさそうなものだ。'),
  PH('tileend2', text=T('実際、奈良でも', '新しい瓦が焼かれた')),
  CARD('それでも人々は、', '飛鳥の古い瓦を捨てなかった。', gold=1),
- P('routewide', [34.578, 135.825], (36000, 24000), rings=[PL(ASUKA, '飛鳥', -1, r=40), PL(GANGO, '奈良', 1, r=40)], routes=[RT(ASUKA, GANGO, '20キロ', col='gold', dashed=1)], text=T('20キロの道を', '割らないように')),
+ P('routewide', [34.57, 135.83], (62000, 58000), rings=[PL(ASUKA, '飛鳥', -1, r=40), PL(GANGO, '奈良', 1, r=40)], routes=[RT(ASUKA, GANGO, '20キロ', col='gold', dashed=1)], text=T('20キロの道を', '割らないように')),
  CARD('なぜ、', 'そこまでしたのだろうか。'),
  # 03 土が瓦になるまで (83-117)
  CH('03', '土が瓦になるまで', '練る・叩く・乾かす・焼く', B('kiln1', None, 1500, .4)),
@@ -350,11 +350,11 @@ S = [
  CARD('丈夫だったからではなく、', '残したかったから。', gold=1),
  PH('asukadera', text=T('元興寺の前身は', '日本最初の本格的な寺')),
  PH('buddha', text=T('仏の教えが', '根を下ろした始まりの印')),
- P('routewide', [34.578, 135.825], (36000, 24000), rings=[PL(ASUKA, '飛鳥', -1, r=40), PL(GANGO, '奈良', 1, r=40)], routes=[RT(ASUKA, GANGO, None, col='gold', dashed=1)], text=T('ただ節約のため', 'だけではなかった？')),
+ P('routewide', [34.57, 135.83], (62000, 58000), rings=[PL(ASUKA, '飛鳥', -1, r=40), PL(GANGO, '奈良', 1, r=40)], routes=[RT(ASUKA, GANGO, None, col='gold', dashed=1)], text=T('ただ節約のため', 'だけではなかった？')),
  PH('daibutsu', text=T('始まりの寺の屋根を', '新しい都にも')),
  CARD('そう考えると、', '20キロの道のりにも納得がいく。'),
- PH('goku2', text=T('元興寺はその後', '長い苦しい時期を')),
- P('gangoair', GANGO, (1600, 1070), rings=[PL(GANGO, '元興寺', 1, r=50)], text=T('伽藍は失われ', '周りは町の家々に')),
+ PH('kondostone', text=T('元興寺はその後', '長い苦しい時期を')),
+ PH('model', text=T('大きな伽藍は失われ', '周りは町の家々に')),
  PH('naramachi', text=T('それでも極楽堂には', '庶民の信仰が集まった')),
  PH('hyakumanto', text=T('昭和の修理', '屋根裏などから数万点もの品')),
  PH('hyakumanto2', text=T('小さな塔や札に', '名もない人々の願い')),
@@ -388,7 +388,7 @@ S = [
  CARD('これが今、', '誠実に言えることの全て。'),
  # 09 音を聞く人たち (276-324)
  CH('09', '音を聞く人たち', '瓦のその後', B('miidera', None, 1500, .4)),
- PH('imado', text=T(None, '瓦は寺だけのものでは終わらなかった')),
+ PH('imado', text=T(None, '寺だけでは終わらなかった')),
  mtl([hi_(M1674)]),
  prof('hon'),
  prof('san'),
@@ -432,8 +432,8 @@ S = [
  th4('あなたはどの説？', hi=3),
  COMMENT('あなたのお考えをお聞かせください', 'コメント欄で'),
  COMMENT('瓦のお仕事や瓦屋根の思い出も', '心よりお待ちしています'),
- P('gangoair', GANGO, (700, 470), rings=[PL(GANGO, '元興寺', 1, r=60)], text=T('元興寺の境内で', '屋根の色の違いを探してみてください')),
- PH('oldroof', text=T('赤みを帯びた1枚は', '聖徳太子の頃の空を知っている')),
+ PH('goku3', text=T('元興寺の境内で', '屋根の色の違いを探して')),
+ PH('oldroof', text=T('赤みを帯びた1枚は', '聖徳太子の頃の空を知る')),
  COMMENT('高評価とチャンネル登録を', 'お願いいたします'),
  CARD('それではまた、', '次の謎でお会いしましょう。'),
 ]
@@ -442,7 +442,7 @@ R = {}
 STAMP = {}
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'roles.py'), encoding='utf-8').read())
 # more pictures (owner's note: brighter, more photos that match the words): line number → picture role, the card's words kept as the caption
-EXTRA = {}
+EXTRA = {9: 'temple1872', 49: 'oldroof2', 51: 'gyokiclose', 210: 'roofrepair', 270: 'gyokiclose', 219: 'stones', 238: 'pagoda'}
 for n, role in EXTRA.items():
     c = S[n - 1]
     if '_role' in c: print('role', n, c['_role'], '->', role); c['_role'] = role; continue

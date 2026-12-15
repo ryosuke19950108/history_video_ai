@@ -5,7 +5,7 @@
  "chapter_label": "CHAPTER",
  "credits": [
   "空中写真　出典：国土地理院（地理院タイル）",
-  "写真・絵画・版画　Totoya Hokkei、Utagawa Hiroshige、シュティルフリート、葛飾北斎ほか",
+  "写真・絵画・版画　Higa4、John Thomson、ONO Masanobu、Saigen Jiro、Totoya Hokkei、Utagawa Hiroshige、シュティルフリート、名古屋太郎、葛飾北斎ほか",
   "　（パブリックドメイン・CC0：Wikimedia Commons、メトロポリタン美術館、シカゴ美術館）",
   "映像　米国国立公文書館",
   "　（いずれもパブリックドメイン）",
@@ -17,10 +17,23 @@
  ],
  "scenes": [
   {
-   "layout": "card",
-   "lines": [
-    "なぜ今も雨を防いでいるのか"
+   "layout": "photo",
+   "img": "wc_gangoji_zenshitsu_roof_1",
+   "at": [
+    960.0,
+    632.5,
+    0
    ],
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 禅室の屋根",
+   "text": {
+    "kicker": "1400年も前に焼かれた瓦",
+    "title": "なぜ今も雨を防いでいるのか"
+   },
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "1400年も前に焼かれたかわらが、なぜ今も屋根の上で雨を防いでいるのだろうか。"
   },
   {
@@ -37,7 +50,8 @@
    ],
    "stamp": "奈良時代の軒丸瓦 · 8世紀",
    "text": {
-    "title": "博物館のガラスケースの中の話ではない"
+    "kicker": "博物館の",
+    "title": "ガラスケースの中ではない"
    },
    "source": "画像：メトロポリタン美術館（CC0）"
   },
@@ -71,20 +85,23 @@
    "say": "奈良の町なかに建つがんごうじの屋根である。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "飛鳥時代の瓦が今も"
+   "layout": "photo",
+   "img": "wc_gangoji_gokurakudo_1",
+   "at": [
+    960.0,
+    638.0,
+    0
    ],
-   "bg": {
-    "img": "gangoair",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 700,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 極楽堂（国宝）",
+   "text": {
+    "kicker": "国宝 極楽堂と禅室",
+    "title": "飛鳥時代の瓦が今も"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "国宝のごくらくどうとぜんしつには、あすかの時代に作られたとされるかわらが今もふかれている。"
   },
   {
@@ -154,35 +171,42 @@
   },
   {
    "layout": "photo",
-   "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
+   "img": "wc_naramachi_karakuri_omochakan",
    "at": [
-    843.0,
-    547.0,
+    960.0,
+    720.0,
     0
    ],
    "span": [
-    1652,
-    1420
+    1881,
+    1618
    ],
-   "stamp": "広重 · 蒲原 夜之雪 · 1833年頃",
+   "stamp": "ならまちの町家",
    "text": {
     "kicker": "家の瓦にも",
     "title": "寿命がある"
    },
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）",
+   "source": "画像：Higa4・Wikimedia Commons（CC0）",
    "say": "家の屋根のかわらをふきかえた経験のあるかたなら、かわらにも寿命があることをよくご存じだろう。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "100年もてば",
-    "立派なもの。"
+   "layout": "photo",
+   "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
+   "at": [
+    1106.5,
+    952.5,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_tiled_roofscape_1946",
-    "a": 0.34
+   "span": [
+    2168,
+    1865
+   ],
+   "stamp": "寺の瓦屋根 · 1872年頃",
+   "text": {
+    "kicker": "100年もてば",
+    "title": "立派なもの。"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）"
+   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
@@ -199,26 +223,34 @@
    "say": "それなのに、このかわらは1400年という時間を越えてしまった。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "ずっと同じ場所にいたわけではない"
+   "layout": "photo",
+   "img": "wc_gangoji_zenshitsu",
+   "at": [
+    960.0,
+    636.0,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_tiled_roofscape_1946",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 禅室（国宝）",
+   "text": {
+    "kicker": "しかも",
+    "title": "ずっと同じ場所にいたわけではない"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）"
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）"
   },
   {
    "layout": "photo",
    "img": "routewide",
    "at": [
-    34.578,
-    135.825
+    34.57,
+    135.83
    ],
    "span": [
-    36000,
-    24000
+    62000,
+    58000
    ],
    "rings": [
     {
@@ -259,7 +291,7 @@
    ],
    "text": {
     "kicker": "もとは飛鳥の寺",
-    "title": "20キロほど離れて"
+    "title": "20キロほど離れた所"
    },
    "source": "出典：国土地理院（空中写真）",
    "say": "もとは20キロほど離れたあすかの寺を飾っていたかわらだ。"
@@ -334,15 +366,23 @@
    "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "元興寺の飛鳥瓦の謎"
+   "layout": "photo",
+   "img": "wc_gangoji_hondo_zenshitsu_roofs",
+   "at": [
+    960.0,
+    638.5,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_tiled_roofscape_1946",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 極楽堂と禅室",
+   "text": {
+    "kicker": "今回は",
+    "title": "元興寺の飛鳥瓦の謎"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "今回はがんごうじの屋根を手がかりに、あすかのかわらが生き残った謎に迫っていく。"
   },
   {
@@ -378,18 +418,37 @@
    "num": "01",
    "title": "赤い瓦の屋根",
    "sub": "同じ屋根で色が違う",
+   "bg": {
+    "img": "wc_gangoji_zenshitsu_roof_1",
+    "at": [
+     960.0,
+     632.5,
+     0
+    ],
+    "span": 1500,
+    "a": 0.4
+   },
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "赤いかわらの屋根"
   },
   {
-   "layout": "card",
-   "lines": [
-    "屋根を見上げると"
+   "layout": "photo",
+   "img": "wc_gangoji_gokurakudo_1",
+   "at": [
+    960.0,
+    638.0,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_chionin_monks_1946",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 極楽堂（国宝）",
+   "text": {
+    "kicker": "境内に立って",
+    "title": "屋根を見上げると"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "がんごうじの境内に立って屋根を見上げると、不思議なことに気づく。"
   },
   {
@@ -458,7 +517,7 @@
     2,
     6
    ],
-   "say": "その隣に、赤みを帯びたかわらや黒ずんだかわらが入り混じるいっかくがある。",
+   "say": "その隣に、赤みを帯びたかわらや黒ずんだかわらがいりまじるいっかくがある。",
    "cont": true
   },
   {
@@ -487,15 +546,23 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "禅室の南側の東寄り"
+   "layout": "photo",
+   "img": "wc_gangoji_hondo_zenshitsu_roofs",
+   "at": [
+    960.0,
+    638.5,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_chionin_monks_1946",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 極楽堂と禅室",
+   "text": {
+    "kicker": "極楽堂の西側",
+    "title": "禅室の南側の東寄り"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "寺の説明によれば、ごくらくどうの西側やぜんしつの南側のひがしよりで、その姿がよくわかるという。"
   },
   {
@@ -687,15 +754,23 @@
    "say": "ぎょうきぶきと呼ばれる古いふきかたである。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "葺き方はその前からあった"
+   "layout": "photo",
+   "img": "wc_gangoji_gokurakubo_tiles_closeup",
+   "at": [
+    960.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_higashi_honganji_roofs_1946",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 極楽堂の軒先",
+   "text": {
+    "kicker": "行基は奈良時代の僧",
+    "title": "葺き方はその前からあった"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：ONO Masanobu・Wikimedia Commons（CC0）",
    "say": "行基とは奈良時代の名高い僧の名だが、このふきかたそのものは行基が生まれる前からあった。"
   },
   {
@@ -739,15 +814,23 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "見上げていた屋根"
+   "layout": "photo",
+   "img": "wc_gangoji_zenshitsu_roof_1",
+   "at": [
+    960.0,
+    632.5,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_higashi_honganji_roofs_1946",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 禅室の屋根",
+   "text": {
+    "kicker": "飛鳥の人々が",
+    "title": "見上げていた屋根"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "あすかの人々が見上げていた屋根も、きっとこんな表情をしていたのだろう。"
   },
   {
@@ -929,41 +1012,44 @@
    "say": "けれども考えてみれば、ぶつぞうは屋根に守られてきた。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "瓦だった"
+   "layout": "photo",
+   "img": "wc_gangoji_zenshitsu_roof_2",
+   "at": [
+    960.0,
+    638.5,
+    0
    ],
-   "bg": {
-    "img": "cma_japan_asuka_kannon_gilt_bronze_7c",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 禅室の屋根",
+   "text": {
+    "kicker": "その屋根を守ったのは",
+    "title": "瓦だった"
    },
-   "source": "画像：クリーブランド美術館（CC0）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "その屋根を守ってきたのはかわらだった。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "いちばん外側の、",
-    "いちばん厳しい場所に。"
+   "layout": "photo",
+   "img": "wc_gangoji_zenshitsu_roof_2",
+   "at": [
+    960.0,
+    638.5,
+    0
    ],
-   "bg": {
-    "img": "cma_japan_asuka_kannon_gilt_bronze_7c",
-    "at": [
-     1280.0,
-     720.0,
-     0
-    ],
-    "span": 2508,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 禅室の屋根",
+   "text": {
+    "kicker": "いちばん外側の、",
+    "title": "いちばん厳しい場所に。"
    },
-   "gold": 1,
-   "source": "画像：クリーブランド美術館（CC0）"
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
+   "cont": true
   },
   {
    "layout": "chapter",
@@ -983,16 +1069,23 @@
    "say": "あすかから来た職人"
   },
   {
-   "layout": "card",
-   "lines": [
-    "この瓦は、",
-    "いつ、どこから来たのか。"
+   "layout": "photo",
+   "img": "wc_gangoji_gokurakubo_tiles_closeup",
+   "at": [
+    960.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_toji_pagoda_1946",
-    "a": 0.34
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 極楽堂の軒先",
+   "text": {
+    "kicker": "この瓦は、",
+    "title": "いつ、どこから来たのか。"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：ONO Masanobu・Wikimedia Commons（CC0）",
    "say": "では、このかわらはいつ、どこから来たのか。"
   },
   {
@@ -1071,10 +1164,16 @@
     "瓦で葺く習慣はなかった"
    ],
    "bg": {
-    "clip": "clip_kyoto_toji_pagoda_1946",
+    "img": "wc_gangoji_gokurakubo_tiles_closeup",
+    "at": [
+     960.0,
+     720.0,
+     0
+    ],
+    "span": 1881,
     "a": 0.3
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：ONO Masanobu・Wikimedia Commons（CC0）",
    "say": "それまでのにほんには、屋根をかわらでふく習慣がなかった。"
   },
   {
@@ -1083,10 +1182,16 @@
     "葺かれていた"
    ],
    "bg": {
-    "clip": "clip_kyoto_toji_pagoda_1946",
+    "img": "wc_gangoji_gokurakubo_tiles_closeup",
+    "at": [
+     960.0,
+     720.0,
+     0
+    ],
+    "span": 1881,
     "a": 0.3
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：ONO Masanobu・Wikimedia Commons（CC0）",
    "say": "家も宮殿も、草やいたやきのかわでふかれていたと考えられている。"
   },
   {
@@ -1119,60 +1224,64 @@
    "say": "かわらはかせたちのわざで建てられたのが、ほうこうじである。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "日本で最初の本格的な寺"
-   ],
-   "bg": {
-    "img": "asukaair",
-    "at": [
-     34.4787,
-     135.8202
-    ],
-    "span": 700,
-    "a": 0.3
-   },
-   "source": "出典：国土地理院（空中写真）",
-   "say": "今のあすかでらにあたり、にほんで最初の本格的な寺とされる。"
-  },
-  {
    "layout": "photo",
-   "img": "met_japan_asuka_clay_tile_buddha_triad_7c",
+   "img": "asukaair",
    "at": [
-    1280.0,
-    720.0,
+    1152.0,
+    768.0,
     0
    ],
    "span": [
-    2508,
-    2157
+    1500,
+    1290
    ],
-   "stamp": "飛鳥時代の塼仏 · 7世紀",
+   "stamp": "飛鳥寺周辺 · 空中写真",
+   "text": {
+    "kicker": "今の飛鳥寺",
+    "title": "日本で最初の本格的な寺"
+   },
+   "source": "出典：国土地理院（空中写真）",
+   "say": "今のあすかでらにあたり、にほんで最初の本格的な寺とされる。",
+   "cont": true
+  },
+  {
+   "layout": "photo",
+   "img": "wc_asukadera_daibutsu",
+   "at": [
+    921.0,
+    1200.0,
+    0
+   ],
+   "span": [
+    1805,
+    1552
+   ],
+   "stamp": "飛鳥寺 飛鳥大仏",
    "text": {
     "kicker": "蘇我馬子が力を注いだ寺",
     "title": "日本で初めて瓦が並ぶ"
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（パブリックドメイン）",
    "say": "蘇我馬子が力を注いだこの寺の屋根に、にほんで初めてかわらが並んだ。"
   },
   {
    "layout": "photo",
-   "img": "met_japan_nara_temple_eave_tile_lotus_8c",
+   "img": "wc_gangoji_zenshitsu_roof_1",
    "at": [
-    1280.0,
-    720.0,
+    960.0,
+    632.5,
     0
    ],
    "span": [
-    2508,
-    2157
+    1881,
+    1618
    ],
-   "stamp": "奈良時代の軒丸瓦 · 8世紀",
+   "stamp": "元興寺 禅室の屋根",
    "text": {
     "kicker": "国土交通省の解説",
     "title": "1400年以上前に百済の職人が作った"
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "国土交通省の解説は、がんごうじに残る最古のかわらについて、1400年以上前にくだらの職人が作ったものだと伝えている。"
   },
   {
@@ -1408,15 +1517,23 @@
    "say": "にほんが初めて生み出したわざではない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "今も屋根で働く瓦は多くない"
+   "layout": "photo",
+   "img": "wc_gangoji_zenshitsu_roof_1",
+   "at": [
+    960.0,
+    632.5,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_toji_pagoda_1946",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 禅室の屋根",
+   "text": {
+    "kicker": "それでも1400年たって",
+    "title": "今も屋根で働く瓦は多くない"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "けれども、焼かれてから1400年たったかわらが今も寺の屋根で働いている例となると、そう多くは聞かない。"
   },
   {
@@ -1485,12 +1602,12 @@
    "layout": "photo",
    "img": "routewide",
    "at": [
-    34.578,
-    135.825
+    34.57,
+    135.83
    ],
    "span": [
-    36000,
-    24000
+    62000,
+    58000
    ],
    "rings": [
     {
@@ -1598,12 +1715,12 @@
    "layout": "photo",
    "img": "routewide",
    "at": [
-    34.578,
-    135.825
+    34.57,
+    135.83
    ],
    "span": [
-    36000,
-    24000
+    62000,
+    58000
    ],
    "rings": [
     {
@@ -2983,21 +3100,23 @@
    "say": "もうひとつ、現代の科学が教えてくれたことがある。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "木の古さ"
+   "layout": "photo",
+   "img": "wc_gangoji_zenshitsu",
+   "at": [
+    960.0,
+    636.0,
+    0
    ],
-   "bg": {
-    "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
-    "at": [
-     843.0,
-     547.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 禅室（国宝）",
+   "text": {
+    "kicker": "屋根の下の",
+    "title": "木の古さ"
    },
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "屋根の下にあるきのふるさだ。"
   },
   {
@@ -3119,21 +3238,23 @@
    "say": "年輪からわかるのは木がきられた年で、建物が建てられた年ではない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "瓦だけではなかった？"
+   "layout": "photo",
+   "img": "wc_gangoji_gokurakudo_2",
+   "at": [
+    960.0,
+    638.0,
+    0
    ],
-   "bg": {
-    "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
-    "at": [
-     843.0,
-     547.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 極楽堂",
+   "text": {
+    "kicker": "飛鳥から来たのは",
+    "title": "瓦だけではなかった？"
    },
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "それでも、あすかから来たのがかわらだけではなかった可能性は高まった。"
   },
   {
@@ -3402,15 +3523,23 @@
    "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "日本最初の寺の晴れ舞台"
+   "layout": "photo",
+   "img": "asukaair",
+   "at": [
+    1152.0,
+    768.0,
+    0
    ],
-   "bg": {
-    "clip": "clip_brick_kiln_1922",
-    "a": 0.3
+   "span": [
+    1500,
+    1290
+   ],
+   "stamp": "飛鳥寺周辺 · 空中写真",
+   "text": {
+    "kicker": "飛鳥の瓦は",
+    "title": "日本最初の寺の晴れ舞台"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "出典：国土地理院（空中写真）",
    "say": "これに対してあすかのかわらは、にほんで最初の寺のための、いわば晴れの舞台のかわらだった。"
   },
   {
@@ -3475,10 +3604,16 @@
     "思い描いてみたい。"
    ],
    "bg": {
-    "clip": "clip_brick_kiln_1922",
+    "img": "asukaair",
+    "at": [
+     1152.0,
+     768.0,
+     0
+    ],
+    "span": 1500,
     "a": 0.3
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）"
+   "source": "出典：国土地理院（空中写真）"
   },
   {
    "layout": "clip",
@@ -3686,6 +3821,17 @@
    "num": "06",
    "title": "重なりが守った",
    "sub": "説 2",
+   "bg": {
+    "img": "wc_gangoji_gokurakubo_tiles_closeup",
+    "at": [
+     960.0,
+     720.0,
+     0
+    ],
+    "span": 1500,
+    "a": 0.4
+   },
+   "source": "画像：ONO Masanobu・Wikimedia Commons（CC0）",
    "say": "かさなりが守った"
   },
   {
@@ -3998,10 +4144,16 @@
     "想像してみよう。"
    ],
    "bg": {
-    "clip": "clip_kyoto_roofs_closeup_1946",
+    "img": "wc_gangoji_gokurakubo_tiles_closeup",
+    "at": [
+     960.0,
+     720.0,
+     0
+    ],
+    "span": 1500,
     "a": 0.3
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）"
+   "source": "画像：ONO Masanobu・Wikimedia Commons（CC0）"
   },
   {
    "layout": "clip",
@@ -4187,15 +4339,23 @@
    "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "かつて各地の寺に"
+   "layout": "photo",
+   "img": "wc_gangoji_gokurakubo_tiles_closeup",
+   "at": [
+    960.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_tiled_roofscape_1946",
-    "a": 0.34
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 極楽堂の軒先",
+   "text": {
+    "kicker": "行基葺きの屋根は",
+    "title": "かつて各地の寺に"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：ONO Masanobu・Wikimedia Commons（CC0）",
    "say": "ぎょうきぶきの屋根は、かつて各地の寺にあった。"
   },
   {
@@ -4259,7 +4419,18 @@
    "layout": "chapter",
    "num": "07",
    "title": "選び抜かれた枚数",
-   "sub": "説 3"
+   "sub": "説 3",
+   "bg": {
+    "img": "wc_gangoji_zenshitsu_roof_2",
+    "at": [
+     960.0,
+     638.5,
+     0
+    ],
+    "span": 1500,
+    "a": 0.4
+   },
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）"
   },
   {
    "layout": "theories",
@@ -4288,16 +4459,23 @@
    "say": "第3の説は、人の目がかわらを残したという考えだ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "瓦は屋根に",
-    "固定されたままではない。"
+   "layout": "photo",
+   "img": "met_photo_thomson_kamakura_temple_b_1865",
+   "at": [
+    1130.0,
+    870.5,
+    0
    ],
-   "bg": {
-    "clip": "clip_purisima_roof_tiles_1936",
-    "a": 0.34
+   "span": [
+    2214,
+    1904
+   ],
+   "stamp": "屋根の手入れ · 1865年",
+   "text": {
+    "kicker": "瓦は屋根に",
+    "title": "固定されたままではない。"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：John Thomson・メトロポリタン美術館（CC0）",
    "say": "かわらは屋根に固定されたままではない。"
   },
   {
@@ -4383,15 +4561,23 @@
    "say": "がんごうじでは、それがあすかから奈良へ移るときに始まり、その後もなんどかくり返されたとみられる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "まだ使える古い瓦を集めて葺いた"
+   "layout": "photo",
+   "img": "wc_gangoji_gokurakudo_1",
+   "at": [
+    960.0,
+    638.0,
+    0
    ],
-   "bg": {
-    "clip": "clip_purisima_roof_tiles_1936",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 極楽堂（国宝）",
+   "text": {
+    "kicker": "解体修理のとき",
+    "title": "まだ使える古い瓦を集めて葺いた"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "寺の説明によれば、解体修理のときに、まだ使える古いかわらが集められてふかれたことがわかっている。"
   },
   {
@@ -4448,25 +4634,38 @@
     "奈良時代以前の瓦"
    ],
    "bg": {
-    "clip": "clip_purisima_roof_tiles_1936",
+    "img": "wc_gangoji_gokurakudo_1",
+    "at": [
+     960.0,
+     638.0,
+     0
+    ],
+    "span": 1881,
     "a": 0.3
    },
    "number": "5000",
    "unit": "枚ほど",
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "案内の記事の中には、奈良時代以前のかわらが丸いものと平たいものを合わせて5000枚ほど使われていると紹介するものもある。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "その全てが",
-    "飛鳥のものではない。"
+   "layout": "photo",
+   "img": "wc_gangoji_stone_buddhas",
+   "at": [
+    960.0,
+    638.5,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_tiled_roofscape_1946",
-    "a": 0.34
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 浮図田",
+   "text": {
+    "kicker": "その全てが",
+    "title": "飛鳥のものではない。"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "その全てがあすかのものではない。"
   },
   {
@@ -4719,7 +4918,18 @@
    "layout": "chapter",
    "num": "08",
    "title": "捨てられなかった祈り",
-   "sub": "説 4"
+   "sub": "説 4",
+   "bg": {
+    "img": "wc_gangoji_gokurakudo_1",
+    "at": [
+     960.0,
+     638.0,
+     0
+    ],
+    "span": 1500,
+    "a": 0.4
+   },
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）"
   },
   {
    "layout": "theories",
@@ -4762,15 +4972,23 @@
    "say": "かわらが残ったのは丈夫だったからではなく、人々が残したかったからだというものである。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "日本最初の本格的な寺"
+   "layout": "photo",
+   "img": "wc_gangoji_pagoda_site_1",
+   "at": [
+    960.0,
+    638.5,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_chionin_monks_1946",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 塔跡",
+   "text": {
+    "kicker": "元興寺の前身は",
+    "title": "日本最初の本格的な寺"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "がんごうじの前身は、にほんで最初の本格的な寺だった。"
   },
   {
@@ -4797,12 +5015,12 @@
    "layout": "photo",
    "img": "routewide",
    "at": [
-    34.578,
-    135.825
+    34.57,
+    135.83
    ],
    "span": [
-    36000,
-    24000
+    62000,
+    58000
    ],
    "rings": [
     {
@@ -4850,22 +5068,22 @@
   },
   {
    "layout": "photo",
-   "img": "met_japan_asuka_clay_tile_buddha_triad_7c",
+   "img": "wc_asukadera_daibutsu",
    "at": [
-    1280.0,
-    720.0,
+    921.0,
+    1200.0,
     0
    ],
    "span": [
-    2508,
-    2157
+    1805,
+    1552
    ],
-   "stamp": "飛鳥時代の塼仏 · 7世紀",
+   "stamp": "飛鳥寺 飛鳥大仏",
    "text": {
     "kicker": "始まりの寺の屋根を",
     "title": "新しい都にも"
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（パブリックドメイン）",
    "say": "始まりの寺の屋根を、新しいみやこにも連れていきたかった。"
   },
   {
@@ -4875,73 +5093,75 @@
     "20キロの道のりにも納得がいく。"
    ],
    "bg": {
-    "img": "met_japan_asuka_clay_tile_buddha_triad_7c",
+    "img": "wc_asukadera_daibutsu",
     "at": [
-     1280.0,
-     720.0,
+     921.0,
+     1200.0,
      0
     ],
-    "span": 2508,
+    "span": 1805,
     "a": 0.3
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": "画像：Saigen Jiro・Wikimedia Commons（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "長い苦しい時期を"
+   "layout": "photo",
+   "img": "wc_gangoji_kondo_foundation_stones",
+   "at": [
+    960.0,
+    739.5,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_chionin_monks_1946",
-    "a": 0.34
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "旧元興寺本堂の礎石",
+   "text": {
+    "kicker": "元興寺はその後",
+    "title": "長い苦しい時期を"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（パブリックドメイン）",
    "say": "がんごうじはその後、長い苦しい時期を過ごした。"
   },
   {
    "layout": "photo",
-   "img": "gangoair",
+   "img": "wc_gangoji_model",
    "at": [
-    34.6778,
-    135.8306
+    960.0,
+    540.0,
+    0
    ],
    "span": [
-    1600,
-    1070
+    1881,
+    1618
    ],
-   "rings": [
-    {
-     "at": [
-      34.6778,
-      135.8306
-     ],
-     "label": "元興寺",
-     "side": 1,
-     "r": 50
-    }
-   ],
+   "stamp": "平城京の元興寺（復元模型）",
    "text": {
-    "kicker": "伽藍は失われ",
+    "kicker": "大きな伽藍は失われ",
     "title": "周りは町の家々に"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：名古屋太郎・Wikimedia Commons（CC0）",
    "say": "大きながらんは少しずつ失われ、周りは町の家々に変わっていった。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "庶民の信仰が集まった"
+   "layout": "photo",
+   "img": "wc_naramachi_kontaiji",
+   "at": [
+    960.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "gangoair",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 1600,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "ならまち",
+   "text": {
+    "kicker": "それでも極楽堂には",
+    "title": "庶民の信仰が集まった"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：Higa4・Wikimedia Commons（CC0）",
    "say": "それでもごくらくどうのあたりには、庶民の信仰が集まり続ける。"
   },
   {
@@ -5074,22 +5294,22 @@
   },
   {
    "layout": "photo",
-   "img": "met_japan_shotoku_taishi_eden_14c_b",
+   "img": "wc_gangoji_model",
    "at": [
-    1280.0,
-    720.0,
+    960.0,
+    540.0,
     0
    ],
    "span": [
-    2508,
-    2157
+    1881,
+    1618
    ],
-   "stamp": "聖徳太子絵伝 · 14世紀",
+   "stamp": "平城京の元興寺（復元模型）",
    "text": {
     "kicker": "都に着いて藁をほどいたとき",
     "title": "瓦はどう迎えられたのか"
    },
-   "source": "画像：メトロポリタン美術館（CC0）",
+   "source": "画像：名古屋太郎・Wikimedia Commons（CC0）",
    "say": "みやこに着いて藁をほどいたとき、そのかわらはどんなふうに迎えられたのか。"
   },
   {
@@ -5402,15 +5622,23 @@
    "say": "かわらを切って中を調べれば、もっと詳しいことがわかるかもしれない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "国宝の屋根の現役の瓦"
+   "layout": "photo",
+   "img": "wc_gangoji_gokurakubo_tiles_closeup",
+   "at": [
+    960.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_tiled_roofscape_1946",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 極楽堂の軒先",
+   "text": {
+    "kicker": "だが相手は",
+    "title": "国宝の屋根の現役の瓦"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：ONO Masanobu・Wikimedia Commons（CC0）",
    "say": "だが相手は、国宝の屋根で今も働いている現役のかわらである。"
   },
   {
@@ -5426,15 +5654,23 @@
    "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "屋根の上に置いておく"
+   "layout": "photo",
+   "img": "wc_gangoji_zenshitsu_roof_2",
+   "at": [
+    960.0,
+    638.5,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_toji_pagoda_1946",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 禅室の屋根",
+   "text": {
+    "kicker": "わかりたい気持ちを抑え",
+    "title": "屋根の上に置いておく"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）"
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）"
   },
   {
    "layout": "card",
@@ -5505,7 +5741,7 @@
    ],
    "stamp": "北斎 · 今戸川 · 1801年頃",
    "text": {
-    "title": "瓦は寺だけのものでは終わらなかった"
+    "title": "寺だけでは終わらなかった"
    },
    "source": "画像：葛飾北斎・メトロポリタン美術館（CC0）",
    "say": "かわらは寺だけのものでは終わらなかった。"
@@ -5560,22 +5796,22 @@
   },
   {
    "layout": "photo",
-   "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
+   "img": "wc_naramachi_karakuri_omochakan",
    "at": [
-    843.0,
-    547.0,
+    960.0,
+    720.0,
     0
    ],
    "span": [
-    1652,
-    1420
+    1881,
+    1618
    ],
-   "stamp": "広重 · 蒲原 夜之雪 · 1833年頃",
+   "stamp": "ならまちの町家",
    "text": {
     "kicker": "瓦屋根と聞いて",
     "title": "思い浮かべるのはこの形"
    },
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）",
+   "source": "画像：Higa4・Wikimedia Commons（CC0）",
    "say": "私たちがかわらやねと聞いて思い浮かべるのは、この形だ。"
   },
   {
@@ -5622,22 +5858,22 @@
   },
   {
    "layout": "photo",
-   "img": "aic_print_hiroshige_kanbara_evening_snow_c1833",
+   "img": "wc_naramachi_karakuri_omochakan",
    "at": [
-    843.0,
-    547.0,
+    960.0,
+    720.0,
     0
    ],
    "span": [
-    1652,
-    1420
+    1881,
+    1618
    ],
-   "stamp": "広重 · 蒲原 夜之雪 · 1833年頃",
+   "stamp": "ならまちの町家",
    "text": {
     "kicker": "けれども",
     "title": "瓦屋根の家は減ってきた"
    },
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）",
+   "source": "画像：Higa4・Wikimedia Commons（CC0）",
    "say": "けれども、かわらやねの家は減ってきた。"
   },
   {
@@ -5654,22 +5890,22 @@
   },
   {
    "layout": "photo",
-   "img": "met_photo_stillfried_kawasaki_daishi_hall_c1872",
+   "img": "wc_naramachi_jurinin",
    "at": [
-    1106.5,
-    952.5,
+    960.0,
+    720.0,
     0
    ],
    "span": [
-    2168,
-    1865
+    1881,
+    1618
    ],
-   "stamp": "寺の瓦屋根 · 1872年頃",
+   "stamp": "ならまち 十輪院",
    "text": {
     "kicker": "古い寺や城の屋根を",
     "title": "葺く技を守る人たち"
    },
-   "source": "画像：シュティルフリート・メトロポリタン美術館（CC0）",
+   "source": "画像：Higa4・Wikimedia Commons（CC0）",
    "say": "その中で、古い寺や城の屋根をふくわざを守る人たちがいる。"
   },
   {
@@ -5894,15 +6130,23 @@
    "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "音を聞いた人がいた"
+   "layout": "photo",
+   "img": "wc_gangoji_zenshitsu_roof_1",
+   "at": [
+    960.0,
+    632.5,
+    0
    ],
-   "bg": {
-    "clip": "clip_purisima_roof_tiles_1936",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 禅室の屋根",
+   "text": {
+    "kicker": "飛鳥の瓦が戻されたときも",
+    "title": "音を聞いた人がいた"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "あすかのかわらががんごうじの屋根に戻されたときも、同じように音を聞いた人がいたに違いない。"
   },
   {
@@ -5972,15 +6216,23 @@
    "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "作った人の名は刻まれていない"
+   "layout": "photo",
+   "img": "wc_gangoji_zenshitsu_roof_2",
+   "at": [
+    960.0,
+    638.5,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_tiled_roofscape_1946",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 禅室の屋根",
+   "text": {
+    "kicker": "古い瓦に",
+    "title": "作った人の名は刻まれていない"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "がんごうじの古いかわらにも、作った人の名は刻まれていない。"
   },
   {
@@ -6030,15 +6282,23 @@
    "say": "すごいとこわだかに言うことはない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "雨宿りをさせてもらう"
+   "layout": "photo",
+   "img": "wc_gangoji_gokurakudo_1",
+   "at": [
+    960.0,
+    638.0,
+    0
    ],
-   "bg": {
-    "clip": "clip_kyoto_chionin_monks_1946",
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 極楽堂（国宝）",
+   "text": {
+    "kicker": "屋根の下に立ち",
+    "title": "雨宿りをさせてもらう"
    },
-   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "屋根の下に立ち、あまやどりをさせてもらう。"
   },
   {
@@ -6194,48 +6454,42 @@
   },
   {
    "layout": "photo",
-   "img": "gangoair",
+   "img": "wc_gangoji_gokurakudo_3",
    "at": [
-    34.6778,
-    135.8306
+    960.0,
+    636.5,
+    0
    ],
    "span": [
-    700,
-    470
+    1881,
+    1618
    ],
-   "rings": [
-    {
-     "at": [
-      34.6778,
-      135.8306
-     ],
-     "label": "元興寺",
-     "side": 1,
-     "r": 60
-    }
-   ],
+   "stamp": "元興寺 極楽堂",
    "text": {
     "kicker": "元興寺の境内で",
-    "title": "屋根の色の違いを探してみてください"
+    "title": "屋根の色の違いを探して"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "奈良を訪ねる機会がありましたら、がんごうじの境内で少しだけ足を止め、屋根の色の違いを探してみてください。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "聖徳太子の頃の空を知っている"
+   "layout": "photo",
+   "img": "wc_gangoji_zenshitsu_roof_1",
+   "at": [
+    960.0,
+    632.5,
+    0
    ],
-   "bg": {
-    "img": "gangoair",
-    "at": [
-     34.6778,
-     135.8306
-    ],
-    "span": 700,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "元興寺 禅室の屋根",
+   "text": {
+    "kicker": "赤みを帯びた1枚は",
+    "title": "聖徳太子の頃の空を知る"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：Saigen Jiro・Wikimedia Commons（CC0）",
    "say": "赤みを帯びたそのいちまいは、しょうとくたいしのころの空を知っているかもしれない。"
   },
   {
