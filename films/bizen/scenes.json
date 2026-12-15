@@ -7,7 +7,7 @@
   "空中写真　出典：国土地理院（地理院タイル）",
   "写真・絵画・版画　ほか",
   "　（パブリックドメイン・CC0：Wikimedia Commons、メトロポリタン美術館、シカゴ美術館）",
-  "映像　—",
+  "映像　米国国立公文書館",
   "　（いずれもパブリックドメイン）",
   "　写真・映像は参考の資料で、備前の窯や作り手の現場そのものではないものを含みます",
   "音声　VOICEVOX:青山龍星",
@@ -17,10 +17,23 @@
  ],
  "scenes": [
   {
-   "layout": "card",
-   "lines": [
-    "うわぐすりも掛けない"
-   ]
+   "layout": "photo",
+   "img": "cma_bizen_plate_hidasuki_late16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 緋襷の皿 · 16世紀",
+   "text": {
+    "kicker": "絵の具も塗らず",
+    "title": "うわぐすりも掛けない"
+   },
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -76,10 +89,23 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "筆は使っていない"
-   ]
+   "layout": "photo",
+   "img": "cma_bizen_tea_storage_jar_hidasuki_c1600",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 茶壺 · 1600年ごろ",
+   "text": {
+    "kicker": "筆で描いたように見えるが",
+    "title": "筆は使っていない"
+   },
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -100,17 +126,27 @@
    "straw": 1
   },
   {
-   "layout": "card",
-   "lines": [
-    "あの稲の藁"
-   ]
+   "layout": "clip",
+   "clip": "clip_japan_harvest_threshing_straw_1946",
+   "start": 0,
+   "stamp": "参考映像：脱穀と藁 · 1946年",
+   "text": {
+    "kicker": "田んぼで刈り取った",
+    "title": "あの稲の藁"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "藁は赤くない。",
     "土も赤くない。"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_japan_harvest_threshing_straw_1946",
+    "a": 0.3
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -221,35 +257,76 @@
     "消えたはずのものが、",
     "色になって残る。"
    ],
-   "gold": 1
+   "bg": {
+    "clip": "clip_japan_harvest_threshing_straw_1946",
+    "a": 0.3
+   },
+   "gold": 1,
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "ひだすきと呼んできた"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "緋色の",
-    "たすき。"
+   "layout": "photo",
+   "img": "cma_bizen_plate_hidasuki_late16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "gold": 1
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 緋襷の皿 · 16世紀",
+   "text": {
+    "kicker": "この不思議な模様を",
+    "title": "ひだすきと呼んできた"
+   },
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "細い紐に見立てた"
-   ]
+   "layout": "photo",
+   "img": "met_bizen_kame_wave_pattern_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 甕 · 16世紀",
+   "text": {
+    "kicker": "緋色の",
+    "title": "たすき。"
+   },
+   "source": "画像：メトロポリタン美術館（CC0）"
+  },
+  {
+   "layout": "photo",
+   "img": "cma_print_woman_performing_tea_ceremony_c1820",
+   "at": [
+    1044.0,
+    1200.0,
+    0
+   ],
+   "span": [
+    2046,
+    1759
+   ],
+   "stamp": "茶の湯の摺物 · 1820年頃",
+   "text": {
+    "kicker": "着物の袖をくくる",
+    "title": "細い紐に見立てた"
+   },
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "photo",
    "img": "imbewide",
    "at": [
     34.7386,
-    134.1611,
-    0
+    134.1611
    ],
    "span": [
     9000,
@@ -274,21 +351,23 @@
    "say": "岡山県の備前では、およそ800年もののあいだ、うわぐすりを使わない焼き物が作られてきた。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "土と炎だけの器を焼き続けた"
+   "layout": "photo",
+   "img": "met_arita_hizen_bowl_egret_1639",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：有田の磁器 · 1639年",
+   "text": {
+    "kicker": "色とりどりの器が出回っても",
+    "title": "土と炎だけの器を焼き続けた"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
@@ -297,16 +376,16 @@
     "塗らなかったのか。"
    ],
    "bg": {
-    "img": "imbewide",
+    "img": "met_arita_hizen_bowl_egret_1639",
     "at": [
-     34.7386,
-     134.1611,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 9000,
+    "span": 2508,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
@@ -315,68 +394,72 @@
     "どうやって生まれたのか。"
    ],
    "bg": {
-    "img": "imbewide",
+    "img": "met_arita_hizen_bowl_egret_1639",
     "at": [
-     34.7386,
-     134.1611,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 9000,
+    "span": 2508,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "備前焼の赤い線の謎"
+   "layout": "photo",
+   "img": "met_bizen_mizusashi_seed_jar_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 水指 · 16世紀",
+   "text": {
+    "kicker": "今回は",
+    "title": "備前焼の赤い線の謎"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "少し長い話になる。"
+   "layout": "photo",
+   "img": "aic_print_hiroshige_bizen_harimaze_1852",
+   "at": [
+    421.5,
+    1011.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    826,
+    710
+   ],
+   "stamp": "広重 · 国尽 備前 · 1852",
+   "text": {
+    "title": "少し長い話になる。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：シカゴ美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "腰を据えて",
-    "お聞きいただけると嬉しいです。"
+   "layout": "photo",
+   "img": "aic_print_gakutei_bizen_wine_bottle_c1823",
+   "at": [
+    843.0,
+    942.5,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    1652,
+    1420
+   ],
+   "stamp": "岳亭 · 備前の徳利 · 1823",
+   "text": {
+    "kicker": "腰を据えて",
+    "title": "お聞きいただけると嬉しいです。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：シカゴ美術館（CC0）"
   },
   {
    "layout": "comment",
@@ -387,24 +470,37 @@
    "layout": "chapter",
    "num": "01",
    "title": "土だけの器",
-   "sub": "うわぐすりを使わない焼き物"
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "表面にうわぐすり"
-   ],
+   "sub": "うわぐすりを使わない焼き物",
    "bg": {
-    "img": "imbewide",
+    "img": "cma_bizen_storage_jar_late15c",
     "at": [
-     34.7386,
-     134.1611,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 9000,
-    "a": 0.3
+    "span": 1500,
+    "a": 0.4
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
+  },
+  {
+   "layout": "photo",
+   "img": "met_arita_hizen_bowl_egret_1639",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：有田の磁器 · 1639年",
+   "text": {
+    "kicker": "焼き物の多くは",
+    "title": "表面にうわぐすり"
+   },
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -422,21 +518,23 @@
    "side": "glaze"
   },
   {
-   "layout": "card",
-   "lines": [
-    "つやつやした肌"
+   "layout": "photo",
+   "img": "aic_raku_ryonyu_tea_bowl_18c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：楽焼の茶碗 · 18世紀",
+   "text": {
+    "kicker": "ご飯茶碗の",
+    "title": "つやつやした肌"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：シカゴ美術館（CC0）",
    "say": "毎日使うごはんぢゃわんのつやつやした肌が、それだ。"
   },
   {
@@ -455,21 +553,23 @@
    "side": "glaze"
   },
   {
-   "layout": "card",
-   "lines": [
-    "楽しむこともできる"
+   "layout": "photo",
+   "img": "met_arita_hizen_bowl_egret_1639",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：有田の磁器 · 1639年",
+   "text": {
+    "kicker": "色や絵を",
+    "title": "楽しむこともできる"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -520,38 +620,34 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "しっとりとした重み"
+   "layout": "photo",
+   "img": "cma_bizen_storage_jar_late15c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 壺 · 15世紀後半",
+   "text": {
+    "kicker": "ざらりとした中に",
+    "title": "しっとりとした重み"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "金属を思わせる硬い音"
-   ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto_potter_wheel_1946",
+   "start": 0,
+   "stamp": "参考映像：轆轤 · 1946年",
+   "text": {
+    "kicker": "叩けば",
+    "title": "金属を思わせる硬い音"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "たたけば、金属を思わせる硬い音がする。"
   },
   {
@@ -723,39 +819,34 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "学者や貴族がつけた名では",
-    "なさそうだ。"
+   "layout": "photo",
+   "img": "aic_print_hiroshige_tile_kilns_sumida_1857",
+   "at": [
+    810.5,
+    1200.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    1588,
+    1366
+   ],
+   "stamp": "広重 · 瓦窯の煙 · 1857年",
+   "text": {
+    "kicker": "学者や貴族がつけた名では",
+    "title": "なさそうだ。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：シカゴ美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "目に映ったままを口に"
-   ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_stoking_open_fires_charcoal_works_1946",
+   "start": 0,
+   "stamp": "参考映像：薪の火 · 1946年",
+   "text": {
+    "kicker": "窯の前で働く人々が",
+    "title": "目に映ったままを口に"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -784,21 +875,23 @@
    "goma": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "ふりかけたように"
+   "layout": "photo",
+   "img": "met_bizen_water_pot_c1625",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 水指 · 1625年ごろ",
+   "text": {
+    "kicker": "炒り胡麻を",
+    "title": "ふりかけたように"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -890,38 +983,42 @@
    "sangiri": 1
   },
   {
-   "layout": "card",
-   "lines": [
-    "2つとできない"
+   "layout": "photo",
+   "img": "met_bizen_storage_jar_c1500",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 壺 · 1500年ごろ",
+   "text": {
+    "kicker": "だから同じものは",
+    "title": "2つとできない"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "焼き上がるまでわからない"
+   "layout": "photo",
+   "img": "cma_bizen_tea_storage_jar_hidasuki_c1600",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 茶壺 · 1600年ごろ",
+   "text": {
+    "kicker": "作り手にも",
+    "title": "焼き上がるまでわからない"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：クリーブランド美術館（CC0）",
    "say": "つくりてにも、焼き上がるまでは本当の姿がわからないのである。"
   },
   {
@@ -982,133 +1079,156 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "まだ完成していない"
+   "layout": "photo",
+   "img": "cma_bizen_storage_jar_late15c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 壺 · 15世紀後半",
+   "text": {
+    "kicker": "窯から出した時点では",
+    "title": "まだ完成していない"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：クリーブランド美術館（CC0）",
    "say": "つくりてが窯から出した時点では、まだ完成していないのかもしれない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "残りの仕上げは、",
-    "使う人の手に任されている。"
+   "layout": "photo",
+   "img": "met_bizen_water_pot_c1625_view2",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 水指 · 1625年ごろ",
+   "text": {
+    "kicker": "残りの仕上げは、",
+    "title": "使う人の手に任されている。"
    },
-   "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "愛したのは日本の人々だけではない"
+   "layout": "photo",
+   "img": "met_bizen_kame_wave_pattern_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 甕 · 16世紀",
+   "text": {
+    "kicker": "この飾り気のない器を",
+    "title": "愛したのは日本の人々だけではない"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：メトロポリタン美術館（CC0）",
    "say": "この飾り気のない器を愛したのは、にほんの人々だけではない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "桃山時代の備前の水差しや甕"
+   "layout": "photo",
+   "img": "met_bizen_mizusashi_seed_jar_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 水指 · 16世紀",
+   "text": {
+    "kicker": "メトロポリタン美術館",
+    "title": "桃山時代の備前の水差しや甕"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "古い壺"
+   "layout": "photo",
+   "img": "met_bizen_storage_jar_c1500",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 壺 · 1500年ごろ",
+   "text": {
+    "kicker": "名もない職人が作った",
+    "title": "古い壺"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "世界の名品と並ぶ"
+   "layout": "photo",
+   "img": "met_bizen_kame_wave_pattern_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 甕 · 16世紀",
+   "text": {
+    "kicker": "うわぐすりのない茶色の器が",
+    "title": "世界の名品と並ぶ"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "chapter",
    "num": "02",
    "title": "1000年前の窯の煙",
-   "sub": "須恵器から備前焼へ"
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "須恵器"
-   ],
+   "sub": "須恵器から備前焼へ",
    "bg": {
-    "img": "imbewide",
+    "img": "met_sue_ware_large_storage_jar_6_7c",
     "at": [
-     34.7386,
-     134.1611,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 9000,
-    "a": 0.3
+    "span": 1500,
+    "a": 0.4
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
+  },
+  {
+   "layout": "photo",
+   "img": "met_sue_ware_large_storage_jar_6_7c",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "須恵器 大甕 · 6〜7世紀",
+   "text": {
+    "kicker": "備前焼の祖先",
+    "title": "須恵器"
+   },
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "timeline",
@@ -1137,21 +1257,23 @@
    "fire": 0.8
   },
   {
-   "layout": "card",
-   "lines": [
-    "灰色で硬い器"
+   "layout": "photo",
+   "img": "cma_sueki_storage_jar_700s",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "須恵器 壺 · 8世紀",
+   "text": {
+    "kicker": "軟らかな土器とは違う",
+    "title": "灰色で硬い器"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "timeline",
@@ -1180,50 +1302,50 @@
    "fmt": "year"
   },
   {
-   "layout": "card",
-   "lines": [
-    "やがて都の好みが変わり、",
-    "須恵器の窯は姿を消していった。"
+   "layout": "photo",
+   "img": "met_sue_ware_long_necked_jar_7c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "須恵器 長頸壺 · 7世紀",
+   "text": {
+    "kicker": "やがて都の好みが変わり、",
+    "title": "須恵器の窯は姿を消していった。"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：メトロポリタン美術館（CC0）",
    "say": "やがてみやこの好みが変わり、須恵器の窯は各地で姿を消していった。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "ところが備前の人々は、",
-    "焼く技を手放さなかった。"
+   "layout": "photo",
+   "img": "met_bizen_storage_jar_c1500",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 9000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 壺 · 1500年ごろ",
+   "text": {
+    "kicker": "ところが備前の人々は、",
+    "title": "焼く技を手放さなかった。"
    },
-   "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "photo",
    "img": "imbewide",
    "at": [
     34.7386,
-    134.1611,
-    0
+    134.1611
    ],
    "span": [
     12000,
@@ -1248,21 +1370,23 @@
    "say": "平安時代のおわりごろ、熊山のふもとからいんべの里にかけて、新しい焼き物が始まる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "主役になっていった"
+   "layout": "photo",
+   "img": "cma_bizen_jar_combed_shoulder_15_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 12000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 壺 · 15〜16世紀",
+   "text": {
+    "kicker": "壺と甕とすり鉢が",
+    "title": "主役になっていった"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "timeline",
@@ -1377,16 +1501,16 @@
     "同じ理屈"
    ],
    "bg": {
-    "img": "imbewide",
+    "img": "cma_bizen_jar_combed_shoulder_15_16c",
     "at": [
-     34.7386,
-     134.1611,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 12000,
+    "span": 2508,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -1491,21 +1615,23 @@
    "hida": 1
   },
   {
-   "layout": "card",
-   "lines": [
-    "暮らしの道具"
+   "layout": "photo",
+   "img": "met_bizen_kame_wave_pattern_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbewide",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 12000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 甕 · 16世紀",
+   "text": {
+    "kicker": "中世の備前焼は",
+    "title": "暮らしの道具"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "rows",
@@ -1532,12 +1658,12 @@
    "layout": "photo",
    "img": "setowide",
    "at": [
-    34.6,
-    134.2
+    34.62,
+    133.97
    ],
    "span": [
-    120000,
-    80000
+    90000,
+    72000
    ],
    "rings": [
     {
@@ -1564,30 +1690,32 @@
    "bg": {
     "img": "setowide",
     "at": [
-     34.6,
-     134.2
+     34.62,
+     133.97
     ],
-    "span": 120000,
+    "span": 90000,
     "a": 0.3
    },
    "source": "出典：国土地理院（空中写真）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "そんな言葉が",
-    "今も伝わっている。"
+   "layout": "photo",
+   "img": "met_print_specialities_of_bizen_surimono",
+   "at": [
+    1056.0,
+    1200.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 120000,
-    "a": 0.3
+   "span": [
+    2069,
+    1779
+   ],
+   "stamp": "備前の名産（摺物）",
+   "text": {
+    "kicker": "そんな言葉が",
+    "title": "今も伝わっている。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "timeline",
@@ -1641,8 +1769,7 @@
    "img": "ogama",
    "at": [
     34.73634,
-    134.15996,
-    0
+    134.15996
    ],
    "span": [
     300,
@@ -1713,57 +1840,53 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "ひだすきは生まれた"
-   ],
-   "bg": {
-    "img": "ogama",
-    "at": [
-     34.73634,
-     134.15996,
-     0
-    ],
-    "span": 300,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_stoking_open_fires_charcoal_works_1946",
+   "start": 0,
+   "stamp": "参考映像：薪の火 · 1946年",
+   "text": {
+    "kicker": "その煙の中から",
+    "title": "ひだすきは生まれた"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "だが、いつ誰が最初に",
-    "その赤を見つけたのか。"
+   "layout": "photo",
+   "img": "aic_print_hokusai_potters_at_work_imado_c1808",
+   "at": [
+    843.0,
+    492.0,
+    0
    ],
-   "bg": {
-    "img": "ogama",
-    "at": [
-     34.73634,
-     134.15996,
-     0
-    ],
-    "span": 300,
-    "a": 0.3
+   "span": [
+    1652,
+    1420
+   ],
+   "stamp": "北斎 · 今戸の窯 · 1808年頃",
+   "text": {
+    "kicker": "だが、いつ誰が最初に",
+    "title": "その赤を見つけたのか。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：シカゴ美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "名前も年月も、",
-    "どこにも書き残されていない。"
+   "layout": "photo",
+   "img": "aic_print_kuniyoshi_asakusa_imado_kilns_c1832",
+   "at": [
+    600.0,
+    419.0,
+    0
    ],
-   "bg": {
-    "img": "ogama",
-    "at": [
-     34.73634,
-     134.15996,
-     0
-    ],
-    "span": 300,
-    "a": 0.3
+   "span": [
+    1176,
+    1011
+   ],
+   "stamp": "国芳 · 今戸の窯 · 1832",
+   "text": {
+    "kicker": "名前も年月も、",
+    "title": "どこにも書き残されていない。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：シカゴ美術館（CC0）"
   },
   {
    "layout": "chapter",
@@ -1898,21 +2021,15 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "春にはまた田植え"
-   ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_japan_rice_planting_1946",
+   "start": 20,
+   "stamp": "参考映像：田植え · 1946年",
+   "text": {
+    "kicker": "埋め戻し",
+    "title": "春にはまた田植え"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -1921,16 +2038,10 @@
     "驚くほど古い。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_japan_rice_planting_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -1979,17 +2090,11 @@
     "縄文の海の泥でできている。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
+    "clip": "clip_japan_rice_planting_1946",
     "a": 0.3
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "aizome",
@@ -2025,55 +2130,54 @@
    "dt": 0.22
   },
   {
-   "layout": "card",
-   "lines": [
-    "野に置いて寝かせる"
+   "layout": "photo",
+   "img": "imbewide",
+   "at": [
+    1152.0,
+    768.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    1500,
+    1290
+   ],
+   "stamp": "伊部周辺 · 空中写真",
+   "text": {
+    "kicker": "3年ほど",
+    "title": "野に置いて寝かせる"
    },
    "source": "出典：国土地理院（空中写真）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "土はこなれて粘りを増す"
+   "layout": "photo",
+   "img": "imbewide",
+   "at": [
+    1152.0,
+    768.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    1500,
+    1290
+   ],
+   "stamp": "伊部周辺 · 空中写真",
+   "text": {
+    "kicker": "雨や霜に当てるうちに",
+    "title": "土はこなれて粘りを増す"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "出典：国土地理院（空中写真）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "土を合わせて練り上げる"
-   ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_ford_potter_turning_bowls_wheel_1919",
+   "start": 0,
+   "stamp": "参考映像：轆轤の手 · 1919年",
+   "text": {
+    "kicker": "水に溶いて砂や木を除き",
+    "title": "土を合わせて練り上げる"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "aizome",
@@ -2294,33 +2398,21 @@
     "勝負の半分は決まっている。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_ford_pottery_kiln_saggars_loading_1919",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "あせってはならない"
-   ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_stoking_open_fires_charcoal_works_1946",
+   "start": 6,
+   "stamp": "参考映像：薪の火 · 1946年",
+   "text": {
+    "kicker": "火を入れたら",
+    "title": "あせってはならない"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -2345,16 +2437,10 @@
     "ひびが入って割れてしまう。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_stoking_open_fires_charcoal_works_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -2386,16 +2472,10 @@
     "脂の多い赤松"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
+    "clip": "clip_stoking_open_fires_charcoal_works_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -2421,21 +2501,15 @@
    "hi": "hold"
   },
   {
-   "layout": "card",
-   "lines": [
-    "窯の中を読む"
-   ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_stoking_open_fires_charcoal_works_1946",
+   "start": 3,
+   "stamp": "参考映像：薪の火 · 1946年",
+   "text": {
+    "kicker": "炎の色と煙の勢いから",
+    "title": "窯の中を読む"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -2460,38 +2534,27 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "薪のはぜる音だけ"
-   ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_stoking_open_fires_charcoal_works_1946",
+   "start": 14,
+   "stamp": "参考映像：薪の火 · 1946年",
+   "text": {
+    "kicker": "夜更けの里に",
+    "title": "薪のはぜる音だけ"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "交代で越していく"
-   ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_stoking_open_fires_charcoal_works_1946",
+   "start": 18,
+   "stamp": "参考映像：薪の火 · 1946年",
+   "text": {
+    "kicker": "10日を超える夜を",
+    "title": "交代で越していく"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true
   },
   {
    "layout": "card",
@@ -2500,16 +2563,10 @@
     "失敗の許されない時間。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_stoking_open_fires_charcoal_works_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -2619,7 +2676,18 @@
    "layout": "chapter",
    "num": "04",
    "title": "藁が残した赤",
-   "sub": "顕微鏡で見えたもの"
+   "sub": "顕微鏡で見えたもの",
+   "bg": {
+    "img": "cma_bizen_plate_hidasuki_late16c",
+    "at": [
+     1280.0,
+     720.0,
+     0
+    ],
+    "span": 1500,
+    "a": 0.4
+   },
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -2640,22 +2708,23 @@
    "hida": 1
   },
   {
-   "layout": "card",
-   "lines": [
-    "この謎に科学で挑んだ",
-    "研究者たちがいる。"
+   "layout": "photo",
+   "img": "cma_bizen_plate_hidasuki_late16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 緋襷の皿 · 16世紀",
+   "text": {
+    "kicker": "この謎に科学で挑んだ",
+    "title": "研究者たちがいる。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -2692,17 +2761,17 @@
     "1250度。"
    ],
    "bg": {
-    "img": "imbeair",
+    "img": "cma_bizen_plate_hidasuki_late16c",
     "at": [
-     1152.0,
-     768.0,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 3200,
+    "span": 2508,
     "a": 0.3
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -3118,22 +3187,23 @@
    "hi": "cool"
   },
   {
-   "layout": "card",
-   "lines": [
-    "高い熱の中でも",
-    "色あせない赤。"
+   "layout": "photo",
+   "img": "met_bizen_kame_wave_pattern_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 甕 · 16世紀",
+   "text": {
+    "kicker": "高い熱の中でも",
+    "title": "色あせない赤。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -3160,38 +3230,34 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "描いたのは田んぼの藁"
-   ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_japan_harvest_threshing_straw_1946",
+   "start": 12,
+   "stamp": "参考映像：脱穀と藁 · 1946年",
+   "text": {
+    "kicker": "最先端の材料のような話",
+    "title": "描いたのは田んぼの藁"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "今の科学者を夢中にさせた"
+   "layout": "photo",
+   "img": "cma_bizen_tea_storage_jar_hidasuki_c1600",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 茶壺 · 1600年ごろ",
+   "text": {
+    "kicker": "1本の線が",
+    "title": "今の科学者を夢中にさせた"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "card",
@@ -3200,16 +3266,16 @@
     "見えてきた。"
    ],
    "bg": {
-    "img": "imbeair",
+    "img": "cma_bizen_tea_storage_jar_hidasuki_c1600",
     "at": [
-     1152.0,
-     768.0,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 3200,
+    "span": 2508,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "card",
@@ -3218,53 +3284,55 @@
     "答えの半分でしかない。"
    ],
    "bg": {
-    "img": "imbeair",
+    "img": "cma_bizen_tea_storage_jar_hidasuki_c1600",
     "at": [
-     1152.0,
-     768.0,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 3200,
+    "span": 2508,
     "a": 0.3
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "なぜそれを",
-    "消さずに残したのか。"
+   "layout": "photo",
+   "img": "met_bizen_chaire_tea_caddy_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 茶入 · 16世紀",
+   "text": {
+    "kicker": "なぜそれを",
+    "title": "消さずに残したのか。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "なぜ土だけの器を",
-    "選び続けたのか。"
+   "layout": "photo",
+   "img": "met_arita_hizen_bowl_egret_1639",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：有田の磁器 · 1639年",
+   "text": {
+    "kicker": "なぜ土だけの器を",
+    "title": "選び続けたのか。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
@@ -3273,16 +3341,16 @@
     "理由があるはずだ。"
    ],
    "bg": {
-    "img": "imbeair",
+    "img": "met_arita_hizen_bowl_egret_1639",
     "at": [
-     1152.0,
-     768.0,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 3200,
+    "span": 2508,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "theories",
@@ -3310,7 +3378,12 @@
    "layout": "chapter",
    "num": "05",
    "title": "詰め物のいたずら",
-   "sub": "説1"
+   "sub": "説1",
+   "bg": {
+    "clip": "clip_stoking_open_fires_charcoal_works_1946",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -3392,33 +3465,29 @@
     "という見方だ。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_ford_pottery_kiln_saggars_loading_1919",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "張りつきを防ぐ工夫"
+   "layout": "photo",
+   "img": "met_bizen_kame_wave_pattern_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 甕 · 16世紀",
+   "text": {
+    "kicker": "組合の説明でも",
+    "title": "張りつきを防ぐ工夫"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -3491,21 +3560,15 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "無駄にしない知恵"
-   ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_stoking_open_fires_charcoal_works_1946",
+   "start": 22,
+   "stamp": "参考映像：薪の火 · 1946年",
+   "text": {
+    "kicker": "薪も人手も",
+    "title": "無駄にしない知恵"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -3562,16 +3625,10 @@
     "思い浮かべてみたい。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_ford_pottery_kiln_saggars_loading_1919",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -3662,16 +3719,10 @@
     "ちらりと見て笑う。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_ford_pottery_kiln_saggars_loading_1919",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -3680,16 +3731,10 @@
     "水で洗っても落ちはしない。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_ford_pottery_kiln_saggars_loading_1919",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -3728,90 +3773,91 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "里の暮らしのどこにでも"
+   "layout": "photo",
+   "img": "met_zeshin_stack_of_rice_dragonflies_1882",
+   "at": [
+    1066.5,
+    1200.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2090,
+    1797
+   ],
+   "stamp": "柴田是真 · 稲むら · 1882年",
+   "text": {
+    "kicker": "藁は",
+    "title": "里の暮らしのどこにでも"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "屋根や壁にも"
+   "layout": "photo",
+   "img": "met_zeshin_rice_drying_frame",
+   "at": [
+    923.0,
+    1173.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    1809,
+    1555
+   ],
+   "stamp": "柴田是真 · 稲架",
+   "text": {
+    "kicker": "縄に、草履に",
+    "title": "屋根や壁にも"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "秋には山のように"
-   ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_japan_terraced_fields_straw_stacks_1946",
+   "start": 0,
+   "stamp": "参考映像：藁積み · 1946年",
+   "text": {
+    "kicker": "米を作る里なら",
+    "title": "秋には山のように"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "生んだ赤"
+   "layout": "photo",
+   "img": "met_zeshin_stack_of_rice_dragonflies_1882",
+   "at": [
+    1066.5,
+    1200.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2090,
+    1797
+   ],
+   "stamp": "柴田是真 · 稲むら · 1882年",
+   "text": {
+    "kicker": "足もとにあったものが",
+    "title": "生んだ赤"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "この偶然は",
-    "起きるべくして起きた？"
+   "layout": "photo",
+   "img": "met_bizen_censer_sparrow_rice_rick_1700",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 雀の香炉 · 1700",
+   "text": {
+    "kicker": "この偶然は",
+    "title": "起きるべくして起きた？"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
@@ -3820,17 +3866,17 @@
     "この説だけでは足りない。"
    ],
    "bg": {
-    "img": "imbeair",
+    "img": "met_bizen_censer_sparrow_rice_rick_1700",
     "at": [
-     1152.0,
-     768.0,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 3200,
+    "span": 2508,
     "a": 0.3
    },
    "kicker": "説 1 · 詰め物のいたずら",
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
@@ -3839,16 +3885,16 @@
     "傷や汚れとして嫌われてもおかしくない。"
    ],
    "bg": {
-    "img": "imbeair",
+    "img": "met_bizen_censer_sparrow_rice_rick_1700",
     "at": [
-     1152.0,
-     768.0,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 3200,
+    "span": 2508,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
@@ -3857,16 +3903,16 @@
     "模様のないほうがそろって見えただろう。"
    ],
    "bg": {
-    "img": "imbeair",
+    "img": "met_bizen_censer_sparrow_rice_rick_1700",
     "at": [
-     1152.0,
-     768.0,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 3200,
+    "span": 2508,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
@@ -3875,17 +3921,17 @@
     "大きな隔たりがある。"
    ],
    "bg": {
-    "img": "imbeair",
+    "img": "met_bizen_censer_sparrow_rice_rick_1700",
     "at": [
-     1152.0,
-     768.0,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 3200,
+    "span": 2508,
     "a": 0.3
    },
    "fs": 60,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "chapter",
@@ -3978,21 +4024,23 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "土の扱いの難しさに触れる"
+   "layout": "photo",
+   "img": "met_bizen_tokkuri_sake_bottle_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 徳利 · 16世紀",
+   "text": {
+    "kicker": "人間国宝を紹介した記事も",
+    "title": "土の扱いの難しさに触れる"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：メトロポリタン美術館（CC0）",
    "say": "人間国宝のつくりてを紹介した記事も、この土の扱いの難しさに触れている。"
   },
   {
@@ -4019,38 +4067,42 @@
    "hi": 2
   },
   {
-   "layout": "card",
-   "lines": [
-    "有田には有田の土や石"
+   "layout": "photo",
+   "img": "met_black_seto_teabowl_tettsui_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：瀬戸黒の茶碗 · 16世紀",
+   "text": {
+    "kicker": "瀬戸には瀬戸の",
+    "title": "有田には有田の土や石"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "絵を描ける土地も"
+   "layout": "photo",
+   "img": "met_arita_hizen_bowl_egret_1639",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：有田の磁器 · 1639年",
+   "text": {
+    "kicker": "白い器に",
+    "title": "絵を描ける土地も"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -4115,38 +4167,34 @@
    "hi": "slow"
   },
   {
-   "layout": "card",
-   "lines": [
-    "描いてみよう"
-   ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto_potter_wheel_1946",
+   "start": 12,
+   "stamp": "参考映像：轆轤 · 1946年",
+   "text": {
+    "kicker": "土をこねる手を",
+    "title": "描いてみよう"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "うわぐすりを試す"
+   "layout": "photo",
+   "img": "met_arita_hizen_bowl_egret_1639",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：有田の磁器 · 1639年",
+   "text": {
+    "kicker": "隣の国から手に入れた",
+    "title": "うわぐすりを試す"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -4226,17 +4274,11 @@
     "言っている。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_ford_potter_turning_bowls_wheel_1919",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -4245,16 +4287,10 @@
     "しれない。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_ford_potter_turning_bowls_wheel_1919",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -4328,17 +4364,11 @@
     "かえって向いていた。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_kyoto_potter_wheel_1946",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -4347,17 +4377,11 @@
     "この説にも弱い所がある。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_kyoto_potter_wheel_1946",
+    "a": 0.34
    },
    "kicker": "説 2 · 土が選ばせた道",
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -4365,16 +4389,10 @@
     "白い焼き物や土を塗った品"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_kyoto_glazing_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -4383,16 +4401,10 @@
     "ほかの道もあったのだ。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_kyoto_glazing_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -4401,22 +4413,27 @@
     "語り尽くせない。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+    "clip": "clip_kyoto_glazing_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chapter",
    "num": "07",
    "title": "すり鉢の誇り",
-   "sub": "説3"
+   "sub": "説3",
+   "bg": {
+    "img": "cma_bizen_jar_combed_shoulder_15_16c",
+    "at": [
+     1280.0,
+     720.0,
+     0
+    ],
+    "span": 1500,
+    "a": 0.4
+   },
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "theories",
@@ -4492,21 +4509,23 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "水や油がしみ出さない"
+   "layout": "photo",
+   "img": "met_bizen_kame_wave_pattern_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 甕 · 16世紀",
+   "text": {
+    "kicker": "大きな甕なら",
+    "title": "水や油がしみ出さない"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -4525,33 +4544,34 @@
    "side": "yaki"
   },
   {
-   "layout": "card",
-   "lines": [
-    "塗る手間を省ければ、",
-    "値段も抑えられる。"
+   "layout": "photo",
+   "img": "cma_bizen_storage_jar_late15c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 3200,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 壺 · 15世紀後半",
+   "text": {
+    "kicker": "塗る手間を省ければ、",
+    "title": "値段も抑えられる。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "photo",
    "img": "setowide",
    "at": [
-    34.6,
-    134.2
+    34.62,
+    133.97
    ],
    "span": [
-    110000,
-    75000
+    90000,
+    72000
    ],
    "rings": [
     {
@@ -4571,85 +4591,92 @@
    "source": "出典：国土地理院（空中写真）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "都や西国の港へ一気に"
+   "layout": "photo",
+   "img": "aic_print_hiroshige_tanokuchi_bizen_1858",
+   "at": [
+    843.0,
+    570.5,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    1652,
+    1420
+   ],
+   "stamp": "広重 · 備前田之口 · 1858",
+   "text": {
+    "kicker": "船に積めば",
+    "title": "都や西国の港へ一気に"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：シカゴ美術館（CC0）",
    "say": "重い甕や壺を船に積めば、みやこや西国の港へ一気に運べる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "備前のすり鉢"
+   "layout": "photo",
+   "img": "aic_print_hiroshige_bizen_yugasan_torii_1853",
+   "at": [
+    801.5,
+    1200.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    1570,
+    1351
+   ],
+   "stamp": "広重 · 備前由加山 · 1853",
+   "text": {
+    "kicker": "各地の遺跡から",
+    "title": "備前のすり鉢"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：シカゴ美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "役に立つことへの自信"
+   "layout": "photo",
+   "img": "cma_bizen_storage_jar_late15c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 壺 · 15世紀後半",
+   "text": {
+    "kicker": "飾りのない姿は",
+    "title": "役に立つことへの自信"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "想像してみたい"
+   "layout": "photo",
+   "img": "aic_print_hiroshige_bizen_yugasan_torii_1853",
+   "at": [
+    801.5,
+    1200.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    1570,
+    1351
+   ],
+   "stamp": "広重 · 備前由加山 · 1853",
+   "text": {
+    "kicker": "港の朝を",
+    "title": "想像してみたい"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：シカゴ美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "買い手が疑わしそうに"
-   ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_inland_sea_cargo_boats_hiroshima_1946",
+   "start": 0,
+   "stamp": "参考映像：瀬戸内 · 1946年",
+   "text": {
+    "kicker": "船べりに積まれたすり鉢",
+    "title": "買い手が疑わしそうに"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -4679,20 +4706,15 @@
    "by": 820
   },
   {
-   "layout": "card",
-   "lines": [
-    "板の上へ転がしてみせた"
-   ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_inland_sea_cargo_boats_hiroshima_1946",
+   "start": 25,
+   "stamp": "参考映像：瀬戸内 · 1946年",
+   "text": {
+    "kicker": "船乗りが1つを取り",
+    "title": "板の上へ転がしてみせた"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -4728,31 +4750,29 @@
     "財布のひもを緩めた。"
    ],
    "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+    "clip": "clip_inland_sea_cargo_boats_hiroshima_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "腕だけでなく度胸も"
+   "layout": "photo",
+   "img": "met_bizen_kame_wave_pattern_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 甕 · 16世紀",
+   "text": {
+    "kicker": "大きな甕を焼くには",
+    "title": "腕だけでなく度胸も"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -4803,37 +4823,42 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "丈夫さの代名詞に"
+   "layout": "photo",
+   "img": "cma_bizen_jar_combed_shoulder_15_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 壺 · 15〜16世紀",
+   "text": {
+    "kicker": "備前の名は",
+    "title": "丈夫さの代名詞に"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "塗らない肌は、",
-    "ごまかしのきかない肌でもあった。"
+   "layout": "photo",
+   "img": "met_bizen_mizusashi_seed_jar_16c_base",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 水指の底 · 16世紀",
+   "text": {
+    "kicker": "塗らない肌は、",
+    "title": "ごまかしのきかない肌でもあった。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
@@ -4842,16 +4867,11 @@
     "この説だけでは足りない。"
    ],
    "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+    "clip": "clip_inland_sea_cargo_boats_hiroshima_1946",
+    "a": 0.34
    },
    "kicker": "説 3 · すり鉢の誇り",
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -4860,50 +4880,49 @@
     "塗らない理由にはなる。"
    ],
    "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
+    "clip": "clip_inland_sea_cargo_boats_hiroshima_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "にちようひんとしての誇りは、塗らない理由にはなる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "だが、赤い線を狙って出す",
-    "理由にはならない。"
+   "layout": "photo",
+   "img": "cma_bizen_tea_storage_jar_hidasuki_c1600",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 茶壺 · 1600年ごろ",
+   "text": {
+    "kicker": "だが、赤い線を狙って出す",
+    "title": "理由にはならない。"
    },
-   "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "軽くて白い磁器が広まる"
+   "layout": "photo",
+   "img": "met_arita_hizen_bowl_egret_1639",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：有田の磁器 · 1639年",
+   "text": {
+    "kicker": "江戸時代に",
+    "title": "軽くて白い磁器が広まる"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：メトロポリタン美術館（CC0）",
    "say": "しかも江戸時代に軽くて白い磁器が広まると、備前のにちようひんは押されていった。"
   },
   {
@@ -4913,21 +4932,27 @@
     "永遠の武器ではなかった。"
    ],
    "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+    "clip": "clip_inland_sea_cargo_boats_hiroshima_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chapter",
    "num": "08",
    "title": "茶人の目",
-   "sub": "説4"
+   "sub": "説4",
+   "bg": {
+    "img": "met_print_tea_ceremony_utensils_surimono",
+    "at": [
+     1200.0,
+     920.5,
+     0
+    ],
+    "span": 1500,
+    "a": 0.4
+   },
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "theories",
@@ -4960,114 +4985,130 @@
     "中国から来た華やかな器"
    ],
    "bg": {
-    "img": "setowide",
+    "img": "met_print_tea_ceremony_utensils_surimono",
     "at": [
-     34.6,
-     134.2
+     1200.0,
+     920.5,
+     0
     ],
-    "span": 110000,
+    "span": 1500,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "美しさを見いだす"
+   "layout": "photo",
+   "img": "met_shigaraki_large_storage_jar_15c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：信楽焼 壺 · 15世紀",
+   "text": {
+    "kicker": "備前や信楽の素朴な器に",
+    "title": "美しさを見いだす"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "備前の名を書き残した1人"
+   "layout": "photo",
+   "img": "met_print_tea_ceremony_utensils_surimono",
+   "at": [
+    1200.0,
+    920.5,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "茶道具（摺物）",
+   "text": {
+    "kicker": "わび茶の祖 村田珠光",
+    "title": "備前の名を書き残した1人"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "完全に整ったものではなく、",
-    "どこか足りないものに心を寄せる。"
+   "layout": "photo",
+   "img": "met_black_seto_teabowl_tettsui_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：瀬戸黒の茶碗 · 16世紀",
+   "text": {
+    "kicker": "完全に整ったものではなく、",
+    "title": "どこか足りないものに心を寄せる。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "新しい物差しが",
-    "生まれた。"
+   "layout": "photo",
+   "img": "cma_karatsu_tea_bowl_c1600",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：唐津焼 · 1600年頃",
+   "text": {
+    "kicker": "新しい物差しが",
+    "title": "生まれた。"
    },
-   "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "茶の湯の水差しや花入れ"
+   "layout": "photo",
+   "img": "met_bizen_mizusashi_seed_jar_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 水指 · 16世紀",
+   "text": {
+    "kicker": "桃山時代",
+    "title": "茶の湯の水差しや花入れ"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "名品が残る"
+   "layout": "photo",
+   "img": "cma_bizen_plate_hidasuki_late16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 緋襷の皿 · 16世紀",
+   "text": {
+    "kicker": "ひだすきを見どころとした",
+    "title": "名品が残る"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -5096,20 +5137,23 @@
    "hida": 1
   },
   {
-   "layout": "card",
-   "lines": [
-    "思い描いてみよう"
+   "layout": "photo",
+   "img": "met_bizen_mizusashi_seed_jar_16c_view2",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 水指 · 16世紀",
+   "text": {
+    "kicker": "茶室の薄明かりを",
+    "title": "思い描いてみよう"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -5181,38 +5225,42 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "客は身をかがめ、",
-    "長いこと何も言わない。"
+   "layout": "photo",
+   "img": "met_bizen_chaire_tea_caddy_17c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 茶入 · 17世紀",
+   "text": {
+    "kicker": "客は身をかがめ、",
+    "title": "長いこと何も言わない。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "これは",
-    "どなたの絵ですか。"
+   "layout": "photo",
+   "img": "cma_bizen_plate_hidasuki_late16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 緋襷の皿 · 16世紀",
+   "text": {
+    "kicker": "これは",
+    "title": "どなたの絵ですか。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "card",
@@ -5221,16 +5269,17 @@
     "描きました。"
    ],
    "bg": {
-    "img": "setowide",
+    "img": "cma_bizen_plate_hidasuki_late16c",
     "at": [
-     34.6,
-     134.2
+     1280.0,
+     720.0,
+     0
     ],
-    "span": 110000,
+    "span": 2508,
     "a": 0.3
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -5281,54 +5330,61 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "予想のつかなさ"
+   "layout": "photo",
+   "img": "cma_bizen_tea_storage_jar_hidasuki_c1600",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 茶壺 · 1600年ごろ",
+   "text": {
+    "kicker": "茶人たちが愛したのは",
+    "title": "予想のつかなさ"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "人が作り、",
-    "火が仕上げる。"
+   "layout": "photo",
+   "img": "met_bizen_water_pot_c1625",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 水指 · 1625年ごろ",
+   "text": {
+    "kicker": "人が作り、",
+    "title": "火が仕上げる。"
    },
-   "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "静かな茶室に似合った"
+   "layout": "photo",
+   "img": "met_bizen_mizusashi_seed_jar_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 水指 · 16世紀",
+   "text": {
+    "kicker": "手柄を半分だけ炎に譲る器",
+    "title": "静かな茶室に似合った"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：メトロポリタン美術館（CC0）",
    "say": "つくりての手柄を半分だけ炎に譲るような器が、静かな茶室によく似合った。"
   },
   {
@@ -5338,16 +5394,17 @@
     "疑問はある。"
    ],
    "bg": {
-    "img": "setowide",
+    "img": "met_bizen_mizusashi_seed_jar_16c",
     "at": [
-     34.6,
-     134.2
+     1280.0,
+     720.0,
+     0
     ],
-    "span": 110000,
+    "span": 2508,
     "a": 0.3
    },
    "kicker": "説 4 · 茶人の目",
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "timeline",
@@ -5404,20 +5461,15 @@
    "fmt": "year"
   },
   {
-   "layout": "card",
-   "lines": [
-    "窯の火は消えなかった"
-   ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_stoking_open_fires_charcoal_works_1946",
+   "start": 26,
+   "stamp": "参考映像：薪の火 · 1946年",
+   "text": {
+    "kicker": "茶の湯の流行が去った後も",
+    "title": "窯の火は消えなかった"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5426,15 +5478,10 @@
     "火をともしたのは別の誰か。"
    ],
    "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
+    "clip": "clip_stoking_open_fires_charcoal_works_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -5518,15 +5565,10 @@
     "残っていない。"
    ],
    "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
+    "clip": "clip_stoking_open_fires_charcoal_works_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5535,15 +5577,10 @@
     "喜んだのか、しくじったと思ったのか。"
    ],
    "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
+    "clip": "clip_stoking_open_fires_charcoal_works_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5552,15 +5589,10 @@
     "空白のままかもしれない。"
    ],
    "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
+    "clip": "clip_stoking_open_fires_charcoal_works_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5569,16 +5601,11 @@
     "まだ解明されていない。"
    ],
    "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
+    "clip": "clip_stoking_open_fires_charcoal_works_1946",
     "a": 0.3
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5587,15 +5614,10 @@
     "言えることの全てである。"
    ],
    "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 110000,
+    "clip": "clip_stoking_open_fires_charcoal_works_1946",
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chapter",
@@ -5605,62 +5627,70 @@
    "bg": {
     "img": "setowide",
     "at": [
-     34.6,
-     134.2
+     34.62,
+     133.97
     ],
-    "span": 120000,
+    "span": 88000,
     "a": 0.4
    },
    "source": "出典：国土地理院（空中写真）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "備前焼は、",
-    "1度は消えかけた焼き物でもある。"
+   "layout": "photo",
+   "img": "cma_bizen_double_gourd_jar_18_19c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 120000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 瓢形の瓶 · 18世紀",
+   "text": {
+    "kicker": "備前焼は、",
+    "title": "1度は消えかけた焼き物でもある。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "食卓には軽くて白い磁器"
+   "layout": "photo",
+   "img": "met_arita_hizen_bowl_egret_1639",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 120000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：有田の磁器 · 1639年",
+   "text": {
+    "kicker": "江戸時代の後半から",
+    "title": "食卓には軽くて白い磁器"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "土管や瓦を焼いて暮らしをつなぐ"
+   "layout": "photo",
+   "img": "aic_print_hiroshige_tile_kilns_sumida_1857",
+   "at": [
+    810.5,
+    1200.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 120000,
-    "a": 0.3
+   "span": [
+    1588,
+    1366
+   ],
+   "stamp": "広重 · 瓦窯の煙 · 1857年",
+   "text": {
+    "kicker": "明治には",
+    "title": "土管や瓦を焼いて暮らしをつなぐ"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：シカゴ美術館（CC0）"
   },
   {
    "layout": "card",
@@ -5669,32 +5699,35 @@
     "その勘どころは忘れられていった。"
    ],
    "bg": {
-    "img": "setowide",
+    "img": "aic_print_hiroshige_tile_kilns_sumida_1857",
     "at": [
-     34.6,
-     134.2
+     810.5,
+     1200.0,
+     0
     ],
-    "span": 120000,
+    "span": 1588,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：シカゴ美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "流れが変わったのは",
-    "昭和である。"
+   "layout": "photo",
+   "img": "met_print_hiroshige_mount_yuga_bizen_1858",
+   "at": [
+    1200.0,
+    822.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 120000,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "広重 · 備前由加山 · 1858",
+   "text": {
+    "kicker": "流れが変わったのは",
+    "title": "昭和である。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "timeline",
@@ -5719,12 +5752,12 @@
    "layout": "photo",
    "img": "setowide",
    "at": [
-    34.6,
-    134.2
+    34.62,
+    133.97
    ],
    "span": [
-    90000,
-    60000
+    88000,
+    66000
    ],
    "text": {
     "kicker": "海の底で長い時を過ごした器",
@@ -5733,20 +5766,23 @@
    "source": "出典：国土地理院（空中写真）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "桃山の備前へ帰ろう"
+   "layout": "photo",
+   "img": "met_bizen_mizusashi_seed_jar_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 90000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 水指 · 16世紀",
+   "text": {
+    "kicker": "それを手本に",
+    "title": "桃山の備前へ帰ろう"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
@@ -5755,32 +5791,28 @@
     "という陶工。"
    ],
    "bg": {
-    "img": "setowide",
+    "img": "met_bizen_mizusashi_seed_jar_16c",
     "at": [
-     34.6,
-     134.2
+     1280.0,
+     720.0,
+     0
     ],
-    "span": 90000,
+    "span": 2508,
     "a": 0.3
    },
    "gold": 0,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "昔の肌を追い求めた"
-   ],
-   "bg": {
-    "img": "setowide",
-    "at": [
-     34.6,
-     134.2
-    ],
-    "span": 90000,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto_potter_wheel_1946",
+   "start": 24,
+   "stamp": "参考映像：轆轤 · 1946年",
+   "text": {
+    "kicker": "土を選び直し、焚き方を探り",
+    "title": "昔の肌を追い求めた"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -5813,8 +5845,7 @@
    "img": "imbeair",
    "at": [
     34.7386,
-    134.1611,
-    0
+    134.1611
    ],
    "span": [
     2600,
@@ -5879,8 +5910,7 @@
    "img": "imbeair",
    "at": [
     34.7386,
-    134.1611,
-    0
+    134.1611
    ],
    "span": [
     2200,
@@ -5898,8 +5928,7 @@
    "img": "imbeair",
    "at": [
     34.7386,
-    134.1611,
-    0
+    134.1611
    ],
    "span": [
     2000,
@@ -5914,38 +5943,43 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "肌の景色を見比べる"
+   "layout": "photo",
+   "img": "met_bizen_kame_wave_pattern_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 2000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 甕 · 16世紀",
+   "text": {
+    "kicker": "器を手に取り",
+    "title": "肌の景色を見比べる"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "選ぶ時間もまた長く"
+   "layout": "photo",
+   "img": "met_bizen_kame_wave_pattern_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 2000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 甕 · 16世紀",
+   "text": {
+    "kicker": "同じものが2つとない",
+    "title": "選ぶ時間もまた長く"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）",
+   "cont": true
   },
   {
    "layout": "card",
@@ -5954,16 +5988,10 @@
     "平らではない。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 2000,
-    "a": 0.3
+    "clip": "clip_japan_terraced_fields_straw_stacks_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -6021,21 +6049,23 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "先人の肌に近づける工夫"
+   "layout": "photo",
+   "img": "met_bizen_tokkuri_sake_bottle_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 2000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 徳利 · 16世紀",
+   "text": {
+    "kicker": "性質の違う土を合わせ",
+    "title": "先人の肌に近づける工夫"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：メトロポリタン美術館（CC0）",
    "say": "つくりてたちは性質の違う土を合わせ、先人の肌に近づけようと工夫を続けている。"
   },
   {
@@ -6155,22 +6185,23 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "思いどおりにならなかったことを",
-    "思い出す。"
+   "layout": "photo",
+   "img": "aic_tamba_ware_jar_15c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 2000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考：丹波焼 壺 · 15世紀",
+   "text": {
+    "kicker": "思いどおりにならなかったことを",
+    "title": "思い出す。"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：シカゴ美術館（CC0）"
   },
   {
    "layout": "card",
@@ -6179,16 +6210,16 @@
     "柱の傷。"
    ],
    "bg": {
-    "img": "imbeair",
+    "img": "aic_tamba_ware_jar_15c",
     "at": [
-     34.7386,
-     134.1611,
+     1280.0,
+     720.0,
      0
     ],
-    "span": 2000,
+    "span": 2508,
     "a": 0.3
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：シカゴ美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -6219,40 +6250,42 @@
    "by": 820
   },
   {
-   "layout": "card",
-   "lines": [
-    "消したかった跡が、",
-    "かけがえのない印に見えてくる。"
+   "layout": "photo",
+   "img": "met_bizen_kame_wave_pattern_16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 2000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 甕 · 16世紀",
+   "text": {
+    "kicker": "消したかった跡が、",
+    "title": "かけがえのない印に見えてくる。"
    },
-   "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "人の目の中で美しくなった"
+   "layout": "photo",
+   "img": "cma_bizen_plate_hidasuki_late16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 2000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 緋襷の皿 · 16世紀",
+   "text": {
+    "kicker": "ひだすきの赤も",
+    "title": "人の目の中で美しくなった"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "card",
@@ -6261,16 +6294,10 @@
     "言わなくてもよいのだろう。"
    ],
    "bg": {
-    "img": "imbeair",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 2000,
-    "a": 0.3
+    "clip": "clip_japan_harvest_threshing_straw_1946",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bizen",
@@ -6464,21 +6491,23 @@
    "sub": "備前焼をお使いのかた、焼き物作りの経験があるかた"
   },
   {
-   "layout": "card",
-   "lines": [
-    "明るい所で眺めてみてください"
+   "layout": "photo",
+   "img": "cma_bizen_storage_jar_late15c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 2000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 壺 · 15世紀後半",
+   "text": {
+    "kicker": "食器棚の奥の茶色い器",
+    "title": "明るい所で眺めてみてください"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
    "layout": "bizen",
@@ -6512,21 +6541,23 @@
    "sub": "次の物語をつむぐ力になります"
   },
   {
-   "layout": "card",
-   "lines": [
-    "次の謎でお会いしましょう"
+   "layout": "photo",
+   "img": "cma_bizen_plate_hidasuki_late16c",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "imbeair",
-    "at": [
-     34.7386,
-     134.1611,
-     0
-    ],
-    "span": 2000,
-    "a": 0.3
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "備前焼 緋襷の皿 · 16世紀",
+   "text": {
+    "kicker": "それではまた",
+    "title": "次の謎でお会いしましょう"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：クリーブランド美術館（CC0）"
   }
  ]
 }

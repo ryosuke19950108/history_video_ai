@@ -31,7 +31,10 @@ def P(img, at=None, span=(1500, 1350), **kw): return {'layout': 'photo', 'img': 
 def FULL(k): return min(A[k]['w'] * .98, A[k]['h'] * 16 / 9 * .98) if k in A and A[k]['z'] is None else 1500
 def CB(key, a=.34): return {'clip': key, 'a': a}   # a film clip faintly behind a card
 def CLIP(key, start=0, **kw): return {'layout': 'clip', 'clip': key, 'start': start, **kw}   # a public-domain / CC0 film clip (assets/clips/<key>/)
-def PF(img, z0=1.0, z1=.86, **kw): f = FULL(img); return P(img, None, (int(f * z0), int(f * z1)), **kw)
+def OBJ(k): return k in A and A[k]['z'] is None and k.split('_')[0] in ('met', 'cma', 'aic') and not any(w in k for w in ('print', 'screen', 'zeshin'))
+def PF(img, z0=1.0, z1=.86, **kw):
+    f = FULL(img)
+    return P(img, None, (int(f * z0), int(f * z1)), **kw)
 def T(kicker=None, title=None, number=None, unit=None, caption=None, **kw): return {k: v for k, v in dict(kicker=kicker, title=title, number=number, unit=unit, caption=caption, **kw).items() if v is not None}
 def CARD(*lines, bg=None, **kw): return {'layout': 'card', 'lines': list(lines), 'bg': bg, **kw}
 def CH(num, title, sub, bg): return {'layout': 'chapter', 'num': num, 'title': title, 'sub': sub, 'bg': bg}
@@ -93,7 +96,7 @@ S = [
  pot('淡い土の肌の上を', ('緋色の筋が斜めに横切る', 1), **HIDA),
  PH('hida2', text=T('筆で描いたように見えるが', '筆は使っていない')),
  pot(('描いたのは藁', 1), kind='vase', tone='pale', straw=1),
- CL('rice', text=T('田んぼで刈り取った', 'あの稲の藁')),
+ CL('harvest', text=T('田んぼで刈り取った', 'あの稲の藁')),
  CARD('藁は赤くない。', '土も赤くない。'),
  kiln(k='窯の中（断面の模式図）', labels=[LB('2週間近く炎に包まれ', 200, 300, s=40), LB('1200度を超える熱', 200, 364, s=40, hi=1)]),
  pot(('火が入れば', 0), ('藁はたちまち燃え尽きる', 1), kind='vase', tone='pale', straw=1, burn=1, glow=.8),
@@ -103,7 +106,7 @@ S = [
  PH('hida', text=T('この不思議な模様を', 'ひだすきと呼んできた')),
  CARD('緋色の', 'たすき。', gold=1),
  PH('kimono', text=T('着物の袖をくくる', '細い紐に見立てた')),
- P('imbewide', IMBE + [0], (9000, 6000), rings=[PL(IMBE, '備前市伊部', 1, r=70)], text=T('岡山県の備前', 'およそ800年')),
+ P('imbewide', IMBE, (9000, 6000), rings=[PL(IMBE, '備前市伊部', 1, r=70)], text=T('岡山県の備前', 'およそ800年')),
  PH('glazed', text=T('色とりどりの器が出回っても', '土と炎だけの器を焼き続けた')),
  CARD('なぜ', '塗らなかったのか。'),
  CARD('藁の赤は', 'どうやって生まれたのか。'),
@@ -157,7 +160,7 @@ S = [
  htl([E450, hi_(E550)]),
  CARD('やがて都の好みが変わり、', '須恵器の窯は姿を消していった。'),
  CARD('ところが備前の人々は、', '焼く技を手放さなかった。', gold=1),
- P('imbewide', IMBE + [0], (12000, 8000), rings=[PL(IMBE, '伊部', 1, r=70)], text=T('平安時代の終わりごろ', '伊部の里で新しい焼き物')),
+ P('imbewide', IMBE, (12000, 8000), rings=[PL(IMBE, '伊部', 1, r=70)], text=T('平安時代の終わりごろ', '伊部の里で新しい焼き物')),
  PH('suribachi', text=T('壺と甕とすり鉢が', '主役になっていった')),
  htl([E450, E550, E1150, hi_(E1250)]),
  pot('鎌倉時代の前半まで', ('須恵器に近い灰色', 1), kind='jar', tone='brown', sangiri=1),
@@ -170,11 +173,11 @@ S = [
  pot('白っぽい肌の上だからこそ', ('緋色の線が際立つ', 1), **HIDA),
  PH('kame', text=T('中世の備前焼は', '暮らしの道具')),
  ROWS('暮らしの道具', [('甕', '水をためる'), ('壺', '種もみをしまう'), ('すり鉢', '味噌をする')]),
- P('setowide', [34.6, 134.2], (120000, 80000), rings=[PL(IMBE, '伊部', 1, r=40)], text=T('丈夫だという評判が広まり', '港から船で各地へ')),
+ P('setowide', [34.62, 133.97], (90000, 72000), rings=[PL(IMBE, '伊部', 1, r=40)], text=T('丈夫だという評判が広まり', '港から船で各地へ')),
  PH('suribachi', text=T('投げても割れぬ', '備前すり鉢')),
  CARD('そんな言葉が', '今も伝わっている。'),
  htl([E450, E550, E1150, E1250, hi_(E1550)]),
- P('ogama', OGAMA + [0], (300, 200), text=T('国史跡 伊部南大窯跡', number='53', unit='m超')),
+ P('ogama', OGAMA, (300, 200), text=T('国史跡 伊部南大窯跡', number='53', unit='m超')),
  kiln(len='幅 5mほど', k='伊部南大窯（模式図）'),
  kiln(len='53m超', k='伊部南大窯（模式図）', labels=[LB('部屋を分けない1つながりの窯', 200, 300, s=38), LB('国内で最大の規模', 200, 364, s=38, hi=1)]),
  kiln(stackpots=1, k='伊部南大窯（模式図）', labels=[LB('里じゅうの器が詰め込まれ', 200, 300, s=38), LB('ともに焼かれた', 200, 364, s=38, hi=1)]),
@@ -188,7 +191,7 @@ S = [
  strata(hi=2, labels=[LB('備前焼の土 ひよせ', 260, 272, s=40, hi=1)]),
  strata(dig=1, labels=[LB('冬の田を掘り返し、砂の層を除くと黒い粘土', 260, 900, s=34)]),
  strata(thick=1, labels=[LB('厚さはわずか数十センチ', 260, 900, s=34, hi=1)]),
- CL('rice', text=T('埋め戻し', '春にはまた田植え')),
+ CL('rice', start=20, text=T('埋め戻し', '春にはまた田植え')),
  CARD('この粘土の生い立ちが', '驚くほど古い。'),
  jomon(),
  jomon(labels=[LB('今より海が陸の奥まで', 260, 900, s=34)]),
@@ -209,17 +212,17 @@ S = [
  kiln(stackpots=1, fire=0, k='窯詰め（模式図）', labels=[LB('1つずつ場所を決めていく', 200, 300, s=38)]),
  kiln(stackpots=1, fire=0, k='窯詰め（模式図）', labels=[LB('詰め終えるまで何日も', 200, 300, s=38)]),
  CARD('火をつける前に、', '勝負の半分は決まっている。'),
- CL('firing', text=T('火を入れたら', 'あせってはならない')),
+ CL('firing', start=6, text=T('火を入れたら', 'あせってはならない')),
  glaze(side='yaki', shrink=1, labels=[LB('熱に弱く、焼くと大きく縮む', 200, 300, s=34)]),
  CARD('急に熱すれば、', 'ひびが入って割れてしまう。'),
  curve(hi='slow'),
  curve(hi='hold', labels=[LB('1200度あたりまで', 1300, 150, s=34, hi=1)]),
  PH('pine', text=T('燃料は', '脂の多い赤松')),
  curve(hi='hold', labels=[LB('昼も夜も交代で', 1300, 150, s=34), LB('10日から14日', 1300, 214, s=40, hi=1)]),
- CL('firing2', text=T('炎の色と煙の勢いから', '窯の中を読む')),
+ CL('firing2', start=3, text=T('炎の色と煙の勢いから', '窯の中を読む')),
  kiln(labels=[LB('薪の間隔が乱れれば', 200, 300, s=38), LB('温度は上下する', 200, 364, s=38, hi=1)]),
- CL('firing', text=T('夜更けの里に', '薪のはぜる音だけ')),
- CL('firing2', text=T('10日を超える夜を', '交代で越していく')),
+ CL('firing', start=14, text=T('夜更けの里に', '薪のはぜる音だけ')),
+ CL('firing2', start=18, text=T('10日を超える夜を', '交代で越していく')),
  CARD('年に1度か2度しかない、', '失敗の許されない時間。'),
  kiln(cool=1, labels=[LB('焚き終えても', 200, 300, s=38), LB('すぐには開けられない', 200, 364, s=38, hi=1)]),
  curve(hi='cool'),
@@ -252,7 +255,7 @@ S = [
  curve(hi='cool', labels=[LB('窯を閉じて待つ時間に', 1300, 150, s=34), LB('赤は育っていた', 1300, 214, s=40, hi=1)]),
  CARD('高い熱の中でも', '色あせない赤。'),
  micro(4, 'ごく小さな結晶が', ('規則正しく並ぶ', 1)),
- CL('rice', text=T('最先端の材料のような話', '描いたのは田んぼの藁')),
+ CL('harvest', start=12, text=T('最先端の材料のような話', '描いたのは田んぼの藁')),
  PH('hida2', text=T('1本の線が', '今の科学者を夢中にさせた')),
  CARD('仕組みは', '見えてきた。'),
  CARD('しかし、これは', '答えの半分でしかない。', gold=1),
@@ -270,7 +273,7 @@ S = [
  micro(1, '藁の成分と土の鉄', ('初めは誰も狙っていない', 1)),
  kiln(stackpots=1, labels=[LB('1度にたくさんの器を焼く', 200, 300, s=38)]),
  stack(labels=lbs('甕の中に鉢', '鉢の中に皿', ('重ねて焼く', 1))),
- CL('firing', text=T('薪も人手も', '無駄にしない知恵')),
+ CL('firing', start=22, text=T('薪も人手も', '無駄にしない知恵')),
  stack(labels=lbs('重ねるほど', ('挟む藁も増える', 1))),
  stack(red=1, labels=lbs('赤い跡は', ('あちこちの器に', 1))),
  CARD('窯出しの朝を', '思い浮かべてみたい。'),
@@ -282,7 +285,7 @@ S = [
  pot('少年はしばらく', ('指で赤い筋をなぞった', 1), kind='plate', tone='pale', hida=1, h=300, by=760, lines=[[-.6, .45, .6, .3]]),
  PH('straw', text=T('藁は', '里の暮らしのどこにでも')),
  PH('straw2', text=T('縄に、草履に', '屋根や壁にも')),
- CL('rice', text=T('米を作る里なら', '秋には山のように')),
+ CL('stacks', text=T('米を作る里なら', '秋には山のように')),
  PH('rice', text=T('足もとにあったものが', '生んだ赤')),
  CARD('この偶然は', '起きるべくして起きた？'),
  WEAKC(1, '詰め物のいたずら'),
@@ -302,7 +305,7 @@ S = [
  strata(hi=2, labels=[LB('備前の足もとにあったのは', 260, 272, s=40), LB('縮みやすく気難しい黒い泥', 260, 330, s=40, hi=1)]),
  glaze(side='yaki', labels=[LB('それならば、塗らずに焼き締めるしかない', 200, 300, s=34, hi=1)]),
  curve(hi='slow', labels=[LB('長く焼く方法も', 1300, 150, s=34), LB('土を割らずに仕上げる工夫', 1300, 214, s=34, hi=1)]),
- CL('wheel', text=T('土をこねる手を', '描いてみよう')),
+ CL('wheel', start=12, text=T('土をこねる手を', '描いてみよう')),
  PH('glazed', text=T('隣の国から手に入れた', 'うわぐすりを試す')),
  glaze(side='glaze', shrink=1, labels=[LB('肌がまだらに縮れていた', 200, 300, s=34)]),
  pot('隣の塗らない1つは', ('何事もなかったように', 1), kind='bowl', tone='brown', h=420, by=820),
@@ -318,21 +321,21 @@ S = [
  CARD('工夫すれば、', 'ほかの道もあったのだ。'),
  CARD('できなかったという理由だけでは', '語り尽くせない。'),
  # 07 すり鉢の誇り (224-250)
- CH('07', 'すり鉢の誇り', '説3', B('suribachi', None, 1500, .4)),
+ CH('07', 'すり鉢の誇り', '説3', B('kame2', None, 1500, .4)),
  th4(hi=2),
  pot(('美しさよりも硬さ', 1), kind='suribachi', tone='brown', h=420, by=820, k='すり鉢（模式図）'),
  pot('すり続けても', ('すり減らず欠けない', 1), kind='suribachi', tone='brown', h=420, by=820, k='すり鉢（模式図）'),
  PH('kame', text=T('大きな甕なら', '水や油がしみ出さない')),
  glaze(side='yaki', labels=[LB('うわぐすりがなくても、その役目を果たせた', 200, 300, s=34, hi=1)]),
  CARD('塗る手間を省ければ、', '値段も抑えられる。'),
- P('setowide', [34.6, 134.2], (110000, 75000), rings=[PL(IMBE, '伊部', 1, r=40)], text=T('瀬戸内海に', '近いことも幸いした')),
+ P('setowide', [34.62, 133.97], (90000, 72000), rings=[PL(IMBE, '伊部', 1, r=40)], text=T('瀬戸内海に', '近いことも幸いした')),
  PH('port', text=T('船に積めば', '都や西国の港へ一気に')),
  PH('suribachi', text=T('各地の遺跡から', '備前のすり鉢')),
  PH('tsubo', text=T('飾りのない姿は', '役に立つことへの自信')),
  PH('port2', text=T('港の朝を', '想像してみたい')),
  CL('harbor', text=T('船べりに積まれたすり鉢', '買い手が疑わしそうに')),
  pot('塗りも絵もない', ('ただの茶色い鉢', 1), kind='suribachi', tone='brown', h=420, by=820, k='すり鉢（模式図）'),
- CL('harbor', text=T('船乗りが1つを取り', '板の上へ転がしてみせた')),
+ CL('harbor', start=25, text=T('船乗りが1つを取り', '板の上へ転がしてみせた')),
  pot('鈍い音がして', ('欠けもせずに止まる', 1), kind='suribachi', tone='brown', h=420, by=820, k='すり鉢（模式図）'),
  CARD('男は黙って', '財布のひもを緩めた。'),
  PH('kame', text=T('大きな甕を焼くには', '腕だけでなく度胸も')),
@@ -369,7 +372,7 @@ S = [
  PH('mizusashi', text=T('手柄を半分だけ炎に譲る器', '静かな茶室に似合った')),
  CARD('この説にも', '疑問はある。', kicker='説 4 · 茶人の目'),
  htl([E450, E550, hi_(E1150), hi_(E1250), E1550, E1590]),
- CL('firing2', text=T('茶の湯の流行が去った後も', '窯の火は消えなかった')),
+ CL('firing2', start=26, text=T('茶の湯の流行が去った後も', '窯の火は消えなかった')),
  CARD('茶人の目は光を当てたが、', '火をともしたのは別の誰か。'),
  th4(hi=[0, 1]),
  th4(hi=[2, 3]),
@@ -380,22 +383,22 @@ S = [
  CARD('諸説あり、', 'まだ解明されていない。', gold=1),
  CARD('これが今、誠実に', '言えることの全てである。'),
  # 09 海から戻った手本 (284-318)
- CH('09', '海から戻った手本', '消えかけた焼き物', B('setowide', [34.6, 134.2], 120000, .4)),
+ CH('09', '海から戻った手本', '消えかけた焼き物', B('setowide', [34.62, 133.97], 88000, .4)),
  CARD('備前焼は、', '1度は消えかけた焼き物でもある。'),
  PH('arita2', text=T('江戸時代の後半から', '食卓には軽くて白い磁器')),
  PH('tiles', text=T('明治には', '土管や瓦を焼いて暮らしをつなぐ')),
  CARD('桃山の器をどう焼いたのか、', 'その勘どころは忘れられていった。'),
  CARD('流れが変わったのは', '昭和である。'),
  mtl([hi_(M40)]),
- P('setowide', [34.6, 134.2], (90000, 60000), text=T('海の底で長い時を過ごした器', 'かつての窯の力を物語る')),
+ P('setowide', [34.62, 133.97], (88000, 66000), text=T('海の底で長い時を過ごした器', 'かつての窯の力を物語る')),
  PH('mizusashi', text=T('それを手本に', '桃山の備前へ帰ろう')),
  CARD('金重陶陽', 'という陶工。', gold=0),
- CL('wheel', text=T('土を選び直し、焚き方を探り', '昔の肌を追い求めた')),
+ CL('wheel', start=24, text=T('土を選び直し、焚き方を探り', '昔の肌を追い求めた')),
  mtl([M40, hi_(M56)]),
- P('imbeair', IMBE + [0], (2600, 1700), rings=[PL(IMBE, '伊部', 1, r=60)], text=T('20余りの窯元', number='250', unit='人以上', note='作り手（2005年の資料）')),
+ P('imbeair', IMBE, (2600, 1700), rings=[PL(IMBE, '伊部', 1, r=60)], text=T('20余りの窯元', number='250', unit='人以上', note='作り手（2005年の資料）')),
  mtl([M40, M56, hi_(M17)]),
- P('imbeair', IMBE + [0], (2200, 1500), text=T('秋の伊部', '備前焼まつり')),
- P('imbeair', IMBE + [0], (2000, 1300), text=T(number='10', unit='万人ほど', caption='多い年の人出')),
+ P('imbeair', IMBE, (2200, 1500), text=T('秋の伊部', '備前焼まつり')),
+ P('imbeair', IMBE, (2000, 1300), text=T(number='10', unit='万人ほど', caption='多い年の人出')),
  PH('kame', text=T('器を手に取り', '肌の景色を見比べる')),
  PH('hida3', text=T('同じものが2つとない', '選ぶ時間もまた長く')),
  CARD('それでも先行きは', '平らではない。'),
@@ -430,6 +433,15 @@ S = [
 R = {}
 STAMP = {}
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'roles.py'), encoding='utf-8').read())
+# more pictures (owner's note: brighter, more photos that match the words): line number → picture role, the card's words kept as the caption
+EXTRA = {14: 'hida3', 21: 'harimaze', 22: 'gakutei', 42: 'tiles', 55: 'goma3', 66: 'sue3', 67: 'tsubo2', 69: 'kame2', 83: 'speciality', 90: 'potters', 91: 'kilns',
+         138: 'hida', 159: 'hida3', 165: 'chaire', 166: 'arita', 191: 'straw', 192: 'sparrow', 230: 'tsubo', 233: 'port2', 245: 'mizubase', 248: 'hida2',
+         256: 'seto', 257: 'karatsu', 264: 'chaire2', 265: 'hida', 270: 'goma', 285: 'gourd', 289: 'yuga', 311: 'tamba', 314: 'hida3'}
+for n, role in EXTRA.items():
+    c = S[n - 1]
+    if '_role' in c: print('role', n, c['_role'], '->', role); c['_role'] = role; continue
+    assert c['layout'] == 'card', (n, c['layout']); ls = [l if isinstance(l, str) else l[0] for l in c['lines']]
+    S[n - 1] = PH(role, text=T(*ls[:2]) if len(ls) > 1 else T(None, ls[0]))
 def pick(role):
     k = R.get(role, role)
     while k in R and R[k] != k: k = R[k]
@@ -443,7 +455,8 @@ for i, s in enumerate(S):
     if isinstance(S[i].get('bg'), dict) and str(S[i]['bg'].get('clip', '')).startswith('X_'): S[i]['bg'] = dict(S[i]['bg'], clip=pick(S[i]['bg']['clip'][2:])) if 'clip:' + pick(S[i]['bg']['clip'][2:]) in A else None
     if isinstance(S[i].get('bg'), dict) and S[i]['bg'].get('img') and S[i]['bg']['img'] not in A: S[i]['bg'] = dict(S[i]['bg'], img=pick(S[i]['bg']['img'])) if pick(S[i]['bg']['img']) in A else None
 # cards over moving film (owner's note: real footage, not only stills) — line number → clip role
-BGCLIP = {}
+BGCLIP = {118: 'saggar', 121: 'firing', 130: 'firing', 173: 'saggar', 181: 'saggar', 185: 'saggar', 186: 'saggar', 214: 'clay', 215: 'clay', 219: 'wheel',
+          220: 'wheel', 221: 'glazing', 222: 'glazing', 223: 'glazing', 240: 'harbor', 246: 'harbor', 250: 'harbor', 99: 'rice', 302: 'stacks', 316: 'harvest'}
 for n, role in BGCLIP.items():
     assert S[n - 1]['layout'] in ('card', 'rows'), (n, S[n - 1]['layout'])
     if 'clip:' + pick(role) in A: S[n - 1]['bg'] = {'clip': pick(role), 'a': .34}

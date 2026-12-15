@@ -42,5 +42,688 @@
   "h": 1280,
   "layer": "seamlessphoto",
   "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "aic_print_hiroshige_bizen_harimaze_1852": {
+  "f": "assets/aic_print_hiroshige_bizen_harimaze_1852.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 843,
+  "h": 2022,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_print_gakutei_bizen_wine_bottle_c1823": {
+  "f": "assets/aic_print_gakutei_bizen_wine_bottle_c1823.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1885,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_print_hokusai_potters_at_work_imado_c1808": {
+  "f": "assets/aic_print_hokusai_potters_at_work_imado_c1808.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 984,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_print_kuniyoshi_asakusa_imado_kilns_c1832": {
+  "f": "assets/aic_print_kuniyoshi_asakusa_imado_kilns_c1832.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1200,
+  "h": 838,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_print_hiroshige_tile_kilns_sumida_1857": {
+  "f": "assets/aic_print_hiroshige_tile_kilns_sumida_1857.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1621,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_print_hiroshige_tanokuchi_bizen_1858": {
+  "f": "assets/aic_print_hiroshige_tanokuchi_bizen_1858.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1141,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_print_hiroshige_bizen_yugasan_torii_1853": {
+  "f": "assets/aic_print_hiroshige_bizen_yugasan_torii_1853.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1603,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_print_kiyomasu_autumn_harvesting_rice_1730s": {
+  "f": "assets/aic_print_kiyomasu_autumn_harvesting_rice_1730s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 843,
+  "h": 1917,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_print_kiyomasu_summer_planting_rice_1730s": {
+  "f": "assets/aic_print_kiyomasu_summer_planting_rice_1730s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1175,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_tamba_ware_jar_15c": {
+  "f": "assets/aic_tamba_ware_jar_15c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_shigaraki_ware_jar_15c": {
+  "f": "assets/aic_shigaraki_ware_jar_15c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_tokoname_ware_jar_15c": {
+  "f": "assets/aic_tokoname_ware_jar_15c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_iga_ware_jar_16c": {
+  "f": "assets/aic_iga_ware_jar_16c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_raku_ryonyu_tea_bowl_18c": {
+  "f": "assets/aic_raku_ryonyu_tea_bowl_18c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "met_bizen_mizusashi_seed_jar_16c": {
+  "f": "assets/met_bizen_mizusashi_seed_jar_16c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_mizusashi_seed_jar_16c_view2": {
+  "f": "assets/met_bizen_mizusashi_seed_jar_16c_view2.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_mizusashi_seed_jar_16c_base": {
+  "f": "assets/met_bizen_mizusashi_seed_jar_16c_base.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_kame_wave_pattern_16c": {
+  "f": "assets/met_bizen_kame_wave_pattern_16c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_tokkuri_sake_bottle_16c": {
+  "f": "assets/met_bizen_tokkuri_sake_bottle_16c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_hirabachi_botamochi_17c": {
+  "f": "assets/met_bizen_hirabachi_botamochi_17c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_chaire_tea_caddy_16c": {
+  "f": "assets/met_bizen_chaire_tea_caddy_16c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_chaire_tea_caddy_17c": {
+  "f": "assets/met_bizen_chaire_tea_caddy_17c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_storage_jar_c1500": {
+  "f": "assets/met_bizen_storage_jar_c1500.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_water_pot_c1625": {
+  "f": "assets/met_bizen_water_pot_c1625.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_water_pot_c1625_view2": {
+  "f": "assets/met_bizen_water_pot_c1625_view2.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_double_gourd_18c": {
+  "f": "assets/met_bizen_double_gourd_18c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_double_gourd_18c_seal": {
+  "f": "assets/met_bizen_double_gourd_18c_seal.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_kensui_waste_water_basin_c1775": {
+  "f": "assets/met_bizen_kensui_waste_water_basin_c1775.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_tea_jar_18c": {
+  "f": "assets/met_bizen_tea_jar_18c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_ko_bizen_tea_jar_c1775": {
+  "f": "assets/met_ko_bizen_tea_jar_c1775.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_censer_sparrow_roof_tile_1650": {
+  "f": "assets/met_bizen_censer_sparrow_roof_tile_1650.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_censer_sparrow_rice_rick_1700": {
+  "f": "assets/met_bizen_censer_sparrow_rice_rick_1700.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_censer_hotei_1650": {
+  "f": "assets/met_bizen_censer_hotei_1650.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bizen_vase_funamushi_1650": {
+  "f": "assets/met_bizen_vase_funamushi_1650.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_print_specialities_of_bizen_surimono": {
+  "f": "assets/met_print_specialities_of_bizen_surimono.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2112,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_print_hiroshige_mount_yuga_bizen_1858": {
+  "f": "assets/met_print_hiroshige_mount_yuga_bizen_1858.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1644,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_sue_ware_large_storage_jar_6_7c": {
+  "f": "assets/met_sue_ware_large_storage_jar_6_7c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_sue_ware_long_necked_jar_7c": {
+  "f": "assets/met_sue_ware_long_necked_jar_7c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_shigaraki_large_storage_jar_15c": {
+  "f": "assets/met_shigaraki_large_storage_jar_15c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_shigaraki_onioke_mizusashi_16c": {
+  "f": "assets/met_shigaraki_onioke_mizusashi_16c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_tanba_large_jar_14_15c": {
+  "f": "assets/met_tanba_large_jar_14_15c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_echizen_kame_16c": {
+  "f": "assets/met_echizen_kame_16c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_black_seto_teabowl_tettsui_16c": {
+  "f": "assets/met_black_seto_teabowl_tettsui_16c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_arita_hizen_bowl_egret_1639": {
+  "f": "assets/met_arita_hizen_bowl_egret_1639.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_print_tea_ceremony_utensils_surimono": {
+  "f": "assets/met_print_tea_ceremony_utensils_surimono.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1841,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_screen_farmers_lives_twelve_months": {
+  "f": "assets/met_screen_farmers_lives_twelve_months.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1333,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_zeshin_rice_drying_frame": {
+  "f": "assets/met_zeshin_rice_drying_frame.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1846,
+  "h": 2346,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_zeshin_stack_of_rice_dragonflies_1882": {
+  "f": "assets/met_zeshin_stack_of_rice_dragonflies_1882.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2133,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_tanba_mizusashi_tea_water_pot": {
+  "f": "assets/met_tanba_mizusashi_tea_water_pot.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "cma_bizen_plate_hidasuki_late16c": {
+  "f": "assets/cma_bizen_plate_hidasuki_late16c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_bizen_tea_storage_jar_hidasuki_c1600": {
+  "f": "assets/cma_bizen_tea_storage_jar_hidasuki_c1600.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_bizen_storage_jar_late15c": {
+  "f": "assets/cma_bizen_storage_jar_late15c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_bizen_jar_combed_shoulder_15_16c": {
+  "f": "assets/cma_bizen_jar_combed_shoulder_15_16c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_bizen_double_gourd_jar_18_19c": {
+  "f": "assets/cma_bizen_double_gourd_jar_18_19c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_bizen_imbe_water_container_early17c": {
+  "f": "assets/cma_bizen_imbe_water_container_early17c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_sueki_storage_jar_700s": {
+  "f": "assets/cma_sueki_storage_jar_700s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_karatsu_tea_bowl_c1600": {
+  "f": "assets/cma_karatsu_tea_bowl_c1600.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_print_woman_performing_tea_ceremony_c1820": {
+  "f": "assets/cma_print_woman_performing_tea_ceremony_c1820.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2088,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "clip:clip_kyoto_potter_wheel_1946": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto_glazing_1946": {
+  "fps": 30,
+  "n": 630,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_japan_rice_planting_1946": {
+  "fps": 30,
+  "n": 1800,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_japan_harvest_threshing_straw_1946": {
+  "fps": 30,
+  "n": 1259,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_japan_terraced_fields_straw_stacks_1946": {
+  "fps": 30,
+  "n": 510,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_ford_potter_turning_bowls_wheel_1919": {
+  "fps": 30,
+  "n": 570,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_ford_pottery_kiln_saggars_loading_1919": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_inland_sea_cargo_boats_hiroshima_1946": {
+  "fps": 30,
+  "n": 1800,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_stoking_open_fires_charcoal_works_1946": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
  }
 }
