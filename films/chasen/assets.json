@@ -316,7 +316,7 @@
   "w": 2000,
   "h": 1387,
   "layer": "seamlessphoto",
-  "credit": "画像：Sen no Rikyū・メトロポリタン美術館（CC0）"
+  "credit": "画像：メトロポリタン美術館（CC0）"
  },
  "met_utamaro_chasen_uri": {
   "f": "assets/met_utamaro_chasen_uri.jpg",
@@ -416,5 +416,430 @@
   "h": 1640,
   "layer": "seamlessphoto",
   "credit": "画像：Katsushika Hokusai・メトロポリタン美術館（CC0）"
+ },
+ "rk_zeshin_plum_chasen": {
+  "f": "assets/rk_zeshin_plum_chasen.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1676,
+  "layer": "seamlessphoto",
+  "credit": "画像：Shibata Zeshin・アムステルダム国立美術館（CC0）"
+ },
+ "rk_shuraku_tea_utensils": {
+  "f": "assets/rk_shuraku_tea_utensils.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1588,
+  "layer": "seamlessphoto",
+  "credit": "画像：Shûraku・アムステルダム国立美術館（CC0）"
+ },
+ "rk_four_women_tea": {
+  "f": "assets/rk_four_women_tea.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1893,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（CC0）"
+ },
+ "rk_ceremony_japanese": {
+  "f": "assets/rk_ceremony_japanese.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1820,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（CC0）"
+ },
+ "rk_enami_tea_party": {
+  "f": "assets/rk_enami_tea_party.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 995,
+  "h": 890,
+  "layer": "seamlessphoto",
+  "credit": "画像：T. Enami・アムステルダム国立美術館（CC0）"
+ },
+ "rk_tanuki_tea_ceremony": {
+  "f": "assets/rk_tanuki_tea_ceremony.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1754,
+  "layer": "seamlessphoto",
+  "credit": "画像：Shôrei・アムステルダム国立美術館（CC0）"
+ },
+ "rk_fukiage_bamboo_grove": {
+  "f": "assets/rk_fukiage_bamboo_grove.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1966,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（CC0）"
+ },
+ "rk_women_bamboo_path": {
+  "f": "assets/rk_women_bamboo_path.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2343,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（CC0）"
+ },
+ "rk_road_bamboo_forest": {
+  "f": "assets/rk_road_bamboo_forest.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1941,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（CC0）"
+ },
+ "rk_harunobu_gion_teahouse": {
+  "f": "assets/rk_harunobu_gion_teahouse.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1645,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Suzuki Harunobu・アムステルダム国立美術館（CC0）"
+ },
+ "rk_kyoto_from_maruyama": {
+  "f": "assets/rk_kyoto_from_maruyama.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1871,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（CC0）"
+ },
+ "rk_nara_kasuga_lanterns": {
+  "f": "assets/rk_nara_kasuga_lanterns.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2325,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（CC0）"
+ },
+ "rk_kitano_tenmangu_kusakabe": {
+  "f": "assets/rk_kitano_tenmangu_kusakabe.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1904,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kusakabe Kimbei・アムステルダム国立美術館（CC0）"
+ },
+ "rk_yoshitoshi_hideyoshi_shizugatake": {
+  "f": "assets/rk_yoshitoshi_hideyoshi_shizugatake.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1629,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Tsukioka Yoshitoshi・アムステルダム国立美術館（CC0）"
+ },
+ "wc_chasen_bamboo_whisk": {
+  "f": "assets/wc_chasen_bamboo_whisk.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1920,
+  "layer": "seamlessphoto",
+  "credit": "写真：丘崈（CC0／Wikimedia Commons）"
+ },
+ "clip:clip_kyoto1946_basket_weaver": {
+  "fps": 30,
+  "n": 702,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_bamboo_splitting": {
+  "fps": 30,
+  "n": 750,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_bamboo_fan_frame": {
+  "fps": 30,
+  "n": 705,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_tea_bowl_potter": {
+  "fps": 30,
+  "n": 780,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_water_pump_street": {
+  "fps": 30,
+  "n": 1212,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_teahouse_street": {
+  "fps": 30,
+  "n": 991,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_family_meal_tea": {
+  "fps": 30,
+  "n": 1530,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_kitchen_hands": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_kimono_women_street": {
+  "fps": 30,
+  "n": 1050,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_rooftops": {
+  "fps": 30,
+  "n": 1079,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_honganji_roofs": {
+  "fps": 30,
+  "n": 657,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_street_cloth_stretching": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_chionin_procession": {
+  "fps": 30,
+  "n": 1590,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_toji_pagoda_torii": {
+  "fps": 30,
+  "n": 1722,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_heian_shrine": {
+  "fps": 30,
+  "n": 1551,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_japan1946_terraced_fields": {
+  "fps": 30,
+  "n": 1254,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_japan1946_women_hoeing_terrace": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_japan1946_train_window_fields": {
+  "fps": 30,
+  "n": 1380,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_japan1946_rice_planting": {
+  "fps": 30,
+  "n": 1425,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_osaka_nara_road1946_barley_winnowing": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_japan1946_barley_threshing": {
+  "fps": 30,
+  "n": 1531,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_japan1959_rice_planting_ox_plough": {
+  "fps": 30,
+  "n": 1767,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_japan1959_harvested_paddies_straw": {
+  "fps": 30,
+  "n": 1182,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_japan1959_tea_plantation_picking": {
+  "fps": 30,
+  "n": 1467,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1959_kinkakuji": {
+  "fps": 30,
+  "n": 631,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nara1959_todaiji": {
+  "fps": 30,
+  "n": 708,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nara1959_deer_park": {
+  "fps": 30,
+  "n": 1584,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nara1959_kasuga_lanterns": {
+  "fps": 30,
+  "n": 600,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_bamboo1929_giant_bamboo_grove": {
+  "fps": 30,
+  "n": 600,
+  "credit": "映像：米国農務省／米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_bamboo1929_splitting_bamboo_boards": {
+  "fps": 30,
+  "n": 570,
+  "credit": "映像：米国農務省／米国国立公文書館（パブリックドメイン）"
+ },
+ "wc_liu_songnian_niancha": {
+  "f": "assets/wc_liu_songnian_niancha.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1382,
+  "layer": "seamlessphoto",
+  "credit": "写真：Liu Songnian（Public domain／Wikimedia Commons）"
+ },
+ "wc_juko_portrait_ndl": {
+  "f": "assets/wc_juko_portrait_ndl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1382,
+  "h": 1840,
+  "layer": "seamlessphoto",
+  "credit": "画像：栗原信充 画『肖像集』国立国会図書館（Public domain／Wikimedia Commons）"
+ },
+ "wc_rikyu_portrait_tohaku": {
+  "f": "assets/wc_rikyu_portrait_tohaku.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1066,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "写真：painted by 長谷川等伯, calligraphy by 春屋宗園（Public domain／Wikimedia Commons）"
+ },
+ "wc_hideyoshi_portrait": {
+  "f": "assets/wc_hideyoshi_portrait.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1082,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "写真：投稿者がファイル作成（Public domain／Wikimedia Commons）"
+ },
+ "wc_song_doucha": {
+  "f": "assets/wc_song_doucha.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1280,
+  "h": 1069,
+  "layer": "seamlessphoto",
+  "credit": "写真：Unknown authorUnknown author（Public domain／Wikimedia Commons）"
+ },
+ "wc_huizong_wenhui": {
+  "f": "assets/wc_huizong_wenhui.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1280,
+  "h": 1910,
+  "layer": "seamlessphoto",
+  "credit": "写真：Emperor Huizong of Song（Public domain／Wikimedia Commons）"
+ },
+ "wc_henonis_huntington": {
+  "f": "assets/wc_henonis_huntington.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1600,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "写真：Daderot（CC0／Wikimedia Commons）"
+ },
+ "wc_bamboo_nodes": {
+  "f": "assets/wc_bamboo_nodes.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Z3lvs（CC0／Wikimedia Commons）"
+ },
+ "wc_chasen_kuyo_josho_ji": {
+  "f": "assets/wc_chasen_kuyo_josho_ji.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Higa4（CC0／Wikimedia Commons）"
+ },
+ "wc_chaju_tuzan_zhufushuai": {
+  "f": "assets/wc_chaju_tuzan_zhufushuai.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1438,
+  "layer": "seamlessphoto",
+  "credit": "画像：『茶具図賛』（喩政編・明刊本）国立公文書館蔵（Public domain／Wikimedia Commons）"
  }
 }

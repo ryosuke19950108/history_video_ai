@@ -5,9 +5,9 @@
  "chapter_label": "CHAPTER",
  "credits": [
   "空中写真　出典：国土地理院（地理院タイル）",
-  "写真・絵画・版画　Kikukawa Eizan、Raku Ryōnyū、Rintei、Shibata Zeshin、Torii Kiyomitsu I、Torii Kiyonaga、Utagawa Hiroshige、Wada Rinshi、喜多川歌麿、葛飾北斎ほか",
+  "写真・絵画・版画　Daderot（CC0、Emperor Huizong of Song（パブリックドメイン、Higa4（CC0、Kikukawa Eizan、Kusakabe Kimbei、Liu Songnian（パブリックドメイン、Raku Ryōnyū、Rintei、Shibata Zeshin、Shûraku、T. Enami、Tang Yin、Torii Kiyomitsu I、Torii Kiyonaga、Utagawa Hiroshige、Wada Rinshi、Z3lvs（CC0、『茶具図賛』（喩政編、丘崈（CC0、喜多川歌麿、栗原信充 画『肖像集』国立国会図書館（パブリックドメイン、葛飾北斎、鈴木春信ほか",
   "　（パブリックドメイン・CC0：Wikimedia Commons、メトロポリタン美術館、シカゴ美術館ほか）",
-  "映像　—",
+  "映像　米国国立公文書館、米国農務省・米国国立公文書館",
   "　（いずれもパブリックドメイン）",
   "　写真・映像は参考の資料で、高山の茶筌づくりそのものではないものを含みます",
   "音声　VOICEVOX:青山龍星",
@@ -17,17 +17,34 @@
  ],
  "scenes": [
   {
-   "layout": "card",
-   "lines": [
-    "なぜ折れずにしなるのか"
+   "layout": "photo",
+   "img": "rk_zeshin_plum_chasen",
+   "at": [
+    1200.0,
+    838.0,
+    0
    ],
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "柴田是真「梅と茶筌」",
+   "text": {
+    "kicker": "たった1本の竹の筒が",
+    "title": "なぜ折れずにしなるのか"
+   },
+   "source": "画像：Shibata Zeshin・アムステルダム国立美術館（CC0）",
    "say": "たったいっぽんの竹のつつが、どうして120本もの細いほに分かれ、しかも折れずにしなるのだろうか。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "竹は割れやすい"
-   ],
+   "layout": "clip",
+   "clip": "clip_kyoto1946_bamboo_splitting",
+   "start": 0,
+   "stamp": "参考映像：竹を割る・京都 1946年",
+   "text": {
+    "title": "竹は割れやすい"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "竹はわれやすい。"
   },
   {
@@ -62,6 +79,11 @@
     "「竹を割ったような」",
     "という言葉があるほどだ。"
    ],
+   "bg": {
+    "clip": "clip_kyoto1946_bamboo_splitting",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "竹をわったようなという言葉があるほどだ。"
   },
   {
@@ -153,16 +175,10 @@
     "接着剤も使わない。"
    ],
    "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_fan_frame",
+    "a": 0.34
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chasen",
@@ -192,21 +208,23 @@
    "say": "ほも軸も、もとはいっぽんの同じ竹である。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "ただ割って削っただけ"
+   "layout": "photo",
+   "img": "wc_chasen_bamboo_whisk",
+   "at": [
+    960.0,
+    960.0,
+    0
    ],
-   "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "参考：宋代式の竹の茶筅（復元品）",
+   "text": {
+    "kicker": "継ぎ足しはない",
+    "title": "ただ割って削っただけ"
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）",
+   "source": "写真：丘崈（CC0・Wikimedia Commons）",
    "say": "何かを継ぎ足したのではなく、ただわって削っただけの道具なのだ。"
   },
   {
@@ -216,16 +234,10 @@
     "不思議なことがある。"
    ],
    "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+    "clip": "clip_nara1959_kasuga_lanterns",
+    "a": 0.34
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "そして、もうひとつ不思議なことがある。"
   },
   {
@@ -330,16 +342,10 @@
     "広がらなかったのか。"
    ],
    "bg": {
-    "img": "takawide",
-    "at": [
-     1152.0,
-     768.0,
-     0
-    ],
-    "span": 1500,
-    "a": 0.3
+    "clip": "clip_japan1946_terraced_fields",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -367,16 +373,10 @@
     "少し長い話になる。"
    ],
    "bg": {
-    "img": "aic_hokusai_chasen_seller",
-    "at": [
-     421.5,
-     566.0,
-     0
-    ],
-    "span": 826,
-    "a": 0.3
+    "clip": "clip_nara1959_kasuga_lanterns",
+    "a": 0.34
    },
-   "source": "画像：葛飾北斎・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -385,16 +385,10 @@
     "お聞きいただけると嬉しいです。"
    ],
    "bg": {
-    "img": "aic_hokusai_chasen_seller",
-    "at": [
-     421.5,
-     566.0,
-     0
-    ],
-    "span": 826,
-    "a": 0.3
+    "clip": "clip_nara1959_kasuga_lanterns",
+    "a": 0.34
    },
-   "source": "画像：葛飾北斎・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "こしをすえてお聞きいただけると嬉しいです。"
   },
   {
@@ -406,7 +400,18 @@
    "layout": "chapter",
    "num": "01",
    "title": "消えていく道具",
-   "sub": "茶筌とは"
+   "sub": "茶筌とは",
+   "bg": {
+    "img": "rk_zeshin_plum_chasen",
+    "at": [
+     1200.0,
+     838.0,
+     0
+    ],
+    "span": 1500,
+    "a": 0.4
+   },
+   "source": "画像：Shibata Zeshin・アムステルダム国立美術館（CC0）"
   },
   {
    "layout": "chasen",
@@ -462,21 +467,22 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "手のひらに載る小ささ"
+   "layout": "photo",
+   "img": "wc_chasen_bamboo_whisk",
+   "at": [
+    960.0,
+    960.0,
+    0
    ],
-   "bg": {
-    "img": "aic_hokusai_chasen_seller",
-    "at": [
-     421.5,
-     566.0,
-     0
-    ],
-    "span": 826,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "参考：宋代式の竹の茶筅（復元品）",
+   "text": {
+    "title": "手のひらに載る小ささ"
    },
-   "source": "画像：葛飾北斎・シカゴ美術館（CC0）"
+   "source": "写真：丘崈（CC0・Wikimedia Commons）"
   },
   {
    "layout": "chasen",
@@ -963,16 +969,10 @@
     "茶筌は違う。"
    ],
    "bg": {
-    "img": "cma_muromachi_chaire",
-    "at": [
-     1200.0,
-     1154.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_kyoto1946_tea_bowl_potter",
+    "a": 0.34
    },
-   "source": "画像：クリーブランド美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "ところがちゃせんは違う。"
   },
   {
@@ -1009,34 +1009,30 @@
     "後の世に残す道具ではない。"
    ],
    "bg": {
-    "img": "cma_muromachi_chaire",
-    "at": [
-     1200.0,
-     1154.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_kyoto1946_honganji_roofs",
+    "a": 0.34
    },
-   "source": "画像：クリーブランド美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "箱に納めてのちのよに残す道具ではない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "筒に入れて大切に残された"
+   "layout": "photo",
+   "img": "rk_shuraku_tea_utensils",
+   "at": [
+    1200.0,
+    794.0,
+    0
    ],
-   "bg": {
-    "img": "cma_muromachi_chaire",
-    "at": [
-     1200.0,
-     1154.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "茶道具の版画（茶杓と茶碗）",
+   "text": {
+    "kicker": "名のある茶人が削った茶杓",
+    "title": "筒に入れて大切に残された"
    },
-   "source": "画像：クリーブランド美術館（CC0）",
+   "source": "画像：Shûraku・アムステルダム国立美術館（CC0）",
    "say": "なのある茶人が自分で竹を削って作ったちゃしゃくは、つつに入れて大切に残されてきた。"
   },
   {
@@ -1046,16 +1042,10 @@
     "そうした扱いがほとんどない。"
    ],
    "bg": {
-    "img": "cma_muromachi_chaire",
-    "at": [
-     1200.0,
-     1154.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_fan_frame",
+    "a": 0.34
    },
-   "source": "画像：クリーブランド美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "同じ竹の道具でありながら、ちゃせんにはそうした扱いがほとんどない。"
   },
   {
@@ -1106,21 +1096,23 @@
    "say": "華やかな道具の列の中で、いちばん働き、いちばん早く去っていくのがちゃせんなのである。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "新しい茶筌を使うのが礼儀"
+   "layout": "photo",
+   "img": "rk_ceremony_japanese",
+   "at": [
+    1200.0,
+    910.0,
+    0
    ],
-   "bg": {
-    "img": "met_zeshin_tea_apparatus",
-    "at": [
-     906.0,
-     1200.0,
-     0
-    ],
-    "span": 1775,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "明治の茶の湯（手彩色写真）",
+   "text": {
+    "kicker": "茶会の場では",
+    "title": "新しい茶筌を使うのが礼儀"
    },
-   "source": "画像：Shibata Zeshin・メトロポリタン美術館（CC0）",
+   "source": "画像：アムステルダム国立美術館（CC0）",
    "say": "だからこそ、茶会の場では新しいちゃせんを使うのが礼儀とされてきた。"
   },
   {
@@ -1157,16 +1149,10 @@
     "前提にしている。"
    ],
    "bg": {
-    "img": "met_zeshin_tea_apparatus",
-    "at": [
-     906.0,
-     1200.0,
-     0
-    ],
-    "span": 1775,
-    "a": 0.3
+    "clip": "clip_kyoto1946_teahouse_street",
+    "a": 0.34
    },
-   "source": "画像：Shibata Zeshin・メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -1208,21 +1194,22 @@
    "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "抹茶は世界の町で"
+   "layout": "photo",
+   "img": "rk_ceremony_japanese",
+   "at": [
+    1200.0,
+    910.0,
+    0
    ],
-   "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "明治の茶の湯（手彩色写真）",
+   "text": {
+    "title": "抹茶は世界の町で"
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）"
+   "source": "画像：アムステルダム国立美術館（CC0）"
   },
   {
    "layout": "card",
@@ -1231,16 +1218,10 @@
     "高山の茶筌が紹介された。"
    ],
    "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+    "clip": "clip_japan1946_train_window_fields",
+    "a": 0.34
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "パリやロンドンで、たかやまのちゃせんが紹介されたこともある。"
   },
   {
@@ -1272,7 +1253,18 @@
    "layout": "chapter",
    "num": "02",
    "title": "室町の頼まれごと",
-   "sub": "茶筌の始まり"
+   "sub": "茶筌の始まり",
+   "bg": {
+    "img": "wc_liu_songnian_niancha",
+    "at": [
+     960.0,
+     691.0,
+     0
+    ],
+    "span": 1500,
+    "a": 0.4
+   },
+   "source": "写真：Liu Songnian（パブリックドメイン・Wikimedia Commons）"
   },
   {
    "layout": "map",
@@ -1307,39 +1299,43 @@
    "say": "ちゃせんの祖先は、中国にあったと考えられている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "粉の茶を湯で点てる"
+   "layout": "photo",
+   "img": "aic_song_jian_bowl",
+   "at": [
+    843.0,
+    638.5,
+    0
    ],
-   "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+   "span": [
+    1652,
+    1420
+   ],
+   "stamp": "参考：宋の建盞",
+   "text": {
+    "kicker": "宋の時代",
+    "title": "粉の茶を湯で点てる"
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）",
+   "source": "画像：シカゴ美術館（CC0）",
    "say": "そうの時代、粉にした茶を湯でたてて飲む習慣が広まった。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "茶筌のような道具"
+   "layout": "photo",
+   "img": "wc_chaju_tuzan_zhufushuai",
+   "at": [
+    960.0,
+    719.0,
+    0
    ],
-   "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "参考：『茶具図賛』の竹の茶筅「竺副帥」",
+   "text": {
+    "kicker": "当時の茶の書物に",
+    "title": "茶筌のような道具"
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）",
+   "source": "画像：『茶具図賛』（喩政編・明刊本）国立公文書館蔵（パブリックドメイン・Wikimedia Commons）",
    "say": "当時の茶の書物には、竹で作ったちゃせんのような道具が描かれている。"
   },
   {
@@ -1392,21 +1388,23 @@
    "say": "にほんから渡った僧たちは、茶の種や飲み方とともに、その道具も目にしたはずだ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "茶の葉を湯に浸す飲み方へ"
+   "layout": "photo",
+   "img": "aic_tangyin_bamboo_tea_stove",
+   "at": [
+    843.0,
+    438.0,
+    0
    ],
-   "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+   "span": [
+    1526,
+    1312
+   ],
+   "stamp": "参考：唐寅「竹炉図」明",
+   "text": {
+    "kicker": "中国では、やがて",
+    "title": "茶の葉を湯に浸す飲み方へ"
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）"
+   "source": "画像：Tang Yin・シカゴ美術館（CC0）"
   },
   {
    "layout": "card",
@@ -1415,16 +1413,10 @@
     "少しずつ姿を消していく。"
    ],
    "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+    "clip": "clip_japan1959_tea_plantation_picking",
+    "a": 0.34
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "粉の茶をたてる習慣は、少しずつ姿を消していく。"
   },
   {
@@ -1434,35 +1426,29 @@
     "使われなくなった。"
    ],
    "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+    "clip": "clip_japan1959_tea_plantation_picking",
+    "a": 0.34
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "途切れずに残り、",
-    "独自に磨かれたのが日本だった。"
+   "layout": "photo",
+   "img": "met_tea_utensil_display",
+   "at": [
+    1000.0,
+    693.5,
+    0
    ],
-   "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+   "span": [
+    1960,
+    1685
+   ],
+   "stamp": "茶道具の飾り（古写真）",
+   "text": {
+    "kicker": "途切れずに残り、",
+    "title": "独自に磨かれたのが日本だった。"
    },
-   "gold": 1,
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）",
+   "source": "画像：メトロポリタン美術館（CC0）",
    "say": "その流れが途切れずに残り、独自に磨かれたのがにほんだったのである。"
   },
   {
@@ -1500,16 +1486,10 @@
     "2点が出土した。"
    ],
    "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+    "clip": "clip_kyoto1946_chionin_procession",
+    "a": 0.34
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "愛知県のいわくらじょうの跡からは2点が出土した。"
   },
   {
@@ -1519,16 +1499,10 @@
     "茶の道具と見ている。"
    ],
    "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+    "clip": "clip_kyoto1946_chionin_procession",
+    "a": 0.34
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -1537,16 +1511,10 @@
     "見分けには注意が要る。"
    ],
    "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+    "clip": "clip_kyoto1946_chionin_procession",
+    "a": 0.34
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -1594,50 +1562,48 @@
     "流行した時代もあった。"
    ],
    "bg": {
-    "img": "aic_kiyonaga_teahouse_yushima",
-    "at": [
-     421.5,
-     580.5,
-     0
-    ],
-    "span": 826,
-    "a": 0.3
+    "clip": "clip_kyoto1946_teahouse_street",
+    "a": 0.34
    },
-   "source": "画像：Torii Kiyonaga・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "静かに心を通わせる茶へ"
+   "layout": "photo",
+   "img": "cma_momoyama_mizusashi",
+   "at": [
+    1200.0,
+    1131.0,
+    0
    ],
-   "bg": {
-    "img": "aic_kiyonaga_teahouse_yushima",
-    "at": [
-     421.5,
-     580.5,
-     0
-    ],
-    "span": 826,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "桃山時代の水指",
+   "text": {
+    "kicker": "にぎやかな茶から",
+    "title": "静かに心を通わせる茶へ"
    },
-   "source": "画像：Torii Kiyonaga・シカゴ美術館（CC0）"
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "珠光という人がいた"
+   "layout": "photo",
+   "img": "wc_juko_portrait_ndl",
+   "at": [
+    691.0,
+    920.0,
+    0
    ],
-   "bg": {
-    "img": "aic_kiyonaga_teahouse_yushima",
-    "at": [
-     421.5,
-     580.5,
-     0
-    ],
-    "span": 826,
-    "a": 0.3
+   "span": [
+    1354,
+    1164
+   ],
+   "stamp": "村田珠光の肖像（後世の肖像集）",
+   "text": {
+    "kicker": "その変わり目に",
+    "title": "珠光という人がいた"
    },
-   "source": "画像：Torii Kiyonaga・シカゴ美術館（CC0）",
+   "source": "画像：栗原信充 画『肖像集』国立国会図書館（パブリックドメイン・Wikimedia Commons）",
    "say": "その変わり目に、じゅこうという人がいたのである。"
   },
   {
@@ -1691,56 +1657,63 @@
    "say": "さとを治めていたたかやましの次男に、そうぜいという人がいた。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "連歌を好む教養の人"
+   "layout": "photo",
+   "img": "wc_huizong_wenhui",
+   "at": [
+    640.0,
+    955.0,
+    0
    ],
-   "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+   "span": [
+    1254,
+    1078
+   ],
+   "stamp": "参考：「文会図」宋",
+   "text": {
+    "kicker": "宗砌は",
+    "title": "連歌を好む教養の人"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "写真：Emperor Huizong of Song（パブリックドメイン・Wikimedia Commons）",
    "say": "れんがを好む教養の人だったらしい。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "わび茶の祖・村田珠光"
+   "layout": "photo",
+   "img": "wc_juko_portrait_ndl",
+   "at": [
+    691.0,
+    920.0,
+    0
    ],
-   "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+   "span": [
+    1354,
+    1164
+   ],
+   "stamp": "村田珠光の肖像（後世の肖像集）",
+   "text": {
+    "kicker": "友人に",
+    "title": "わび茶の祖・村田珠光"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：栗原信充 画『肖像集』国立国会図書館（パブリックドメイン・Wikimedia Commons）",
    "say": "その友人に、わび茶の祖として知られるむらたじゅこうがいた。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "茶を点てるのに",
-    "ふさわしい道具を。"
+   "layout": "photo",
+   "img": "cma_muromachi_kettle",
+   "at": [
+    1200.0,
+    933.0,
+    0
    ],
-   "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "室町時代の茶釜",
+   "text": {
+    "kicker": "茶を点てるのに",
+    "title": "ふさわしい道具を。"
    },
-   "kicker": "珠光の頼み（産地の伝え）",
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：クリーブランド美術館（CC0）",
    "say": "あるときじゅこうは、茶をたてるのにふさわしい道具を作ってほしいとそうぜいに頼んだ。"
   },
   {
@@ -1771,22 +1744,23 @@
    "say": "そうぜいは工夫を重ね、竹を細かくわったちゃせんを作り上げる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "帝の目にも触れ、",
-    "「高穂」の名を賜った。"
+   "layout": "photo",
+   "img": "rk_kyoto_from_maruyama",
+   "at": [
+    1200.0,
+    935.5,
+    0
    ],
-   "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "明治の京都（円山から）",
+   "text": {
+    "kicker": "帝の目にも触れ、",
+    "title": "「高穂」の名を賜った。"
    },
-   "kicker": "産地の伝え",
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：アムステルダム国立美術館（CC0）",
    "say": "それはみかどの目にも触れ、たかいほと書く名を賜ったという。"
   },
   {
@@ -1813,15 +1787,10 @@
     "美しい話である。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_kyoto1946_toji_pagoda_torii",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -1830,15 +1799,10 @@
     "当時の記録では確かめられない。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_kyoto1946_toji_pagoda_torii",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "map",
@@ -1961,27 +1925,33 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "穂を削り続けてきた"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_bamboo_splitting",
+   "start": 0,
+   "stamp": "参考映像：竹を割る・京都 1946年",
+   "text": {
+    "kicker": "冬になると竹を伐り",
+    "title": "穂を削り続けてきた"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "そのあいだずっと、さとの人々は冬になると竹をきり、ほを削り続けてきた。"
   },
   {
    "layout": "chapter",
    "num": "03",
    "title": "手の中で裂く",
-   "sub": "茶筌ができるまで"
+   "sub": "茶筌ができるまで",
+   "bg": {
+    "img": "wc_chasen_bamboo_whisk",
+    "at": [
+     960.0,
+     960.0,
+     0
+    ],
+    "span": 1500,
+    "a": 0.4
+   },
+   "source": "写真：丘崈（CC0・Wikimedia Commons）"
   },
   {
    "layout": "aizome",
@@ -2050,98 +2020,74 @@
     "残りは人の指が受け持つ。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_splitting",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "道具は包丁とこがたなとたけべらくらいのもので、残りは人の指が受け持つ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "機械の音はほとんどしない"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_bamboo_splitting",
+   "start": 0,
+   "stamp": "参考映像：竹を割る・京都 1946年",
+   "text": {
+    "title": "機械の音はほとんどしない"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "小刀が繊維をなでる音"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_basket_weaver",
+   "start": 0,
+   "stamp": "参考映像：竹細工・京都 1946年",
+   "text": {
+    "kicker": "竹の裂ける乾いた音",
+    "title": "小刀が繊維をなでる音"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "聞こえるのは竹の裂ける乾いた音と、こがたなが繊維をなでる音だけである。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "仕事は冬に始まる"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_bamboo1929_giant_bamboo_grove",
+   "start": 0,
+   "stamp": "参考映像：竹林（ジャワ）1929年",
+   "text": {
+    "title": "仕事は冬に始まる"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "細くて粘りのある竹"
+   "layout": "photo",
+   "img": "wc_bamboo_nodes",
+   "at": [
+    960.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "参考：竹の節",
+   "text": {
+    "kicker": "ハチク",
+    "title": "細くて粘りのある竹"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "写真：Z3lvs（CC0・Wikimedia Commons）",
    "say": "使うのは、はちくという細くて粘りのある竹だ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "寒い時期に選んで伐る"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_bamboo1929_splitting_bamboo_boards",
+   "start": 0,
+   "stamp": "参考映像：竹を開く（ジャワ）1929年",
+   "text": {
+    "kicker": "育って2年から3年",
+    "title": "寒い時期に選んで伐る"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）",
    "say": "育って2年から3年のものを、寒い時期に選んできる。"
   },
   {
@@ -2151,15 +2097,10 @@
     "虫がつきにくく、長もちする。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_bamboo1929_giant_bamboo_grove",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）",
    "say": "水を吸い上げていないきせつの竹は、虫がつきにくく、長もちするからである。"
   },
   {
@@ -2225,15 +2166,10 @@
     "さらに2年、3年寝かせる。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_bamboo1929_splitting_bamboo_boards",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -2242,15 +2178,10 @@
     "後から縮んで狂いが出る。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_bamboo1929_splitting_bamboo_boards",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）",
    "say": "すぐに使えば、あとから縮んで狂いが出てしまう。"
   },
   {
@@ -2260,15 +2191,10 @@
     "使えなくなる竹が出る。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_bamboo1929_splitting_bamboo_boards",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -2277,15 +2203,10 @@
     "染みの浮いたもの。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_bamboo1929_splitting_bamboo_boards",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）",
    "say": "われたもの、曲がったもの、染みの浮いたもの。"
   },
   {
@@ -2295,15 +2216,10 @@
     "はねられる竹が少なくない。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_bamboo1929_splitting_bamboo_boards",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chasen",
@@ -2579,20 +2495,15 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "後は手で裂いていく"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_basket_weaver",
+   "start": 0,
+   "stamp": "参考映像：竹細工・京都 1946年",
+   "text": {
+    "kicker": "浅く切り目を入れ",
+    "title": "後は手で裂いていく"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chasen",
@@ -2626,16 +2537,11 @@
     "頼もしい味方になる。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_splitting",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "われやすいという竹の弱点が、ここでは頼もしい味方になる。"
   },
   {
@@ -2775,16 +2681,11 @@
     "最も難しい仕事。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_kyoto1946_basket_weaver",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "茶の味はここで決まるといわれ、つくりてたちが最も難しいとくちをそろえる仕事だ。"
   },
   {
@@ -2877,15 +2778,10 @@
     "弱すぎれば腰のない穂に。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_fan_frame",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "力を入れすぎれば折れ、弱すぎればこしのないほになる。"
   },
   {
@@ -3026,43 +2922,43 @@
    "say": "この流れのどこかでいっぽんでも折れれば、そこまでの仕事は無駄になる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "毎日くり返してきた"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_bamboo_splitting",
+   "start": 0,
+   "stamp": "参考映像：竹を割る・京都 1946年",
+   "text": {
+    "kicker": "やり直しのきかない作業を",
+    "title": "毎日くり返してきた"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "やり直しのきかない作業を、さとの人々は毎日くり返してきた。"
   },
   {
    "layout": "chapter",
    "num": "04",
    "title": "竹の中の筋",
-   "sub": "折れない理由"
+   "sub": "折れない理由",
+   "bg": {
+    "img": "wc_bamboo_nodes",
+    "at": [
+     960.0,
+     720.0,
+     0
+    ],
+    "span": 1500,
+    "a": 0.4
+   },
+   "source": "写真：Z3lvs（CC0・Wikimedia Commons）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "竹はなぜ応えられるのか"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_bamboo1929_splitting_bamboo_boards",
+   "start": 0,
+   "stamp": "参考映像：竹を開く（ジャワ）1929年",
+   "text": {
+    "title": "竹はなぜ応えられるのか"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chasen",
@@ -3209,32 +3105,22 @@
     "柱のようなもの。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_bamboo1929_giant_bamboo_grove",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）",
    "say": "てっきんを外側に集めた柱のようなものだ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "曲げても元へ戻る"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_bamboo1929_giant_bamboo_grove",
+   "start": 0,
+   "stamp": "参考映像：竹林（ジャワ）1929年",
+   "text": {
+    "kicker": "軽いのに強く",
+    "title": "曲げても元へ戻る"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chasen",
@@ -3422,16 +3308,11 @@
     "細く分かれること。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_fan_frame",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chasen",
@@ -3630,16 +3511,11 @@
     "割れを止める力。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_splitting",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "われる力と、われを止める力。"
   },
   {
@@ -3676,64 +3552,51 @@
     "顕微鏡をのぞいたわけではない。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+    "clip": "clip_kyoto1946_basket_weaver",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "手は正しく知っていた"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_basket_weaver",
+   "start": 0,
+   "stamp": "参考映像：竹細工・京都 1946年",
+   "text": {
+    "kicker": "どこを残し、どこを捨てるか",
+    "title": "手は正しく知っていた"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "折れない穂は作れる"
+   "layout": "photo",
+   "img": "rk_zeshin_plum_chasen",
+   "at": [
+    1200.0,
+    838.0,
+    0
    ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "柴田是真「梅と茶筌」",
+   "text": {
+    "kicker": "よい竹とよい技があれば",
+    "title": "折れない穂は作れる"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：Shibata Zeshin・アムステルダム国立美術館（CC0）",
    "say": "よい竹とよいわざがあれば、折れないほは作れる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "竹なら日本中の里に生えている"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1600,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_bamboo1929_splitting_bamboo_boards",
+   "start": 0,
+   "stamp": "参考映像：竹を開く（ジャワ）1929年",
+   "text": {
+    "title": "竹なら日本中の里に生えている"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）",
    "say": "けれども、竹ならにほん中のさとに生えている。"
   },
   {
@@ -3823,15 +3686,10 @@
     "一族だけの秘伝とされた。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_kyoto1946_basket_weaver",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "そうぜいのわざは、初めのうち一族だけの秘伝とされた。"
   },
   {
@@ -3841,16 +3699,11 @@
     "茶筌作りと商いが許された。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_splitting",
+    "a": 0.34
    },
    "kicker": "産地の伝え",
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "やがて領主の家がさとを離れるとき、主だったかしんじゅうろくにんにちゃせん作りと商いが許されたと伝えられている。"
   },
   {
@@ -3860,15 +3713,10 @@
     "跡継ぎだけに教えた。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_splitting",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "彼らはわざを跡継ぎだけに教えた。"
   },
   {
@@ -3878,16 +3726,11 @@
     "1人の子にだけ伝える決まり"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_fan_frame",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "いっしそうでん、つまりひとりの子にだけ伝えるという厳しい決まりである。"
   },
   {
@@ -3897,15 +3740,10 @@
     "よその土地では真似ができない。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_kyoto1946_basket_weaver",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -3914,15 +3752,10 @@
     "茶筌師の家が13あったとも。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_kyoto1946_basket_weaver",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "江戸時代には、幕府からみょうじを許されたちゃせんしの家が13あったともいわれる。"
   },
   {
@@ -3932,15 +3765,10 @@
     "仕事も値打ちも保たれる。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_splitting",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "さとの外に商売敵が現れなければ、仕事も値打ちも保たれる。"
   },
   {
@@ -3995,16 +3823,10 @@
     "すぐ横に座らされる。"
    ],
    "bg": {
-    "img": "aic_hiroshige_kanbara_snow",
-    "at": [
-     843.0,
-     547.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_splitting",
+    "a": 0.34
    },
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -4013,16 +3835,10 @@
     "同じ向きから見るためだ。"
    ],
    "bg": {
-    "img": "aic_hiroshige_kanbara_snow",
-    "at": [
-     843.0,
-     547.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_splitting",
+    "a": 0.34
    },
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "てもとを同じ向きから見るためだ。"
   },
   {
@@ -4032,16 +3848,10 @@
     "何も教えない。"
    ],
    "bg": {
-    "img": "aic_hiroshige_kanbara_snow",
-    "at": [
-     843.0,
-     547.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_splitting",
+    "a": 0.34
    },
-   "source": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chasen",
@@ -4123,16 +3933,10 @@
     "粗末な品も出回る。"
    ],
    "bg": {
-    "img": "aic_hokusai_chasen_seller",
-    "at": [
-     421.5,
-     566.0,
-     0
-    ],
-    "span": 826,
-    "a": 0.3
+    "clip": "clip_kyoto1946_teahouse_street",
+    "a": 0.34
    },
-   "source": "画像：葛飾北斎・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -4161,17 +3965,11 @@
     "名前に責任を持つことだった。"
    ],
    "bg": {
-    "img": "met_zeshin_tea_apparatus",
-    "at": [
-     906.0,
-     1200.0,
-     0
-    ],
-    "span": 1775,
-    "a": 0.3
+    "clip": "clip_kyoto1946_basket_weaver",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：Shibata Zeshin・メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -4180,34 +3978,29 @@
     "この説には弱点がある。"
    ],
    "bg": {
-    "img": "met_zeshin_tea_apparatus",
-    "at": [
-     906.0,
-     1200.0,
-     0
-    ],
-    "span": 1775,
+    "clip": "clip_kyoto1946_basket_weaver",
     "a": 0.3
    },
    "kicker": "説 1 · 門外不出の掟",
-   "source": "画像：Shibata Zeshin・メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "茶筌は売り物である"
+   "layout": "photo",
+   "img": "wc_chasen_bamboo_whisk",
+   "at": [
+    960.0,
+    960.0,
+    0
    ],
-   "bg": {
-    "img": "met_zeshin_tea_apparatus",
-    "at": [
-     906.0,
-     1200.0,
-     0
-    ],
-    "span": 1775,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "参考：宋代式の竹の茶筅（復元品）",
+   "text": {
+    "title": "茶筌は売り物である"
    },
-   "source": "画像：Shibata Zeshin・メトロポリタン美術館（CC0）",
+   "source": "写真：丘崈（CC0・Wikimedia Commons）",
    "say": "ちゃせんは売り物である。"
   },
   {
@@ -4262,16 +4055,10 @@
     "500年も守れるものだろうか。"
    ],
    "bg": {
-    "img": "aic_rinshi_basket",
-    "at": [
-     843.0,
-     1028.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_splitting",
+    "a": 0.34
    },
-   "source": "画像：Wada Rinshi・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chapter",
@@ -4424,15 +4211,10 @@
     "竹を外に並べておけない。"
    ],
    "bg": {
-    "img": "kansai",
-    "at": [
-     34.8,
-     135.66
-    ],
-    "span": 150000,
-    "a": 0.3
+    "clip": "clip_japan1946_terraced_fields",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -4441,15 +4223,10 @@
     "竹が締まらないとも。"
    ],
    "bg": {
-    "img": "kansai",
-    "at": [
-     34.8,
-     135.66
-    ],
-    "span": 150000,
-    "a": 0.3
+    "clip": "clip_japan1946_terraced_fields",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -4754,52 +4531,34 @@
     "里に春が来る。"
    ],
    "bg": {
-    "img": "aic_rintei_tea_utensil_box",
-    "at": [
-     843.0,
-     961.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_japan1946_rice_planting",
+    "a": 0.34
    },
-   "source": "画像：Rintei・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "この仕事が終わる頃、さとに春が来る。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "細いハチクの林"
-   ],
-   "bg": {
-    "img": "aic_rintei_tea_utensil_box",
-    "at": [
-     843.0,
-     961.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_bamboo1929_giant_bamboo_grove",
+   "start": 0,
+   "stamp": "参考映像：竹林（ジャワ）1929年",
+   "text": {
+    "kicker": "里の周りには",
+    "title": "細いハチクの林"
    },
-   "source": "画像：Rintei・シカゴ美術館（CC0）",
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）",
    "say": "さとの周りには、細いはちくの林が広がっていたという。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "裏山に入って伐ればよかった"
-   ],
-   "bg": {
-    "img": "aic_rintei_tea_utensil_box",
-    "at": [
-     843.0,
-     961.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_bamboo1929_splitting_bamboo_boards",
+   "start": 0,
+   "stamp": "参考映像：竹を開く（ジャワ）1929年",
+   "text": {
+    "kicker": "冬になれば",
+    "title": "裏山に入って伐ればよかった"
    },
-   "source": "画像：Rintei・シカゴ美術館（CC0）",
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）",
    "say": "遠くから材料を運ばなくても、冬になれば裏山に入ってきればよかった。"
   },
   {
@@ -4822,21 +4581,15 @@
    "say": "竹は木と違い、きってもすうねんでまた育つ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "同じ竹を採り続けられる"
-   ],
-   "bg": {
-    "img": "aic_rintei_tea_utensil_box",
-    "at": [
-     843.0,
-     961.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_bamboo1929_giant_bamboo_grove",
+   "start": 0,
+   "stamp": "参考映像：竹林（ジャワ）1929年",
+   "text": {
+    "kicker": "毎年同じ山から",
+    "title": "同じ竹を採り続けられる"
    },
-   "source": "画像：Rintei・シカゴ美術館（CC0）"
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -4845,17 +4598,11 @@
     "ここにも足りない所がある。"
    ],
    "bg": {
-    "img": "aic_rintei_tea_utensil_box",
-    "at": [
-     843.0,
-     961.0,
-     0
-    ],
-    "span": 1652,
+    "clip": "clip_bamboo1929_giant_bamboo_grove",
     "a": 0.3
    },
    "kicker": "説 2 · 寒い里の竹",
-   "source": "画像：Rintei・シカゴ美術館（CC0）"
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -4887,20 +4634,22 @@
    "say": "似たような気候のさとなら、近畿のあちこちにあったはずだ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "京都の周りにも竹の名所は多い"
+   "layout": "photo",
+   "img": "rk_road_bamboo_forest",
+   "at": [
+    970.5,
+    1200.0,
+    0
    ],
-   "bg": {
-    "img": "kansai",
-    "at": [
-     34.8,
-     135.66
-    ],
-    "span": 150000,
-    "a": 0.3
+   "span": [
+    1902,
+    1635
+   ],
+   "stamp": "参考：明治の竹林の道",
+   "text": {
+    "title": "京都の周りにも竹の名所は多い"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：アムステルダム国立美術館（CC0）",
    "say": "きょうとの周りにも竹の名所は多い。"
   },
   {
@@ -4910,15 +4659,10 @@
     "茶筌の里が育たなかったのか。"
    ],
    "bg": {
-    "img": "kansai",
-    "at": [
-     34.8,
-     135.66
-    ],
-    "span": 150000,
-    "a": 0.3
+    "clip": "clip_japan1946_women_hoeing_terrace",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "同じようにみやこに近く、同じように竹の採れる土地で、なぜちゃせんのさとが育たなかったのか。"
   },
   {
@@ -4928,15 +4672,10 @@
     "高山でなければならない訳にならない。"
    ],
    "bg": {
-    "img": "kansai",
-    "at": [
-     34.8,
-     135.66
-    ],
-    "span": 150000,
-    "a": 0.3
+    "clip": "clip_japan1946_women_hoeing_terrace",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "気候と地の利だけでは、たかやまでなければならない訳にはならないのである。"
   },
   {
@@ -4983,21 +4722,23 @@
    "say": "第3の説は、わざを育てたのは茶の湯そのものだったという考えだ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "茶の湯は姿を変えていった"
+   "layout": "photo",
+   "img": "met_harunobu_osen_teahouse",
+   "at": [
+    1200.0,
+    795.0,
+    0
    ],
-   "bg": {
-    "img": "met_zeshin_tea_apparatus",
-    "at": [
-     906.0,
-     1200.0,
-     0
-    ],
-    "span": 1500,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "春信「笠森お仙」",
+   "text": {
+    "kicker": "村田珠光から千利休へ",
+    "title": "茶の湯は姿を変えていった"
    },
-   "source": "画像：Shibata Zeshin・メトロポリタン美術館（CC0）",
+   "source": "画像：鈴木春信・メトロポリタン美術館（CC0）",
    "say": "むらたじゅこうからせんのりきゅうへと、茶の湯は姿を変えていった。"
   },
   {
@@ -5133,21 +4874,23 @@
    "say": "それぞれの家がそれぞれのちゃせんを求めた。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "高山から200本が届けられた（伝え）"
+   "layout": "photo",
+   "img": "rk_kitano_tenmangu_kusakabe",
+   "at": [
+    1200.0,
+    952.0,
+    0
    ],
-   "bg": {
-    "img": "met_utamaro_chasen_uri",
-    "at": [
-     640.5,
-     972.0,
-     0
-    ],
-    "span": 1255,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "明治の北野天満宮（日下部金兵衛）",
+   "text": {
+    "kicker": "北野の大茶会に",
+    "title": "高山から200本が届けられた（伝え）"
    },
-   "source": "画像：喜多川歌麿・メトロポリタン美術館（CC0）",
+   "source": "画像：Kusakabe Kimbei・アムステルダム国立美術館（CC0）",
    "say": "産地の伝えでは、とよとみひでよしが開いたきたののおおちゃかいに、たかやまから200本のちゃせんが届けられたという。"
   },
   {
@@ -5157,16 +4900,10 @@
     "応える腕も上がる。"
    ],
    "bg": {
-    "img": "met_utamaro_chasen_uri",
-    "at": [
-     640.5,
-     972.0,
-     0
-    ],
-    "span": 1255,
-    "a": 0.3
+    "clip": "clip_kyoto1946_tea_bowl_potter",
+    "a": 0.34
    },
-   "source": "画像：喜多川歌麿・メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chasen",
@@ -5246,34 +4983,29 @@
     "身分の高い人のために、という話も。"
    ],
    "bg": {
-    "img": "met_utamaro_chasen_uri",
-    "at": [
-     640.5,
-     972.0,
-     0
-    ],
-    "span": 1255,
-    "a": 0.3
+    "clip": "clip_kyoto1946_chionin_procession",
+    "a": 0.34
    },
-   "source": "画像：喜多川歌麿・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "江戸時代には、ほの数の多いものは身分の高い人のために使われたという話も残っている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "茶室の裏の小さな部屋"
+   "layout": "photo",
+   "img": "rk_enami_tea_party",
+   "at": [
+    497.5,
+    445.0,
+    0
    ],
-   "bg": {
-    "img": "met_utamaro_chasen_uri",
-    "at": [
-     640.5,
-     972.0,
-     0
-    ],
-    "span": 1255,
-    "a": 0.3
+   "span": [
+    975,
+    838
+   ],
+   "stamp": "明治の茶の湯（T.Enami 撮影）",
+   "text": {
+    "title": "茶室の裏の小さな部屋"
    },
-   "source": "画像：喜多川歌麿・メトロポリタン美術館（CC0）"
+   "source": "画像：T. Enami・アムステルダム国立美術館（CC0）"
   },
   {
    "layout": "chasen",
@@ -5335,16 +5067,10 @@
     "腰が欲しい。"
    ],
    "bg": {
-    "img": "met_utamaro_chasen_uri",
-    "at": [
-     640.5,
-     972.0,
-     0
-    ],
-    "span": 1255,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_fan_frame",
+    "a": 0.34
    },
-   "source": "画像：喜多川歌麿・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "もう少しこしが欲しい。"
   },
   {
@@ -5402,21 +5128,14 @@
    "say": "どのほがどれだけ厚いのか、それだけで伝わったらしい。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "男は来た道を帰っていった"
-   ],
-   "bg": {
-    "img": "met_utamaro_chasen_uri",
-    "at": [
-     640.5,
-     972.0,
-     0
-    ],
-    "span": 1255,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_kimono_women_street",
+   "start": 0,
+   "stamp": "参考映像：京都の町 1946年",
+   "text": {
+    "title": "男は来た道を帰っていった"
    },
-   "source": "画像：喜多川歌麿・メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5425,16 +5144,10 @@
     "里の中に得意分野も生んだ。"
    ],
    "bg": {
-    "img": "met_utamaro_chasen_uri",
-    "at": [
-     640.5,
-     972.0,
-     0
-    ],
-    "span": 1255,
-    "a": 0.3
+    "clip": "clip_kyoto1946_basket_weaver",
+    "a": 0.34
    },
-   "source": "画像：喜多川歌麿・メトロポリタン美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "注文の多さは、さとの中にとくいぶんやも生んだ。"
   },
   {
@@ -5476,21 +5189,15 @@
    "say": "ある家はこの流派の形をよく作り、別の家はほの多い品で知られる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "腕を競い合う"
-   ],
-   "bg": {
-    "img": "met_utamaro_chasen_uri",
-    "at": [
-     640.5,
-     972.0,
-     0
-    ],
-    "span": 1255,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_basket_weaver",
+   "start": 0,
+   "stamp": "参考映像：竹細工・京都 1946年",
+   "text": {
+    "kicker": "互いの仕事を横目に",
+    "title": "腕を競い合う"
    },
-   "source": "画像：喜多川歌麿・メトロポリタン美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -5545,16 +5252,11 @@
     "この説も全てを語れない。"
    ],
    "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+    "clip": "clip_japan1946_barley_threshing",
+    "a": 0.34
    },
    "kicker": "説 3 · 茶人の注文",
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5563,15 +5265,10 @@
     "初めからそこになければならない。"
    ],
    "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+    "clip": "clip_japan1946_barley_threshing",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "茶人の注文が腕を磨いたのは確かだとしても、それに応えられるさとが初めからそこになければならない。"
   },
   {
@@ -5581,31 +5278,29 @@
     "誰がまいたのか。"
    ],
    "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+    "clip": "clip_japan1946_barley_threshing",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "宗砌の伝説へ戻ってしまう"
+   "layout": "photo",
+   "img": "wc_juko_portrait_ndl",
+   "at": [
+    691.0,
+    920.0,
+    0
    ],
-   "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+   "span": [
+    1354,
+    1164
+   ],
+   "stamp": "村田珠光の肖像（後世の肖像集）",
+   "text": {
+    "kicker": "話はまた",
+    "title": "宗砌の伝説へ戻ってしまう"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：栗原信充 画『肖像集』国立国会図書館（パブリックドメイン・Wikimedia Commons）",
    "say": "話はまた、そうぜいの伝説へ戻ってしまう。"
   },
   {
@@ -5704,16 +5399,10 @@
     "毎年のように新しいものが要る。"
    ],
    "bg": {
-    "img": "aic_raku_bowl",
-    "at": [
-     843.0,
-     625.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_japan1959_tea_plantation_picking",
+    "a": 0.34
    },
-   "source": "画像：Raku Ryōnyū・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -5722,16 +5411,10 @@
     "注文が途切れない。"
    ],
    "bg": {
-    "img": "aic_raku_bowl",
-    "at": [
-     843.0,
-     625.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_japan1959_tea_plantation_picking",
+    "a": 0.34
    },
-   "source": "画像：Raku Ryōnyū・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chasen",
@@ -5752,21 +5435,15 @@
    "say": "いちどに大きくもうかる仕事ではなくても、冬に竹を干して春から削る暮らしが成り立つ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "小さな里に向いていた"
-   ],
-   "bg": {
-    "img": "aic_raku_bowl",
-    "at": [
-     843.0,
-     625.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_bamboo_splitting",
+   "start": 0,
+   "stamp": "参考映像：竹を割る・京都 1946年",
+   "text": {
+    "kicker": "細かな手仕事は",
+    "title": "小さな里に向いていた"
    },
-   "source": "画像：Raku Ryōnyū・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "細かな手仕事であることも、小さなさとには向いていた。"
   },
   {
@@ -5776,16 +5453,10 @@
     "水車も要らない。"
    ],
    "bg": {
-    "img": "aic_raku_bowl",
-    "at": [
-     843.0,
-     625.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kyoto1946_tea_bowl_potter",
+    "a": 0.34
    },
-   "source": "画像：Raku Ryōnyū・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chasen",
@@ -5839,39 +5510,26 @@
    "say": "年寄りは糸をかけ、若い者がわり、腕の立つ者が味を削る。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "囲んで働けた"
-   ],
-   "bg": {
-    "img": "aic_raku_bowl",
-    "at": [
-     843.0,
-     625.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_kitchen_hands",
+   "start": 0,
+   "stamp": "参考映像：台所・京都 1946年",
+   "text": {
+    "kicker": "家族が1つの品を",
+    "title": "囲んで働けた"
    },
-   "source": "画像：Raku Ryōnyū・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "家族がひとつの品を囲んで働けたのである。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "雨の日の座敷を思い描いてみよう"
-   ],
-   "bg": {
-    "img": "aic_raku_bowl",
-    "at": [
-     843.0,
-     625.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_family_meal_tea",
+   "start": 0,
+   "stamp": "参考映像：家の食卓・京都 1946年",
+   "text": {
+    "title": "雨の日の座敷を思い描いてみよう"
    },
-   "source": "画像：Raku Ryōnyū・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "あめのひのざしきを思い描いてみよう。"
   },
   {
@@ -5976,21 +5634,22 @@
    "say": "外のほと、うちのほが交互に分かれていくたびに、竹のつつは花が開くように丸くなっていった。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "でき上がった1つを手のひらに"
+   "layout": "photo",
+   "img": "wc_chasen_bamboo_whisk",
+   "at": [
+    960.0,
+    960.0,
+    0
    ],
-   "bg": {
-    "img": "aic_raku_bowl",
-    "at": [
-     843.0,
-     625.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "参考：宋代式の竹の茶筅（復元品）",
+   "text": {
+    "title": "でき上がった1つを手のひらに"
    },
-   "source": "画像：Raku Ryōnyū・シカゴ美術館（CC0）",
+   "source": "写真：丘崈（CC0・Wikimedia Commons）",
    "say": "でき上がったひとつを、そぼはまごの手のひらに載せてやる。"
   },
   {
@@ -6000,16 +5659,10 @@
     "軽かった。"
    ],
    "bg": {
-    "img": "aic_raku_bowl",
-    "at": [
-     843.0,
-     625.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_fan_frame",
+    "a": 0.34
    },
-   "source": "画像：Raku Ryōnyū・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "はねのように軽かった。"
   },
   {
@@ -6059,21 +5712,15 @@
    "say": "しょいかごいっぱいに詰めても、女や子どもが運べるほどである。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "船で遠くへ"
-   ],
-   "bg": {
-    "img": "aic_kiyomitsu_chasen_peddler",
-    "at": [
-     421.5,
-     916.5,
-     0
-    ],
-    "span": 826,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_japan1946_train_window_fields",
+   "start": 0,
+   "stamp": "参考映像：車窓の田畑 1946年",
+   "text": {
+    "kicker": "峠を越えて町へ",
+    "title": "船で遠くへ"
    },
-   "source": "画像：Torii Kiyomitsu I・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "とうげを越えて町へ売りに行くにも、船で遠くへ送るにもつごうがよかった。"
   },
   {
@@ -6083,16 +5730,10 @@
     "山あいの里でも不利にならない。"
    ],
    "bg": {
-    "img": "aic_kiyomitsu_chasen_peddler",
-    "at": [
-     421.5,
-     916.5,
-     0
-    ],
-    "span": 826,
-    "a": 0.3
+    "clip": "clip_osaka_nara_road1946_barley_winnowing",
+    "a": 0.34
    },
-   "source": "画像：Torii Kiyomitsu I・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "重い焼き物や鉄の道具とは違い、山あいのさとでも不利にならない。"
   },
   {
@@ -6102,16 +5743,10 @@
     "里の暮らしを助けていた。"
    ],
    "bg": {
-    "img": "aic_kiyomitsu_chasen_peddler",
-    "at": [
-     421.5,
-     916.5,
-     0
-    ],
-    "span": 826,
-    "a": 0.3
+    "clip": "clip_osaka_nara_road1946_barley_winnowing",
+    "a": 0.34
    },
-   "source": "画像：Torii Kiyomitsu I・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "小さくて軽いことが、さとの暮らしを助けていたのである。"
   },
   {
@@ -6121,17 +5756,11 @@
     "この説も万全ではない。"
    ],
    "bg": {
-    "img": "aic_kiyomitsu_chasen_peddler",
-    "at": [
-     421.5,
-     916.5,
-     0
-    ],
-    "span": 826,
+    "clip": "clip_osaka_nara_road1946_barley_winnowing",
     "a": 0.3
    },
    "kicker": "説 4 · 使えば減る道具",
-   "source": "画像：Torii Kiyomitsu I・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "photo",
@@ -6159,16 +5788,10 @@
     "全国の里で作られてきた。"
    ],
    "bg": {
-    "img": "aic_rinshi_basket",
-    "at": [
-     843.0,
-     1028.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kyoto1946_basket_weaver",
+    "a": 0.34
    },
-   "source": "画像：Wada Rinshi・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "それらは全国のさとで作られてきた。"
   },
   {
@@ -6178,16 +5801,10 @@
     "1か所に集まる理由にはならない。"
    ],
    "bg": {
-    "img": "aic_rinshi_basket",
-    "at": [
-     843.0,
-     1028.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kyoto1946_basket_weaver",
+    "a": 0.34
    },
-   "source": "画像：Wada Rinshi・シカゴ美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "需要が続くことはさとを支える理由にはなるが、いっかしょに集まる理由にはならない。"
   },
   {
@@ -6342,20 +5959,15 @@
    "say": "4つが重なる場所が、たまたまたかやまだったのだろうか。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "重なるように人々が努めてきたのか"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_basket_weaver",
+   "start": 0,
+   "stamp": "参考映像：竹細工・京都 1946年",
+   "text": {
+    "kicker": "それとも",
+    "title": "重なるように人々が努めてきたのか"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -6364,15 +5976,10 @@
     "まだ解明されていない。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_nara1959_kasuga_lanterns",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -6381,15 +5988,10 @@
     "誠実に言えることの全てである。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_nara1959_kasuga_lanterns",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chapter",
@@ -6448,15 +6050,10 @@
     "一子相伝を続けられなくなった。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_kyoto1946_kimono_women_street",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -6465,15 +6062,10 @@
     "里の人々に広く開かれた。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_kyoto1946_kimono_women_street",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "わざはさとの人々に広く開かれた。"
   },
   {
@@ -6483,32 +6075,22 @@
     "途絶えかけた仕事がつながった。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_kyoto1946_kimono_women_street",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "作り手も増えていく"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_japan1959_tea_plantation_picking",
+   "start": 0,
+   "stamp": "参考映像：茶摘み 1959年",
+   "text": {
+    "kicker": "戦後、茶道を習う人が増え",
+    "title": "作り手も増えていく"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "戦後に茶道を習う人が増えると、つくりても増えていく。"
   },
   {
@@ -6527,37 +6109,34 @@
    "say": "奈良県の資料によれば、1970年頃には50軒ほどがちゃせんを作っていた。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "里から茶筌が送り出された"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_family_meal_tea",
+   "start": 0,
+   "stamp": "参考映像：家の食卓・京都 1946年",
+   "text": {
+    "kicker": "茶道教室の増えた町へ",
+    "title": "里から茶筌が送り出された"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "茶道教室の増えた町へ、さとから次々とちゃせんが送り出されていった。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "嫁入り前の稽古ごととして"
+   "layout": "photo",
+   "img": "rk_four_women_tea",
+   "at": [
+    1200.0,
+    946.5,
+    0
    ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "明治の茶会（手彩色写真）",
+   "text": {
+    "title": "嫁入り前の稽古ごととして"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "画像：アムステルダム国立美術館（CC0）",
    "say": "よめいり前のけいこごととして茶を習った覚えのあるかたも多いだろう。"
   },
   {
@@ -6585,15 +6164,10 @@
     "茶道を習う人も減った。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_kyoto1946_teahouse_street",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "しかし、そのあとは安い外国産の品が入り、茶道を習う人も減った。"
   },
   {
@@ -6618,37 +6192,35 @@
    "say": "2023年の時点で、つくりては約20軒になったという。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "手に入りにくくなった"
+   "layout": "photo",
+   "img": "wc_henonis_huntington",
+   "at": [
+    800.0,
+    1200.0,
+    0
    ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+   "span": [
+    1568,
+    1348
+   ],
+   "stamp": "ハチク（米国の植物園）",
+   "text": {
+    "kicker": "材料のハチクも",
+    "title": "手に入りにくくなった"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "写真：Daderot（CC0・Wikimedia Commons）",
    "say": "材料のはちくも手に入りにくくなっている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "荒れてしまう"
-   ],
-   "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_bamboo1929_splitting_bamboo_boards",
+   "start": 0,
+   "stamp": "参考映像：竹を開く（ジャワ）1929年",
+   "text": {
+    "kicker": "竹林は手入れする人がいなければ",
+    "title": "荒れてしまう"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国農務省・米国国立公文書館（パブリックドメイン）",
    "say": "さとを囲む竹林は、手入れをするひとがいなければ荒れてしまう。"
   },
   {
@@ -6658,15 +6230,10 @@
     "高いと感じる人もいるだろう。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_splitting",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "ちゃせんの値段を見て、高いと感じる人もいるだろう。"
   },
   {
@@ -6712,15 +6279,10 @@
     "作れる数は限られている。"
    ],
    "bg": {
-    "img": "takaair",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 1700,
-    "a": 0.3
+    "clip": "clip_kyoto1946_basket_weaver",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "ひとりの職人がいちにちに作れる数は限られている。"
   },
   {
@@ -6750,17 +6312,11 @@
     "9割以上を担い続けている。"
    ],
    "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+    "clip": "clip_kyoto1946_bamboo_fan_frame",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "それでもたかやまは、国産のちゃせんの9割以上を担い続けている。"
   },
   {
@@ -6844,21 +6400,23 @@
    "say": "どれくらい力を入れるかは、刃を当てた瞬間のてごたえで決めるしかないのである。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "海外から里を訪ねる人も"
+   "layout": "photo",
+   "img": "rk_ceremony_japanese",
+   "at": [
+    1200.0,
+    910.0,
+    0
    ],
-   "bg": {
-    "img": "cma_woman_tea_ceremony",
-    "at": [
-     1044.0,
-     1200.0,
-     0
-    ],
-    "span": 2046,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "明治の茶の湯（手彩色写真）",
+   "text": {
+    "kicker": "世界で抹茶が好まれ",
+    "title": "海外から里を訪ねる人も"
    },
-   "source": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）",
+   "source": "画像：アムステルダム国立美術館（CC0）",
    "say": "近頃は世界で抹茶が好まれ、海外からさとを訪ねる人も増えてきた。"
   },
   {
@@ -6918,36 +6476,34 @@
    "say": "こがたなの先から、薄い竹のくずがくるりと丸まって落ちる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "遠くから来た人が耳を澄ます"
-   ],
-   "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_bamboo_splitting",
+   "start": 0,
+   "stamp": "参考映像：竹を割る・京都 1946年",
+   "text": {
+    "kicker": "その小さな音に",
+    "title": "遠くから来た人が耳を澄ます"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "茶筌供養"
+   "layout": "photo",
+   "img": "wc_chasen_kuyo_josho_ji",
+   "at": [
+    960.0,
+    720.0,
+    0
    ],
-   "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "参考：茶筌塚（東京・浄正寺）",
+   "text": {
+    "kicker": "役目を終えた茶筌を納める",
+    "title": "茶筌供養"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "写真：Higa4（CC0・Wikimedia Commons）",
    "say": "役目を終えたちゃせんを寺や神社に納め、感謝をささげるちゃせんくようという行事も各地にある。"
   },
   {
@@ -6957,31 +6513,29 @@
     "片づけない。"
    ],
    "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+    "clip": "clip_nara1959_kasuga_lanterns",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "ありがとうを伝えて見送る"
+   "layout": "photo",
+   "img": "rk_zeshin_plum_chasen",
+   "at": [
+    1200.0,
+    838.0,
+    0
    ],
-   "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "柴田是真「梅と茶筌」",
+   "text": {
+    "kicker": "消えていく道具だからこそ",
+    "title": "ありがとうを伝えて見送る"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "画像：Shibata Zeshin・アムステルダム国立美術館（CC0）"
   },
   {
    "layout": "card",
@@ -6990,15 +6544,10 @@
     "表れているように思う。"
    ],
    "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+    "clip": "clip_kyoto1946_family_meal_tea",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -7007,15 +6556,10 @@
     "声高に言う必要はない。"
    ],
    "bg": {
-    "img": "takawide",
-    "at": [
-     34.7445,
-     135.715
-    ],
-    "span": 5000,
-    "a": 0.3
+    "clip": "clip_kyoto1946_family_meal_tea",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "すごいとこわだかに言う必要はないのだろう。"
   },
   {
@@ -7228,39 +6772,43 @@
    "sub": "ぜひお寄せください"
   },
   {
-   "layout": "card",
-   "lines": [
-    "穂先を光に透かしてみませんか"
+   "layout": "photo",
+   "img": "wc_chasen_bamboo_whisk",
+   "at": [
+    960.0,
+    960.0,
+    0
    ],
-   "bg": {
-    "img": "aic_hokusai_chasen_seller",
-    "at": [
-     421.5,
-     566.0,
-     0
-    ],
-    "span": 826,
-    "a": 0.3
+   "span": [
+    1881,
+    1618
+   ],
+   "stamp": "参考：宋代式の竹の茶筅（復元品）",
+   "text": {
+    "kicker": "お手元に茶筌がありましたら",
+    "title": "穂先を光に透かしてみませんか"
    },
-   "source": "画像：葛飾北斎・シカゴ美術館（CC0）",
+   "source": "写真：丘崈（CC0・Wikimedia Commons）",
    "say": "おてもとにちゃせんがありましたら、ほさきを光に透かしてみませんか。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "500年の冬が重なっている"
+   "layout": "photo",
+   "img": "rk_zeshin_plum_chasen",
+   "at": [
+    1200.0,
+    838.0,
+    0
    ],
-   "bg": {
-    "img": "aic_hokusai_chasen_seller",
-    "at": [
-     421.5,
-     566.0,
-     0
-    ],
-    "span": 826,
-    "a": 0.3
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "柴田是真「梅と茶筌」",
+   "text": {
+    "kicker": "花のように開いた姿に",
+    "title": "500年の冬が重なっている"
    },
-   "source": "画像：葛飾北斎・シカゴ美術館（CC0）",
+   "source": "画像：Shibata Zeshin・アムステルダム国立美術館（CC0）",
    "say": "いっぽんの竹が花のように開いたその姿に、500年の冬が重なっているかもしれない。"
   },
   {
@@ -7275,16 +6823,10 @@
     "次の謎でお会いしましょう。"
    ],
    "bg": {
-    "img": "aic_hokusai_chasen_seller",
-    "at": [
-     421.5,
-     566.0,
-     0
-    ],
-    "span": 826,
-    "a": 0.3
+    "clip": "clip_nara1959_kasuga_lanterns",
+    "a": 0.34
    },
-   "source": "画像：葛飾北斎・シカゴ美術館（CC0）"
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   }
  ]
 }

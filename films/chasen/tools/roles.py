@@ -22,7 +22,7 @@ R.update({'bamboo': 'grove', 'bamboo2': 'boards', 'tea': 'teapick', 'tea2': 'mea
 # pictures (public domain / CC0; see SOURCES_photos.jsonl). None shows Takayama itself: items from elsewhere are marked 参考
 PICS = {'chasen': ('rk_zeshin_plum_chasen', '柴田是真「梅と茶筌」'), 'chasen2': ('wc_chasen_bamboo_whisk', '参考：宋代式の竹の茶筅（復元品）'),
         'chasen3': ('aic_hokusai_chasen_seller', '葛飾北斎「茶筌売りの僧」'), 'chasen4': ('met_utamaro_chasen_uri', '喜多川歌麿「茶筌売り」の仮装'),
-        'tines': ('rk_zeshin_plum_chasen', '柴田是真「梅と茶筌」'),
+        'tines': ('wc_chasen_bamboo_whisk', '参考：宋代式の竹の茶筅（復元品）'),
         'matcha': ('cma_woman_tea_ceremony', '茶を点てる女性（江戸時代の版画）'), 'matcha2': ('rk_ceremony_japanese', '明治の茶の湯（手彩色写真）'),
         'teabowl': ('aic_raku_bowl', '楽焼の茶碗'), 'teabowl2': ('cma_momoyama_teabowl', '桃山時代の茶碗'), 'chaire': ('cma_muromachi_chaire', '室町時代の茶入れ'),
         'chashaku': ('rk_shuraku_tea_utensils', '茶道具の版画（茶杓と茶碗）'), 'teaprint': ('met_zeshin_tea_apparatus', '柴田是真「茶道具」'),
