@@ -371,8 +371,8 @@ S = [
  CARD('大きな窯も', '水車も要らない。'),
  make(4, '小刀と膝の上の台', ('家の中でできる', 1)),
  fam(),
- PH('homework', text=T('家族が1つの品を', '囲んで働けた')),
- PH('rainyday', text=T(None, '雨の日の座敷を思い描いてみよう')),
+ CL('kitchen', text=T('家族が1つの品を', '囲んで働けた')),
+ CL('meal', text=T(None, '雨の日の座敷を思い描いてみよう')),
  make(6, '穂の間に', ('黒い糸をくぐらせる', 1)),
  top('落ちた竹くずを集めながら', ('数を数える', 1), n=40, count=1),
  top(('1、2、3', 1), n=40, count=1),
@@ -450,7 +450,9 @@ R = {}
 STAMP = {}
 exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'roles.py'), encoding='utf-8').read())
 # more pictures (owner's note: brighter, more photos that match the words): line number → picture role, the card's words kept as the caption
-EXTRA = {}
+EXTRA = {1: 'chasen', 11: 'chasen2', 50: 'matcha2', 60: 'jian', 61: 'songbook', 63: 'tangyin', 66: 'utensils', 74: 'mizusashi', 80: 'kettle', 82: 'kyotoview',
+         98: 'bamboo_p', 99: 'bamboosnow', 139: 'hokusaibamboo', 148: 'grovescreen', 170: 'bamboopath', 215: 'fukiage', 216: 'snowgrove', 226: 'osen',
+         231: 'kitano', 242: 'teahouse_p', 245: 'oribe', 269: 'chasen2', 273: 'sakai', 297: 'teaphoto'}
 for n, role in EXTRA.items():
     c = S[n - 1]
     if '_role' in c: print('role', n, c['_role'], '->', role); c['_role'] = role; continue
@@ -469,7 +471,7 @@ for i, s in enumerate(S):
     if isinstance(S[i].get('bg'), dict) and str(S[i]['bg'].get('clip', '')).startswith('X_'): S[i]['bg'] = dict(S[i]['bg'], clip=pick(S[i]['bg']['clip'][2:])) if 'clip:' + pick(S[i]['bg']['clip'][2:]) in A else None
     if isinstance(S[i].get('bg'), dict) and S[i]['bg'].get('img') and S[i]['bg']['img'] not in A: S[i]['bg'] = dict(S[i]['bg'], img=pick(S[i]['bg']['img'])) if pick(S[i]['bg']['img']) in A else None
 # cards over moving film (owner's note: real footage, not only stills) — line number → clip role
-BGCLIP = {4: 'craft', 9: 'fan', 12: 'kasuga', 17: 'terrace', 19: 'kasuga', 20: 'kasuga', 43: 'potter', 45: 'honganji', 47: 'fan', 52: 'teahouse', 56: 'train', 64: 'teapick', 65: 'teapick', 66: 'kinkaku', 68: 'chionin', 69: 'chionin', 70: 'chionin', 73: 'teahouse', 80: 'craft', 82: 'heian', 84: 'toji', 85: 'toji', 94: 'craft', 100: 'grove', 104: 'boards', 105: 'boards', 106: 'boards', 107: 'boards', 108: 'boards', 121: 'craft', 127: 'craft2', 131: 'fan', 147: 'grove', 157: 'fan', 165: 'craft', 167: 'craft2', 175: 'craft2', 176: 'craft', 177: 'craft', 178: 'fan', 179: 'craft2', 180: 'craft2', 181: 'craft', 184: 'craft', 185: 'craft', 186: 'craft', 190: 'teahouse', 192: 'craft2', 197: 'craft', 204: 'terrace', 205: 'terrace', 214: 'rice', 222: 'hoe', 223: 'hoe', 232: 'potter', 235: 'chionin', 239: 'fan', 243: 'craft2', 248: 'thresh', 249: 'thresh', 250: 'thresh', 256: 'teapick', 257: 'teapick', 260: 'potter', 270: 'fan', 274: 'winnow', 275: 'winnow', 278: 'craft2', 279: 'craft2', 287: 'kasuga', 288: 'kasuga', 291: 'street', 292: 'street', 293: 'street', 299: 'teahouse', 303: 'craft', 305: 'craft2', 307: 'fan', 316: 'kasuga', 318: 'meal', 319: 'meal', 333: 'kasuga'}
+BGCLIP = {2: 'grove', 4: 'craft', 9: 'fan', 12: 'kasuga', 17: 'terrace', 19: 'kasuga', 20: 'kasuga', 43: 'potter', 45: 'honganji', 47: 'fan', 52: 'teahouse', 56: 'train', 64: 'teapick', 65: 'teapick', 66: 'kinkaku', 68: 'chionin', 69: 'chionin', 70: 'chionin', 73: 'teahouse', 80: 'craft', 82: 'heian', 84: 'toji', 85: 'toji', 94: 'craft', 100: 'grove', 104: 'boards', 105: 'boards', 106: 'boards', 107: 'boards', 108: 'boards', 121: 'craft', 127: 'craft2', 131: 'fan', 147: 'grove', 157: 'fan', 165: 'craft', 167: 'craft2', 175: 'craft2', 176: 'craft', 177: 'craft', 178: 'fan', 179: 'craft2', 180: 'craft2', 181: 'craft', 184: 'craft', 185: 'craft', 186: 'craft', 190: 'teahouse', 192: 'craft2', 197: 'craft', 204: 'terrace', 205: 'terrace', 214: 'rice', 222: 'hoe', 223: 'hoe', 232: 'potter', 235: 'chionin', 239: 'fan', 243: 'craft2', 248: 'thresh', 249: 'thresh', 250: 'thresh', 256: 'teapick', 257: 'teapick', 260: 'potter', 270: 'fan', 274: 'winnow', 275: 'winnow', 278: 'craft2', 279: 'craft2', 287: 'kasuga', 288: 'kasuga', 291: 'street', 292: 'street', 293: 'street', 299: 'teahouse', 303: 'craft', 305: 'craft2', 307: 'fan', 316: 'kasuga', 318: 'meal', 319: 'meal', 333: 'kasuga'}
 for n, role in BGCLIP.items():
     if S[n - 1]['layout'] not in ('card', 'rows'): print('bgclip skip', n, S[n - 1]['layout']); continue
     if 'clip:' + pick(role) in A: S[n - 1]['bg'] = {'clip': pick(role), 'a': .34}

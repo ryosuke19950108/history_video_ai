@@ -19,3 +19,33 @@ CLIPS = {'craft': ('clip_kyoto1946_bamboo_splitting', '参考映像：竹を割�
          'boards': ('clip_bamboo1929_splitting_bamboo_boards', '参考映像：竹を開く（ジャワ）1929年'), 'pump': ('clip_kyoto1946_water_pump_street', '参考映像：京都の通り 1946年')}
 for k, (c, st) in CLIPS.items(): R[k] = c; STAMP[c] = st
 R.update({'bamboo': 'grove', 'bamboo2': 'boards', 'tea': 'teapick', 'tea2': 'meal', 'village': 'street', 'boat': 'train'})
+# pictures (public domain / CC0; see SOURCES_photos.jsonl). None shows Takayama itself: items from elsewhere are marked 参考
+PICS = {'chasen': ('rk_zeshin_plum_chasen', '柴田是真「梅と茶筌」'), 'chasen2': ('wc_chasen_bamboo_whisk', '参考：宋代式の竹の茶筅（復元品）'),
+        'chasen3': ('aic_hokusai_chasen_seller', '葛飾北斎「茶筌売りの僧」'), 'chasen4': ('met_utamaro_chasen_uri', '喜多川歌麿「茶筌売り」の仮装'),
+        'tines': ('rk_zeshin_plum_chasen', '柴田是真「梅と茶筌」'),
+        'matcha': ('cma_woman_tea_ceremony', '茶を点てる女性（江戸時代の版画）'), 'matcha2': ('rk_ceremony_japanese', '明治の茶の湯（手彩色写真）'),
+        'teabowl': ('aic_raku_bowl', '楽焼の茶碗'), 'teabowl2': ('cma_momoyama_teabowl', '桃山時代の茶碗'), 'chaire': ('cma_muromachi_chaire', '室町時代の茶入れ'),
+        'chashaku': ('rk_shuraku_tea_utensils', '茶道具の版画（茶杓と茶碗）'), 'teaprint': ('met_zeshin_tea_apparatus', '柴田是真「茶道具」'),
+        'teaprint2': ('aic_rintei_tea_utensil_box', '茶道具の箱（江戸時代の版画）'), 'teaphoto': ('rk_four_women_tea', '明治の茶会（手彩色写真）'),
+        'tearoom': ('rk_enami_tea_party', '明治の茶の湯（T.Enami 撮影）'), 'song': ('wc_liu_songnian_niancha', '参考：劉松年「撵茶図」南宋'),
+        'songbook': ('wc_chaju_tuzan_zhufushuai', '参考：『茶具図賛』の竹の茶筅「竺副帥」'), 'chinatea': ('wc_song_doucha', '参考：「闘茶図」南宋'),
+        'monk': ('aic_kiyonaga_teahouse_yushima', '参考：江戸の茶屋（清長）'), 'juko': ('wc_juko_portrait_ndl', '村田珠光の肖像（後世の肖像集）'),
+        'renga': ('wc_huizong_wenhui', '参考：「文会図」宋'), 'rikyu': ('wc_rikyu_portrait_tohaku', '千利休像'), 'hideyoshi': ('wc_hideyoshi_portrait', '豊臣秀吉像'),
+        'hachiku': ('wc_henonis_huntington', 'ハチク（米国の植物園）'), 'bamboo_p': ('wc_bamboo_nodes', '参考：竹の節'), 'basket': ('aic_rinshi_basket', '参考：竹の花籠'),
+        'night': ('aic_hiroshige_kanbara_snow', '参考：広重「蒲原 夜之雪」'), 'kyotobamboo': ('rk_road_bamboo_forest', '参考：明治の竹林の道'),
+        'peddler': ('aic_kiyomitsu_chasen_peddler', '茶筌売りに扮した役者（清満）'), 'kuyo': ('wc_chasen_kuyo_josho_ji', '参考：茶筌塚（東京・浄正寺）'),
+        'takayama': ('takawide', '高山の空中写真（国土地理院）'),
+        'utensils': ('met_tea_utensil_display', '茶道具の飾り（古写真）'), 'kettle': ('cma_muromachi_kettle', '室町時代の茶釜'),
+        'mizusashi': ('cma_momoyama_mizusashi', '桃山時代の水指'), 'jian': ('aic_song_jian_bowl', '参考：宋の建盞'), 'gongyu': ('cma_jian_gongyu_bowl', '参考：「供御」銘の建盞 宋'),
+        'harefur': ('met_harefur_bowl_jp', '参考：禾目の天目茶碗'), 'oribe': ('met_oribe_clog_bowl', '織部の沓形茶碗'), 'tangyin': ('aic_tangyin_bamboo_tea_stove', '参考：唐寅「竹炉図」明'),
+        'inkbamboo': ('cma_song_ink_bamboo', '参考：墨竹図'), 'bamboosnow': ('cma_bamboo_snow', '雪の竹（墨画）'), 'grovescreen': ('met_bamboo_grove_screen', '竹林図屏風'),
+        'hokusaibamboo': ('met_hokusai_bamboo', '葛飾北斎「竹」'), 'hedge': ('met_hokusai_bamboo_hedge', '参考：北斎「久米村竹籬」'),
+        'shoots': ('met_zeshin_bamboo_shoots', '柴田是真「筍」'), 'snowgrove': ('aic_harunobu_bamboo_grove', '鈴木春信「竹林を行く」'),
+        'fukiage': ('rk_fukiage_bamboo_grove', '参考：明治の竹林'), 'bamboopath': ('rk_women_bamboo_path', '参考：明治の竹林の道'),
+        'kettlefly': ('aic_buncho_flying_kettle', '「茶釜」の芝居絵（文調）'), 'teahouse_p': ('aic_hokusai_teahouse', '参考：北斎「街道の茶屋」'),
+        'osen': ('met_harunobu_osen_teahouse', '春信「笠森お仙」'), 'gion': ('rk_harunobu_gion_teahouse', '春信「祇園の茶屋」'),
+        'sakai': ('aic_hiroshige_sakai_sails', '広重「堺の帰帆」'), 'fanpeddler': ('aic_harunobu_fan_peddler', '参考：春信「扇売り」'),
+        'kyotoview': ('rk_kyoto_from_maruyama', '明治の京都（円山から）'), 'kasuga_p': ('rk_nara_kasuga_lanterns', '明治の春日の灯籠'),
+        'kitano': ('rk_kitano_tenmangu_kusakabe', '明治の北野天満宮（日下部金兵衛）'), 'shizugatake': ('rk_yoshitoshi_hideyoshi_shizugatake', '月岡芳年「賤ヶ岳月」'),
+        'rikyu2': ('met_rikyu_portrait', '千利休像（辞世入り）'), 'tanuki': ('rk_tanuki_tea_ceremony', '参考：狸の茶の湯（戯画）')}
+for k, (f, st) in PICS.items(): R[k] = f; STAMP[f] = st
