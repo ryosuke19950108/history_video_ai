@@ -3,7 +3,7 @@
 Origins are recovered from SOURCES.jsonl (centre lat/lon and its pixel position in the stitch)."""
 import json, math, os
 from PIL import Image
-recs = {json.loads(l)['name']: json.loads(l) for l in open('SOURCES.jsonl', encoding='utf-8')}
+recs = {json.loads(l)['name']: json.loads(l) for f in ('SOURCES.jsonl', 'SOURCES_clips.jsonl') if os.path.exists(f) for l in open(f, encoding='utf-8') if l.strip()}
 meta = {}
 for name, r in recs.items():
     key = name.split('/')[-1].rsplit('.', 1)[0]

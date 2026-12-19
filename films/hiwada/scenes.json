@@ -128,17 +128,11 @@
     "命綱なのである。"
    ],
    "bg": {
-    "img": "rk_forest_road_haruna",
-    "at": [
-     960.0,
-     750.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+    "clip": "clip_miyajima1946_itsukushima_roofs",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）",
+   "source": "",
    "say": "木にとって、皮はいのちづななのである。"
   },
   {
@@ -182,22 +176,15 @@
    "say": "はがれた皮はやまをくだり、京都のきよみずでらや島根のいずもたいしゃ、広島のいつくしまじんじゃの屋根になる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "やわらかな曲線の茶色の屋根",
-    "木の皮でできている"
-   ],
-   "bg": {
-    "img": "rk_kiyomizu_1890a",
-    "at": [
-     960.0,
-     695.0,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_miyajima1946_itsukushima_roofs",
+   "start": 0,
+   "stamp": "参考映像：厳島神社 1946年",
+   "text": {
+    "kicker": "やわらかな曲線の茶色の屋根",
+    "title": "木の皮でできている"
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）"
+   "source": ""
   },
   {
    "layout": "hiwada",
@@ -251,16 +238,10 @@
     "驚くほど少ない。"
    ],
    "bg": {
-    "img": "rk_kiyomizu_1890a",
-    "at": [
-     960.0,
-     695.0,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+    "clip": "clip_nikko1959_valley_cedar_torii",
+    "a": 0.34
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）"
+   "source": ""
   },
   {
    "layout": "photo",
@@ -289,17 +270,11 @@
     "「ひわだ」と読む。"
    ],
    "bg": {
-    "img": "rk_itsukushima_above",
-    "at": [
-     960.0,
-     743.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+    "clip": "clip_kyoto1946_roofscape_pan",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）",
+   "source": "",
    "say": "ひのきのかわと書いて、ひわだと読む。"
   },
   {
@@ -308,16 +283,10 @@
     "少し長い話になる。"
    ],
    "bg": {
-    "img": "rk_itsukushima_above",
-    "at": [
-     960.0,
-     743.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_tree_felling_saw",
+    "a": 0.34
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -326,16 +295,10 @@
     "お聞きいただけると嬉しいです。"
    ],
    "bg": {
-    "img": "rk_itsukushima_above",
-    "at": [
-     960.0,
-     743.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+    "clip": "clip_miyajima1946_itsukushima_roofs",
+    "a": 0.34
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）",
+   "source": "",
    "say": "こしをすえてお聞きいただけると嬉しいです。"
   },
   {
@@ -672,22 +635,15 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "職人は釘を口に含み",
-    "1本ずつ打ち込んでいく"
-   ],
-   "bg": {
-    "img": "wc_hiwada_eaves_toji",
-    "at": [
-     640.0,
-     480.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_wagonsmith_workshop",
+   "start": 0,
+   "stamp": "参考映像：金槌を使う職人・京都 1946年",
+   "text": {
+    "kicker": "職人は釘を口に含み",
+    "title": "1本ずつ打ち込んでいく"
    },
-   "source": "写真：Fg2（パブリックドメイン・Wikimedia Commons）",
+   "source": "",
    "say": "職人は小さな釘を口に含み、いっぽんずつ舌で送り出してはかなづちで打ち込んでいく。"
   },
   {
@@ -697,16 +653,10 @@
     "昔ながらの工夫である。"
    ],
    "bg": {
-    "img": "wc_hiwada_eaves_toji",
-    "at": [
-     640.0,
-     480.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+    "clip": "clip_miyajima1946_itsukushima_roofs",
+    "a": 0.34
    },
-   "source": "写真：Fg2（パブリックドメイン・Wikimedia Commons）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -715,34 +665,22 @@
     "長い手間がかかる。"
    ],
    "bg": {
-    "img": "wc_hiwada_eaves_toji",
-    "at": [
-     640.0,
-     480.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+    "clip": "clip_kyoto1946_heian_shrine_eaves",
+    "a": 0.34
    },
-   "source": "写真：Fg2（パブリックドメイン・Wikimedia Commons）",
+   "source": "",
    "say": "ふく前の支度にも、長い手間がかかる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "採ってきた皮はそのままでは使えない"
-   ],
-   "bg": {
-    "img": "wc_hiwada_eaves_toji",
-    "at": [
-     640.0,
-     480.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_japan1943_thatched_village_timber",
+   "start": 0,
+   "stamp": "参考映像：丸太の皮をむく 1930年代末",
+   "text": {
+    "kicker": "採ってきた皮は",
+    "title": "そのままでは使えない"
    },
-   "source": "写真：Fg2（パブリックドメイン・Wikimedia Commons）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -751,16 +689,10 @@
     "形をそろえる。"
    ],
    "bg": {
-    "img": "wc_hiwada_eaves_toji",
-    "at": [
-     640.0,
-     480.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+    "clip": "clip_kyoto1946_wagonsmith_workshop",
+    "a": 0.34
    },
-   "source": "写真：Fg2（パブリックドメイン・Wikimedia Commons）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -769,16 +701,10 @@
     "1枚の皮に仕立て直す。"
    ],
    "bg": {
-    "img": "wc_hiwada_eaves_toji",
-    "at": [
-     640.0,
-     480.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+    "clip": "clip_japan1943_wood_bamboo_crafts",
+    "a": 0.34
    },
-   "source": "写真：Fg2（パブリックドメイン・Wikimedia Commons）",
+   "source": "",
    "say": "さらに2枚か3枚を重ねて叩き、いちまいの皮に仕立て直す。"
   },
   {
@@ -798,44 +724,35 @@
      "hi": false
     }
    ],
+   "bg": {
+    "clip": "clip_kyoto1946_shrine_bell_prayer",
+    "a": 0.34
+   },
    "max": 100,
    "note": "台本の数字による目安",
+   "source": "",
    "say": "この下ごしらえが、屋根職人の仕事のおよそよんぶんのさんを占めるといわれる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "屋根の上より",
-    "地面に座って皮と向き合う時間"
-   ],
-   "bg": {
-    "img": "wc_hiwada_eaves_toji",
-    "at": [
-     640.0,
-     480.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_japan1943_wood_bamboo_crafts",
+   "start": 0,
+   "stamp": "参考映像：木工の職人 1930年代末",
+   "text": {
+    "kicker": "屋根の上より",
+    "title": "地面に座って皮と向き合う時間"
    },
-   "source": "写真：Fg2（パブリックドメイン・Wikimedia Commons）"
+   "source": ""
   },
   {
-   "layout": "card",
-   "lines": [
-    "ひと目で日本のものだとわかる"
-   ],
-   "bg": {
-    "img": "wc_hiwada_eaves_toji",
-    "at": [
-     640.0,
-     480.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_nara1959_kasuga_torii_lanterns",
+   "start": 0,
+   "stamp": "参考映像：春日大社 1959年",
+   "text": {
+    "title": "ひと目で日本のものだとわかる"
    },
-   "source": "写真：Fg2（パブリックドメイン・Wikimedia Commons）",
+   "source": "",
    "say": "こうした屋根は、ひと目でにほんのものだとわかる。"
   },
   {
@@ -959,22 +876,15 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "神社の屋根の優しい線",
-    "素材が生んだ形"
-   ],
-   "bg": {
-    "img": "rk_kitano",
-    "at": [
-     960.0,
-     761.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_shrine_bell_prayer",
+   "start": 0,
+   "stamp": "参考映像：京都の神社 1946年",
+   "text": {
+    "kicker": "神社の屋根の優しい線",
+    "title": "素材が生んだ形"
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）"
+   "source": ""
   },
   {
    "layout": "photo",
@@ -1006,16 +916,10 @@
     "永遠にはもたない。"
    ],
    "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+    "clip": "clip_kyoto1946_heian_shrine_eaves",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -1024,35 +928,22 @@
     "葺き替えの時期が来る。"
    ],
    "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+    "clip": "clip_kyoto1946_wagonsmith_workshop",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "",
    "say": "30年から35年ほどでふきかえの時期が来る。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "今この瞬間も",
-    "どこかの山で次の屋根の皮が育つ"
-   ],
-   "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_nikko1959_cedar_approach_crowds",
+   "start": 0,
+   "stamp": "参考映像：日光の杉並木 1959年",
+   "text": {
+    "kicker": "今この瞬間も",
+    "title": "どこかの山で次の屋根の皮が育つ"
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "chapter",
@@ -1068,16 +959,10 @@
     "いつから始まったのか。"
    ],
    "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+    "clip": "clip_kyoto1946_toji_pagoda_torii",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "timeline",
@@ -1144,20 +1029,15 @@
   {
    "layout": "card",
    "lines": [
-    "後の時代の書物で、慎重に見る必要はあるが",
+    "後の時代の書物で、",
+    "慎重に見る必要はあるが、",
     "1300年を超える歴史がある。"
    ],
    "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+    "clip": "clip_kyoto1946_honganji_roofs",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "timeline",
@@ -1194,39 +1074,25 @@
    "note": "奈良の大仏より80年以上も前"
   },
   {
-   "layout": "card",
-   "lines": [
-    "ちょうど同じ頃",
-    "瓦が広まっていた"
-   ],
-   "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_honganji_roofs",
+   "start": 0,
+   "stamp": "参考映像：本願寺の瓦屋根 1946年",
+   "text": {
+    "kicker": "ちょうど同じ頃",
+    "title": "瓦が広まっていた"
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
-   "layout": "card",
-   "lines": [
-    "瓦は大陸から伝わった最新の技"
-   ],
-   "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_nara1959_todaiji",
+   "start": 0,
+   "stamp": "参考映像：東大寺の瓦屋根 1959年",
+   "text": {
+    "title": "瓦は大陸から伝わった最新の技"
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "",
    "say": "瓦は大陸から伝わった最新のわざだった。"
   },
   {
@@ -1236,34 +1102,21 @@
     "いかにも立派に見える。"
    ],
    "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+    "clip": "clip_kyoto1946_heian_shrine_halls",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
-   "layout": "card",
-   "lines": [
-    "寺や役所の大きな建物は",
-    "次々と瓦で葺かれた"
-   ],
-   "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_toji_pagoda_torii",
+   "start": 0,
+   "stamp": "参考映像：東寺の瓦屋根 1946年",
+   "text": {
+    "kicker": "寺や役所の大きな建物は",
+    "title": "次々と瓦で葺かれた"
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "",
    "say": "寺や役所の大きな建物は、次々と瓦でふかれていった。"
   },
   {
@@ -1273,16 +1126,10 @@
     "姿を消していくはずだ。"
    ],
    "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+    "clip": "clip_kyoto1946_chionin_procession",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -1291,35 +1138,22 @@
     "そうはならなかった。"
    ],
    "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+    "clip": "clip_nara1959_todaiji",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
-   "layout": "card",
-   "lines": [
-    "平安京の宮殿",
-    "儀式の大極殿は瓦で"
-   ],
-   "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_heian_shrine_halls",
+   "start": 0,
+   "stamp": "参考映像：平安神宮（大極殿を模した瓦屋根）1946年",
+   "text": {
+    "kicker": "平安京の宮殿",
+    "title": "儀式の大極殿は瓦で"
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "",
    "say": "へいあんきょうの宮殿では、儀式を行うだいごくでんは瓦でふかれた。"
   },
   {
@@ -1367,16 +1201,10 @@
     "考えられている。"
    ],
    "bg": {
-    "img": "gosho",
-    "at": [
-     1024.0,
-     768.0,
-     0
-    ],
-    "span": 1500,
-    "a": 0.3
+    "clip": "clip_kyoto1946_toji_pagoda_torii",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": ""
   },
   {
    "layout": "timeline",
@@ -1540,7 +1368,8 @@
    ],
    "stamp": "『善光寺縁起』の火災の場面",
    "text": {
-    "title": "火事のたびに御殿は焼け、建て直された"
+    "kicker": "火事のたびに",
+    "title": "御殿は焼け、建て直された"
    },
    "source": "画像：『善光寺縁起』1859年（パブリックドメイン・Wikimedia Commons）",
    "say": "火事のたびにごてんは焼け、建て直されてきた。"
@@ -1572,34 +1401,21 @@
     "測れない理由があったはずだ。"
    ],
    "bg": {
-    "img": "aic_genji_screen",
-    "at": [
-     843.0,
-     366.5,
-     0
-    ],
-    "span": 1277,
-    "a": 0.3
+    "clip": "clip_kyoto1946_honganji_roofs",
+    "a": 0.34
    },
-   "source": "画像：シカゴ美術館（CC0）"
+   "source": ""
   },
   {
-   "layout": "card",
-   "lines": [
-    "最新の瓦を知りながら",
-    "木の皮を手放さなかった"
-   ],
-   "bg": {
-    "img": "aic_genji_screen",
-    "at": [
-     843.0,
-     366.5,
-     0
-    ],
-    "span": 1277,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_miyajima1946_torii_pagoda",
+   "start": 0,
+   "stamp": "参考映像：厳島神社 1946年",
+   "text": {
+    "kicker": "最新の瓦を知りながら",
+    "title": "木の皮を手放さなかった"
    },
-   "source": "画像：シカゴ美術館（CC0）",
+   "source": "",
    "say": "最新の瓦を知りながら、にほん人は木の皮を手放さなかった。"
   },
   {
@@ -1609,17 +1425,11 @@
     "磨き続けた。"
    ],
    "bg": {
-    "img": "aic_genji_screen",
-    "at": [
-     843.0,
-     366.5,
-     0
-    ],
-    "span": 1277,
-    "a": 0.3
+    "clip": "clip_kyoto1946_heian_shrine_halls",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "photo",
@@ -1665,17 +1475,11 @@
     "「原皮師（もとかわし）」"
    ],
    "bg": {
-    "img": "wc_eitoku_cypress_screen",
-    "at": [
-     960.0,
-     355.0,
-     0
-    ],
-    "span": 1236,
-    "a": 0.3
+    "clip": "clip_nikko1959_valley_cedar_torii",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：狩野永徳「檜図屏風」東京国立博物館（パブリックドメイン・Wikimedia Commons）",
+   "source": "",
    "say": "皮を採る職人は、はらの、かわの、しと書いて、もとかわ師と呼ばれる。"
   },
   {
@@ -1844,16 +1648,10 @@
     "屋根には向かない。"
    ],
    "bg": {
-    "img": "wc_hinoki_ishizaki",
-    "at": [
-     640.0,
-     702.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_pine_slope_smoke_clearing",
+    "a": 0.34
    },
-   "source": "画像：石崎融思・ナチュラリス生物多様性センター（パブリックドメイン・Wikimedia Commons）"
+   "source": ""
   },
   {
    "layout": "photo",
@@ -2042,16 +1840,10 @@
     "見えない。"
    ],
    "bg": {
-    "img": "aic_kiso_ochiai",
-    "at": [
-     843.0,
-     556.5,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_nikko1959_cedar_approach_crowds",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "hiwada",
@@ -2135,17 +1927,11 @@
     "10年はかかる。"
    ],
    "bg": {
-    "img": "aic_kiso_ochiai",
-    "at": [
-     843.0,
-     556.5,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_niihama1946_pine_trees_trimming",
+    "a": 0.34
    },
    "kicker": "国有林の報告書",
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -2154,17 +1940,11 @@
     "20年以上が必要とも。"
    ],
    "bg": {
-    "img": "aic_kiso_ochiai",
-    "at": [
-     843.0,
-     556.5,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_nikko1959_valley_cedar_torii",
+    "a": 0.34
    },
    "kicker": "別の資料",
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "hiwada",
@@ -2195,22 +1975,15 @@
    "say": "はぎ終えた木の幹は、しばらくのあいだひときわ赤く見える。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "林の中でその木だけが",
-    "着物を脱いだように立つ"
-   ],
-   "bg": {
-    "img": "aic_kiso_ochiai",
-    "at": [
-     843.0,
-     556.5,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_niihama1946_pine_trees_trimming",
+   "start": 0,
+   "stamp": "参考映像：松の手入れ・新居浜 1946年",
+   "text": {
+    "kicker": "林の中でその木だけが",
+    "title": "着物を脱いだように立つ"
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "hiwada",
@@ -2458,17 +2231,11 @@
     "一代で思いつけるものだろうか。"
    ],
    "bg": {
-    "img": "aic_kiso_ochiai",
-    "at": [
-     843.0,
-     556.5,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_pine_slope_smoke_clearing",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "",
    "say": "この手順を、たったひとりがいちだいで思いつけるものだろうか。"
   },
   {
@@ -2522,16 +2289,10 @@
     "職人の言い伝えでしかなかった。"
    ],
    "bg": {
-    "img": "wc_hinoki_siebold",
-    "at": [
-     640.0,
-     867.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_pine_slope_smoke_clearing",
+    "a": 0.34
    },
-   "source": "画像：シーボルト『日本植物誌』（パブリックドメイン・Wikimedia Commons）",
+   "source": "",
    "say": "ながいあいだ、それは職人の言い伝えでしかなかった。"
   },
   {
@@ -2548,7 +2309,8 @@
    ],
    "stamp": "葛飾北斎「木曽海道小野ノ瀑布」",
    "text": {
-    "title": "山の持ち主の中には、心配する人も"
+    "kicker": "山の持ち主の中には",
+    "title": "心配する人もいた"
    },
    "source": "画像：葛飾北斎・クリーブランド美術館（CC0）"
   },
@@ -2559,16 +2321,10 @@
     "成長が止まるのではないか。"
    ],
    "bg": {
-    "img": "cma_kiso_ono_falls",
-    "at": [
-     837.0,
-     1200.0,
-     0
-    ],
-    "span": 1640,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_tree_felling_saw",
+    "a": 0.34
    },
-   "source": "画像：葛飾北斎・クリーブランド美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "photo",
@@ -2584,7 +2340,8 @@
    ],
    "stamp": "葛飾北斎「遠江山中」",
    "text": {
-    "title": "材木としての値打ちが下がるのでは"
+    "kicker": "材木としての",
+    "title": "値打ちが下がるのでは"
    },
    "source": "画像：葛飾北斎・メトロポリタン美術館（CC0）"
   },
@@ -2595,16 +2352,10 @@
     "屋根の材料が足りなくなった。"
    ],
    "bg": {
-    "img": "met_totomi_sawyers",
-    "at": [
-     1200.0,
-     781.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_niihama1946_pine_trees_trimming",
+    "a": 0.34
    },
-   "source": "画像：葛飾北斎・メトロポリタン美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "map",
@@ -2733,16 +2484,10 @@
     "熟練の職人だ。"
    ],
    "bg": {
-    "img": "met_totomi_sawyers",
-    "at": [
-     1200.0,
-     781.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_nikko1959_cedar_approach_crowds",
+    "a": 0.34
    },
-   "source": "画像：葛飾北斎・メトロポリタン美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "hiwada",
@@ -2769,16 +2514,10 @@
     "2012年に発表された。"
    ],
    "bg": {
-    "img": "met_totomi_sawyers",
-    "at": [
-     1200.0,
-     781.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_pine_slope_smoke_clearing",
+    "a": 0.34
    },
-   "source": "画像：葛飾北斎・メトロポリタン美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "hiwada",
@@ -2841,17 +2580,11 @@
     "悪い影響を及ぼすことはないだろう。"
    ],
    "bg": {
-    "img": "met_totomi_sawyers",
-    "at": [
-     1200.0,
-     781.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_tree_felling_saw",
+    "a": 0.34
    },
    "kicker": "研究者の結び",
-   "source": "画像：葛飾北斎・メトロポリタン美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -2860,17 +2593,11 @@
     "「熟練した人が」という条件。"
    ],
    "bg": {
-    "img": "met_totomi_sawyers",
-    "at": [
-     1200.0,
-     781.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_niihama1946_pine_trees_trimming",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：葛飾北斎・メトロポリタン美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -2879,34 +2606,21 @@
     "よいわけではない。"
    ],
    "bg": {
-    "img": "met_totomi_sawyers",
-    "at": [
-     1200.0,
-     781.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_nikko1959_cedar_approach_crowds",
+    "a": 0.34
    },
-   "source": "画像：葛飾北斎・メトロポリタン美術館（CC0）"
+   "source": ""
   },
   {
-   "layout": "card",
-   "lines": [
-    "近畿と中国地方の国有林",
-    "20年以上の試験"
-   ],
-   "bg": {
-    "img": "met_totomi_sawyers",
-    "at": [
-     1200.0,
-     781.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_hiroshima1946_pine_slope_smoke_clearing",
+   "start": 0,
+   "stamp": "参考映像：山の斜面・広島県 1946年",
+   "text": {
+    "kicker": "近畿と中国地方の国有林",
+    "title": "20年以上の試験"
    },
-   "source": "画像：葛飾北斎・メトロポリタン美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -2915,16 +2629,10 @@
     "悪い影響は見られないという。"
    ],
    "bg": {
-    "img": "met_totomi_sawyers",
-    "at": [
-     1200.0,
-     781.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_pine_slope_smoke_clearing",
+    "a": 0.34
    },
-   "source": "画像：葛飾北斎・メトロポリタン美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -2933,16 +2641,10 @@
     "もう1つ大事なことが読み取れる。"
    ],
    "bg": {
-    "img": "met_totomi_sawyers",
-    "at": [
-     1200.0,
-     781.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_tree_felling_saw",
+    "a": 0.34
    },
-   "source": "画像：葛飾北斎・メトロポリタン美術館（CC0）",
+   "source": "",
    "say": "試験の数字からは、もうひとつ大事なことが読み取れる。"
   },
   {
@@ -3087,16 +2789,10 @@
     "なぜそれを知ったのか。"
    ],
    "bg": {
-    "img": "wc_eitoku_cypress_screen",
-    "at": [
-     960.0,
-     355.0,
-     0
-    ],
-    "span": 1236,
-    "a": 0.3
+    "clip": "clip_niihama1946_pine_trees_trimming",
+    "a": 0.34
    },
-   "source": "画像：狩野永徳「檜図屏風」東京国立博物館（パブリックドメイン・Wikimedia Commons）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -3105,17 +2801,11 @@
     "いちばん深い謎がある。"
    ],
    "bg": {
-    "img": "wc_eitoku_cypress_screen",
-    "at": [
-     960.0,
-     355.0,
-     0
-    ],
-    "span": 1236,
-    "a": 0.3
+    "clip": "clip_nikko1959_cedar_approach_crowds",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：狩野永徳「檜図屏風」東京国立博物館（パブリックドメイン・Wikimedia Commons）",
+   "source": "",
    "say": "ここに、このわざのいちばん深い謎がある。"
   },
   {
@@ -3193,40 +2883,26 @@
    "source": "画像：アムステルダム国立美術館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "伐り倒した木は、まず皮をむく"
-   ],
-   "bg": {
-    "img": "rk_carpenters_planing",
-    "at": [
-     960.0,
-     903.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_hiroshima1946_tree_felling_saw",
+   "start": 0,
+   "stamp": "参考映像：木を伐る・広島県 1946年",
+   "text": {
+    "title": "伐り倒した木は、まず皮をむく"
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）",
+   "source": "",
    "say": "きり倒した木は、まず皮をむく。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "柱を何百本も用意すれば",
-    "むいた皮は山のように"
-   ],
-   "bg": {
-    "img": "rk_carpenters_planing",
-    "at": [
-     960.0,
-     903.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_maizuru1946_sawmill_logs",
+   "start": 0,
+   "stamp": "参考映像：製材所・舞鶴 1946年",
+   "text": {
+    "kicker": "柱を何百本も用意すれば",
+    "title": "むいた皮は山のように"
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）",
+   "source": "",
    "say": "大きな柱をなんびゃっぽんも用意すれば、むいた皮は山のように積み上がる。"
   },
   {
@@ -3236,16 +2912,10 @@
     "惜しい。"
    ],
    "bg": {
-    "img": "rk_carpenters_planing",
-    "at": [
-     960.0,
-     903.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_tree_felling_saw",
+    "a": 0.34
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）"
+   "source": ""
   },
   {
    "layout": "photo",
@@ -3267,22 +2937,15 @@
    "source": "画像：歌川広重・クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "仮の小屋の屋根に載せたら",
-    "思いのほか長くもった"
-   ],
-   "bg": {
-    "img": "cma_shono_rain",
-    "at": [
-     1200.0,
-     801.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_maizuru1946_log_pond_hillside_hut",
+   "start": 0,
+   "stamp": "参考映像：山すその小屋・舞鶴 1946年",
+   "text": {
+    "kicker": "仮の小屋の屋根に載せたら",
+    "title": "思いのほか長くもった"
    },
-   "source": "画像：歌川広重・クリーブランド美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -3291,16 +2954,10 @@
     "という考えである。"
    ],
    "bg": {
-    "img": "cma_shono_rain",
-    "at": [
-     1200.0,
-     801.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_hillside_logs_clearing",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・クリーブランド美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -3309,16 +2966,10 @@
     "「赤皮」と呼ばれる。"
    ],
    "bg": {
-    "img": "cma_shono_rain",
-    "at": [
-     1200.0,
-     801.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_maizuru1946_sawmill_logs",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・クリーブランド美術館（CC0）",
+   "source": "",
    "say": "今でも、きった木から採る皮はあかかわと呼ばれて区別されている。"
   },
   {
@@ -3344,8 +2995,13 @@
      "hi": false
     }
    ],
+   "bg": {
+    "clip": "clip_japan1943_thatched_village_timber",
+    "a": 0.34
+   },
    "max": 100,
    "note": "台本の数字による目安",
+   "source": "",
    "say": "屋根に使えるのはにわりほどで、質は立ち木の皮に及ばない。"
   },
   {
@@ -3355,33 +3011,20 @@
     "これだったことは十分に考えられる。"
    ],
    "bg": {
-    "img": "cma_shono_rain",
-    "at": [
-     1200.0,
-     801.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_maizuru1946_log_pond_hillside_hut",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・クリーブランド美術館（CC0）"
+   "source": ""
   },
   {
-   "layout": "card",
-   "lines": [
-    "伐採の山を思い描いてみたい"
-   ],
-   "bg": {
-    "img": "cma_shono_rain",
-    "at": [
-     1200.0,
-     801.0,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_hiroshima1946_hillside_logs_clearing",
+   "start": 0,
+   "stamp": "参考映像：伐採の山・広島県 1946年",
+   "text": {
+    "title": "伐採の山を思い描いてみたい"
    },
-   "source": "画像：歌川広重・クリーブランド美術館（CC0）",
+   "source": "",
    "say": "ばっさいの山を思い描いてみたい。"
   },
   {
@@ -3410,16 +3053,10 @@
     "肩を寄せて雨をやり過ごす。"
    ],
    "bg": {
-    "img": "aic_kiso_suhara_shower",
-    "at": [
-     843.0,
-     560.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_tree_felling_saw",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "hiwada",
@@ -3454,16 +3091,10 @@
     "1人が手にした皮を眺めている。"
    ],
    "bg": {
-    "img": "aic_kiso_suhara_shower",
-    "at": [
-     843.0,
-     560.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_hillside_logs_clearing",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "",
    "say": "雨が上がったとき、ひとりが手にした皮をしげしげと眺めている。"
   },
   {
@@ -3493,34 +3124,21 @@
     "それが長持ちの理由だという。"
    ],
    "bg": {
-    "img": "cma_hokusai_lumber_yard",
-    "at": [
-     1200.0,
-     837.5,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_maizuru1946_sawmill_logs",
+    "a": 0.34
    },
-   "source": "画像：葛飾北斎・クリーブランド美術館（CC0）"
+   "source": ""
   },
   {
-   "layout": "card",
-   "lines": [
-    "山に転がる古い皮は",
-    "なかなか腐らない"
-   ],
-   "bg": {
-    "img": "cma_hokusai_lumber_yard",
-    "at": [
-     1200.0,
-     837.5,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kudamatsu1946_root_chopping",
+   "start": 0,
+   "stamp": "参考映像：根を割る・下松 1946年",
+   "text": {
+    "kicker": "山に転がる古い皮は",
+    "title": "なかなか腐らない"
    },
-   "source": "画像：葛飾北斎・クリーブランド美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -3529,35 +3147,24 @@
     "この説には足りない所がある。"
    ],
    "bg": {
-    "img": "cma_hokusai_lumber_yard",
-    "at": [
-     1200.0,
-     837.5,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_japan1943_thatched_village_timber",
+    "a": 0.34
    },
    "kicker": "説 1 · 倒れた木が教えた",
-   "source": "画像：葛飾北斎・クリーブランド美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
    "lines": [
     "倒した木の皮を使うことと、",
-    "立ち木から皮をはぐことは、まるで違う技。"
+    "立ち木から皮をはぐことは、",
+    "まるで違う技。"
    ],
    "bg": {
-    "img": "cma_hokusai_lumber_yard",
-    "at": [
-     1200.0,
-     837.5,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_maizuru1946_log_pond_hillside_hut",
+    "a": 0.34
    },
-   "source": "画像：葛飾北斎・クリーブランド美術館（CC0）",
+   "source": "",
    "say": "倒した木の皮を使うことと、立ったままの木から皮をはぐことは、まるで違うわざだ。"
   },
   {
@@ -3585,17 +3192,11 @@
     "材木の仕事からは生まれにくい。"
    ],
    "bg": {
-    "img": "cma_hokusai_lumber_yard",
-    "at": [
-     1200.0,
-     837.5,
-     0
-    ],
-    "span": 2352,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_tree_felling_saw",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：葛飾北斎・クリーブランド美術館（CC0）",
+   "source": "",
    "say": "残す必要のないものを残すわざは、材木の仕事からは生まれにくいのである。"
   },
   {
@@ -3769,28 +3370,23 @@
     }
    ],
    "text": {
-    "title": "飛鳥から藤原京、平城京、平安京へ"
+    "kicker": "飛鳥から",
+    "title": "藤原京、平城京、平安京へ"
    },
    "source": "出典：国土地理院（空中写真）",
    "say": "あすかからふじわらきょう、へいじょうきょう、そしてへいあんきょう。",
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "宮殿や寺のために",
-    "太いヒノキが次々と運び出された"
-   ],
-   "bg": {
-    "img": "kansai",
-    "at": [
-     34.75,
-     135.85
-    ],
-    "span": 190000,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_hozu1900_log_raft_rapids",
+   "start": 0,
+   "stamp": "参考映像：筏で木を運ぶ 1900年頃",
+   "text": {
+    "kicker": "宮殿や寺のために",
+    "title": "太いヒノキが次々と運び出された"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": ""
   },
   {
    "layout": "photo",
@@ -3879,15 +3475,10 @@
     "足りなくなっていたのだ。"
    ],
    "bg": {
-    "img": "kansai",
-    "at": [
-     34.75,
-     135.85
-    ],
-    "span": 190000,
-    "a": 0.3
+    "clip": "clip_hozu1900_log_raft_rapids",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -3896,15 +3487,10 @@
     "山がもたない。"
    ],
    "bg": {
-    "img": "kansai",
-    "at": [
-     34.75,
-     135.85
-    ],
-    "span": 190000,
-    "a": 0.3
+    "clip": "clip_hozu1900_boat_rapids",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": ""
   },
   {
    "layout": "hiwada",
@@ -3970,37 +3556,25 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "ある山の暮らしを想像してみよう"
-   ],
-   "bg": {
-    "img": "kansai",
-    "at": [
-     34.75,
-     135.85
-    ],
-    "span": 190000,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_hozu1900_boat_rapids",
+   "start": 0,
+   "stamp": "参考映像：山あいの急流 1900年頃",
+   "text": {
+    "title": "ある山の暮らしを想像してみよう"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": ""
   },
   {
-   "layout": "card",
-   "lines": [
-    "年老いた父が",
-    "息子を連れて斜面を登る"
-   ],
-   "bg": {
-    "img": "kansai",
-    "at": [
-     34.75,
-     135.85
-    ],
-    "span": 190000,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kudamatsu1946_pine_root_carts",
+   "start": 0,
+   "stamp": "参考映像：山の荷運び・下松 1946年",
+   "text": {
+    "kicker": "年老いた父が",
+    "title": "息子を連れて斜面を登る"
    },
-   "source": "出典：国土地理院（空中写真）"
+   "source": ""
   },
   {
    "layout": "hiwada",
@@ -4108,22 +3682,22 @@
   },
   {
    "layout": "photo",
-   "img": "aic_timber_yards",
+   "img": "met_fukagawa_lumber",
    "at": [
-    843.0,
-    672.0,
+    793.5,
+    1200.0,
     0
    ],
    "span": [
-    1652,
-    1420
+    1555,
+    1337
    ],
-   "stamp": "橋から見た材木置き場（版画）",
+   "stamp": "広重「深川木場」",
    "text": {
     "kicker": "皮だけを運ぶのなら",
     "title": "山道の苦労も軽くなる"
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "画像：歌川広重・メトロポリタン美術館（CC0）",
    "say": "皮だけを運ぶのなら、やまみちの苦労も軽くなる。"
   },
   {
@@ -4133,35 +3707,22 @@
     "皮なら人の背でも下ろせる。"
    ],
    "bg": {
-    "img": "aic_timber_yards",
-    "at": [
-     843.0,
-     672.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kudamatsu1946_pine_root_carts",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "",
    "say": "太いまるたはなんじゅうにんもの力を要するが、束ねた皮なら人の背でもおろせる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "木は山に残り",
-    "屋根だけが里へ下りていく"
-   ],
-   "bg": {
-    "img": "aic_timber_yards",
-    "at": [
-     843.0,
-     672.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_hiroshima1946_country_house",
+   "start": 0,
+   "stamp": "参考映像：広島県の農村 1946年",
+   "text": {
+    "kicker": "木は山に残り",
+    "title": "屋根だけが里へ下りていく"
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "",
    "say": "木は山に残り、屋根だけがさとへおりていく。"
   },
   {
@@ -4171,16 +3732,10 @@
     "うまくできた仕組みだった。"
    ],
    "bg": {
-    "img": "aic_timber_yards",
-    "at": [
-     843.0,
-     672.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_country_house",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -4189,17 +3744,11 @@
     "この説にも弱点がある。"
    ],
    "bg": {
-    "img": "aic_timber_yards",
-    "at": [
-     843.0,
-     672.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_hozu1900_log_raft_rapids",
+    "a": 0.34
    },
    "kicker": "説 2 · 山を守る知恵",
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -4208,16 +3757,10 @@
     "古い記録は見つかっていない。"
    ],
    "bg": {
-    "img": "aic_timber_yards",
-    "at": [
-     843.0,
-     672.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_hozu1900_boat_rapids",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -4226,16 +3769,10 @@
     "昔の人に重ねているだけかもしれない。"
    ],
    "bg": {
-    "img": "aic_timber_yards",
-    "at": [
-     843.0,
-     672.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kudamatsu1946_pine_root_carts",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -4244,16 +3781,10 @@
     "初めから狙っていたのか。"
    ],
    "bg": {
-    "img": "aic_timber_yards",
-    "at": [
-     843.0,
-     672.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_country_house",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -4262,16 +3793,10 @@
     "手立てはない。"
    ],
    "bg": {
-    "img": "aic_timber_yards",
-    "at": [
-     843.0,
-     672.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_hozu1900_log_raft_rapids",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "chapter",
@@ -4383,17 +3908,11 @@
     "技の核心だった。"
    ],
    "bg": {
-    "img": "aic_mishima_mist",
-    "at": [
-     843.0,
-     540.0,
-     0
-    ],
-    "span": 1500,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_country_house",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "",
    "say": "この違いを知ることが、わざの核心だった。"
   },
   {
@@ -4475,41 +3994,27 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "経験が何十年も村に蓄えられ",
-    "やがて決まりごとに"
-   ],
-   "bg": {
-    "img": "aic_mishima_mist",
-    "at": [
-     843.0,
-     540.0,
-     0
-    ],
-    "span": 1500,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_rooftops",
+   "start": 0,
+   "stamp": "参考映像：京都の家並み 1946年",
+   "text": {
+    "kicker": "経験が何十年も村に蓄えられ",
+    "title": "やがて決まりごとに"
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "",
    "say": "そんな経験がなんじゅうねんもかけて村に蓄えられ、やがて決まりごとになっていったのだろう。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "杉やサワラの皮をむく仕事",
-    "樹液を採る仕事の知恵も"
-   ],
-   "bg": {
-    "img": "aic_mishima_mist",
-    "at": [
-     843.0,
-     540.0,
-     0
-    ],
-    "span": 1500,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_nikko1959_valley_cedar_torii",
+   "start": 0,
+   "stamp": "参考映像：日光の杉木立 1959年",
+   "text": {
+    "kicker": "杉やサワラの皮をむく仕事",
+    "title": "樹液を採る仕事の知恵も"
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "",
    "say": "すぎやサワラの皮をむく仕事や、じゅえきを採る仕事の知恵も、どこかで混じり合っていたのかもしれない。"
   },
   {
@@ -4658,16 +4163,10 @@
     "困るのは村の全員である。"
    ],
    "bg": {
-    "img": "aic_kiso_tsumagome",
-    "at": [
-     843.0,
-     556.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kyoto1946_rooftops",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "",
    "say": "ひとりが欲を出して時期を破れば、困るのは村の全員である。"
   },
   {
@@ -4677,17 +4176,11 @@
     "人の争いを防ぐためでもあった。"
    ],
    "bg": {
-    "img": "aic_kiso_tsumagome",
-    "at": [
-     843.0,
-     556.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_niihama1946_pine_trees_trimming",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -4696,17 +4189,11 @@
     "これにも答えられないことがある。"
    ],
    "bg": {
-    "img": "aic_kiso_tsumagome",
-    "at": [
-     843.0,
-     556.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kudamatsu1946_root_chopping",
+    "a": 0.34
    },
    "kicker": "説 3 · 季節を読む暦",
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -4715,16 +4202,10 @@
     "何年も待たなければわからない。"
    ],
    "bg": {
-    "img": "aic_kiso_tsumagome",
-    "at": [
-     843.0,
-     556.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_country_house",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "hiwada",
@@ -4761,16 +4242,10 @@
     "なぜ続けることができたのか。"
    ],
    "bg": {
-    "img": "aic_kiso_tsumagome",
-    "at": [
-     843.0,
-     556.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_kyoto1946_rooftops",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -4779,16 +4254,10 @@
     "途中でやめてしまうはずである。"
    ],
    "bg": {
-    "img": "aic_kiso_tsumagome",
-    "at": [
-     843.0,
-     556.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_niihama1946_pine_trees_trimming",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "chapter",
@@ -4855,38 +4324,25 @@
    "say": "ひわだでなければならない建物があったから、わざが磨かれたという考えである。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "神社の多くは、瓦を使わなかった"
-   ],
-   "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_nara1959_kasuga_torii_lanterns",
+   "start": 0,
+   "stamp": "参考映像：春日大社 1959年",
+   "text": {
+    "title": "神社の多くは、瓦を使わなかった"
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
-   "layout": "card",
-   "lines": [
-    "瓦は仏の教えとともに海を渡ってきた"
-   ],
-   "bg": {
-    "img": "aic_izumo_hotohoto",
-    "at": [
-     810.5,
-     1200.0,
-     0
-    ],
-    "span": 1588,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_kyoto1946_honganji_roofs",
+   "start": 0,
+   "stamp": "参考映像：本願寺の瓦屋根 1946年",
+   "text": {
+    "kicker": "瓦は仏の教えとともに",
+    "title": "海を渡ってきた"
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "",
    "say": "瓦はほとけのおしえとともに海を渡ってきたものだ。"
   },
   {
@@ -4953,16 +4409,10 @@
     "大切にする気持ちがあった。"
    ],
    "bg": {
-    "img": "met_kitano_tenjin_engi",
-    "at": [
-     1200.0,
-     606.5,
-     0
-    ],
-    "span": 2113,
-    "a": 0.3
+    "clip": "clip_nara1959_kasuga_torii_lanterns",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "photo",
@@ -4990,16 +4440,10 @@
     "許されない。"
    ],
    "bg": {
-    "img": "met_itsukushima_screen",
-    "at": [
-     1200.0,
-     571.0,
-     0
-    ],
-    "span": 1989,
-    "a": 0.3
+    "clip": "clip_nikko1959_toshogu_buildings",
+    "a": 0.34
    },
-   "source": "画像：メトロポリタン美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "hiwada",
@@ -5041,8 +4485,13 @@
      "hi": true
     }
    ],
+   "bg": {
+    "clip": "clip_miyajima1946_torii_pagoda",
+    "a": 0.34
+   },
    "max": 100,
    "note": "屋根に使える割合（台本の数字による目安）",
+   "source": "",
    "say": "その注文が、倒木の皮から立ち木の皮へ、あらかわからくろかわへとわざを押し上げていったと考えられる。"
   },
   {
@@ -5175,17 +4624,11 @@
     "この説も万能ではない。"
    ],
    "bg": {
-    "img": "rk_kiyomizu_1890b",
-    "at": [
-     960.0,
-     750.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+    "clip": "clip_kyoto1946_shrine_bell_prayer",
+    "a": 0.34
    },
    "kicker": "説 4 · 神と帝の屋根",
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -5194,16 +4637,10 @@
     "最初の一歩は説明できない。"
    ],
    "bg": {
-    "img": "rk_kiyomizu_1890b",
-    "at": [
-     960.0,
-     750.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+    "clip": "clip_kyoto1959_kinkakuji",
+    "a": 0.34
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）",
+   "source": "",
    "say": "注文がわざを育てたことは説明できても、最初の一歩は説明できない。"
   },
   {
@@ -5234,22 +4671,15 @@
    "band": 1
   },
   {
-   "layout": "card",
-   "lines": [
-    "神聖な山の木を",
-    "傷つける怖さもあったはず"
-   ],
-   "bg": {
-    "img": "rk_kiyomizu_1890b",
-    "at": [
-     960.0,
-     750.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_nikko1959_valley_cedar_torii",
+   "start": 0,
+   "stamp": "参考映像：日光の杉木立 1959年",
+   "text": {
+    "kicker": "神聖な山の木を",
+    "title": "傷つける怖さもあったはず"
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）",
+   "source": "",
    "say": "とうとい屋根のために神聖な山の木を傷つける怖さも、きっとあったはずである。"
   },
   {
@@ -5522,16 +4952,10 @@
     "書き残した人はいない。"
    ],
    "bg": {
-    "img": "rk_kiyomizu_1890b",
-    "at": [
-     960.0,
-     750.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+    "clip": "clip_nara1959_kasuga_torii_lanterns",
+    "a": 0.34
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -5540,16 +4964,10 @@
     "文字にはならなかった。"
    ],
    "bg": {
-    "img": "rk_kiyomizu_1890b",
-    "at": [
-     960.0,
-     750.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+    "clip": "clip_nikko1959_toshogu_buildings",
+    "a": 0.34
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）"
+   "source": ""
   },
   {
    "layout": "hiwada",
@@ -5616,16 +5034,10 @@
     "まだ解明されていない。"
    ],
    "bg": {
-    "img": "rk_kiyomizu_1890b",
-    "at": [
-     960.0,
-     750.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+    "clip": "clip_miyajima1946_torii_pagoda",
+    "a": 0.34
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -5634,16 +5046,10 @@
     "誠実に言えることの全てである。"
    ],
    "bg": {
-    "img": "rk_kiyomizu_1890b",
-    "at": [
-     960.0,
-     750.5,
-     0
-    ],
-    "span": 1881,
-    "a": 0.3
+    "clip": "clip_kyoto1946_shrine_bell_prayer",
+    "a": 0.34
    },
-   "source": "画像：アムステルダム国立美術館（パブリックドメイン）"
+   "source": ""
   },
   {
    "layout": "chapter",
@@ -5669,16 +5075,10 @@
     "途絶えかけていた。"
    ],
    "bg": {
-    "img": "wc_hinoki_ishizaki",
-    "at": [
-     640.0,
-     702.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_tree_felling_saw",
+    "a": 0.34
    },
-   "source": "画像：石崎融思・ナチュラリス生物多様性センター（パブリックドメイン・Wikimedia Commons）",
+   "source": "",
    "say": "このわざは、ほんの少し前に途絶えかけていた。"
   },
   {
@@ -5688,16 +5088,10 @@
     "皮を採る職人は減っていった。"
    ],
    "bg": {
-    "img": "wc_hinoki_ishizaki",
-    "at": [
-     640.0,
-     702.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+    "clip": "clip_nikko1959_valley_cedar_torii",
+    "a": 0.34
    },
-   "source": "画像：石崎融思・ナチュラリス生物多様性センター（パブリックドメイン・Wikimedia Commons）"
+   "source": ""
   },
   {
    "layout": "bars",
@@ -5710,7 +5104,12 @@
      "hi": true
     }
    ],
+   "bg": {
+    "clip": "clip_japan1943_wood_bamboo_crafts",
+    "a": 0.34
+   },
    "max": 110,
+   "source": "",
    "say": "2000年代の初めに書かれた国有林の報告には、もとかわ師は全国で15名ほどしかいないと記されている。"
   },
   {
@@ -5730,7 +5129,12 @@
      "hi": true
     }
    ],
+   "bg": {
+    "clip": "clip_miyajima1946_itsukushima_roofs",
+    "a": 0.34
+   },
    "max": 110,
+   "source": "",
    "say": "屋根をふく人は100人あまりいても、材料をとるひとがいなければ屋根はふけない。"
   },
   {
@@ -5740,16 +5144,10 @@
     "建物もあったという。"
    ],
    "bg": {
-    "img": "wc_hinoki_ishizaki",
-    "at": [
-     640.0,
-     702.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+    "clip": "clip_kyoto1946_heian_shrine_eaves",
+    "a": 0.34
    },
-   "source": "画像：石崎融思・ナチュラリス生物多様性センター（パブリックドメイン・Wikimedia Commons）",
+   "source": "",
    "say": "別の材料できゅうばをしのいだ建物もあったという。"
   },
   {
@@ -5759,35 +5157,22 @@
     "後継者を育てる研修が始まった。"
    ],
    "bg": {
-    "img": "wc_hinoki_ishizaki",
-    "at": [
-     640.0,
-     702.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_tree_felling_saw",
+    "a": 0.34
    },
    "kicker": "全国社寺等屋根工事技術保存会",
-   "source": "画像：石崎融思・ナチュラリス生物多様性センター（パブリックドメイン・Wikimedia Commons）",
+   "source": "",
    "say": "そこでぜんこくしゃじとうやねこうじぎじゅつほぞんかいが、1999年から後継者を育てる研修を始めた。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "国有林も山を開いた"
-   ],
-   "bg": {
-    "img": "wc_hinoki_ishizaki",
-    "at": [
-     640.0,
-     702.0,
-     0
-    ],
-    "span": 1254,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_hozu1900_log_raft_rapids",
+   "start": 0,
+   "stamp": "参考映像：筏で木を運ぶ 1900年頃",
+   "text": {
+    "title": "国有林も山を開いた"
    },
-   "source": "画像：石崎融思・ナチュラリス生物多様性センター（パブリックドメイン・Wikimedia Commons）"
+   "source": ""
   },
   {
    "layout": "photo",
@@ -5837,17 +5222,11 @@
     "約70トン。"
    ],
    "bg": {
-    "img": "nagiso",
-    "at": [
-     1024.0,
-     768.0,
-     0
-    ],
-    "span": 5200,
-    "a": 0.3
+    "clip": "clip_nikko1959_valley_cedar_torii",
+    "a": 0.34
    },
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）"
+   "source": ""
   },
   {
    "layout": "photo",
@@ -5875,16 +5254,10 @@
     "活躍できるのは2割ほど。"
    ],
    "bg": {
-    "img": "zenkoji",
-    "at": [
-     1024.0,
-     768.0,
-     0
-    ],
-    "span": 1300,
-    "a": 0.3
+    "clip": "clip_japan1943_wood_bamboo_crafts",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "",
    "say": "研修を受けても、いちにんまえとして活躍できるのはにわりほどだとされる。"
   },
   {
@@ -5933,27 +5306,25 @@
      "hi": true
     }
    ],
+   "bg": {
+    "clip": "clip_miyajima1946_itsukushima_roofs",
+    "a": 0.34
+   },
    "max": 40,
    "note": "保存会の会員として活躍する人（林野庁の資料による）",
+   "source": "",
    "say": "林野庁の資料は、保存会の会員として活躍するもとかわ師を全国で25名と伝えている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "日本中の檜皮の屋根が",
-    "その手にかかっている"
-   ],
-   "bg": {
-    "img": "zenkoji",
-    "at": [
-     1024.0,
-     768.0,
-     0
-    ],
-    "span": 1300,
-    "a": 0.3
+   "layout": "clip",
+   "clip": "clip_miyajima1946_itsukushima_roofs",
+   "start": 0,
+   "stamp": "参考映像：厳島神社 1946年",
+   "text": {
+    "kicker": "日本中の檜皮の屋根が",
+    "title": "その手にかかっている"
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "",
    "say": "にほん中のひわだの屋根が、その手にかかっているのだ。"
   },
   {
@@ -5963,18 +5334,12 @@
     "無形文化遺産に登録。"
    ],
    "bg": {
-    "img": "zenkoji",
-    "at": [
-     1024.0,
-     768.0,
-     0
-    ],
-    "span": 1300,
-    "a": 0.3
+    "clip": "clip_kyoto1946_heian_shrine_eaves",
+    "a": 0.34
    },
    "kicker": "伝統建築工匠の技",
    "gold": 1,
-   "source": "出典：国土地理院（空中写真）",
+   "source": "",
    "say": "2020年には、ひわだぶきとひわださいしゅを含む木造建築のわざが、ユネスコの無形文化遺産に登録された。"
   },
   {
@@ -5984,16 +5349,10 @@
     "皮を採る技も名前を挙げて。"
    ],
    "bg": {
-    "img": "zenkoji",
-    "at": [
-     1024.0,
-     768.0,
-     0
-    ],
-    "span": 1300,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_tree_felling_saw",
+    "a": 0.34
    },
-   "source": "出典：国土地理院（空中写真）",
+   "source": "",
    "say": "屋根をふくわざだけでなく、皮を採るわざも名前を挙げて認められた。"
   },
   {
@@ -6010,7 +5369,8 @@
    ],
    "stamp": "「木曽路の雪」",
    "text": {
-    "title": "山の仕事に、ようやく光が当たった"
+    "kicker": "山の仕事に",
+    "title": "ようやく光が当たった"
    },
    "source": "画像：歌川広重・メトロポリタン美術館（CC0）"
   },
@@ -6021,16 +5381,10 @@
     "熟練するには20年以上。"
    ],
    "bg": {
-    "img": "met_kiso_gorge_snow",
-    "at": [
-     1200.0,
-     565.0,
-     0
-    ],
-    "span": 1968,
-    "a": 0.3
+    "clip": "clip_nikko1959_valley_cedar_torii",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・メトロポリタン美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "aizome",
@@ -6072,7 +5426,8 @@
    ],
    "stamp": "呉春「樵漁図屏風」",
    "text": {
-    "title": "頼りになるのは、山に入った日数だけ"
+    "kicker": "頼りになるのは",
+    "title": "山に入った日数だけ"
    },
    "source": "画像：Matsumura Goshun・メトロポリタン美術館（CC0）"
   },
@@ -6117,16 +5472,10 @@
     "方法は使われていない。"
    ],
    "bg": {
-    "img": "met_goshun_woodcutters",
-    "at": [
-     1200.0,
-     574.0,
-     0
-    ],
-    "span": 2000,
-    "a": 0.3
+    "clip": "clip_japan1943_wood_bamboo_crafts",
+    "a": 0.34
    },
-   "source": "画像：Matsumura Goshun・メトロポリタン美術館（CC0）",
+   "source": "",
    "say": "機械で木を抱え、いちどに皮をむくような方法は使われていない。"
   },
   {
@@ -6275,16 +5624,10 @@
     "似たことがあるのではないか。"
    ],
    "bg": {
-    "img": "met_goshun_woodcutters",
-    "at": [
-     1200.0,
-     574.0,
-     0
-    ],
-    "span": 2000,
-    "a": 0.3
+    "clip": "clip_miyajima1946_itsukushima_roofs",
+    "a": 0.34
    },
-   "source": "画像：Matsumura Goshun・メトロポリタン美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "photo",
@@ -6331,16 +5674,10 @@
     "次の人の分を残しておく。"
    ],
    "bg": {
-    "img": "aic_kameido_plum",
-    "at": [
-     815.0,
-     1200.0,
-     0
-    ],
-    "span": 1597,
-    "a": 0.3
+    "clip": "clip_kyoto1946_heian_shrine_eaves",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -6349,16 +5686,10 @@
     "誰も言わなかった。"
    ],
    "bg": {
-    "img": "aic_kameido_plum",
-    "at": [
-     815.0,
-     1200.0,
-     0
-    ],
-    "span": 1597,
-    "a": 0.3
+    "clip": "clip_hiroshima1946_tree_felling_saw",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -6367,16 +5698,10 @@
     "そうしてきただけである。"
    ],
    "bg": {
-    "img": "aic_kameido_plum",
-    "at": [
-     815.0,
-     1200.0,
-     0
-    ],
-    "span": 1597,
-    "a": 0.3
+    "clip": "clip_nikko1959_valley_cedar_torii",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "card",
@@ -6385,16 +5710,10 @@
     "声高に言う必要はない。"
    ],
    "bg": {
-    "img": "aic_kameido_plum",
-    "at": [
-     815.0,
-     1200.0,
-     0
-    ],
-    "span": 1597,
-    "a": 0.3
+    "clip": "clip_japan1943_wood_bamboo_crafts",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   },
   {
    "layout": "hiwada",
@@ -6590,22 +5909,23 @@
    "sub": "ぜひお聞かせください"
   },
   {
-   "layout": "card",
-   "lines": [
-    "お参りの後に",
-    "少しだけ軒先を見上げてみてください"
+   "layout": "photo",
+   "img": "wc_hiwada_eaves_toji",
+   "at": [
+    640.0,
+    480.0,
+    0
    ],
-   "bg": {
-    "img": "aic_kameido_plum",
-    "at": [
-     815.0,
-     1200.0,
-     0
-    ],
-    "span": 1597,
-    "a": 0.3
+   "span": [
+    1254,
+    1078
+   ],
+   "stamp": "参考：檜皮葺の軒先（東寺 御影堂）",
+   "text": {
+    "kicker": "お参りの後に、少しだけ",
+    "title": "軒先を見上げてみてください"
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "source": "写真：Fg2（パブリックドメイン・Wikimedia Commons）",
    "say": "次に神社を訪ねたときは、お参りの後に少しだけのきさきを見上げてみてください。"
   },
   {
@@ -6640,16 +5960,10 @@
     "次の謎でお会いしましょう。"
    ],
    "bg": {
-    "img": "aic_kiso_midono",
-    "at": [
-     843.0,
-     557.0,
-     0
-    ],
-    "span": 1652,
-    "a": 0.3
+    "clip": "clip_miyajima1946_itsukushima_roofs",
+    "a": 0.34
    },
-   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+   "source": ""
   }
  ]
 }

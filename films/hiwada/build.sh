@@ -1,5 +1,5 @@
 #!/bin/sh
-# One-command build: script.txt + tools/make_scenes.py → chasen.mp4 (+ .srt, poster.jpg).
+# One-command build: script.txt + tools/make_scenes.py → hiwada.mp4 (+ .srt, poster.jpg).
 # Needs: the Lemo-Opuscar library ($LIB, with `setup.sh deps voice`), ffmpeg 7+ on PATH (repo .tools/ffmpeg),
 # and a running VOICEVOX engine (docker run -d --rm --name voicevox -p 127.0.0.1:50021:50021 voicevox/voicevox_engine:cpu-latest).
 set -e
@@ -33,8 +33,8 @@ node core/render/still.mjs "$HERE" --range "0:$DUR:1" --out "$CHK" > /dev/null
 "$PY" "$REPO/tools/check_style.py" "$CHK" --film "$HERE"
 # 5. picture, master, subtitles, poster
 node core/render/video.mjs "$HERE" --fps 30 --workers 4 --out "$HERE/out/video.mp4"
-sh core/render/mux.sh "$HERE/out/video.mp4" "$HERE/out/mix.wav" "$HERE/chasen.mp4" 30 0
-"$PY" core/render/srt.py "$HERE/cues.json" "$HERE/chasen.srt"
+sh core/render/mux.sh "$HERE/out/video.mp4" "$HERE/out/mix.wav" "$HERE/hiwada.mp4" 30 0
+"$PY" core/render/srt.py "$HERE/cues.json" "$HERE/hiwada.srt"
 node core/render/still.mjs "$HERE" 4 --out "$HERE/out" > /dev/null && cp "$HERE/out/t_4.jpg" "$HERE/poster.jpg"
-ffmpeg -hide_banner -nostats -i "$HERE/chasen.mp4" -vf "blackdetect=d=0.1:pix_th=0.02" -an -f null - 2>&1 | grep -q black_start && { echo "✗ black frames"; exit 1; } || true
-echo "✓ $HERE/chasen.mp4"
+ffmpeg -hide_banner -nostats -i "$HERE/hiwada.mp4" -vf "blackdetect=d=0.1:pix_th=0.02" -an -f null - 2>&1 | grep -q black_start && { echo "✗ black frames"; exit 1; } || true
+echo "✓ $HERE/hiwada.mp4"

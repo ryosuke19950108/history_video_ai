@@ -659,6 +659,156 @@
   "layer": "seamlessphoto",
   "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
  },
+ "clip:clip_miyajima1946_torii_pagoda": {
+  "fps": 30,
+  "n": 1185,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_miyajima1946_itsukushima_roofs": {
+  "fps": 30,
+  "n": 1711,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_chionin_procession": {
+  "fps": 30,
+  "n": 1590,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_toji_pagoda_torii": {
+  "fps": 30,
+  "n": 1722,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_heian_shrine_halls": {
+  "fps": 30,
+  "n": 1230,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_heian_shrine_eaves": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_shrine_bell_prayer": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_rooftops": {
+  "fps": 30,
+  "n": 1786,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_honganji_roofs": {
+  "fps": 30,
+  "n": 841,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_roofscape_pan": {
+  "fps": 30,
+  "n": 928,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_wagonsmith_workshop": {
+  "fps": 30,
+  "n": 796,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_niihama1946_pine_trees_trimming": {
+  "fps": 30,
+  "n": 1410,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_maizuru1946_sawmill_logs": {
+  "fps": 30,
+  "n": 1104,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_maizuru1946_log_pond_hillside_hut": {
+  "fps": 30,
+  "n": 1356,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kudamatsu1946_pine_root_carts": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kudamatsu1946_root_chopping": {
+  "fps": 30,
+  "n": 1470,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_hiroshima1946_country_house": {
+  "fps": 30,
+  "n": 550,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_hiroshima1946_pine_slope_smoke_clearing": {
+  "fps": 30,
+  "n": 721,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_hiroshima1946_hillside_logs_clearing": {
+  "fps": 30,
+  "n": 751,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_hiroshima1946_tree_felling_saw": {
+  "fps": 30,
+  "n": 736,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nikko1959_valley_cedar_torii": {
+  "fps": 30,
+  "n": 901,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nikko1959_cedar_approach_crowds": {
+  "fps": 30,
+  "n": 1621,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nikko1959_toshogu_buildings": {
+  "fps": 30,
+  "n": 1531,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1959_kinkakuji": {
+  "fps": 30,
+  "n": 631,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nara1959_todaiji": {
+  "fps": 30,
+  "n": 709,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nara1959_kasuga_torii_lanterns": {
+  "fps": 30,
+  "n": 601,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_japan1943_thatched_village_timber": {
+  "fps": 30,
+  "n": 1314,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_japan1943_wood_bamboo_crafts": {
+  "fps": 30,
+  "n": 931,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_hozu1900_boat_rapids": {
+  "fps": 30,
+  "n": 1801,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_hozu1900_log_raft_rapids": {
+  "fps": 30,
+  "n": 480,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
  "aic_totomi_sawyers": {
   "f": "assets/aic_totomi_sawyers.jpg",
   "z": null,
