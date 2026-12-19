@@ -64,24 +64,33 @@ for k, (f, st) in PICS.items(): R[k] = f; STAMP[f] = st
 for g, st in {'gosho': '京都御所（紫宸殿・清涼殿は檜皮葺き）', 'izumo': '出雲大社', 'kiyomizu': '清水寺',
               'itsuku': '厳島神社', 'nagiso': '長野県南木曽町', 'zenkoji': '善光寺', 'kansai': '近畿の山々'}.items():
     STAMP[g] = '空中写真：' + st + '（国土地理院）'
+PICS.update({
+    'p_eaves_toji': ('wc_hiwada_eaves_toji', '参考：檜皮葺の軒先（東寺 御影堂）'), 'p_toyokuni': ('wc_hiwada_roof_toyokuni', '参考：檜皮葺の屋根の反り（豊国神社）'),
+    'p_eitoku': ('wc_eitoku_cypress_screen', '狩野永徳「檜図屏風」'), 'p_siebold': ('wc_hinoki_siebold', 'ヒノキの植物図（シーボルト『日本植物誌』）'),
+    'p_ishizaki': ('wc_hinoki_ishizaki', 'ヒノキの枝（石崎融思の写生）'), 'p_genji': ('aic_genji_screen', '参考：「源氏物語図屏風」の御殿'),
+    'p_zenkoji_fire': ('wc_zenkoji_fire_engi', '『善光寺縁起』の火災の場面'), 'p_zenkoji': ('wc_zenkoji_print', '信濃 善光寺（江戸後期の版画）'),
+    'p_onofalls': ('cma_kiso_ono_falls', '葛飾北斎「木曽海道小野ノ瀑布」'), 'p_plum': ('aic_kameido_plum', '歌川広重「亀戸梅屋舗」'),
+    'p_norway': ('wc_norway_kvitveggen', 'ノルウェー山村の草屋根（1880年代）'), 'p_norway2': ('wc_norway_old_stue', 'ノルウェーの草屋根の家'),
+})
+for k, (f, st) in PICS.items(): R[k] = f; STAMP[f] = st
 # script roles → the above
 R.update({
-    'forest': 'p_haruna', 'hinoki': 'p_agematsu', 'kiyomizu': 'p_kiyo_a', 'itsukushima': 'c_itsu_roofs',
-    'hiwada': 'p_itsu_above', 'hiwada2': 'p_kasuga', 'eave': 'c_eaves', 'roofer': 'c_wagon', 'bark': 'c_drawknife',
+    'forest': 'p_haruna', 'hinoki': 'p_eitoku', 'kiyomizu': 'p_kiyo_a', 'itsukushima': 'c_itsu_roofs',
+    'hiwada': 'p_itsu_above', 'hiwada2': 'p_toyokuni', 'eave': 'p_eaves_toji', 'roofer': 'c_wagon', 'bark': 'c_drawknife',
     'shrine': 'c_kasuga', 'hiwada3': 'p_kitano', 'shrine2': 'c_bell', 'izumo': 'p_izumo', 'forest2': 'c_nikko2',
-    'tiles': 'c_honganji', 'tiles2': 'c_todaiji', 'shishinden': 'gosho', 'fire': 'p_heiji', 'fire2': 'p_kitano_engi',
-    'palace': 'p_daigoku', 'shrine3': 'c_toshogu', 'forest3': 'p_woodcutters', 'hinoki2': 'p_miyanokoshi',
-    'hinoki3': 'p_midono', 'forest4': 'p_ochiai', 'forest5': 'c_pines', 'mountain': 'p_kiso_snow', 'timber': 'p_sawyers',
+    'tiles': 'c_honganji', 'tiles2': 'c_todaiji', 'shishinden': 'gosho', 'fire': 'p_heiji', 'fire2': 'p_zenkoji_fire',
+    'palace': 'p_genji', 'shrine3': 'c_toshogu', 'forest3': 'p_woodcutters', 'hinoki2': 'p_siebold',
+    'hinoki3': 'p_ishizaki', 'forest4': 'p_ochiai', 'forest5': 'c_pines', 'mountain': 'p_onofalls', 'timber': 'p_sawyers',
     'forest6': 'c_slope', 'carpenter': 'p_carpenters', 'logging': 'c_felling', 'timber2': 'c_sawmill', 'rain': 'p_shono',
     'hut': 'c_hut', 'rain2': 'p_suhara', 'bark2': 'p_lumber', 'forest7': 'c_chop', 'timber3': 'c_raft',
     'mountain2': 'c_gorge', 'slope': 'c_carts', 'timber4': 'p_timberyards', 'village': 'c_house', 'village2': 'c_rooftops',
     'cedar': 'c_nikko', 'mist': 'p_mist', 'irori': 'p_yuzu', 'village3': 'p_tsumagome', 'izumo2': 'izumo',
-    'shrine4': 'p_shimogamo', 'shishinden2': 'gosho', 'itsukushima2': 'p_itsu_screen', 'palace2': 'p_kamo',
-    'mountain3': 'p_fukagawa', 'kiyomizu2': 'p_kiyo_h', 'sacred': 'c_nikko', 'forest8': 'c_raft', 'hiwada4': 'c_itsu_torii',
-    'forest9': 'p_kiso_snow', 'mountain4': 'p_woodcutters', 'kaki': 'p_kaki', 'ume': 'p_kaki3', 'eave2': 'p_kiyo_b',
-    'hinoki4': 'p_haruna',
+    'shrine4': 'p_kasuga', 'shishinden2': 'gosho', 'itsukushima2': 'p_itsu_screen', 'palace2': 'p_kamo',
+    'mountain3': 'p_agematsu', 'kiyomizu2': 'p_kiyo_h', 'sacred': 'c_nikko', 'forest8': 'c_raft', 'hiwada4': 'c_itsu_torii',
+    'forest9': 'p_kiso_snow', 'mountain4': 'p_woodcutters', 'kaki': 'p_kaki', 'ume': 'p_plum', 'eave2': 'c_eaves',
+    'hinoki4': 'p_midono',
 })
-EXTRA = {}
+EXTRA = {39: 'p_norway', 231: 'p_kitano_engi', 243: 'p_kiyo_b'}
 # cards over moving film: every plain card gets a clip behind it, from a pool that suits its chapter
 POOL = [(1, ['c_itsu_roofs', 'c_nikko', 'c_roofpan', 'c_felling']),            # opening
         (17, ['c_itsu_roofs', 'c_eaves', 'c_wagon', 'handwork', 'c_bell']),      # 木の皮の屋根
