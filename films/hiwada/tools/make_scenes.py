@@ -439,6 +439,7 @@ for i, s in enumerate(S):
     if '_role' in s:
         role = s.pop('_role'); k = pick(role); z0, z1 = s.pop('z0'), s.pop('z1')
         if k in A: S[i] = PF(k, z0, z1, stamp=STAMP.get(k), **s)
+        elif 'clip:' + k in A: S[i] = CLIP(k, stamp=STAMP.get(k), **s)   # a picture role filled by moving film
         else: miss.append((i + 1, role)); S[i] = CARD(*(s['text'].get(f) for f in ('kicker', 'title') if s['text'].get(f)), bg=None)
     elif '_clip' in s:
         role = s.pop('_clip'); k = pick(role)
