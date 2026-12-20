@@ -266,7 +266,7 @@ S = [
  # 05 紀州の漁師 (160-184)
  CH('05', '紀州の漁師', '説 1'),
  th4('説 1', hi=0),
- P('inami', INAMI, (9000, 7000), text=T('今の和歌山県印南町', '角屋甚太郎がいたと伝わる')),
+ P('inami', INAMI, (3800, 3300), text=T('今の和歌山県印南町', '角屋甚太郎がいたと伝わる')),
  MAP(SW, places=[PL(INAMI, '紀州', 1, col='gold')], routes=[RT([INAMI, [33.3, 134.7], [32.7, 133.9], TOSA_OFF], '黒潮に乗って土佐の沖へ', col='gold', lat=[32.3, 134.4], ls=28)], note='江戸時代の初め　紀州の漁師'),
  MAP(SW, places=[PL(INAMI, '紀州', 1, col='gold'), PL(USA, '土佐の宇佐', -1, col='gold')], routes=[RT([INAMI, [33.3, 134.7], [33.0, 134.0], USA], '1674年', col='gold', lat=[33.0, 134.6], ls=30)], note='煙でいぶして乾かす方法を伝えたとされる'),
  CARD('今の作り方の始まりを、', '1674年の紀州の漁師に結びつける。', kicker='農林水産省の資料'),
@@ -354,7 +354,7 @@ S = [
  PH('edo_town2', text=T('100万人が暮らしたとも', '大きな町、江戸')),
  PH('restaurant', text=T('料理屋が増え', '醤油やみりんに負けないだし')),
  MAP(JP, places=[PL([43.0, 141.3], '北の海', 1), PL(OSAKA, '上方', -1, col='gold')], routes=[RT([[42.6, 140.2], [41.0, 139.6], [39.0, 139.4], [37.5, 138.2], [35.6, 134.8], [34.2, 131.0], [33.95, 131.7], [34.3, 133.5], OSAKA], '昆布', col='teal', lat=[38.6, 137.6], ls=30)], note='上方では、北の海から船で運ばれた昆布'),
- MAP(JP, places=[PL([43.0, 141.3], '北の海', 1), PL(OSAKA, '上方', -1, col='gold'), PL(EDO, '江戸', 1, col='gold')], routes=[RT([[42.6, 140.2], [41.0, 139.6], [39.0, 139.4], [37.5, 138.2], [35.6, 134.8], [34.2, 131.0], [33.95, 131.7], [34.3, 133.5], OSAKA], '昆布', col='teal', lat=[38.6, 137.6], ls=30)], note='江戸には届きにくく、値も張った'),
+ PH('kombu', text=T('江戸には昆布が', '届きにくく、値も張った')),
  CARD('その代わりに力を発揮したのが、', '鰹節だった。', gold=1),
  PH('samurai', text=T('武士の町', 'であったことも味方した')),
  CARD('「勝つ男」と書いて、', '「かつお」と読ませる。', gold=1),
@@ -369,7 +369,7 @@ S = [
  CARD('手間をかけた節が高く売れれば、', '産地どうしの競争も熱を帯びる。'),
  banz('番付の刷り物が', '出回った'),
  banz('上位に載れば', '浜の誇りに', hi=1),
- PH('readers', text=T('町の人々が眺めた1枚の紙', '浜の仕事を押し上げた')),
+ banz('町の人々が眺めた', '1枚の紙が', '浜の仕事を押し上げた', hi=1, k='鰹節の番付（模式図） '),
  WK(4, '江戸の舌が育てた', 'この説の弱い所は、始まりを語れないこと。', ''),
  CARD('町の好みは、すでにある技を', '磨くことはできる。'),
  CARD('煙もカビも、', '江戸の客が注文したわけではない。'),
@@ -387,13 +387,13 @@ S = [
  MAP(JP, places=[PL(MAKURA, '枕崎', -1, col='gold'), PL(YAMAGAWA, '山川', 1, col='gold'), PL(YAIZU, '焼津', 1, col='gold')], note='鹿児島県の枕崎と山川、静岡県の焼津'),
  BARS('全国の生産量（鰹節の会社の研究者による）', [('枕崎・山川・焼津', 90, '9割以上', True), ('ほかの産地', 10, '', False)], max=100),
  PH('smokehouse', text=T('薪を積んだ小屋', '細く立ちのぼる煙')),
- P('yamagawa', YAMAGAWA, (6500, 5000), text=T('指宿市の山川', '本枯節で知られる')),
+ P('yamagawa', YAMAGAWA, (3800, 3300), text=T('指宿市の山川', '本枯節で知られる')),
  BARS('全国の本枯本節（農林水産省の資料による）', [('山川', 70, '7割以上', True), ('ほかの産地', 30, '', False)], max=100),
  MAP(SW | {'c': [32.4, 132.0], 'w': 8}, places=[PL(KOCHI, '高知', 1), PL(EHIME, '愛媛', -1), PL(YAMAGAWA, '山川', 1, col='gold')], routes=[RT([KOCHI, [32.6, 132.8], [31.6, 131.6], YAMAGAWA], None, col='gold', dashed=1), RT([EHIME, [33.0, 132.0], [31.9, 131.4], YAMAGAWA], None, col='gold', dashed=1)], note='明治から大正にかけて、漁師が移り住み製法を伝えた'),
  MAP(JP, places=[PL(INAMI, '紀州', 1, col='gold'), PL(USA, '土佐', 1, col='gold'), PL(YAMAGAWA, '山川', 1, col='gold')], routes=[RT([INAMI, [33.0, 134.0], USA], None, col='gold'), RT([USA, [32.6, 132.8], [31.6, 131.6], YAMAGAWA], None, col='gold', t=1.2)], note='紀州から土佐へ、さらに南へ'),
  CARD('2025年、「指宿鰹節」が', '国の地理的表示に登録。', kicker='地理的表示（GI）', gold=1),
  CARD('産地の名を守るための', '制度である。'),
- P('usa', USA, (9000, 7000), text=T('かつて番付の上位の土佐', '作り手はごくわずかに')),
+ P('usa', USA, (3800, 3300), text=T('かつて番付の上位の土佐', '作り手はごくわずかに')),
  shave('家で鰹節を削る人も', ('めっきり減った', 1), k='削り器（模式図）     '),
  CARD('便利な小袋や液体のだしが、', '台所の音を静かにしていった。'),
  CARD('それでも、', '仕事の芯は変わらない。', gold=1),
@@ -432,6 +432,7 @@ S = [
 R = {}
 STAMP = {}
 EXTRA = {}
+XTEXT = {}
 BGCLIP = {}
 CHBG = {}
 RP = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'roles.py')
@@ -446,7 +447,7 @@ for n, role in EXTRA.items():
     if '_role' in c: c['_role'] = role; continue
     if '_clip' in c: continue
     assert c['layout'] == 'card', (n, c['layout']); ls = [l if isinstance(l, str) else l[0] for l in c['lines']]
-    S[n - 1] = PH(role, text=T(*ls[:2]) if len(ls) > 1 else T(None, ls[0]))
+    S[n - 1] = PH(role, text=T(*XTEXT[n]) if n in XTEXT else T(*ls[:2]) if len(ls) > 1 else T(None, ls[0]))
 miss = []
 for i, s in enumerate(S):
     if '_role' in s:

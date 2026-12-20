@@ -238,7 +238,7 @@ const L = {
     fill(0, 0, W, H, C.ground);
     x.save(); x.strokeStyle = 'rgba(232,224,210,.06)'; x.lineWidth = 1; for (let lo = 80; lo <= 170; lo += 10) { const a = P([0, lo]); line(a[0], 0, a[0], H, 'rgba(232,224,210,.05)'); } for (let la = 0; la <= 70; la += 10) { const a = P([la, cl]); line(0, a[1], W, a[1], 'rgba(232,224,210,.05)'); } x.restore();
     x.save(); x.beginPath(); for (const r of LAND) { const q = P([r[0][1], r[0][0]]); x.moveTo(q[0], q[1]); for (let i = 1; i < r.length; i++) { const q2 = P([r[i][1], r[i][0]]); x.lineTo(q2[0], q2[1]); } x.closePath(); }
-    x.fillStyle = '#2A241C'; x.fill('evenodd'); x.strokeStyle = 'rgba(232,224,210,.35)'; x.lineWidth = 1.2; x.stroke(); x.restore();
+    x.fillStyle = '#4A4032'; x.fill('evenodd'); x.strokeStyle = 'rgba(232,224,210,.6)'; x.lineWidth = 1.2; x.stroke(); x.restore();
     grain(0, 0, W, H, G.grain_alpha);
     (s.regions || []).forEach((r, i) => { const kk = rise(u, .2 + i * .3, .6), c = P(r.at), rx = r.rx * k, ry = r.ry * k; alpha(kk, () => { x.save(); x.fillStyle = r.col === 'teal' ? 'rgba(143,224,226,.16)' : r.col === 'cream' ? 'rgba(255,252,245,.12)' : 'rgba(247,212,126,.16)'; x.strokeStyle = C[r.col === 'cream' ? 'text' : r.col || 'gold']; x.lineWidth = 2; x.setLineDash([8, 6]); x.beginPath(); x.ellipse(c[0], c[1], rx, ry, r.rot || 0, 0, Math.PI * 2); x.fill(); x.stroke(); x.restore(); });
       if (r.label) txt(r.label, c[0] + (r.lx || 0), c[1] + (r.ly || 0), { s: r.ls || 34, w: 700, f: F.serif, al: 'center', c: r.col === 'teal' ? C.teal : r.col === 'cream' ? C.text : C.gold, a: kk, shadow: 10, id: 'rg' + i }); });

@@ -1,15 +1,4 @@
 {
- "aic_hiroshige_bonito": {
-  "f": "assets/aic_hiroshige_bonito.jpg",
-  "z": null,
-  "gx0": 0,
-  "gy0": 0,
-  "mpp": 1,
-  "w": 1686,
-  "h": 1152,
-  "layer": "seamlessphoto",
-  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
- },
  "aic_hokkei_dried_bonito": {
   "f": "assets/aic_hokkei_dried_bonito.jpg",
   "z": null,
@@ -65,17 +54,6 @@
   "layer": "seamlessphoto",
   "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
  },
- "met_bonito_card": {
-  "f": "assets/met_bonito_card.jpg",
-  "z": null,
-  "gx0": 0,
-  "gy0": 0,
-  "mpp": 1,
-  "w": 2400,
-  "h": 1262,
-  "layer": "seamlessphoto",
-  "credit": "画像：Knapp & Company・メトロポリタン美術館（CC0）"
- },
  "met_inro_bonito": {
   "f": "assets/met_inro_bonito.jpg",
   "z": null,
@@ -93,7 +71,7 @@
   "gx0": 0,
   "gy0": 0,
   "mpp": 1,
-  "w": 1859,
+  "w": 1487,
   "h": 2400,
   "layer": "seamlessphoto",
   "credit": "画像：Kitagawa Utamaro・メトロポリタン美術館（CC0）"
@@ -142,28 +120,6 @@
   "layer": "seamlessphoto",
   "credit": "画像：Utagawa Kunisada・クリーブランド美術館（CC0）"
  },
- "cma_futamigaura": {
-  "f": "assets/cma_futamigaura.jpg",
-  "z": null,
-  "gx0": 0,
-  "gy0": 0,
-  "mpp": 1,
-  "w": 2400,
-  "h": 1205,
-  "layer": "seamlessphoto",
-  "credit": "画像：Utagawa Kuniyoshi・クリーブランド美術館（CC0）"
- },
- "cma_utamaro_netfishing": {
-  "f": "assets/cma_utamaro_netfishing.jpg",
-  "z": null,
-  "gx0": 0,
-  "gy0": 0,
-  "mpp": 1,
-  "w": 2400,
-  "h": 1242,
-  "layer": "seamlessphoto",
-  "credit": "画像：Kitagawa Utamaro・クリーブランド美術館（CC0）"
- },
  "rk_shiba_fishmarket": {
   "f": "assets/rk_shiba_fishmarket.jpg",
   "z": null,
@@ -172,28 +128,6 @@
   "mpp": 1,
   "w": 2400,
   "h": 1149,
-  "layer": "seamlessphoto",
-  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
- },
- "rk_concarneau_boats": {
-  "f": "assets/rk_concarneau_boats.jpg",
-  "z": null,
-  "gx0": 0,
-  "gy0": 0,
-  "mpp": 1,
-  "w": 994,
-  "h": 846,
-  "layer": "seamlessphoto",
-  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
- },
- "rk_concarneau_fishers": {
-  "f": "assets/rk_concarneau_fishers.jpg",
-  "z": null,
-  "gx0": 0,
-  "gy0": 0,
-  "mpp": 1,
-  "w": 1005,
-  "h": 860,
   "layer": "seamlessphoto",
   "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
  },
@@ -236,8 +170,8 @@
   "gx0": 0,
   "gy0": 0,
   "mpp": 1,
-  "w": 2400,
-  "h": 1043,
+  "w": 984,
+  "h": 938,
   "layer": "seamlessphoto",
   "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
  },
@@ -328,5 +262,1007 @@
   "h": 1536,
   "layer": "seamlessphoto",
   "credit": "出典：国土地理院（地理院タイル seamlessphoto）"
+ },
+ "loc_drying_fish": {
+  "f": "assets/loc_drying_fish.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1069,
+  "h": 1536,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_wakasa_karei": {
+  "f": "assets/loc_wakasa_karei.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1635,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_kitchen_house": {
+  "f": "assets/loc_kitchen_house.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1117,
+  "h": 1536,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_kitchen_1900": {
+  "f": "assets/loc_kitchen_1900.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1921,
+  "h": 2016,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_cookstove_inn": {
+  "f": "assets/loc_cookstove_inn.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1922,
+  "h": 2016,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_ise_kagura": {
+  "f": "assets/loc_ise_kagura.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1602,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "met_microscope_passemant": {
+  "f": "assets/met_microscope_passemant.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2025,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Claude-Siméon Passemant・メトロポリタン美術館（CC0）"
+ },
+ "aic_hokusai_sake_keg": {
+  "f": "assets/aic_hokusai_sake_keg.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 618,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_harunobu_maple_fire": {
+  "f": "assets/aic_harunobu_maple_fire.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 2229,
+  "layer": "seamlessphoto",
+  "credit": "画像：Suzuki Harunobu・シカゴ美術館（CC0）"
+ },
+ "met_stillfried_shop": {
+  "f": "assets/met_stillfried_shop.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2352,
+  "h": 1854,
+  "layer": "seamlessphoto",
+  "credit": "写真：Raimund von Stillfried・メトロポリタン美術館（CC0）"
+ },
+ "rk_carpenters_planing": {
+  "f": "assets/rk_carpenters_planing.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1807,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "met_goshun_woodcutters": {
+  "f": "assets/met_goshun_woodcutters.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1148,
+  "layer": "seamlessphoto",
+  "credit": "画像：Matsumura Goshun・メトロポリタン美術館（CC0）"
+ },
+ "aic_shunsho_soba": {
+  "f": "assets/aic_shunsho_soba.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 843,
+  "h": 1797,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsukawa Shunsho・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_choshi_boats": {
+  "f": "assets/aic_hokusai_choshi_boats.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1246,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_ryukyu_jungai": {
+  "f": "assets/aic_hokusai_ryukyu_jungai.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1182,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "met_shunman_kitchen_utensils": {
+  "f": "assets/met_shunman_kitchen_utensils.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2140,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kubo Shunman・メトロポリタン美術館（CC0）"
+ },
+ "met_moronobu_kitchen": {
+  "f": "assets/met_moronobu_kitchen.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1948,
+  "h": 1317,
+  "layer": "seamlessphoto",
+  "credit": "画像：Hishikawa Moronobu・メトロポリタン美術館（CC0）"
+ },
+ "ndl_sankai_tosa_katsuo_fishing": {
+  "f": "assets/ndl_sankai_tosa_katsuo_fishing.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1583,
+  "layer": "seamlessphoto",
+  "credit": "画像：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_sankai_katsuo_landing": {
+  "f": "assets/ndl_sankai_katsuo_landing.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1583,
+  "layer": "seamlessphoto",
+  "credit": "画像：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_sankai_katsuo_butchering": {
+  "f": "assets/ndl_sankai_katsuo_butchering.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1583,
+  "layer": "seamlessphoto",
+  "credit": "画像：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_sankai_katsuo_boiling_drying": {
+  "f": "assets/ndl_sankai_katsuo_boiling_drying.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1583,
+  "layer": "seamlessphoto",
+  "credit": "画像：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_sankai_koji_making": {
+  "f": "assets/ndl_sankai_koji_making.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1645,
+  "layer": "seamlessphoto",
+  "credit": "画像：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_sankai_itami_sake": {
+  "f": "assets/ndl_sankai_itami_sake.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1645,
+  "layer": "seamlessphoto",
+  "credit": "画像：国立国会図書館（パブリックドメイン）"
+ },
+ "loc_ceylon_fishermen_surf": {
+  "f": "assets/loc_ceylon_fishermen_surf.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2287,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_ceylon_fisherboys": {
+  "f": "assets/loc_ceylon_fisherboys.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1894,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "wc_katsuo_keiga": {
+  "f": "assets/wc_katsuo_keiga.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1280,
+  "h": 621,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kawahara Keiga・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_katsuo_ishizaki": {
+  "f": "assets/wc_katsuo_ishizaki.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1280,
+  "h": 963,
+  "layer": "seamlessphoto",
+  "credit": "画像：Ishizaki Yūshi・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_katsuo_1884": {
+  "f": "assets/wc_katsuo_1884.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1280,
+  "h": 597,
+  "layer": "seamlessphoto",
+  "credit": "画像：H. L. Todd・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_skipjack_shoal": {
+  "f": "assets/wc_skipjack_shoal.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1280,
+  "h": 854,
+  "layer": "seamlessphoto",
+  "credit": "写真：Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_skipjack_shimada_1951": {
+  "f": "assets/wc_skipjack_shimada_1951.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1574,
+  "layer": "seamlessphoto",
+  "credit": "写真：M. B. Schaefer・NOAA（パブリックドメイン／Wikimedia Commons）"
+ },
+ "wc_katsuo_kagoshima": {
+  "f": "assets/wc_katsuo_kagoshima.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1280,
+  "layer": "seamlessphoto",
+  "credit": "写真：タウナギ・Wikimedia Commons（CC0）"
+ },
+ "wc_skipjack_buru": {
+  "f": "assets/wc_skipjack_buru.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1275,
+  "layer": "seamlessphoto",
+  "credit": "写真：USAID Indonesia・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_skipjack_market": {
+  "f": "assets/wc_skipjack_market.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Judgefloro・Wikimedia Commons（CC0）"
+ },
+ "wc_ise_meiji_sadahide": {
+  "f": "assets/wc_ise_meiji_sadahide.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 935,
+  "layer": "seamlessphoto",
+  "credit": "画像：Sadahide Utagawa・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_kojiki_shinpukuji": {
+  "f": "assets/wc_kojiki_shinpukuji.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 960,
+  "h": 1616,
+  "layer": "seamlessphoto",
+  "credit": "画像：Ken'yu (copyist); Koten Hozonkai facsimile・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_heijo_suzakumon": {
+  "f": "assets/wc_heijo_suzakumon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1257,
+  "layer": "seamlessphoto",
+  "credit": "写真：Saigen Jiro・Wikimedia Commons（CC0）"
+ },
+ "wc_heijo_model": {
+  "f": "assets/wc_heijo_model.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 810,
+  "layer": "seamlessphoto",
+  "credit": "写真：名古屋太郎・Wikimedia Commons（CC0）"
+ },
+ "wc_heijo_map_1897": {
+  "f": "assets/wc_heijo_map_1897.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1642,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kawada et al. (eds.)・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_tosa_58": {
+  "f": "assets/wc_tosa_58.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 960,
+  "h": 1409,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_ryukyu_junk_1831": {
+  "f": "assets/wc_ryukyu_junk_1831.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1219,
+  "layer": "seamlessphoto",
+  "credit": "画像：William Smyth, F. Finden・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_ryukyu_ship_1721": {
+  "f": "assets/wc_ryukyu_ship_1721.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1280,
+  "h": 834,
+  "layer": "seamlessphoto",
+  "credit": "画像：Xu Baoguang・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_cargo_ships_yoshitoyo": {
+  "f": "assets/wc_cargo_ships_yoshitoyo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 976,
+  "layer": "seamlessphoto",
+  "credit": "画像：Gansuitei Yoshitoyo・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_hatsugatsuo_nihonbashi_1864": {
+  "f": "assets/wc_hatsugatsuo_nihonbashi_1864.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1636,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Kunisada / Utagawa Hiroshige II・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_eisen_april_katsuo": {
+  "f": "assets/wc_eisen_april_katsuo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1651,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keisai Eisen・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_ise_sengyo_kuniyoshi": {
+  "f": "assets/wc_ise_sengyo_kuniyoshi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1293,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Kuniyoshi・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_ise_sangu_hiroshige": {
+  "f": "assets/wc_ise_sangu_hiroshige.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 936,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_edo_odenmacho_hiroshige": {
+  "f": "assets/wc_edo_odenmacho_hiroshige.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 938,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_chigi_katsuogi": {
+  "f": "assets/wc_chigi_katsuogi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1364,
+  "layer": "seamlessphoto",
+  "credit": "写真：Urashimataro・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_katsuogi_yukiden": {
+  "f": "assets/wc_katsuogi_yukiden.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Abasaa・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_haniwa_house": {
+  "f": "assets/wc_haniwa_house.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1697,
+  "layer": "seamlessphoto",
+  "credit": "写真：Saigen Jiro・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_quercus_serrata": {
+  "f": "assets/wc_quercus_serrata.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1376,
+  "layer": "seamlessphoto",
+  "credit": "写真：Mason Brock (Masebrock)・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_tanegashima_matchlock": {
+  "f": "assets/wc_tanegashima_matchlock.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 579,
+  "layer": "seamlessphoto",
+  "credit": "写真：Jens Mohr (Livrustkammaren)・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_kombu_drying_1905": {
+  "f": "assets/wc_kombu_drying_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 960,
+  "h": 724,
+  "layer": "seamlessphoto",
+  "credit": "写真：Hugh McCormick Smith・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_rishiri_046": {
+  "f": "assets/wc_rishiri_046.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1280,
+  "h": 1707,
+  "layer": "seamlessphoto",
+  "credit": "写真：Dmitry Petelin・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_onsen_banzuke_1851": {
+  "f": "assets/wc_onsen_banzuke_1851.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1776,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_aspergillus_conidia_phil": {
+  "f": "assets/wc_aspergillus_conidia_phil.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1445,
+  "layer": "seamlessphoto",
+  "credit": "写真：CDC・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_aspergillus_niger": {
+  "f": "assets/wc_aspergillus_niger.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1330,
+  "layer": "seamlessphoto",
+  "credit": "写真：Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_aspergillus_flavus_dish": {
+  "f": "assets/wc_aspergillus_flavus_dish.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1682,
+  "layer": "seamlessphoto",
+  "credit": "写真：Dr. Hardin (CDC)・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_maldives_dhoni": {
+  "f": "assets/wc_maldives_dhoni.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1052,
+  "layer": "seamlessphoto",
+  "credit": "写真：Saumesh Kumar・Wikimedia Commons（CC0）"
+ },
+ "wc_maldives_rbr1": {
+  "f": "assets/wc_maldives_rbr1.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1280,
+  "h": 853,
+  "layer": "seamlessphoto",
+  "credit": "写真：B166-er・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_concarneau_retour_1913": {
+  "f": "assets/wc_concarneau_retour_1913.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1399,
+  "layer": "seamlessphoto",
+  "credit": "写真：Agence Rol・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_concarneau_sechage_1913": {
+  "f": "assets/wc_concarneau_sechage_1913.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1399,
+  "layer": "seamlessphoto",
+  "credit": "写真：Agence Rol・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_concarneau_marche_1913": {
+  "f": "assets/wc_concarneau_marche_1913.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1399,
+  "layer": "seamlessphoto",
+  "credit": "写真：Agence Rol・Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_miso_soup": {
+  "f": "assets/wc_miso_soup.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1441,
+  "layer": "seamlessphoto",
+  "credit": "写真：Ocdp・Wikimedia Commons（CC0）"
+ },
+ "wc_chuuk_dried_bonito_1931": {
+  "f": "assets/wc_chuuk_dried_bonito_1931.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 960,
+  "h": 470,
+  "layer": "seamlessphoto",
+  "credit": "写真：Wikimedia Commons（パブリックドメイン）"
+ },
+ "wc_katsuobushi_block": {
+  "f": "assets/wc_katsuobushi_block.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 699,
+  "layer": "seamlessphoto",
+  "credit": "写真：Andy king50・Wikimedia Commons（パブリックドメイン）"
+ },
+ "clip:clip_sea_tuna_clipper_coast": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_sea_poleline_fishing": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_sea_sunset_fishing_boat": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_sea_bow_wave": {
+  "fps": 30,
+  "n": 420,
+  "credit": "映像：米国海洋大気庁 国立海洋漁業局（パブリックドメイン）"
+ },
+ "clip:clip_sea_tuna_seiner_net": {
+  "fps": 30,
+  "n": 450,
+  "credit": "映像：米国海洋大気庁 国立海洋漁業局（パブリックドメイン）"
+ },
+ "clip:clip_catch_brailing_tuna": {
+  "fps": 30,
+  "n": 390,
+  "credit": "映像：米国海洋大気庁 国立海洋漁業局（パブリックドメイン）"
+ },
+ "clip:clip_port_hiroshima_boats": {
+  "fps": 30,
+  "n": 1560,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_port_moored_boats": {
+  "fps": 30,
+  "n": 990,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_market_openair_crowd": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_food_frying_fish": {
+  "fps": 30,
+  "n": 540,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_market_fishmonger": {
+  "fps": 30,
+  "n": 630,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_market_fishcake_stall": {
+  "fps": 30,
+  "n": 1230,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_fire_chopping_wood": {
+  "fps": 30,
+  "n": 930,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_fire_brick_vat_ovens": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_salt_round_brine_pans": {
+  "fps": 30,
+  "n": 1290,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_fire_salt_pans_flames": {
+  "fps": 30,
+  "n": 720,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_fire_salt_pans_row": {
+  "fps": 30,
+  "n": 1380,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_port_beppu_harbor": {
+  "fps": 30,
+  "n": 1290,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_dry_grain_sun": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_dry_grain_mats": {
+  "fps": 30,
+  "n": 1050,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_market_kyoto_stalls": {
+  "fps": 30,
+  "n": 1800,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_food_family_meal": {
+  "fps": 30,
+  "n": 1620,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_food_table_chopsticks": {
+  "fps": 30,
+  "n": 420,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kitchen_stove_pot": {
+  "fps": 30,
+  "n": 1110,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kitchen_cutting_vegetables": {
+  "fps": 30,
+  "n": 1590,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_market_shop_street_1959": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_market_asakusa_1959": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_smoke_incense_sensoji": {
+  "fps": 30,
+  "n": 870,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_sea_ama_divers": {
+  "fps": 30,
+  "n": 1560,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_catch_beach_seine_1916": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_sea_hawaii_fishpond_coast": {
+  "fps": 30,
+  "n": 930,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_steam_barrels": {
+  "fps": 30,
+  "n": 600,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_craft_planing_wood": {
+  "fps": 30,
+  "n": 420,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nets_mending_drying": {
+  "fps": 30,
+  "n": 1230,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_sea_drift_net_1919": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_catch_boats_full_of_fish": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_factory_cannery_1919": {
+  "fps": 30,
+  "n": 360,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_lab_microbes": {
+  "fps": 30,
+  "n": 450,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_lab_cultures": {
+  "fps": 30,
+  "n": 510,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_tropics_batavia_canal": {
+  "fps": 30,
+  "n": 1110,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_tropics_canal_market": {
+  "fps": 30,
+  "n": 540,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_tropics_harbor_ships": {
+  "fps": 30,
+  "n": 600,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "aic_hiroshige_bonito": {
+  "f": "assets/aic_hiroshige_bonito.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1152,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "met_bonito_card": {
+  "f": "assets/met_bonito_card.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1262,
+  "layer": "seamlessphoto",
+  "credit": "画像：Knapp & Company・メトロポリタン美術館（CC0）"
+ },
+ "cma_futamigaura": {
+  "f": "assets/cma_futamigaura.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1205,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Kuniyoshi・クリーブランド美術館（CC0）"
+ },
+ "cma_utamaro_netfishing": {
+  "f": "assets/cma_utamaro_netfishing.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1242,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa Utamaro・クリーブランド美術館（CC0）"
+ },
+ "rk_concarneau_boats": {
+  "f": "assets/rk_concarneau_boats.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 994,
+  "h": 846,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_concarneau_fishers": {
+  "f": "assets/rk_concarneau_fishers.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1005,
+  "h": 860,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
  }
 }
