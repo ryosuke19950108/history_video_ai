@@ -1,0 +1,1401 @@
+{
+ "si_satsuma_teabowl": {
+  "f": "assets/si_satsuma_teabowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2247,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_momoyama_vase": {
+  "f": "assets/si_momoyama_vase.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1830,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_raku_red_koetsu_style": {
+  "f": "assets/si_raku_red_koetsu_style.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1770,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_rakuzan_irabo_bowl": {
+  "f": "assets/si_rakuzan_irabo_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1848,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_rakuzan_bowl": {
+  "f": "assets/si_rakuzan_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1784,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "met_longquan_teabowl": {
+  "f": "assets/met_longquan_teabowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1823,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_longquan_bowl": {
+  "f": "assets/met_longquan_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1183,
+  "h": 934,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_longquan_bowl_detail": {
+  "f": "assets/met_longquan_bowl_detail.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1170,
+  "h": 1152,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_longquan_bottle": {
+  "f": "assets/met_longquan_bottle.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1799,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_karatsu_jar": {
+  "f": "assets/met_karatsu_jar.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1800,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_karatsu_sakecup_silver": {
+  "f": "assets/met_karatsu_sakecup_silver.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1801,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_jian_harefur_bowl": {
+  "f": "assets/met_jian_harefur_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2000,
+  "h": 1500,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_shigaraki_teajar": {
+  "f": "assets/met_shigaraki_teajar.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1902,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_raku_red_teabowl": {
+  "f": "assets/met_raku_red_teabowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2000,
+  "h": 1500,
+  "layer": "seamlessphoto",
+  "credit": "画像：Hon'ami Kōetsu・メトロポリタン美術館（CC0）"
+ },
+ "met_bamboo_dish": {
+  "f": "assets/met_bamboo_dish.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2000,
+  "h": 1500,
+  "layer": "seamlessphoto",
+  "credit": "画像：Ogata Kenzan・メトロポリタン美術館（CC0）"
+ },
+ "si_karatsu_teabowl": {
+  "f": "assets/si_karatsu_teabowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1756,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_kyoto_sedgehat_bowl": {
+  "f": "assets/si_kyoto_sedgehat_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1750,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_kyoto_sedgehat_detail": {
+  "f": "assets/si_kyoto_sedgehat_detail.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2312,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_striped_cup": {
+  "f": "assets/si_striped_cup.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2196,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_karatsu_shallow_bowl_top": {
+  "f": "assets/si_karatsu_shallow_bowl_top.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2025,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_raku_cylinder_bowl": {
+  "f": "assets/si_raku_cylinder_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2278,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_karatsu_shallow_base": {
+  "f": "assets/si_karatsu_shallow_base.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2332,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_tanuki_incense_box": {
+  "f": "assets/si_tanuki_incense_box.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1885,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_ekaratsu_cup": {
+  "f": "assets/si_ekaratsu_cup.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2256,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_takatori_waterjar": {
+  "f": "assets/si_takatori_waterjar.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2086,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_mino_bowl_yellow": {
+  "f": "assets/si_mino_bowl_yellow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1730,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_yatsushiro_vase": {
+  "f": "assets/si_yatsushiro_vase.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2114,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_agano_bowl": {
+  "f": "assets/si_agano_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1800,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_agano_bowl_top": {
+  "f": "assets/si_agano_bowl_top.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1900,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_takatori_teabowl": {
+  "f": "assets/si_takatori_teabowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1778,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_kyoto_servingbowl_base": {
+  "f": "assets/si_kyoto_servingbowl_base.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2310,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_raku_black_bowl": {
+  "f": "assets/si_raku_black_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1803,
+  "h": 2399,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_raku_black_detail": {
+  "f": "assets/si_raku_black_detail.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2399,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_ohi_bowl": {
+  "f": "assets/si_ohi_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1799,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_incense_burner_landscape": {
+  "f": "assets/si_incense_burner_landscape.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1803,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_rouge_cup": {
+  "f": "assets/si_rouge_cup.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1760,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "si_mountain_retreat_bowl": {
+  "f": "assets/si_mountain_retreat_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2195,
+  "h": 2240,
+  "layer": "seamlessphoto",
+  "credit": "画像：フリーア美術館・スミソニアン（CC0）"
+ },
+ "cma_goryeo_bottle_chrysanthemum": {
+  "f": "assets/cma_goryeo_bottle_chrysanthemum.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1549,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_goryeo_ewer_scroll": {
+  "f": "assets/cma_goryeo_ewer_scroll.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2001,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_goryeo_melon_ewer": {
+  "f": "assets/cma_goryeo_melon_ewer.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2319,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_goryeo_floral_cup": {
+  "f": "assets/cma_goryeo_floral_cup.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2323,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_sake_pourers_bellflower": {
+  "f": "assets/cma_sake_pourers_bellflower.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2237,
+  "layer": "seamlessphoto",
+  "credit": "画像：Seifū Yohei I・クリーブランド美術館（CC0）"
+ },
+ "met_jomon_fukabachi": {
+  "f": "assets/met_jomon_fukabachi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1801,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_jomon_flame_pot": {
+  "f": "assets/met_jomon_flame_pot.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 828,
+  "h": 960,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_jomon_deep_pot": {
+  "f": "assets/met_jomon_deep_pot.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1779,
+  "h": 1772,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_jomon_dogu_head": {
+  "f": "assets/met_jomon_dogu_head.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1800,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_koetsu_raku_teabowl": {
+  "f": "assets/met_koetsu_raku_teabowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 900,
+  "h": 827,
+  "layer": "seamlessphoto",
+  "credit": "画像：Hon'ami Kōetsu・メトロポリタン美術館（CC0）"
+ },
+ "met_kaga_koetsu_copy": {
+  "f": "assets/met_kaga_koetsu_copy.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2000,
+  "h": 1500,
+  "layer": "seamlessphoto",
+  "credit": "画像：Hon'ami Kōetsu・メトロポリタン美術館（CC0）"
+ },
+ "met_black_raku_17c": {
+  "f": "assets/met_black_raku_17c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1800,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_koetsu_poem_card": {
+  "f": "assets/met_koetsu_poem_card.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1801,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Hon'ami Kōetsu・メトロポリタン美術館（CC0）"
+ },
+ "met_koetsu_basket_makie": {
+  "f": "assets/met_koetsu_basket_makie.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 930,
+  "h": 738,
+  "layer": "seamlessphoto",
+  "credit": "画像：Hon'ami Kōetsu・メトロポリタン美術館（CC0）"
+ },
+ "met_rikyu_portrait": {
+  "f": "assets/met_rikyu_portrait.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1099,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Unidentified artist・メトロポリタン美術館（CC0）"
+ },
+ "met_black_seto_tettsui": {
+  "f": "assets/met_black_seto_tettsui.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1912,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_seto_chaire": {
+  "f": "assets/met_seto_chaire.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1800,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_chaire_shiratsuyu": {
+  "f": "assets/met_chaire_shiratsuyu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1801,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Shinbei・メトロポリタン美術館（CC0）"
+ },
+ "met_koami_suzuribako_1628": {
+  "f": "assets/met_koami_suzuribako_1628.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1800,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kōami Chōjū・メトロポリタン美術館（CC0）"
+ },
+ "met_igarashi_suzuribako": {
+  "f": "assets/met_igarashi_suzuribako.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1801,
+  "layer": "seamlessphoto",
+  "credit": "画像：Igarashi Dōho・メトロポリタン美術館（CC0）"
+ },
+ "met_sutra_box_makie": {
+  "f": "assets/met_sutra_box_makie.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1801,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_tebako_15c": {
+  "f": "assets/met_tebako_15c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1799,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_kodaiji_box": {
+  "f": "assets/met_kodaiji_box.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1801,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_tebako_16c": {
+  "f": "assets/met_tebako_16c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 960,
+  "h": 697,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "rk_teabowl_flowers_lines": {
+  "f": "assets/rk_teabowl_flowers_lines.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_bottle_vase_medallions": {
+  "f": "assets/rk_bottle_vase_medallions.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2102,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_brown_teabowl": {
+  "f": "assets/rk_brown_teabowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_jar_1300s": {
+  "f": "assets/rk_jar_1300s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2299,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_incense_burner_teadust": {
+  "f": "assets/rk_incense_burner_teadust.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_teabowl_orange_red": {
+  "f": "assets/rk_teabowl_orange_red.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_teabowl_cream": {
+  "f": "assets/rk_teabowl_cream.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_teabowl_green_red_lines": {
+  "f": "assets/rk_teabowl_green_red_lines.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_sake_cup": {
+  "f": "assets/rk_sake_cup.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1852,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_dish_1500s": {
+  "f": "assets/rk_dish_1500s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_teabowl_green": {
+  "f": "assets/rk_teabowl_green.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_kraak_klapmuts_bowl": {
+  "f": "assets/rk_kraak_klapmuts_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1724,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_nara_daibutsu": {
+  "f": "assets/rk_nara_daibutsu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 2343,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_todaiji_daibutsuden": {
+  "f": "assets/rk_todaiji_daibutsuden.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1876,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_ginkakuji_garden": {
+  "f": "assets/rk_ginkakuji_garden.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1892,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_lantern_makers": {
+  "f": "assets/rk_lantern_makers.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1810,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_kyoto_from_maruyama": {
+  "f": "assets/rk_kyoto_from_maruyama.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1871,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_tea_ceremony_hand_coloured": {
+  "f": "assets/rk_tea_ceremony_hand_coloured.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1820,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "aic_koetsu_shinkokinshu": {
+  "f": "assets/aic_koetsu_shinkokinshu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 843,
+  "h": 637,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kôetsu・シカゴ美術館（CC0）"
+ },
+ "aic_raku_ryonyu_black": {
+  "f": "assets/aic_raku_ryonyu_black.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1250,
+  "layer": "seamlessphoto",
+  "credit": "画像：Raku Ryōnyū・シカゴ美術館（CC0）"
+ },
+ "aic_raku_geese_bowl": {
+  "f": "assets/aic_raku_geese_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1166,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_raku_fuji_bowl": {
+  "f": "assets/aic_raku_fuji_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1288,
+  "layer": "seamlessphoto",
+  "credit": "画像：Raku Ryōnyū・シカゴ美術館（CC0）"
+ },
+ "aic_nobunaga_kiyosu": {
+  "f": "assets/aic_nobunaga_kiyosu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 866,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Yoshifuji・シカゴ美術館（CC0）"
+ },
+ "cma_jomon_flame_vessel": {
+  "f": "assets/cma_jomon_flame_vessel.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2091,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "loc_hayashi_gold_lacquer_workshop": {
+  "f": "assets/loc_hayashi_gold_lacquer_workshop.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1005,
+  "h": 1005,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "cma_jomon_deep_vessel": {
+  "f": "assets/cma_jomon_deep_vessel.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2089,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_jomon_pedestal_dish": {
+  "f": "assets/cma_jomon_pedestal_dish.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1660,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_jomon_cooking_vessel": {
+  "f": "assets/cma_jomon_cooking_vessel.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1832,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_jian_teabowl": {
+  "f": "assets/cma_jian_teabowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1672,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_jian_gongyu_bowl": {
+  "f": "assets/cma_jian_gongyu_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1708,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_longquan_large_bowl": {
+  "f": "assets/cma_longquan_large_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1470,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "loc_lacquer_school_shizuoka": {
+  "f": "assets/loc_lacquer_school_shizuoka.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 966,
+  "h": 990,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_lacquer_brushes_1878": {
+  "f": "assets/loc_lacquer_brushes_1878.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 697,
+  "h": 1024,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_zato_urushikaki": {
+  "f": "assets/loc_zato_urushikaki.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1687,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_kyoto_potters_wheel": {
+  "f": "assets/loc_kyoto_potters_wheel.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 915,
+  "h": 975,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_tea_ceremony_1800": {
+  "f": "assets/loc_tea_ceremony_1800.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1024,
+  "h": 723,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nodate_dogu": {
+  "f": "assets/loc_nodate_dogu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1024,
+  "h": 778,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_freer_gallery_habs": {
+  "f": "assets/loc_freer_gallery_habs.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1918,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "met_rikyu_kogo_clamps": {
+  "f": "assets/met_rikyu_kogo_clamps.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1801,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_longquan_kiln_waster": {
+  "f": "assets/met_longquan_kiln_waster.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1586,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_raku_ichinyu_sekiyo": {
+  "f": "assets/met_raku_ichinyu_sekiyo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1800,
+  "layer": "seamlessphoto",
+  "credit": "画像：Raku Ichinyū・メトロポリタン美術館（CC0）"
+ },
+ "met_rikyu_kogo_clamps_detail": {
+  "f": "assets/met_rikyu_kogo_clamps_detail.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1440,
+  "h": 991,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "wc_ashikaga_yoshimasa": {
+  "f": "assets/wc_ashikaga_yoshimasa.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 1525,
+  "layer": "seamlessphoto",
+  "credit": "写真：Attributed to Tosa Mitsunobu（Public domain／Wikimedia Commons）"
+ },
+ "wc_oda_nobunaga": {
+  "f": "assets/wc_oda_nobunaga.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1072,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "写真：Kano Soshu (1551-1601)（Public domain／Wikimedia Commons）"
+ },
+ "rk_riveted_dish_pine": {
+  "f": "assets/rk_riveted_dish_pine.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_riveted_scallop_bowl": {
+  "f": "assets/rk_riveted_scallop_bowl.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_riveted_dish_1839": {
+  "f": "assets/rk_riveted_dish_1839.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1600,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_riveted_scallop_bowl_detail": {
+  "f": "assets/rk_riveted_scallop_bowl_detail.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1100,
+  "h": 800,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_riveted_dish_pine_detail": {
+  "f": "assets/rk_riveted_dish_pine_detail.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 800,
+  "h": 800,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_sherds_witte_leeuw_bowls": {
+  "f": "assets/rk_sherds_witte_leeuw_bowls.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1764,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_sherds_deep_plate": {
+  "f": "assets/rk_sherds_deep_plate.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1397,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_sherds_kraak": {
+  "f": "assets/rk_sherds_kraak.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1755,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_placer_gold_diggers": {
+  "f": "assets/rk_placer_gold_diggers.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1564,
+  "h": 2274,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "clip:clip_garden_kyoto1946_veranda_painter": {
+  "fps": 30,
+  "n": 720,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_brush_painting_hands": {
+  "fps": 30,
+  "n": 1380,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_fan_painting_fine_brush": {
+  "fps": 30,
+  "n": 1620,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_cloisonne_wire_lines": {
+  "fps": 30,
+  "n": 990,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_enamel_box_brush": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_lacquer_boxes_trays": {
+  "fps": 30,
+  "n": 1380,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_kyoto1946_wheel_throwing": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_kyoto1946_painting_vase": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_kyoto1946_glaze_dipping": {
+  "fps": 30,
+  "n": 630,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_meal_kyoto1946_table_dishes": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kitchen_kyoto1946_sink_washing": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_garden_kyoto1946_pond_walk": {
+  "fps": 30,
+  "n": 630,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_garden_nikko1959_pond_azaleas": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_gold_nikko1959_toshogu_gilded_carvings": {
+  "fps": 30,
+  "n": 630,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_garden_kyoto1959_stepping_stones_pond": {
+  "fps": 30,
+  "n": 1620,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_temple_kyoto1959_kinkakuji": {
+  "fps": 30,
+  "n": 570,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_tea_japan1959_plantation_picking": {
+  "fps": 30,
+  "n": 1380,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_1919_turning_bowl": {
+  "fps": 30,
+  "n": 420,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_1919_factory_casting": {
+  "fps": 30,
+  "n": 1110,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_1919_kiln_saggers": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_1919_handling_bowls": {
+  "fps": 30,
+  "n": 690,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_1919_painting_cup_rim": {
+  "fps": 30,
+  "n": 780,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_gold_1920_panning_stream": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_gold_1940_molten_pour_bead": {
+  "fps": 30,
+  "n": 1380,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_pottery_china1940_wheel_throwing": {
+  "fps": 30,
+  "n": 870,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_archaeology_1978_excavated_pithouse": {
+  "fps": 30,
+  "n": 1740,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_archaeology_1978_trowel_scraping": {
+  "fps": 30,
+  "n": 690,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_archaeology_1978_pit_dig": {
+  "fps": 30,
+  "n": 1800,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_forest_nikko1959_valley_cedar_avenue": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ }
+}
