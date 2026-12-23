@@ -1,0 +1,1431 @@
+{
+ "loc_carpenters_pulling_plane_1904": {
+  "f": "assets/loc_carpenters_pulling_plane_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "met_hokusai_totomi_sawyers": {
+  "f": "assets/met_hokusai_totomi_sawyers.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・メトロポリタン美術館（CC0）"
+ },
+ "met_western_woodworking_tools_17_18c": {
+  "f": "assets/met_western_woodworking_tools_17_18c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_two_carpenters_plane_saw_1880s": {
+  "f": "assets/met_two_carpenters_plane_saw_1880s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Unknown・メトロポリタン美術館（CC0）"
+ },
+ "met_carpenter_hatchet_saw_1850s": {
+  "f": "assets/met_carpenter_hatchet_saw_1850s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Unknown・メトロポリタン美術館（CC0）"
+ },
+ "met_talbot_carpenter_apprentice": {
+  "f": "assets/met_talbot_carpenter_apprentice.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：William Henry Fox Talbot・メトロポリタン美術館（CC0）"
+ },
+ "met_brocking_carpenter_1860s": {
+  "f": "assets/met_brocking_carpenter_1860s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Franz Bröcking・メトロポリタン美術館（CC0）"
+ },
+ "met_larmessin_cabinetmaker_tools": {
+  "f": "assets/met_larmessin_cabinetmaker_tools.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Nicolas de Larmessin II・メトロポリタン美術館（CC0）"
+ },
+ "met_inro_trade_tools": {
+  "f": "assets/met_inro_trade_tools.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_hokusai_swordsmith": {
+  "f": "assets/met_hokusai_swordsmith.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・メトロポリタン美術館（CC0）"
+ },
+ "met_katana_blade_1526": {
+  "f": "assets/met_katana_blade_1526.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Masazane・メトロポリタン美術館（CC0）"
+ },
+ "met_krimmel_sawyers_philadelphia": {
+  "f": "assets/met_krimmel_sawyers_philadelphia.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：John Lewis Krimmel・メトロポリタン美術館（CC0）"
+ },
+ "met_weir_wood_sawyer": {
+  "f": "assets/met_weir_wood_sawyer.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Charles E. Weir・メトロポリタン美術館（CC0）"
+ },
+ "met_hokusai_fujimigahara_cooper": {
+  "f": "assets/met_hokusai_fujimigahara_cooper.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・メトロポリタン美術館（CC0）"
+ },
+ "loc_carpenters_at_work_1878_drawing": {
+  "f": "assets/loc_carpenters_at_work_1878_drawing.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 470,
+  "h": 276,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_carpenters_chisels_1878_drawing": {
+  "f": "assets/loc_carpenters_chisels_1878_drawing.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_sumitsubo_square_1878_drawing": {
+  "f": "assets/loc_sumitsubo_square_1878_drawing.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 286,
+  "h": 145,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "cma_carpenters_plane_1400s": {
+  "f": "assets/cma_carpenters_plane_1400s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_carpenters_plane_late1500s": {
+  "f": "assets/cma_carpenters_plane_late1500s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "loc_japanese_carpenter_1905": {
+  "f": "assets/loc_japanese_carpenter_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Underwood & Underwood, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "cma_carpenters_plane_early1600s": {
+  "f": "assets/cma_carpenters_plane_early1600s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1353,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "loc_carpenters_chicago_pavilion_1892": {
+  "f": "assets/loc_carpenters_chicago_pavilion_1892.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "cma_carpenters_plane_late1600s": {
+  "f": "assets/cma_carpenters_plane_late1600s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_plane_1600s_a": {
+  "f": "assets/cma_plane_1600s_a.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1156,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_plane_1700s_a": {
+  "f": "assets/cma_plane_1700s_a.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "loc_sawmill_cryptomeria_1905": {
+  "f": "assets/loc_sawmill_cryptomeria_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "cma_three_carpenters_1860s": {
+  "f": "assets/cma_three_carpenters_1860s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_annan_carpenters_shop_toledo": {
+  "f": "assets/cma_annan_carpenters_shop_toledo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：J. Craig Annan・クリーブランド美術館（CC0）"
+ },
+ "cma_beato_shuntoji_nagasaki": {
+  "f": "assets/cma_beato_shuntoji_nagasaki.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Felice A. Beato・クリーブランド美術館（CC0）"
+ },
+ "cma_gericault_flemish_blacksmith": {
+  "f": "assets/cma_gericault_flemish_blacksmith.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Théodore Géricault・クリーブランド美術館（CC0）"
+ },
+ "loc_blacksmith_1905": {
+  "f": "assets/loc_blacksmith_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_blacksmith_1896_a": {
+  "f": "assets/loc_blacksmith_1896_a.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Strohmeyer & Wyman, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_blacksmith_1896_b": {
+  "f": "assets/loc_blacksmith_1896_b.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Strohmeyer & Wyman, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nikko_cryptomeria_avenue_1904": {
+  "f": "assets/loc_nikko_cryptomeria_avenue_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：H.C. White Co., publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nikko_cryptomeria_road_1904": {
+  "f": "assets/loc_nikko_cryptomeria_road_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_house_sliding_walls_1890": {
+  "f": "assets/loc_house_sliding_walls_1890.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "aic_vanvliet_carpenter_1635": {
+  "f": "assets/aic_vanvliet_carpenter_1635.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Jan van Vliet・シカゴ美術館（CC0）"
+ },
+ "aic_gaillot_carpenter_1838": {
+  "f": "assets/aic_gaillot_carpenter_1838.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Bernard Gaillot・シカゴ美術館（CC0）"
+ },
+ "aic_toothing_plane_1720": {
+  "f": "assets/aic_toothing_plane_1720.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_kinryuzan_gate": {
+  "f": "assets/aic_hokusai_kinryuzan_gate.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_earlom_blacksmith_shop": {
+  "f": "assets/aic_earlom_blacksmith_shop.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Richard Earlom・シカゴ美術館（CC0）"
+ },
+ "loc_cooper_shop_1904": {
+  "f": "assets/loc_cooper_shop_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_cooper_hands_feet_1905": {
+  "f": "assets/loc_cooper_hands_feet_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_wood_carver_1902": {
+  "f": "assets/loc_wood_carver_1902.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Universal Photo Art Co.・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_boat_building_1905": {
+  "f": "assets/loc_boat_building_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_lumber_yard_hewing_1904": {
+  "f": "assets/loc_lumber_yard_hewing_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_laborers_sawing_wood_1905": {
+  "f": "assets/loc_laborers_sawing_wood_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "ndl_kasuga_genki_construction_a": {
+  "f": "assets/ndl_kasuga_genki_construction_a.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：田中有美 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_kasuga_genki_construction_b": {
+  "f": "assets/ndl_kasuga_genki_construction_b.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：田中有美 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_kasuga_genki_construction_c": {
+  "f": "assets/ndl_kasuga_genki_construction_c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：田中有美 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "loc_woodcutter_yumoto_1904": {
+  "f": "assets/loc_woodcutter_yumoto_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Underwood & Underwood, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_feudal_castle_osaka_1904": {
+  "f": "assets/loc_feudal_castle_osaka_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Underwood & Underwood, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_higashi_honganji_1905": {
+  "f": "assets/loc_higashi_honganji_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：H. C. White Co.・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_kiyomizu_temple_1905": {
+  "f": "assets/loc_kiyomizu_temple_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Hawin and Co., publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_adze_cleaver_1878_drawing": {
+  "f": "assets/loc_adze_cleaver_1878_drawing.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_saws_1878_drawing": {
+  "f": "assets/loc_saws_1878_drawing.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 438,
+  "h": 202,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_utamaro_taiko_gosai": {
+  "f": "assets/loc_utamaro_taiko_gosai.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa, Utamaro, 1753?-1806, artist・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_fsa_forest_products_lab_microscope": {
+  "f": "assets/loc_fsa_forest_products_lab_microscope.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Delano, Jack, 1914-1997, photographer・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_microscope_lab_1936": {
+  "f": "assets/loc_microscope_lab_1936.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Harris & Ewing, photographer・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_fsa_sawmill_workers_longview": {
+  "f": "assets/loc_fsa_sawmill_workers_longview.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Rothstein, Arthur, 1915-1985, photographer・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_fsa_sawmill_woodstock": {
+  "f": "assets/loc_fsa_sawmill_woodstock.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Wolcott, Marion Post, 1910-1990, photographer・米国議会図書館（パブリックドメイン）"
+ },
+ "ndl_wakan_sansai_kanna_saws": {
+  "f": "assets/ndl_wakan_sansai_kanna_saws.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：寺島良安 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_wakan_sansai_yariganna_chona_nomi": {
+  "f": "assets/ndl_wakan_sansai_yariganna_chona_nomi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：寺島良安 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_wakan_sansai_sumitsubo": {
+  "f": "assets/ndl_wakan_sansai_sumitsubo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：寺島良安 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_wakan_sansai_smith_tools_fuigo": {
+  "f": "assets/ndl_wakan_sansai_smith_tools_fuigo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：寺島良安 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "si_carpenter_planing_board": {
+  "f": "assets/si_carpenter_planing_board.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1448,
+  "layer": "seamlessphoto",
+  "credit": "画像：Muybridge, Eadweard・スミソニアン協会（CC0）"
+ },
+ "si_chelor_jack_plane": {
+  "f": "assets/si_chelor_jack_plane.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：スミソニアン協会（CC0）"
+ },
+ "si_chelor_tongue_plane": {
+  "f": "assets/si_chelor_tongue_plane.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：スミソニアン協会（CC0）"
+ },
+ "si_freer_shokunin_smith_carpenter": {
+  "f": "assets/si_freer_shokunin_smith_carpenter.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1464,
+  "layer": "seamlessphoto",
+  "credit": "画像：スミソニアン協会（CC0）"
+ },
+ "si_freer_shokunin_sword_polisher": {
+  "f": "assets/si_freer_shokunin_sword_polisher.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1464,
+  "layer": "seamlessphoto",
+  "credit": "画像：スミソニアン協会（CC0）"
+ },
+ "si_freer_shokunin_caster_forge": {
+  "f": "assets/si_freer_shokunin_caster_forge.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1464,
+  "layer": "seamlessphoto",
+  "credit": "画像：スミソニアン協会（CC0）"
+ },
+ "ndl_jinrin_daiku_kobiki": {
+  "f": "assets/ndl_jinrin_daiku_kobiki.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：[源三郎 画]||稀書複製会 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_jinrin_togishi_whetstone": {
+  "f": "assets/ndl_jinrin_togishi_whetstone.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：[源三郎 画]||稀書複製会 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_jinrin_shoji_maker_floor": {
+  "f": "assets/ndl_jinrin_shoji_maker_floor.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：[源三郎 画]||稀書複製会 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_shokunin_utaawase_banjo_kaji_1657": {
+  "f": "assets/ndl_shokunin_utaawase_banjo_kaji_1657.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：東坊城和長 書||土佐光信 画・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_shokunin_utaawase_hinomono_1657": {
+  "f": "assets/ndl_shokunin_utaawase_hinomono_1657.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：東坊城和長 書||土佐光信 画・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "met_hokusai_honjo_tatekawa_lumberyard": {
+  "f": "assets/met_hokusai_honjo_tatekawa_lumberyard.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・メトロポリタン美術館（CC0）"
+ },
+ "met_heemskerck_solomon_building_temple": {
+  "f": "assets/met_heemskerck_solomon_building_temple.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Maarten van Heemskerck・メトロポリタン美術館（CC0）"
+ },
+ "met_goshun_woodcutters": {
+  "f": "assets/met_goshun_woodcutters.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1148,
+  "layer": "seamlessphoto",
+  "credit": "画像：Matsumura Goshun・メトロポリタン美術館（CC0）"
+ },
+ "met_stillfried_album_temple_cedars": {
+  "f": "assets/met_stillfried_album_temple_cedars.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Raimund von Stillfried・メトロポリタン美術館（CC0）"
+ },
+ "met_stillfried_album_cedar_grove": {
+  "f": "assets/met_stillfried_album_cedar_grove.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Raimund von Stillfried・メトロポリタン美術館（CC0）"
+ },
+ "met_stillfried_album_cedar_avenue": {
+  "f": "assets/met_stillfried_album_cedar_avenue.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Raimund von Stillfried・メトロポリタン美術館（CC0）"
+ },
+ "met_stillfried_album_castle": {
+  "f": "assets/met_stillfried_album_castle.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Raimund von Stillfried・メトロポリタン美術館（CC0）"
+ },
+ "met_stillfried_album_pagoda_temple": {
+  "f": "assets/met_stillfried_album_pagoda_temple.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Raimund von Stillfried・メトロポリタン美術館（CC0）"
+ },
+ "met_stillfried_album_five_story_pagoda": {
+  "f": "assets/met_stillfried_album_five_story_pagoda.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Raimund von Stillfried・メトロポリタン美術館（CC0）"
+ },
+ "ndl_horyuji_kondo_pagoda_1910": {
+  "f": "assets/ndl_horyuji_kondo_pagoda_1910.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：内務省宗教局 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_horyuji_kondo_1910": {
+  "f": "assets/ndl_horyuji_kondo_1910.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：内務省宗教局 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_horyuji_pagoda_1910": {
+  "f": "assets/ndl_horyuji_pagoda_1910.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：内務省宗教局 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_horyuji_chumon_1910": {
+  "f": "assets/ndl_horyuji_chumon_1910.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：内務省宗教局 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_todaiji_hokkedo_1910": {
+  "f": "assets/ndl_todaiji_hokkedo_1910.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：内務省宗教局 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_toshodaiji_kondo_interior_1910": {
+  "f": "assets/ndl_toshodaiji_kondo_interior_1910.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：内務省宗教局 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "aic_smoothing_plane_1735": {
+  "f": "assets/aic_smoothing_plane_1735.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_jack_plane_1786": {
+  "f": "assets/aic_jack_plane_1786.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_molding_plane_1691": {
+  "f": "assets/aic_molding_plane_1691.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1046,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_shaping_plane_1643": {
+  "f": "assets/aic_shaping_plane_1643.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 995,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_utamaro_hideyoshi_five_wives": {
+  "f": "assets/aic_utamaro_hideyoshi_five_wives.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 843,
+  "h": 433,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa Utamaro・シカゴ美術館（CC0）"
+ },
+ "met_yoshitoshi_hideyoshi_nagoya_camp": {
+  "f": "assets/met_yoshitoshi_hideyoshi_nagoya_camp.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1133,
+  "layer": "seamlessphoto",
+  "credit": "画像：Tsukioka Yoshitoshi・メトロポリタン美術館（CC0）"
+ },
+ "met_encyclopedie_fourbisseur": {
+  "f": "assets/met_encyclopedie_fourbisseur.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：J. R. Lucotte・メトロポリタン美術館（CC0）"
+ },
+ "rijks_luyken_schrijnwerker_1694": {
+  "f": "assets/rijks_luyken_schrijnwerker_1694.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Jan Luyken・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_luyken_timmerman_1694": {
+  "f": "assets/rijks_luyken_timmerman_1694.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Jan Luyken・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_japan_carpenters_planing_beams": {
+  "f": "assets/rijks_japan_carpenters_planing_beams.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Japan・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_three_carpenters_workshop_photo": {
+  "f": "assets/rijks_three_carpenters_workshop_photo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Europe・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_carpenters_outdoor_photo": {
+  "f": "assets/rijks_carpenters_outdoor_photo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Europe・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_dutch_plane_1791": {
+  "f": "assets/rijks_dutch_plane_1791.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_dutch_plane_1725": {
+  "f": "assets/rijks_dutch_plane_1725.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_hollandia_wreck_plane": {
+  "f": "assets/rijks_hollandia_wreck_plane.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Netherlands・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_timmerlieden_print": {
+  "f": "assets/rijks_timmerlieden_print.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Leiden・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_japan_building_wooden_house_sawing": {
+  "f": "assets/rijks_japan_building_wooden_house_sawing.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Japan・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_nikko_temple_interior": {
+  "f": "assets/rijks_nikko_temple_interior.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Japan・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_hollandia_whetstone": {
+  "f": "assets/rijks_hollandia_whetstone.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Netherlands・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_yoshitoshi_hideyoshi_shizugatake": {
+  "f": "assets/rijks_yoshitoshi_hideyoshi_shizugatake.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Japan・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_nikko_taiyuin_karamon": {
+  "f": "assets/rijks_nikko_taiyuin_karamon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_cnobbaert_carpenter_planing": {
+  "f": "assets/rijks_cnobbaert_carpenter_planing.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1526,
+  "h": 756,
+  "layer": "seamlessphoto",
+  "credit": "画像：Michiel Cnobbaert・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_luyken_man_boy_sawing_workshop": {
+  "f": "assets/rijks_luyken_man_boy_sawing_workshop.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Amsterdam・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_japanese_house_interior": {
+  "f": "assets/rijks_japanese_house_interior.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Japan・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_japanese_interior_girls": {
+  "f": "assets/rijks_japanese_interior_girls.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1203,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_smith_at_work_photo": {
+  "f": "assets/rijks_smith_at_work_photo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "loc_gasoline_power_saw_1919": {
+  "f": "assets/loc_gasoline_power_saw_1919.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_korea_pit_sawing_1904": {
+  "f": "assets/loc_korea_pit_sawing_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Underwood & Underwood, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "clip:clip_plane_us1940_bench_hand_plane": {
+  "fps": 30,
+  "n": 720,
+  "credit": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）"
+ },
+ "clip:clip_mill_us1940_woodworking_mill_machines": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）"
+ },
+ "clip:clip_saw_us1940_handsaw_bench": {
+  "fps": 30,
+  "n": 930,
+  "credit": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）"
+ },
+ "clip:clip_frame_us1940_house_framing": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）"
+ },
+ "clip:clip_drawknife_us1941_shaving_horse_froe": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）"
+ },
+ "clip:clip_log_us1941_log_wall_notching": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）"
+ },
+ "clip:clip_smith_us1939_forge_anvil_sparks": {
+  "fps": 30,
+  "n": 540,
+  "credit": "映像：「The City」1939（インターネット・アーカイブ、パブリックドメイン）"
+ },
+ "clip:clip_logging_us1940_redwood_felling_saw": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：プレリンガー・アーカイブス「Redwood Saga」（パブリックドメイン）"
+ },
+ "clip:clip_lumber_us1940_sawmill_boards_stacks": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：プレリンガー・アーカイブス「Redwood Saga」（パブリックドメイン）"
+ },
+ "clip:clip_lab_us1952_microscope": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：プレリンガー・アーカイブス（パブリックドメイン）"
+ },
+ "clip:clip_carp_japan1943_logs_timber_work": {
+  "fps": 30,
+  "n": 750,
+  "credit": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_carp_japan1943_workshop_boards_floor": {
+  "fps": 30,
+  "n": 1230,
+  "credit": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_temple_nikko1959_toshogu_carvings": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_temple_nara1959_todaiji": {
+  "fps": 30,
+  "n": 990,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_temple_kyoto1946_toji_pagoda": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_street_kyoto1946_townspeople": {
+  "fps": 30,
+  "n": 1320,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_house_kyoto1946_family_meal_tatami": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_house_kyoto1946_futon_tatami_room": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_painter_floor": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_basket_weaver_floor": {
+  "fps": 30,
+  "n": 690,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_woodblock_printer_kneeling": {
+  "fps": 30,
+  "n": 1560,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_bamboo_splitting_floor": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_forest_japan1946_hillside_pines_logcart": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_forest_japan1946_hillside_sawing_tree": {
+  "fps": 30,
+  "n": 570,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ }
+}
