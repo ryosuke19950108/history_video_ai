@@ -1,0 +1,1393 @@
+{
+ "cma_inkstick_yuhuatang": {
+  "f": "assets/cma_inkstick_yuhuatang.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1350,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkstick_gold_dragons": {
+  "f": "assets/cma_inkstick_gold_dragons.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1326,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkstick_gold_chars": {
+  "f": "assets/cma_inkstick_gold_chars.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1436,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkstick_immortal": {
+  "f": "assets/cma_inkstick_immortal.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1464,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkstick_ganquan": {
+  "f": "assets/cma_inkstick_ganquan.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1405,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkstick_slim_poem": {
+  "f": "assets/cma_inkstick_slim_poem.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1350,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkstick_tiansun": {
+  "f": "assets/cma_inkstick_tiansun.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1834,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkstick_flowers": {
+  "f": "assets/cma_inkstick_flowers.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1640,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkcake_gold_dragon": {
+  "f": "assets/cma_inkcake_gold_dragon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2398,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkcake_bird": {
+  "f": "assets/cma_inkcake_bird.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2276,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkcake_twelve_dragons": {
+  "f": "assets/cma_inkcake_twelve_dragons.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2144,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkcake_ming_wangziqiao": {
+  "f": "assets/cma_inkcake_ming_wangziqiao.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2307,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkcake_ming_children": {
+  "f": "assets/cma_inkcake_ming_children.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2278,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkcake_ming_dragon": {
+  "f": "assets/cma_inkcake_ming_dragon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2318,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkcake_ming_worn": {
+  "f": "assets/cma_inkcake_ming_worn.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1701,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkcake_flower_pavilion": {
+  "f": "assets/cma_inkcake_flower_pavilion.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2222,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkcake_ming_red_dragon": {
+  "f": "assets/cma_inkcake_ming_red_dragon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1721,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkset_imperial_box": {
+  "f": "assets/cma_inkset_imperial_box.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1670,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkset_colored_box": {
+  "f": "assets/cma_inkset_colored_box.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1652,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkcake_architecture": {
+  "f": "assets/cma_inkcake_architecture.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2286,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkcake_cracked": {
+  "f": "assets/cma_inkcake_cracked.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1894,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkcake_ming_rounded": {
+  "f": "assets/cma_inkcake_ming_rounded.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1472,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkstick_gold_bamboo": {
+  "f": "assets/cma_inkstick_gold_bamboo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1504,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkcake_ming_cracked_round": {
+  "f": "assets/cma_inkcake_ming_cracked_round.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2292,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkstone_rooftile": {
+  "f": "assets/cma_inkstone_rooftile.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2113,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_suzuribako_inkstone_tray": {
+  "f": "assets/cma_suzuribako_inkstone_tray.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1662,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_suzuribako_interior": {
+  "f": "assets/cma_suzuribako_interior.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2277,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_suzuribako_brushes_inkstick": {
+  "f": "assets/cma_suzuribako_brushes_inkstick.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2214,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkstone_case": {
+  "f": "assets/cma_inkstone_case.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2010,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_painting_writing_tools": {
+  "f": "assets/cma_painting_writing_tools.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2101,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_brush_rest_mountain": {
+  "f": "assets/cma_brush_rest_mountain.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1482,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_water_dropper_yuan": {
+  "f": "assets/cma_water_dropper_yuan.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1638,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_water_dropper_korea": {
+  "f": "assets/cma_water_dropper_korea.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1809,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_brush_holder_bamboo": {
+  "f": "assets/cma_brush_holder_bamboo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2212,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_calligraphy_ginpu_pine": {
+  "f": "assets/cma_calligraphy_ginpu_pine.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 556,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_calligraphy_horizontal": {
+  "f": "assets/cma_calligraphy_horizontal.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1256,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_zhao_mengfu_sutra": {
+  "f": "assets/cma_zhao_mengfu_sutra.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 397,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_suzuribako_pine": {
+  "f": "assets/cma_suzuribako_pine.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1974,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_inkstone_koto": {
+  "f": "assets/cma_inkstone_koto.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1621,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "met_inkcake_gold_cyclical": {
+  "f": "assets/met_inkcake_gold_cyclical.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1800,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_inkcake_gold_side": {
+  "f": "assets/met_inkcake_gold_side.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2000,
+  "h": 1501,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_inkcake_pines": {
+  "f": "assets/met_inkcake_pines.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2304,
+  "h": 2310,
+  "layer": "seamlessphoto",
+  "credit": "画像：Cheng Junfang・メトロポリタン美術館（CC0）"
+ },
+ "met_inkcake_ruyi_ancient": {
+  "f": "assets/met_inkcake_ruyi_ancient.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1061,
+  "h": 1232,
+  "layer": "seamlessphoto",
+  "credit": "画像：Jian Guzhai・メトロポリタン美術館（CC0）"
+ },
+ "met_inkstone_pine_bird": {
+  "f": "assets/met_inkstone_pine_bird.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1801,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_inkstone_pine_bird_detail": {
+  "f": "assets/met_inkstone_pine_bird_detail.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1801,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_inkstone_su_wu": {
+  "f": "assets/met_inkstone_su_wu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1600,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_inkstone_duan": {
+  "f": "assets/met_inkstone_duan.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1787,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_inkstone_ducks_cover": {
+  "f": "assets/met_inkstone_ducks_cover.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1800,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_suzuribako_inkstone_open": {
+  "f": "assets/met_suzuribako_inkstone_open.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2000,
+  "h": 1331,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_suzuribako_tools": {
+  "f": "assets/met_suzuribako_tools.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2000,
+  "h": 1372,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_sutra_nigatsudo": {
+  "f": "assets/met_sutra_nigatsudo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1697,
+  "layer": "seamlessphoto",
+  "credit": "画像：Unidentified artist・メトロポリタン美術館（CC0）"
+ },
+ "met_sutra_nigatsudo_detail": {
+  "f": "assets/met_sutra_nigatsudo_detail.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 652,
+  "h": 900,
+  "layer": "seamlessphoto",
+  "credit": "画像：Unidentified artist・メトロポリタン美術館（CC0）"
+ },
+ "met_sutra_kegon": {
+  "f": "assets/met_sutra_kegon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1800,
+  "layer": "seamlessphoto",
+  "credit": "画像：Unidentified artist・メトロポリタン美術館（CC0）"
+ },
+ "met_tang_classic_spiritual_flight": {
+  "f": "assets/met_tang_classic_spiritual_flight.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1145,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Zhong Shaojing・メトロポリタン美術館（CC0）"
+ },
+ "met_hyakumanto_dharani": {
+  "f": "assets/met_hyakumanto_dharani.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 488,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_hyakumanto_pagoda": {
+  "f": "assets/met_hyakumanto_pagoda.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1800,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_splashed_ink_landscape": {
+  "f": "assets/met_splashed_ink_landscape.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1799,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Bokushō Shūshō・メトロポリタン美術館（CC0）"
+ },
+ "met_ink_plum": {
+  "f": "assets/met_ink_plum.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2166,
+  "layer": "seamlessphoto",
+  "credit": "画像：Byōsen Myōshitsu・メトロポリタン美術館（CC0）"
+ },
+ "met_suiteki_tanuki": {
+  "f": "assets/met_suiteki_tanuki.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1799,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_tenarai_screen": {
+  "f": "assets/met_tenarai_screen.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2032,
+  "layer": "seamlessphoto",
+  "credit": "画像：Ikeda Shōen・メトロポリタン美術館（CC0）"
+ },
+ "met_heart_sutra_passage": {
+  "f": "assets/met_heart_sutra_passage.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 929,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Emperor Go-Yōzei・メトロポリタン美術館（CC0）"
+ },
+ "met_ikkyu_verses": {
+  "f": "assets/met_ikkyu_verses.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1141,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Motsurin Jōtō (Bokusai)・メトロポリタン美術館（CC0）"
+ },
+ "met_calligraphy_bold_kodenzaiyujin": {
+  "f": "assets/met_calligraphy_bold_kodenzaiyujin.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 608,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Seigan Sōi・メトロポリタン美術館（CC0）"
+ },
+ "met_calligraphy_bai_juyi": {
+  "f": "assets/met_calligraphy_bai_juyi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1799,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Motsurin Jōtō (Bokusai)・メトロポリタン美術館（CC0）"
+ },
+ "met_calligraphy_fish_scales": {
+  "f": "assets/met_calligraphy_fish_scales.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 626,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kano Tan'yū・メトロポリタン美術館（CC0）"
+ },
+ "met_moon_clouds_ink": {
+  "f": "assets/met_moon_clouds_ink.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1153,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Seisetsu Shūcho・メトロポリタン美術館（CC0）"
+ },
+ "met_carp_ink": {
+  "f": "assets/met_carp_ink.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1799,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Yōgetsu・メトロポリタン美術館（CC0）"
+ },
+ "met_xiaoxiang_ink": {
+  "f": "assets/met_xiaoxiang_ink.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1331,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kantei・メトロポリタン美術館（CC0）"
+ },
+ "met_plum_round_ink": {
+  "f": "assets/met_plum_round_ink.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1801,
+  "layer": "seamlessphoto",
+  "credit": "画像：Motsurin Jōtō (Bokusai)・メトロポリタン美術館（CC0）"
+ },
+ "met_ganjin_portrait": {
+  "f": "assets/met_ganjin_portrait.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1799,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_sanboe_page": {
+  "f": "assets/met_sanboe_page.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1801,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Minamoto no Toshiyori・メトロポリタン美術館（CC0）"
+ },
+ "loc_kofukuji_nanendo": {
+  "f": "assets/loc_kofukuji_nanendo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2354,
+  "h": 2248,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_kofukuji_pagoda_sarusawa": {
+  "f": "assets/loc_kofukuji_pagoda_sarusawa.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2355,
+  "h": 2278,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nara_stone_lanterns": {
+  "f": "assets/loc_nara_stone_lanterns.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2265,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_kasuga_hanging_lanterns": {
+  "f": "assets/loc_kasuga_hanging_lanterns.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2355,
+  "h": 2248,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nara_deer": {
+  "f": "assets/loc_nara_deer.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2293,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nara_street": {
+  "f": "assets/loc_nara_street.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2381,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_todaiji_nigatsudo": {
+  "f": "assets/loc_todaiji_nigatsudo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2325,
+  "h": 2340,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_todaiji_bronze_lantern": {
+  "f": "assets/loc_todaiji_bronze_lantern.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2325,
+  "h": 2279,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_todaiji_gate": {
+  "f": "assets/loc_todaiji_gate.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2074,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "aic_terakoya_sadahide": {
+  "f": "assets/aic_terakoya_sadahide.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1167,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Sadahide・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_kanbara_snow": {
+  "f": "assets/aic_hiroshige_kanbara_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1094,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_akabane_snow": {
+  "f": "assets/aic_hiroshige_akabane_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 843,
+  "h": 562,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_inokashira_snow": {
+  "f": "assets/aic_hiroshige_inokashira_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1083,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_tang_inkstone_model": {
+  "f": "assets/aic_tang_inkstone_model.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1196,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "met_print_calligraphy_offerings": {
+  "f": "assets/met_print_calligraphy_offerings.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1829,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Torii Kiyonaga・メトロポリタン美術館（CC0）"
+ },
+ "met_surimono_writing_set": {
+  "f": "assets/met_surimono_writing_set.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2181,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kubo Shunman・メトロポリタン美術館（CC0）"
+ },
+ "loc_print_calligrapher_desk": {
+  "f": "assets/loc_print_calligrapher_desk.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1746,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_print_letter_writer_1733": {
+  "f": "assets/loc_print_letter_writer_1733.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1024,
+  "h": 686,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_print_woman_writing_letter": {
+  "f": "assets/loc_print_woman_writing_letter.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1131,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "met_kasuga_deer_mandala": {
+  "f": "assets/met_kasuga_deer_mandala.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1800,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_iron_gall_selfportrait": {
+  "f": "assets/met_iron_gall_selfportrait.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2037,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Goya (Francisco de Goya y Lucientes)・メトロポリタン美術館（CC0）"
+ },
+ "met_iron_gall_manuscript_leaf": {
+  "f": "assets/met_iron_gall_manuscript_leaf.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1418,
+  "h": 1938,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "cma_oil_lamp_ghost": {
+  "f": "assets/cma_oil_lamp_ghost.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1109,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_black_bull_scroll": {
+  "f": "assets/cma_black_bull_scroll.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1262,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_kobo_daishi_twelve_buddhas": {
+  "f": "assets/cma_kobo_daishi_twelve_buddhas.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1158,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_brush_carved_ming": {
+  "f": "assets/cma_brush_carved_ming.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1717,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_prince_shotoku_age_two": {
+  "f": "assets/cma_prince_shotoku_age_two.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1830,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "loc_japanese_school_1915": {
+  "f": "assets/loc_japanese_school_1915.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1749,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_microscope_lab_1900s": {
+  "f": "assets/loc_microscope_lab_1900s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1536,
+  "h": 1174,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_japanese_schoolroom_1905": {
+  "f": "assets/loc_japanese_schoolroom_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 936,
+  "h": 946,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_japanese_school_1946": {
+  "f": "assets/loc_japanese_school_1946.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1932,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "met_rats_scholars_desk": {
+  "f": "assets/met_rats_scholars_desk.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1013,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Nagasawa Rosetsu 長澤蘆雪・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_miho_pines": {
+  "f": "assets/met_hiroshige_miho_pines.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1622,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "met_inro_ink_cake": {
+  "f": "assets/met_inro_ink_cake.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1600,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kanō Jukkyoku・メトロポリタン美術館（CC0）"
+ },
+ "met_inro_ink_cake_detail": {
+  "f": "assets/met_inro_ink_cake_detail.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 650,
+  "h": 956,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kanō Jukkyoku・メトロポリタン美術館（CC0）"
+ },
+ "met_tenjin_ink": {
+  "f": "assets/met_tenjin_ink.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1658,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Sengai Gibon・メトロポリタン美術館（CC0）"
+ },
+ "cma_iron_gall_seated_figure": {
+  "f": "assets/cma_iron_gall_seated_figure.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1924,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_iron_gall_birth_certificate": {
+  "f": "assets/cma_iron_gall_birth_certificate.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1928,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_iron_gall_battle_sketch": {
+  "f": "assets/cma_iron_gall_battle_sketch.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1693,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "met_oil_lamp_wick_dish": {
+  "f": "assets/met_oil_lamp_wick_dish.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1600,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_oil_lamp_wick_top": {
+  "f": "assets/met_oil_lamp_wick_top.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "ndl_tiangong_pine_soot_spread": {
+  "f": "assets/ndl_tiangong_pine_soot_spread.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1878,
+  "layer": "seamlessphoto",
+  "credit": "画像：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_tiangong_pine_soot_kiln": {
+  "f": "assets/ndl_tiangong_pine_soot_kiln.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1561,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_tiangong_ink_chapter_spread": {
+  "f": "assets/ndl_tiangong_ink_chapter_spread.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1878,
+  "layer": "seamlessphoto",
+  "credit": "画像：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_tiangong_ink_text_page": {
+  "f": "assets/ndl_tiangong_ink_text_page.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1507,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：国立国会図書館（パブリックドメイン）"
+ },
+ "clip:clip_nara_nara1959_street_shoeshine": {
+  "fps": 30,
+  "n": 660,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nara_nara1959_todaiji_nandaimon_daibutsuden": {
+  "fps": 30,
+  "n": 990,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nara_nara1959_deer_park_feeding": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nara_nara1959_kasuga_torii_stone_lanterns": {
+  "fps": 30,
+  "n": 570,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_shop_kyoto1959_street_shops_lanterns": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_smoke_tokyo1959_asakusa_incense_burner": {
+  "fps": 30,
+  "n": 1320,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_monks_kyoto1946_chionin_procession": {
+  "fps": 30,
+  "n": 1560,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_monks_kyoto1946_bridge_procession": {
+  "fps": 30,
+  "n": 1560,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_temple_kyoto1946_toji_pagoda": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_brush_kyoto1946_painter_hands": {
+  "fps": 30,
+  "n": 1320,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_brush_kyoto1946_fan_painting": {
+  "fps": 30,
+  "n": 1620,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_engraving_deer_design": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_dark_dye_vat_ladle": {
+  "fps": 30,
+  "n": 510,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_print_kyoto1946_woodblock_printer": {
+  "fps": 30,
+  "n": 1560,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_bamboo_splitting_hands": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pine_japan1946_hillside_pines_smoke": {
+  "fps": 30,
+  "n": 780,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_brush_japan1955_ink_painting_pines": {
+  "fps": 30,
+  "n": 540,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_shuji_japan1941_school_calligraphy_class": {
+  "fps": 30,
+  "n": 1260,
+  "credit": "映像：Prelinger Archives（パブリックドメイン）"
+ },
+ "clip:clip_fire_japan1941_bath_stove_flames": {
+  "fps": 30,
+  "n": 600,
+  "credit": "映像：Prelinger Archives（パブリックドメイン）"
+ },
+ "clip:clip_fire_us1946_lighting_campfire": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：Prelinger Archives（パブリックドメイン）"
+ },
+ "clip:clip_europe_1947_quill_scribe_writing": {
+  "fps": 30,
+  "n": 780,
+  "credit": "映像：Prelinger Archives（パブリックドメイン）"
+ },
+ "clip:clip_lab_us1952_microscope_particles": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：Prelinger Archives（パブリックドメイン）"
+ },
+ "clip:clip_print_us1947_hand_typesetting": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：Prelinger Archives（パブリックドメイン）"
+ }
+}
