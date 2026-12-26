@@ -1,0 +1,1437 @@
+{
+ "met_noshi_tray_hokkei": {
+  "f": "assets/met_noshi_tray_hokkei.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Totoya Hokkei・メトロポリタン美術館（CC0）"
+ },
+ "met_danjuro_new_year_gifts_kunisada": {
+  "f": "assets/met_danjuro_new_year_gifts_kunisada.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Kunisada・メトロポリタン美術館（CC0）"
+ },
+ "met_present_envelope_whetstone": {
+  "f": "assets/met_present_envelope_whetstone.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Unidentified artist・メトロポリタン美術館（CC0）"
+ },
+ "met_origata_tehon_1697": {
+  "f": "assets/met_origata_tehon_1697.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_kosode_noshi": {
+  "f": "assets/met_kosode_noshi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_bride_accoutrements_shinsai": {
+  "f": "assets/met_bride_accoutrements_shinsai.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Ryūryūkyo Shinsai・メトロポリタン美術館（CC0）"
+ },
+ "met_marriage_ceremony_harunobu": {
+  "f": "assets/met_marriage_ceremony_harunobu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Suzuki Harunobu・メトロポリタン美術館（CC0）"
+ },
+ "met_marriage_set_box": {
+  "f": "assets/met_marriage_set_box.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_new_year_wine_shunman": {
+  "f": "assets/met_new_year_wine_shunman.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kubo Shunman・メトロポリタン美術館（CC0）"
+ },
+ "met_new_year_outfit_shinsai": {
+  "f": "assets/met_new_year_outfit_shinsai.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Ryūryūkyo Shinsai・メトロポリタン美術館（CC0）"
+ },
+ "met_ming_box_peonies": {
+  "f": "assets/met_ming_box_peonies.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_ming_box_seasonal_flowers": {
+  "f": "assets/met_ming_box_seasonal_flowers.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_rice_stacks_zeshin": {
+  "f": "assets/met_rice_stacks_zeshin.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Shibata Zeshin・メトロポリタン美術館（CC0）"
+ },
+ "met_farmers_twelve_months": {
+  "f": "assets/met_farmers_twelve_months.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1333,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_sumo_kuniyoshi_triptych": {
+  "f": "assets/met_sumo_kuniyoshi_triptych.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1190,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Kuniyoshi・メトロポリタン美術館（CC0）"
+ },
+ "met_sumo_hokusai_wrestlers": {
+  "f": "assets/met_sumo_hokusai_wrestlers.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・メトロポリタン美術館（CC0）"
+ },
+ "met_danjuro_vii_shibaraku": {
+  "f": "assets/met_danjuro_vii_shibaraku.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Ichikawa Danjūrō VII・メトロポリタン美術館（CC0）"
+ },
+ "met_hokusai_lake_suwa": {
+  "f": "assets/met_hokusai_lake_suwa.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_kiso_kannon_slope": {
+  "f": "assets/met_hiroshige_kiso_kannon_slope.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "met_hokusai_ono_falls_kiso": {
+  "f": "assets/met_hokusai_ono_falls_kiso.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・メトロポリタン美術館（CC0）"
+ },
+ "met_woman_kimono_suzuki_1870s": {
+  "f": "assets/met_woman_kimono_suzuki_1870s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Suzuki Shin'ichi・メトロポリタン美術館（CC0）"
+ },
+ "aic_hokusai_motoyui_making": {
+  "f": "assets/aic_hokusai_motoyui_making.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 631,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_utamaro_hairdresser": {
+  "f": "assets/aic_utamaro_hairdresser.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa Utamaro・シカゴ美術館（CC0）"
+ },
+ "aic_kiyonaga_hairdressing_room": {
+  "f": "assets/aic_kiyonaga_hairdressing_room.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Torii Kiyonaga・シカゴ美術館（CC0）"
+ },
+ "aic_utamaro_new_year_gifts_snow": {
+  "f": "assets/aic_utamaro_new_year_gifts_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa Utamaro・シカゴ美術館（CC0）"
+ },
+ "aic_gensen_new_year_gift": {
+  "f": "assets/aic_gensen_new_year_gift.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 708,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kamata Gensen・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_creating_surimono": {
+  "f": "assets/aic_hokusai_creating_surimono.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_fukusa_gift_cover_crest": {
+  "f": "assets/aic_fukusa_gift_cover_crest.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_fukusa_gift_cover_pine": {
+  "f": "assets/aic_fukusa_gift_cover_pine.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_beauty_wedding_decoration": {
+  "f": "assets/aic_beauty_wedding_decoration.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Nishimura Shigenobu・シカゴ美術館（CC0）"
+ },
+ "aic_kiyonaga_bride": {
+  "f": "assets/aic_kiyonaga_bride.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Torii Kiyonaga・シカゴ美術館（CC0）"
+ },
+ "aic_utamaro_tying_thread": {
+  "f": "assets/aic_utamaro_tying_thread.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa Utamaro・シカゴ美術館（CC0）"
+ },
+ "aic_danjuro_dressing_room": {
+  "f": "assets/aic_danjuro_dressing_room.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsukawa Shunsho・シカゴ美術館（CC0）"
+ },
+ "aic_kabuki_theater_toyoharu": {
+  "f": "assets/aic_kabuki_theater_toyoharu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Toyoharu・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_ekoin_sumo": {
+  "f": "assets/aic_hiroshige_ekoin_sumo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_kunisada_sumo_ikezuki": {
+  "f": "assets/aic_kunisada_sumo_ikezuki.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Kunisada I (Toyokuni III)・シカゴ美術館（CC0）"
+ },
+ "aic_eisen_ina_river_nojiri": {
+  "f": "assets/aic_eisen_ina_river_nojiri.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keisai Eisen・シカゴ美術館（CC0）"
+ },
+ "aic_eisen_shiojiri_suwa": {
+  "f": "assets/aic_eisen_shiojiri_suwa.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keisai Eisen・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_miyanokoshi": {
+  "f": "assets/aic_hiroshige_miyanokoshi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_agematsu": {
+  "f": "assets/aic_hiroshige_agematsu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_sarashina_moon": {
+  "f": "assets/aic_hiroshige_sarashina_moon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_nihonbashi_shops": {
+  "f": "assets/aic_hiroshige_nihonbashi_shops.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_kiyomasu_rice_harvest": {
+  "f": "assets/aic_kiyomasu_rice_harvest.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Torii Kiyomasu II・シカゴ美術館（CC0）"
+ },
+ "aic_utamaro_hair_comb": {
+  "f": "assets/aic_utamaro_hair_comb.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa Utamaro・シカゴ美術館（CC0）"
+ },
+ "cma_hiroshige_shimosuwa": {
+  "f": "assets/cma_hiroshige_shimosuwa.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・クリーブランド美術館（CC0）"
+ },
+ "cma_hiroshige_nagakubo": {
+  "f": "assets/cma_hiroshige_nagakubo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・クリーブランド美術館（CC0）"
+ },
+ "cma_ming_chest_garments": {
+  "f": "assets/cma_ming_chest_garments.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_ming_wickerwork_box_1609": {
+  "f": "assets/cma_ming_wickerwork_box_1609.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_ko_sukoku_autumn_farming": {
+  "f": "assets/cma_ko_sukoku_autumn_farming.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1093,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kō Sūkoku・クリーブランド美術館（CC0）"
+ },
+ "cma_shunsho_tanikaze": {
+  "f": "assets/cma_shunsho_tanikaze.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsukawa Shunshō・クリーブランド美術館（CC0）"
+ },
+ "rijks_sumo_wrestlers_1870s": {
+  "f": "assets/rijks_sumo_wrestlers_1870s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：attributed to Raimund von Stillfried-Ratenitz・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_sumo_bout_color": {
+  "f": "assets/rijks_sumo_bout_color.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_sumo_event_1890s": {
+  "f": "assets/rijks_sumo_event_1890s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_samurai_topknot_1860s": {
+  "f": "assets/rijks_samurai_topknot_1860s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：attributed to Ueno Hikoma・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_man_with_sword_1870s": {
+  "f": "assets/rijks_man_with_sword_1870s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_todaiji_daibutsuden": {
+  "f": "assets/rijks_todaiji_daibutsuden.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_nara_daibutsu": {
+  "f": "assets/rijks_nara_daibutsu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_girl_nihongami": {
+  "f": "assets/rijks_girl_nihongami.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_family_1860s": {
+  "f": "assets/rijks_family_1860s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1236,
+  "h": 756,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_lantern_makers_workshop": {
+  "f": "assets/rijks_lantern_makers_workshop.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_woman_silk_thread": {
+  "f": "assets/rijks_woman_silk_thread.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_woman_weaving_1884": {
+  "f": "assets/rijks_woman_weaving_1884.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_kiso_river": {
+  "f": "assets/rijks_kiso_river.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_geta_shop": {
+  "f": "assets/rijks_geta_shop.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_shoe_shop": {
+  "f": "assets/rijks_shoe_shop.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_shop_goods_1890s": {
+  "f": "assets/rijks_shop_goods_1890s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_rice_planting": {
+  "f": "assets/rijks_rice_planting.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_farmer_straw_coat": {
+  "f": "assets/rijks_farmer_straw_coat.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_women_at_work_painting": {
+  "f": "assets/rijks_women_at_work_painting.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_shintomiza_theater": {
+  "f": "assets/rijks_shintomiza_theater.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_women_toilet_hair": {
+  "f": "assets/rijks_women_toilet_hair.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_girls_hair_from_behind": {
+  "f": "assets/rijks_girls_hair_from_behind.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：attributed to Kusakabe Kimbei・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_hiroshige_kiso_triptych": {
+  "f": "assets/rijks_hiroshige_kiso_triptych.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1190,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige (I)・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_street_flags_shops": {
+  "f": "assets/rijks_street_flags_shops.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_naval_man_short_hair": {
+  "f": "assets/rijks_naval_man_short_hair.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "ndl_kamisuki_kozo_plant": {
+  "f": "assets/ndl_kamisuki_kozo_plant.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：国東治兵衛 著・靖中庵桃渓 画・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_kamisuki_bark_steaming": {
+  "f": "assets/ndl_kamisuki_bark_steaming.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：国東治兵衛 著・靖中庵桃渓 画・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_kamisuki_bark_washing": {
+  "f": "assets/ndl_kamisuki_bark_washing.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：国東治兵衛 著・靖中庵桃渓 画・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_kamisuki_beating_fiber": {
+  "f": "assets/ndl_kamisuki_beating_fiber.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：国東治兵衛 著・靖中庵桃渓 画・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_kamisuki_sheet_forming": {
+  "f": "assets/ndl_kamisuki_sheet_forming.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：国東治兵衛 著・靖中庵桃渓 画・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_kamisuki_drying_boards": {
+  "f": "assets/ndl_kamisuki_drying_boards.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：国東治兵衛 著・靖中庵桃渓 画・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_echizen_kozo_branch": {
+  "f": "assets/ndl_echizen_kozo_branch.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：小林忠蔵 編・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_echizen_cutting_kozo": {
+  "f": "assets/ndl_echizen_cutting_kozo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：小林忠蔵 編・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_echizen_river_washing": {
+  "f": "assets/ndl_echizen_river_washing.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：小林忠蔵 編・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_echizen_dust_picking": {
+  "f": "assets/ndl_echizen_dust_picking.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：小林忠蔵 編・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_echizen_vat_sheet_forming": {
+  "f": "assets/ndl_echizen_vat_sheet_forming.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：小林忠蔵 編・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_orikata_mizuhiki_photo_plate": {
+  "f": "assets/ndl_orikata_mizuhiki_photo_plate.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：石井泰次郎 著・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_orikata_mizuhiki_knot_c": {
+  "f": "assets/ndl_orikata_mizuhiki_knot_c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：石井泰次郎 著・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_orikata_mizuhiki_knot_d": {
+  "f": "assets/ndl_orikata_mizuhiki_knot_d.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：石井泰次郎 著・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_hoketsu_origata_plate_1931": {
+  "f": "assets/ndl_hoketsu_origata_plate_1931.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：花月庵鶴友 著・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_nagasaki_chinese_ship_prints_b": {
+  "f": "assets/ndl_nagasaki_chinese_ship_prints_b.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：永見徳太郎 編・国立国会図書館（パブリックドメイン）"
+ },
+ "met_motoyui_bako": {
+  "f": "assets/met_motoyui_bako.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_kamiyui_utamaro": {
+  "f": "assets/met_kamiyui_utamaro.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa Utamaro・メトロポリタン美術館（CC0）"
+ },
+ "met_ohisa_two_mirrors_utamaro": {
+  "f": "assets/met_ohisa_two_mirrors_utamaro.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa Utamaro・メトロポリタン美術館（CC0）"
+ },
+ "met_yamauba_topknot_utamaro": {
+  "f": "assets/met_yamauba_topknot_utamaro.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa Utamaro・メトロポリタン美術館（CC0）"
+ },
+ "met_mitsui_shop_hokusai": {
+  "f": "assets/met_mitsui_shop_hokusai.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・メトロポリタン美術館（CC0）"
+ },
+ "met_echigoya_new_year_kiyonaga": {
+  "f": "assets/met_echigoya_new_year_kiyonaga.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Torii Kiyonaga・メトロポリタン美術館（CC0）"
+ },
+ "met_chinese_junk_yoshitora": {
+  "f": "assets/met_chinese_junk_yoshitora.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Yoshitora・メトロポリタン美術館（CC0）"
+ },
+ "met_ming_presentation_box": {
+  "f": "assets/met_ming_presentation_box.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_shotoku_taishi_eden": {
+  "f": "assets/met_shotoku_taishi_eden.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_asuka_tile_buddha_triad": {
+  "f": "assets/met_asuka_tile_buddha_triad.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_rice_drying_frame_zeshin": {
+  "f": "assets/met_rice_drying_frame_zeshin.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Shibata Zeshin・メトロポリタン美術館（CC0）"
+ },
+ "met_homer_santa_presents_1858": {
+  "f": "assets/met_homer_santa_presents_1858.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Winslow Homer・メトロポリタン美術館（CC0）"
+ },
+ "met_young_woman_suzuki_1870s": {
+  "f": "assets/met_young_woman_suzuki_1870s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Suzuki Shin'ichi・メトロポリタン美術館（CC0）"
+ },
+ "met_woman_from_behind_suzuki": {
+  "f": "assets/met_woman_from_behind_suzuki.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Suzuki Shin'ichi・メトロポリタン美術館（CC0）"
+ },
+ "met_crane_turtle_fans_hokuba": {
+  "f": "assets/met_crane_turtle_fans_hokuba.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Teisai Hokuba・メトロポリタン美術館（CC0）"
+ },
+ "rijks_toyokuni_hairdresser_gorohachi": {
+  "f": "assets/rijks_toyokuni_hairdresser_gorohachi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Toyokuni (I)・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "met_shunman_shrine_pine": {
+  "f": "assets/met_shunman_shrine_pine.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kubo Shunman・メトロポリタン美術館（CC0）"
+ },
+ "met_toyokuni_new_year_mansion": {
+  "f": "assets/met_toyokuni_new_year_mansion.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1267,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Toyokuni I・メトロポリタン美術館（CC0）"
+ },
+ "met_new_year_greeting_card_1828": {
+  "f": "assets/met_new_year_greeting_card_1828.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Yanagawa Shigenobu・メトロポリタン美術館（CC0）"
+ },
+ "rijks_women_before_mirror": {
+  "f": "assets/rijks_women_before_mirror.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "aic_hokusai_autumn_gift": {
+  "f": "assets/aic_hokusai_autumn_gift.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 628,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_asakusa_rice_fields": {
+  "f": "assets/aic_hiroshige_asakusa_rice_fields.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "rijks_men_pounding_rice": {
+  "f": "assets/rijks_men_pounding_rice.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_women_rice_planting": {
+  "f": "assets/rijks_women_rice_planting.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_brush_painting": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_fan_painting": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_fan_folding": {
+  "fps": 30,
+  "n": 450,
+  "credit": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_cloisonne_wire": {
+  "fps": 30,
+  "n": 1230,
+  "credit": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_woodblock_print": {
+  "fps": 30,
+  "n": 1305,
+  "credit": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_bamboo_fan_ribs": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）"
+ },
+ "clip:clip_shop_kyoto1946_women_choosing": {
+  "fps": 30,
+  "n": 720,
+  "credit": "映像：米国国立公文書館「Kyoto Home and City Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_street_kyoto1946_kimono_obi": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館「Kyoto Home and City Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_koto_kyoto1946_strings": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：米国国立公文書館「Kyoto Home and City Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_maiko_kyoto1946_nihongami": {
+  "fps": 30,
+  "n": 1455,
+  "credit": "映像：米国国立公文書館「Kyoto Home and City Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_sumo_japan1946_bout": {
+  "fps": 30,
+  "n": 1260,
+  "credit": "映像：米国国立公文書館「Japan: Sports and Industry」1946（パブリックドメイン）"
+ },
+ "clip:clip_sumo_japan1946_crowd": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：米国国立公文書館「Japan: Sports and Industry」1946（パブリックドメイン）"
+ },
+ "clip:clip_procession_kyoto1946_priests": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）"
+ },
+ "clip:clip_procession_kyoto1946_bridge": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）"
+ },
+ "clip:clip_offering_kyoto1946_sanbo": {
+  "fps": 30,
+  "n": 690,
+  "credit": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）"
+ },
+ "clip:clip_wedding_heian1946_bride_hair": {
+  "fps": 30,
+  "n": 1155,
+  "credit": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）"
+ },
+ "clip:clip_pagoda_kyoto1946_toji": {
+  "fps": 30,
+  "n": 750,
+  "credit": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）"
+ },
+ "clip:clip_harbor_hiroshima1946_boats": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Hiroshima Way of Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_harbor_hiroshima1946_junks": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館「Hiroshima Way of Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_market_hiroshima1946_stalls": {
+  "fps": 30,
+  "n": 1179,
+  "credit": "映像：米国国立公文書館「Hiroshima Way of Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_newyear_tokyo1957_nakamise": {
+  "fps": 30,
+  "n": 1110,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957 米海軍（パブリックドメイン）"
+ },
+ "clip:clip_newyear_tokyo1957_kimono_girls": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957 米海軍（パブリックドメイン）"
+ },
+ "clip:clip_newyear_tokyo1957_charm_stall": {
+  "fps": 30,
+  "n": 1110,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957 米海軍（パブリックドメイン）"
+ },
+ "clip:clip_shop_yokosuka1956_storefront": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Japanese Bride School」1956 米海軍（パブリックドメイン）"
+ },
+ "clip:clip_market_yokosuka1956_shopping": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館「Japanese Bride School」1956 米海軍（パブリックドメイン）"
+ },
+ "clip:clip_nagano1955_basin_town": {
+  "fps": 30,
+  "n": 615,
+  "credit": "映像：米国国立公文書館「Impressions of Japan」1955 USIS（パブリックドメイン）"
+ },
+ "clip:clip_nagano1955_apple_orchard": {
+  "fps": 30,
+  "n": 990,
+  "credit": "映像：米国国立公文書館「Impressions of Japan」1955 USIS（パブリックドメイン）"
+ },
+ "clip:clip_geisha1955_nihongami_dance": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館「Impressions of Japan」1955 USIS（パブリックドメイン）"
+ },
+ "clip:clip_shrine_tokyo1940_family_offering": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：「Children of Japan」1941 Erpi Classroom Films / Prelinger Archives（パブリックドメイン）"
+ },
+ "clip:clip_calligraphy_tokyo1940_brush": {
+  "fps": 30,
+  "n": 1290,
+  "credit": "映像：「Children of Japan」1941 Erpi Classroom Films / Prelinger Archives（パブリックドメイン）"
+ },
+ "clip:clip_todaiji_nara1959_daibutsuden": {
+  "fps": 30,
+  "n": 1035,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_sumo_tokyo1959_kokugikan": {
+  "fps": 30,
+  "n": 1320,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_shops_tokyo1959_asakusa_stalls": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_homecraft_japan1943_nori_frames": {
+  "fps": 30,
+  "n": 1260,
+  "credit": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ }
+}
