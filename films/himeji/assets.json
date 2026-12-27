@@ -1,0 +1,1455 @@
+{
+ "loc_osaka_castle_wall_moat_1904": {
+  "f": "assets/loc_osaka_castle_wall_moat_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Underwood & Underwood・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nagoya_castle_stereo_1906": {
+  "f": "assets/loc_nagoya_castle_stereo_1906.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：H.C. White Co.・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_mikado_castle_stereo_1896": {
+  "f": "assets/loc_mikado_castle_stereo_1896.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Strohmeyer & Wyman.・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_matsuyama_castle_moat_1905": {
+  "f": "assets/loc_matsuyama_castle_moat_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Keystone View Company・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_edo_castle_postcard": {
+  "f": "assets/loc_edo_castle_postcard.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1462,
+  "layer": "seamlessphoto",
+  "credit": "写真：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nijo_castle_kyoto_1890": {
+  "f": "assets/loc_nijo_castle_kyoto_1890.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_ainu_fishermen_yezo_1906": {
+  "f": "assets/loc_ainu_fishermen_yezo_1906.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：H. C. White Co.・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nara_hauling_timbers_1901": {
+  "f": "assets/loc_nara_hauling_timbers_1901.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Keystone View Company・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_hiroshige_soto_sakurada_walls": {
+  "f": "assets/loc_hiroshige_soto_sakurada_walls.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Andō, Hiroshige, 1797-1858・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_hokusai_odawara_castle": {
+  "f": "assets/loc_hokusai_odawara_castle.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika, Hokusai, 1760-1849・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_pyramids_gizeh_two": {
+  "f": "assets/loc_pyramids_gizeh_two.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：American Colony (Jerusalem). Photo Department・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_sphinx_cheops_1901": {
+  "f": "assets/loc_sphinx_cheops_1901.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_pantheon_interior_1905": {
+  "f": "assets/loc_pantheon_interior_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Keystone View Company・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_great_wall_nankow_1902": {
+  "f": "assets/loc_great_wall_nankow_1902.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Universal Photo Art Co.・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_great_wall_section_1902": {
+  "f": "assets/loc_great_wall_section_1902.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_himeji_castle_stereo_1905": {
+  "f": "assets/loc_himeji_castle_stereo_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：H.C. White Co.・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nakagusuku_castle_perry_1856": {
+  "f": "assets/loc_nakagusuku_castle_perry_1856.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：T. Sinclair's Lith.・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_shuri_castle_reception_1856": {
+  "f": "assets/loc_shuri_castle_reception_1856.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1448,
+  "h": 904,
+  "layer": "seamlessphoto",
+  "credit": "画像：T. Sinclair's Lith.・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_shuri_gate_perry_1856": {
+  "f": "assets/loc_shuri_gate_perry_1856.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1452,
+  "h": 896,
+  "layer": "seamlessphoto",
+  "credit": "画像：Sarony & Co.・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_seaweed_drying_rack": {
+  "f": "assets/loc_seaweed_drying_rack.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_chihaya_castle_siege_yoshifuji": {
+  "f": "assets/loc_chihaya_castle_siege_yoshifuji.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1211,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa, Yoshifuji, 1828-1887・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_kusunoki_castle_siege_shunko": {
+  "f": "assets/loc_kusunoki_castle_siege_shunko.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1249,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsukawa, Shunkō, 1743-1812・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_akasaka_castle_siege_shuntei": {
+  "f": "assets/loc_akasaka_castle_siege_shuntei.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1265,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsukawa, Shuntei, 1770-1820・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_hiroshige_kuwana_castle": {
+  "f": "assets/loc_hiroshige_kuwana_castle.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Andō, Hiroshige, 1797-1858・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_hiroshige_kameyama_castle_snow": {
+  "f": "assets/loc_hiroshige_kameyama_castle_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Andō, Hiroshige, 1797-1858・米国議会図書館（パブリックドメイン）"
+ },
+ "aic_hiroshige_yoroi_ferry_kura": {
+  "f": "assets/aic_hiroshige_yoroi_ferry_kura.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_nihonbashi_edobashi": {
+  "f": "assets/aic_hiroshige_nihonbashi_edobashi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_nihonbashi_snow_kura": {
+  "f": "assets/aic_hiroshige_nihonbashi_snow_kura.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_kasumigaseki_walls": {
+  "f": "assets/aic_hiroshige_kasumigaseki_walls.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_nihonbashi_kura_castle": {
+  "f": "assets/aic_hokusai_nihonbashi_kura_castle.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_hamamatsu_castle": {
+  "f": "assets/aic_hiroshige_hamamatsu_castle.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_yoroi_ferry_koto": {
+  "f": "assets/aic_hiroshige_yoroi_ferry_koto.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "met_hiroshige_nihonbashi_kura": {
+  "f": "assets/met_hiroshige_nihonbashi_kura.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "aic_kuniyoshi_seaweed_omori": {
+  "f": "assets/aic_kuniyoshi_seaweed_omori.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Kuniyoshi・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_woman_gathering_seaweed": {
+  "f": "assets/aic_hiroshige_woman_gathering_seaweed.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_omori_nori_fan": {
+  "f": "assets/aic_hiroshige_omori_nori_fan.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hokkei_seaweed_ritual_nagato": {
+  "f": "assets/aic_hokkei_seaweed_ritual_nagato.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 765,
+  "layer": "seamlessphoto",
+  "credit": "画像：Totoya Hokkei・シカゴ美術館（CC0）"
+ },
+ "aic_utamaro_abalone_divers": {
+  "f": "assets/aic_utamaro_abalone_divers.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 843,
+  "h": 511,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa Utamaro・シカゴ美術館（CC0）"
+ },
+ "aic_toyokuni_shellfish_low_tide": {
+  "f": "assets/aic_toyokuni_shellfish_low_tide.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 975,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Toyokuni I・シカゴ美術館（CC0）"
+ },
+ "aic_utamaro_shells_low_tide": {
+  "f": "assets/aic_utamaro_shells_low_tide.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa Utamaro・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_abalone_drying": {
+  "f": "assets/aic_hokusai_abalone_drying.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_harima_maiko": {
+  "f": "assets/aic_hiroshige_harima_maiko.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_shigenobu_harima_takino": {
+  "f": "assets/aic_shigenobu_harima_takino.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige II (Shigenobu)・シカゴ美術館（CC0）"
+ },
+ "aic_kunisada_harima_hokkezan": {
+  "f": "assets/aic_kunisada_harima_hokkezan.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Kunisada I (Toyokuni III)・シカゴ美術館（CC0）"
+ },
+ "aic_shigenobu_banshu_maiko": {
+  "f": "assets/aic_shigenobu_banshu_maiko.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige II (Shigenobu)・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_ryukyu_fortress_mountain": {
+  "f": "assets/aic_hokusai_ryukyu_fortress_mountain.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_shunman_tosa_abalone": {
+  "f": "assets/aic_shunman_tosa_abalone.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kubo Shunman・シカゴ美術館（CC0）"
+ },
+ "aic_kiyonaga_opening_storehouse": {
+  "f": "assets/aic_kiyonaga_opening_storehouse.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Torii Kiyonaga・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_odawara_tokaido": {
+  "f": "assets/aic_hokusai_odawara_tokaido.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "met_yoshiiku_gathering_seaweed": {
+  "f": "assets/met_yoshiiku_gathering_seaweed.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Yoshiiku・メトロポリタン美術館（CC0）"
+ },
+ "met_kuniyoshi_seaweed_omori": {
+  "f": "assets/met_kuniyoshi_seaweed_omori.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Kuniyoshi・メトロポリタン美術館（CC0）"
+ },
+ "met_shunman_various_seaweed": {
+  "f": "assets/met_shunman_various_seaweed.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kubo Shunman・メトロポリタン美術館（CC0）"
+ },
+ "met_utamaro_abalone_divers": {
+  "f": "assets/met_utamaro_abalone_divers.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa Utamaro・メトロポリタン美術館（CC0）"
+ },
+ "met_moronobu_salt_beach": {
+  "f": "assets/met_moronobu_salt_beach.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1370,
+  "layer": "seamlessphoto",
+  "credit": "画像：Hishikawa Moronobu・メトロポリタン美術館（CC0）"
+ },
+ "met_chikanobu_chiyoda_evacuation": {
+  "f": "assets/met_chikanobu_chiyoda_evacuation.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1199,
+  "layer": "seamlessphoto",
+  "credit": "画像：Yōshū (Hashimoto) Chikanobu・メトロポリタン美術館（CC0）"
+ },
+ "met_eisen_unuma_castle": {
+  "f": "assets/met_eisen_unuma_castle.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keisai Eisen・メトロポリタン美術館（CC0）"
+ },
+ "met_hokusai_kintai_bridge_castle": {
+  "f": "assets/met_hokusai_kintai_bridge_castle.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_dye_house_kanda": {
+  "f": "assets/met_hiroshige_dye_house_kanda.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "cma_kuniyoshi_omori_seaweed": {
+  "f": "assets/cma_kuniyoshi_omori_seaweed.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Kuniyoshi・クリーブランド美術館（CC0）"
+ },
+ "cma_kunisada_abalone_ise": {
+  "f": "assets/cma_kunisada_abalone_ise.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Kunisada, Yamaguchiya Tobei・クリーブランド美術館（CC0）"
+ },
+ "cma_kuniyoshi_low_tide_pentaptych": {
+  "f": "assets/cma_kuniyoshi_low_tide_pentaptych.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1394,
+  "h": 791,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Kuniyoshi・クリーブランド美術館（CC0）"
+ },
+ "rijks_nagoya_castle_1860s": {
+  "f": "assets/rijks_nagoya_castle_1860s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：撮影者不詳・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_nagoya_castle_1884": {
+  "f": "assets/rijks_nagoya_castle_1884.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：撮影者不詳・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_nagoya_castle_moat_1890s": {
+  "f": "assets/rijks_nagoya_castle_moat_1890s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：撮影者不詳・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_nijo_castle_walls_1890s": {
+  "f": "assets/rijks_nijo_castle_walls_1890s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：撮影者不詳・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_edo_castle_nijubashi": {
+  "f": "assets/rijks_edo_castle_nijubashi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：撮影者不詳・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_edo_castle_wadakura_lotus": {
+  "f": "assets/rijks_edo_castle_wadakura_lotus.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：撮影者不詳・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_edo_castle_nijubashi_2": {
+  "f": "assets/rijks_edo_castle_nijubashi_2.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：撮影者不詳・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_edo_castle_kikyo_gate": {
+  "f": "assets/rijks_edo_castle_kikyo_gate.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：撮影者不詳・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_edo_castle_moat_kikyo": {
+  "f": "assets/rijks_edo_castle_moat_kikyo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1462,
+  "layer": "seamlessphoto",
+  "credit": "写真：撮影者不詳・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_gakutei_castle_warrior": {
+  "f": "assets/rijks_gakutei_castle_warrior.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Yashima Gakutei・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "ndl_wakan_sansai_zue_tsunomata_1824": {
+  "f": "assets/ndl_wakan_sansai_zue_tsunomata_1824.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：寺島良安・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_wakan_sansai_zue_sekkai_1824": {
+  "f": "assets/ndl_wakan_sansai_zue_sekkai_1824.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：寺島良安・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_wakan_sansai_zue_kabe_1824": {
+  "f": "assets/ndl_wakan_sansai_zue_kabe_1824.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：寺島良安・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_meisan_zue_omi_lime_quarry": {
+  "f": "assets/ndl_meisan_zue_omi_lime_quarry.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：蔀関月・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_meisan_zue_lime_kilns": {
+  "f": "assets/ndl_meisan_zue_lime_kilns.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：蔀関月・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_himeji_castle_plan_1838": {
+  "f": "assets/ndl_himeji_castle_plan_1838.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_himeji_castle_map_1913": {
+  "f": "assets/ndl_himeji_castle_map_1913.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：砂川雄健・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_himeji_guide_keep_1934": {
+  "f": "assets/ndl_himeji_guide_keep_1934.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_himeji_guide_keep_trees_1934": {
+  "f": "assets/ndl_himeji_guide_keep_trees_1934.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_himeji_guide_keep_hill_1934": {
+  "f": "assets/ndl_himeji_guide_keep_hill_1934.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_himeji_guide_crest_tiles_1934": {
+  "f": "assets/ndl_himeji_guide_crest_tiles_1934.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_himeji_guide_gate_wall_1934": {
+  "f": "assets/ndl_himeji_guide_gate_wall_1934.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_himeji_guide_watari_yagura_1934": {
+  "f": "assets/ndl_himeji_guide_watari_yagura_1934.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_himeji_guide_turret_1934": {
+  "f": "assets/ndl_himeji_guide_turret_1934.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_useful_seaweeds_plate_1903": {
+  "f": "assets/ndl_useful_seaweeds_plate_1903.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：遠藤吉三郎・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_sakan_hinagata_1876": {
+  "f": "assets/ndl_sakan_hinagata_1876.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1261,
+  "layer": "seamlessphoto",
+  "credit": "画像：柴井重次・国立国会図書館（パブリックドメイン）"
+ },
+ "met_egyptian_trowel": {
+  "f": "assets/met_egyptian_trowel.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1351,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_plasterer_hawk_trowel_tintype": {
+  "f": "assets/met_plasterer_hawk_trowel_tintype.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Unknown・メトロポリタン美術館（CC0）"
+ },
+ "met_plasterer_cigar_trowel_tintype": {
+  "f": "assets/met_plasterer_cigar_trowel_tintype.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Unknown・メトロポリタン美術館（CC0）"
+ },
+ "aic_visscher_large_lime_kiln": {
+  "f": "assets/aic_visscher_large_lime_kiln.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Cornelis Visscher・シカゴ美術館（CC0）"
+ },
+ "aic_vandevelde_lime_kiln_storm": {
+  "f": "assets/aic_vandevelde_lime_kiln_storm.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Jan van de Velde, II・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_gyotoku_salt_beach": {
+  "f": "assets/aic_hiroshige_gyotoku_salt_beach.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 606,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_mitsui_surugacho_roofers": {
+  "f": "assets/aic_hokusai_mitsui_surugacho_roofers.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_surugacho_kura": {
+  "f": "assets/aic_hiroshige_surugacho_kura.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_ryukyu_jungai": {
+  "f": "assets/aic_hokusai_ryukyu_jungai.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_tosa_katsuobushi": {
+  "f": "assets/aic_hiroshige_tosa_katsuobushi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_piranesi_pantheon_interior": {
+  "f": "assets/aic_piranesi_pantheon_interior.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Giovanni Battista Piranesi・シカゴ美術館（CC0）"
+ },
+ "aic_piranesi_pantheon_exterior": {
+  "f": "assets/aic_piranesi_pantheon_exterior.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Giovanni Battista Piranesi・シカゴ美術館（CC0）"
+ },
+ "met_jomon_deep_vessel": {
+  "f": "assets/met_jomon_deep_vessel.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_jomon_flame_pot": {
+  "f": "assets/met_jomon_flame_pot.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_wall_painting_plaster_layers": {
+  "f": "assets/met_wall_painting_plaster_layers.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_hyakumanto_pagoda": {
+  "f": "assets/met_hyakumanto_pagoda.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "ndl_shuri_castle_seiden_1925": {
+  "f": "assets/ndl_shuri_castle_seiden_1925.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1308,
+  "h": 807,
+  "layer": "seamlessphoto",
+  "credit": "写真：坂口総一郎・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_shuri_castle_gate_1925": {
+  "f": "assets/ndl_shuri_castle_gate_1925.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：坂口総一郎・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_horyuji_mural_bodhisattva_1920": {
+  "f": "assets/ndl_horyuji_mural_bodhisattva_1920.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：東京美術学校・国立国会図書館（パブリックドメイン）"
+ },
+ "rijks_kobe_street_nunobiki": {
+  "f": "assets/rijks_kobe_street_nunobiki.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：日下部金兵衛（推定）・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rijks_shimonoseki_street": {
+  "f": "assets/rijks_shimonoseki_street.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：撮影者不詳・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "loc_great_wall_tower_1907": {
+  "f": "assets/loc_great_wall_tower_1907.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：米国議会図書館（パブリックドメイン）"
+ },
+ "cma_people_fleeing_fire": {
+  "f": "assets/cma_people_fleeing_fire.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 899,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "commons_himeji_castle_painting_early_meiji": {
+  "f": "assets/commons_himeji_castle_painting_early_meiji.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：作者不詳・ウィキメディア・コモンズ（パブリックドメイン）"
+ },
+ "ndl_dozo_hinagata_kura_1897": {
+  "f": "assets/ndl_dozo_hinagata_kura_1897.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：橋爪貫一・国立国会図書館（パブリックドメイン）"
+ },
+ "ndl_meisan_zue_brewery_vats": {
+  "f": "assets/ndl_meisan_zue_brewery_vats.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：蔀関月・国立国会図書館（パブリックドメイン）"
+ },
+ "aic_hokusai_tatekawa_lumberyard": {
+  "f": "assets/aic_hokusai_tatekawa_lumberyard.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_shitaya_hirokoji": {
+  "f": "assets/aic_hiroshige_shitaya_hirokoji.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_fukagawa_lumberyards": {
+  "f": "assets/aic_hiroshige_fukagawa_lumberyards.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "loc_pantheon_rome_exterior": {
+  "f": "assets/loc_pantheon_rome_exterior.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Bain News Service・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_pantheon_rome_1890s": {
+  "f": "assets/loc_pantheon_rome_1890s.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Photoglob Co.・米国議会図書館（パブリックドメイン）"
+ },
+ "clip:clip_roofs_kyoto1946_white_walls": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）"
+ },
+ "clip:clip_firebreak_kyoto1946_town_edge": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）"
+ },
+ "clip:clip_temple_kyoto1946_honganji_roofs": {
+  "fps": 30,
+  "n": 540,
+  "credit": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）"
+ },
+ "clip:clip_street_kyoto1946_old_machiya": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）"
+ },
+ "clip:clip_firemen_kyoto1946_pump_drill": {
+  "fps": 30,
+  "n": 1260,
+  "credit": "映像：米国国立公文書館「Kyoto Home and City Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_firemen_kyoto1946_hose_wall": {
+  "fps": 30,
+  "n": 870,
+  "credit": "映像：米国国立公文書館「Kyoto Home and City Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_fire_hiroshima1946_burning_hall": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Hiroshima Way of Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_cement_tsuruga1946_limestone_hill": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館「Japan: Miscellaneous Targets, Sports and Industry」1946（パブリックドメイン）"
+ },
+ "clip:clip_frame_japan1946_lath_shed": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館「Japan: Miscellaneous Targets, Sports and Industry」1946（パブリックドメイン）"
+ },
+ "clip:clip_farmhouse_japan1946_plaster_walls": {
+  "fps": 30,
+  "n": 540,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_vats_japan1946_charging_pot": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_furnace_japan1946_firebox_row": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_saltpans_japan1946_boiling_seawater": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_saltpans_japan1946_scooping_salt": {
+  "fps": 30,
+  "n": 540,
+  "credit": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_harbor_beppu1946_boats": {
+  "fps": 30,
+  "n": 450,
+  "credit": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_coast_japan1945_rocky_islets": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
+ },
+ "clip:clip_coast_japan1945_sea_cliffs": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
+ },
+ "clip:clip_kochi1945_city_from_castle": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
+ },
+ "clip:clip_castle_nagoya1945_white_keep": {
+  "fps": 30,
+  "n": 1290,
+  "credit": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
+ },
+ "clip:clip_north_sea1945_seabird_rocks": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
+ },
+ "clip:clip_ama_japan1959_tubs_diving": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_ama_japan1959_return_tubs": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_todaiji_nara1959_daibutsuden": {
+  "fps": 30,
+  "n": 1035,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_kinkakuji_kyoto1959_pond": {
+  "fps": 30,
+  "n": 630,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_street_kyoto1959_shops": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_village_japan1943_thatch_work": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：米国国立公文書館「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_carpenters1955_raising_frame": {
+  "fps": 30,
+  "n": 720,
+  "credit": "映像：米国国立公文書館「Impressions of Japan」1955（パブリックドメイン）"
+ },
+ "clip:clip_rome1900_colosseum_interior": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館「Venice, Rome, Japan, etc.」1900（パブリックドメイン）"
+ },
+ "clip:clip_rome1900_arch_colosseum": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館「Venice, Rome, Japan, etc.」1900（パブリックドメイン）"
+ },
+ "clip:clip_adobe1936_laying_mud_wall": {
+  "fps": 30,
+  "n": 930,
+  "credit": "映像：米国国立公文書館「CCC at La Purisima」1936（パブリックドメイン）"
+ },
+ "clip:clip_greatwall1944_map_aerial": {
+  "fps": 30,
+  "n": 630,
+  "credit": "映像：米国国立公文書館「The Battle of China」1944（パブリックドメイン）"
+ }
+}

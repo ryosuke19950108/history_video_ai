@@ -1,0 +1,126 @@
+{
+ "clip_roofs_kyoto1946_white_walls": {
+  "ss": 0,
+  "dur": 40
+ },
+ "clip_firebreak_kyoto1946_town_edge": {
+  "ss": 0,
+  "dur": 40
+ },
+ "clip_temple_kyoto1946_honganji_roofs": {
+  "ss": 0,
+  "dur": 18
+ },
+ "clip_street_kyoto1946_old_machiya": {
+  "ss": 0,
+  "dur": 36
+ },
+ "clip_firemen_kyoto1946_pump_drill": {
+  "ss": 0,
+  "dur": 42
+ },
+ "clip_firemen_kyoto1946_hose_wall": {
+  "ss": 0,
+  "dur": 29
+ },
+ "clip_fire_hiroshima1946_burning_hall": {
+  "ss": 0,
+  "dur": 50
+ },
+ "clip_cement_tsuruga1946_limestone_hill": {
+  "ss": 0,
+  "dur": 45
+ },
+ "clip_frame_japan1946_lath_shed": {
+  "ss": 0,
+  "dur": 34
+ },
+ "clip_farmhouse_japan1946_plaster_walls": {
+  "ss": 0,
+  "dur": 18
+ },
+ "clip_vats_japan1946_charging_pot": {
+  "ss": 0,
+  "dur": 45
+ },
+ "clip_furnace_japan1946_firebox_row": {
+  "ss": 0,
+  "dur": 32
+ },
+ "clip_saltpans_japan1946_boiling_seawater": {
+  "ss": 0,
+  "dur": 50
+ },
+ "clip_saltpans_japan1946_scooping_salt": {
+  "ss": 0,
+  "dur": 18
+ },
+ "clip_harbor_beppu1946_boats": {
+  "ss": 0,
+  "dur": 15
+ },
+ "clip_coast_japan1945_rocky_islets": {
+  "ss": 0,
+  "dur": 30
+ },
+ "clip_coast_japan1945_sea_cliffs": {
+  "ss": 0,
+  "dur": 38
+ },
+ "clip_kochi1945_city_from_castle": {
+  "ss": 0,
+  "dur": 28
+ },
+ "clip_castle_nagoya1945_white_keep": {
+  "ss": 0,
+  "dur": 43
+ },
+ "clip_north_sea1945_seabird_rocks": {
+  "ss": 0,
+  "dur": 34
+ },
+ "clip_ama_japan1959_tubs_diving": {
+  "ss": 0,
+  "dur": 45
+ },
+ "clip_ama_japan1959_return_tubs": {
+  "ss": 0,
+  "dur": 28
+ },
+ "clip_todaiji_nara1959_daibutsuden": {
+  "ss": 0,
+  "dur": 34.5
+ },
+ "clip_kinkakuji_kyoto1959_pond": {
+  "ss": 0,
+  "dur": 21
+ },
+ "clip_street_kyoto1959_shops": {
+  "ss": 0,
+  "dur": 30
+ },
+ "clip_village_japan1943_thatch_work": {
+  "ss": 0,
+  "dur": 28
+ },
+ "clip_carpenters1955_raising_frame": {
+  "ss": 0,
+  "dur": 24
+ },
+ "clip_rome1900_colosseum_interior": {
+  "ss": 0,
+  "dur": 36
+ },
+ "clip_rome1900_arch_colosseum": {
+  "ss": 0,
+  "dur": 34
+ },
+ "clip_adobe1936_laying_mud_wall": {
+  "ss": 0,
+  "dur": 31
+ },
+ "clip_greatwall1944_map_aerial": {
+  "ss": 0,
+  "dur": 21
+ }
+}
