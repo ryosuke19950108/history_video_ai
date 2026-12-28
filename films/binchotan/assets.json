@@ -1,1 +1,1368 @@
-{}
+{
+ "met_mori_kansai_charcoal_kiln_snow": {
+  "f": "assets/met_mori_kansai_charcoal_kiln_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Mori Kansai・メトロポリタン美術館（CC0）"
+ },
+ "met_chikuun_charcoal_kiln_snow": {
+  "f": "assets/met_chikuun_charcoal_kiln_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Yamamoto Chikuun・メトロポリタン美術館（CC0）"
+ },
+ "met_charcoal_burner_vessel": {
+  "f": "assets/met_charcoal_burner_vessel.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_charcoal_basket": {
+  "f": "assets/met_charcoal_basket.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_charcoal_basket_2": {
+  "f": "assets/met_charcoal_basket_2.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_kettle_brazier_furo": {
+  "f": "assets/met_kettle_brazier_furo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_inro_man_blowing_brazier": {
+  "f": "assets/met_inro_man_blowing_brazier.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1081,
+  "h": 647,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "met_kiyonaga_girls_hibachi": {
+  "f": "assets/met_kiyonaga_girls_hibachi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Torii Kiyonaga・メトロポリタン美術館（CC0）"
+ },
+ "met_koryusai_oiran_hibachi": {
+  "f": "assets/met_koryusai_oiran_hibachi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Isoda Koryūsai・メトロポリタン美術館（CC0）"
+ },
+ "met_harunobu_kotatsu": {
+  "f": "assets/met_harunobu_kotatsu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Suzuki Harunobu・メトロポリタン美術館（CC0）"
+ },
+ "met_toyokuni_ohara_woodseller": {
+  "f": "assets/met_toyokuni_ohara_woodseller.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Toyokuni I・メトロポリタン美術館（CC0）"
+ },
+ "met_toshikata_eel_master": {
+  "f": "assets/met_toshikata_eel_master.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Mizuno Toshikata・メトロポリタン美術館（CC0）"
+ },
+ "met_shuko_eels": {
+  "f": "assets/met_shuko_eels.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Seki Shūkō・メトロポリタン美術館（CC0）"
+ },
+ "met_hokkei_lobster_charcoal": {
+  "f": "assets/met_hokkei_lobster_charcoal.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Totoya Hokkei・メトロポリタン美術館（CC0）"
+ },
+ "met_mokubei_brewing_tea": {
+  "f": "assets/met_mokubei_brewing_tea.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Aoki Mokubei・メトロポリタン美術館（CC0）"
+ },
+ "met_sencha_charcoal_basket": {
+  "f": "assets/met_sencha_charcoal_basket.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "aic_masanobu_brazier_bell": {
+  "f": "assets/aic_masanobu_brazier_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Okumura Masanobu「The Brazier of Elegance and the Bell of 」・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_kii_wakanoura": {
+  "f": "assets/aic_hiroshige_kii_wakanoura.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige「Kii Province: Wakanoura Bay (Kii, Wakano」・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_kii_koya_tamagawa": {
+  "f": "assets/aic_hiroshige_kii_koya_tamagawa.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige「The Koya Jewel River in Kii Province (Ki」・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige2_kumano_iwatake": {
+  "f": "assets/aic_hiroshige2_kumano_iwatake.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige II (Shigenobu)「Mushroom Gathering at Kumano in Kii Prov」・シカゴ美術館（CC0）"
+ },
+ "aic_kunisada_nachisan": {
+  "f": "assets/aic_kunisada_nachisan.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Kunisada I (Toyokuni III)「Mount Nachi in Kii Province, No. 1 on th」・シカゴ美術館（CC0）"
+ },
+ "aic_kobo_daishi_portrait": {
+  "f": "assets/aic_kobo_daishi_portrait.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "aic_kiyomasu_kobo_daishi_tamagawa": {
+  "f": "assets/aic_kiyomasu_kobo_daishi_tamagawa.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 802,
+  "layer": "seamlessphoto",
+  "credit": "画像：Torii Kiyomasu「The Priest Kobo Daishi at the Tama River」・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_snow_akabane": {
+  "f": "assets/aic_hiroshige_snow_akabane.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige「Snow at Akabane Bridge in Shiba (Shiba A」・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_heavy_snow": {
+  "f": "assets/aic_hiroshige_heavy_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige「Heavy Snow (Oyuki furishikiru zu)」・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_nihonbashi_snow_kura": {
+  "f": "assets/aic_hiroshige_nihonbashi_snow_kura.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige「Clear Weather After Snow at Nihon Bridge」・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_nihonbashi_asaichi": {
+  "f": "assets/aic_hiroshige_nihonbashi_asaichi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige「Morning Market at Nihon Bridge (Nihonbas」・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_nihonbashi_tokaido": {
+  "f": "assets/aic_hiroshige_nihonbashi_tokaido.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige「Nihonbashi, from the series \"Fifty-three」・シカゴ美術館（CC0）"
+ },
+ "aic_taito_ohara_horse": {
+  "f": "assets/aic_taito_ohara_horse.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Taito II「A woman from Ohara on horseback」・シカゴ美術館（CC0）"
+ },
+ "aic_buncho_flying_kettle": {
+  "f": "assets/aic_buncho_flying_kettle.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Ippitsusai Buncho「The Flying Tea Ceremony Kettle (Tonda Ch」・シカゴ美術館（CC0）"
+ },
+ "aic_lepere_charcoal_burners": {
+  "f": "assets/aic_lepere_charcoal_burners.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Louis Auguste Lepère「The Charcoal Burners」・シカゴ美術館（CC0）"
+ },
+ "aic_masanobu_kotatsu_dojoji": {
+  "f": "assets/aic_masanobu_kotatsu_dojoji.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Okumura Masanobu「Kotatsu Dojoji, no. 5 from a series of 1」・シカゴ美術館（CC0）"
+ },
+ "met_shigemasa_daibutsu_vesper_bell": {
+  "f": "assets/met_shigemasa_daibutsu_vesper_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitao Shigemasa・メトロポリタン美術館（CC0）"
+ },
+ "met_eisen_nihonbashi_seiran": {
+  "f": "assets/met_eisen_nihonbashi_seiran.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keisai Eisen・メトロポリタン美術館（CC0）"
+ },
+ "met_hokusai_edo_nihonbashi": {
+  "f": "assets/met_hokusai_edo_nihonbashi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_nihonbashi_morning": {
+  "f": "assets/met_hiroshige_nihonbashi_morning.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_restaurant_musashiya": {
+  "f": "assets/met_hiroshige_restaurant_musashiya.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_restaurant_kawachiro": {
+  "f": "assets/met_hiroshige_restaurant_kawachiro.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_restaurant_kawachiya": {
+  "f": "assets/met_hiroshige_restaurant_kawachiya.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_restaurant_yaozen": {
+  "f": "assets/met_hiroshige_restaurant_yaozen.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "met_rock_harmonicon": {
+  "f": "assets/met_rock_harmonicon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1905,
+  "h": 892,
+  "layer": "seamlessphoto",
+  "credit": "画像：William Till・メトロポリタン美術館（CC0）"
+ },
+ "met_xylophone_card_1888": {
+  "f": "assets/met_xylophone_card_1888.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：W. Duke, Sons & Co.・メトロポリタン美術館（CC0）"
+ },
+ "met_kiyomitsu_dojoji_bell": {
+  "f": "assets/met_kiyomitsu_dojoji_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Torii Kiyomitsu・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_miidera_bell": {
+  "f": "assets/met_hiroshige_miidera_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "met_hokusai_snow_sumida": {
+  "f": "assets/met_hokusai_snow_sumida.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_snow_sumida": {
+  "f": "assets/met_hiroshige_snow_sumida.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "ndl_meibutsu_zue_ikeda_zumi_shop": {
+  "f": "assets/ndl_meibutsu_zue_ikeda_zumi_shop.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「日本山海名物図会 三「池田炭」（平瀬徹斎撰・長谷川光信画、宝暦4年［1754］初刊）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_meibutsu_zue_ikeda_zumi_bundling": {
+  "f": "assets/ndl_meibutsu_zue_ikeda_zumi_bundling.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「日本山海名物図会 三「池田炭」（平瀬徹斎撰・長谷川光信画、宝暦4年［1754］初刊）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_kochi_1922_charcoal_kiln_smoke": {
+  "f": "assets/ndl_kochi_1922_charcoal_kiln_smoke.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「高知大林区署写真帖「炭竈天井叩キ」（大正11年［1922］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_nishimuro_1923_kiln_plan": {
+  "f": "assets/ndl_nishimuro_1923_kiln_plan.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「西牟婁郡の林業 附・林野法規（和歌山県山林会西牟婁郡委員部 編、大正12年［1923］）「第二図 炭竈構造」」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_nishimuro_1923_kiln_packed_wood": {
+  "f": "assets/ndl_nishimuro_1923_kiln_packed_wood.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「西牟婁郡の林業 附・林野法規（和歌山県山林会西牟婁郡委員部 編、大正12年［1923］）「第二図 窯甲ヲ築造スル準備トシテ炭材ヲ詰込ミ骨木ヲ架シタル構造」」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_nishimuro_1923_charcoal_tools": {
+  "f": "assets/ndl_nishimuro_1923_charcoal_tools.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「西牟婁郡の林業 附・林野法規（和歌山県山林会西牟婁郡委員部 編、大正12年［1923］）「第八図 製炭用具」」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_nishimuro_1923_kiln_nerashi_vents": {
+  "f": "assets/ndl_nishimuro_1923_kiln_nerashi_vents.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「西牟婁郡の林業 附・林野法規（和歌山県山林会西牟婁郡委員部 編、大正12年［1923］）「第七図 冴シ時ニ於ケル嵐穴ノ順序ヲ示ス」」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "loc_hibachi_print_1794": {
+  "f": "assets/loc_hibachi_print_1794.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Eishōsai Chōki, active 1789-1823, artist・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_hibachi_five_men_1772": {
+  "f": "assets/loc_hibachi_five_men_1772.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 878,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsukawa, Shunshō, 1726-1793, artist・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_family_hibachi_1904": {
+  "f": "assets/loc_family_hibachi_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1262,
+  "layer": "seamlessphoto",
+  "credit": "写真：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_japanese_lady_home_1905": {
+  "f": "assets/loc_japanese_lady_home_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Ponting, Herbert George, photographer・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_daibutsu_nara_1900": {
+  "f": "assets/loc_daibutsu_nara_1900.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_japanese_pilgrims_1904": {
+  "f": "assets/loc_japanese_pilgrims_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1257,
+  "layer": "seamlessphoto",
+  "credit": "写真：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_pilgrims_japan_1905": {
+  "f": "assets/loc_pilgrims_japan_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1249,
+  "layer": "seamlessphoto",
+  "credit": "写真：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "ndl_seitan_1929_kiln_logs_smoke": {
+  "f": "assets/ndl_seitan_1929_kiln_logs_smoke.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「製炭と築窯法（静岡県内務部 編、昭和4年［1929］）口絵写真「榛原郡五和村に於ける製炭事業と原木集材の状況」」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_seitan_1929_kilns_smoke_forest": {
+  "f": "assets/ndl_seitan_1929_kilns_smoke_forest.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「製炭と築窯法（静岡県内務部 編、昭和4年［1929］）口絵写真「榛原郡五和村に於ける製炭事業の状況（其の一）」」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "loc_paris_restaurant_escargot_1890": {
+  "f": "assets/loc_paris_restaurant_escargot_1890.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_paris_restaurant_grand_veneur_1930": {
+  "f": "assets/loc_paris_restaurant_grand_veneur_1930.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_paris_boulevard_italiens_1903": {
+  "f": "assets/loc_paris_boulevard_italiens_1903.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_paris_grand_boulevard_1900": {
+  "f": "assets/loc_paris_grand_boulevard_1900.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1245,
+  "layer": "seamlessphoto",
+  "credit": "写真：American Stereoscopic Company.・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nyc_hotel_astor_restaurant_1900": {
+  "f": "assets/loc_nyc_hotel_astor_restaurant_1900.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Bain News Service, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_bronze_lantern_koyasan_kyoto_1907": {
+  "f": "assets/loc_bronze_lantern_koyasan_kyoto_1907.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1240,
+  "layer": "seamlessphoto",
+  "credit": "写真：H. C. White Co.・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_japanese_blacksmith_1905": {
+  "f": "assets/loc_japanese_blacksmith_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1257,
+  "layer": "seamlessphoto",
+  "credit": "写真：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_japanese_blacksmith_1896": {
+  "f": "assets/loc_japanese_blacksmith_1896.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1250,
+  "layer": "seamlessphoto",
+  "credit": "写真：Strohmeyer & Wyman, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_japanese_kitchen_1900": {
+  "f": "assets/loc_japanese_kitchen_1900.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1259,
+  "layer": "seamlessphoto",
+  "credit": "写真：Griffith & Griffith, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_kitchen_japanese_house_1890": {
+  "f": "assets/loc_kitchen_japanese_house_1890.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_cook_stove_country_inn_1904": {
+  "f": "assets/loc_cook_stove_country_inn_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1259,
+  "layer": "seamlessphoto",
+  "credit": "写真：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_tea_ceremony_print": {
+  "f": "assets/loc_tea_ceremony_print.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nodate_no_dogu_1819": {
+  "f": "assets/loc_nodate_no_dogu_1819.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Niwa, Tōkei, 1760-1822, artist・米国議会図書館（パブリックドメイン）"
+ },
+ "aic_kiyochika_sei_shonagon": {
+  "f": "assets/aic_kiyochika_sei_shonagon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 886,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kobayashi Kiyochika「Sei Shonagon, from the series Ancient Pa」・シカゴ美術館（CC0）"
+ },
+ "aic_kiyonaga_sei_shonagon": {
+  "f": "assets/aic_kiyonaga_sei_shonagon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Torii Kiyonaga「Sei Shonagon and Her Companion, from an 」・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_sei_shonagon": {
+  "f": "assets/aic_hokusai_sei_shonagon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai「Sei Shonagon, from the series \"A True Mi」・シカゴ美術館（CC0）"
+ },
+ "aic_moronobu_sei_shonagon": {
+  "f": "assets/aic_moronobu_sei_shonagon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Hishikawa Moronobu「Sei Shonagon, from the illustrated book 」・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_reading_pillow_book": {
+  "f": "assets/aic_hokusai_reading_pillow_book.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai「Young woman reading \"The Pillow Book (ma」・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige2_kishu_kata_bay": {
+  "f": "assets/aic_hiroshige2_kishu_kata_bay.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige II (Shigenobu)「Actual View of Kata Bay, Kishu Province 」・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_munechika_swordsmith": {
+  "f": "assets/aic_hokusai_munechika_swordsmith.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 622,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai「The Swordsmith Munechika and the God of 」・シカゴ美術館（CC0）"
+ },
+ "met_pfleger_oak_study": {
+  "f": "assets/met_pfleger_oak_study.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Ludwig Pfleger・メトロポリタン美術館（CC0）"
+ },
+ "commons_yoshitoyo_cargo_ships_to_edo": {
+  "f": "assets/commons_yoshitoyo_cargo_ships_to_edo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1920,
+  "h": 976,
+  "layer": "seamlessphoto",
+  "credit": "画像：Gansuitei Yoshitoyo・Wikimedia Commons（パブリックドメイン）"
+ },
+ "aic_harunobu_maple_fire_sake": {
+  "f": "assets/aic_harunobu_maple_fire_sake.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Suzuki Harunobu・シカゴ美術館（CC0）"
+ },
+ "loc_woodcutter_forest_1904": {
+  "f": "assets/loc_woodcutter_forest_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Underwood & Underwood, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "met_goshun_woodcutters": {
+  "f": "assets/met_goshun_woodcutters.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1148,
+  "layer": "seamlessphoto",
+  "credit": "画像：Matsumura Goshun・メトロポリタン美術館（CC0）"
+ },
+ "commons_hiroshige_rokuju_tosa": {
+  "f": "assets/commons_hiroshige_rokuju_tosa.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・Wikimedia Commons（パブリックドメイン）"
+ },
+ "rk_nara_daibutsu": {
+  "f": "assets/rk_nara_daibutsu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_todaiji_daibutsuden": {
+  "f": "assets/rk_todaiji_daibutsuden.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "loc_todaiji_gate": {
+  "f": "assets/loc_todaiji_gate.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "si_freer_shokunin_caster_forge": {
+  "f": "assets/si_freer_shokunin_caster_forge.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1464,
+  "layer": "seamlessphoto",
+  "credit": "画像：スミソニアン協会（CC0）"
+ },
+ "ndl_shokunin_utaawase_kaji_1657": {
+  "f": "assets/ndl_shokunin_utaawase_kaji_1657.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：東坊城和長 書||土佐光信 画・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "aic_earlom_blacksmith_shop": {
+  "f": "assets/aic_earlom_blacksmith_shop.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Richard Earlom・シカゴ美術館（CC0）"
+ },
+ "cma_gericault_flemish_blacksmith": {
+  "f": "assets/cma_gericault_flemish_blacksmith.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Théodore Géricault・クリーブランド美術館（CC0）"
+ },
+ "cma_kobo_daishi_twelve_buddhas": {
+  "f": "assets/cma_kobo_daishi_twelve_buddhas.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "loc_forest_products_lab_microscope": {
+  "f": "assets/loc_forest_products_lab_microscope.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Delano, Jack, 1914-1997, photographer・米国議会図書館（パブリックドメイン）"
+ },
+ "cma_seifu_lit_charcoal_ash_containers": {
+  "f": "assets/cma_seifu_lit_charcoal_ash_containers.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1190,
+  "layer": "seamlessphoto",
+  "credit": "画像：Seifū Yohei III・クリーブランド美術館（CC0）"
+ },
+ "cma_seifu_brazier_coins": {
+  "f": "assets/cma_seifu_brazier_coins.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Seifū Yohei III・クリーブランド美術館（CC0）"
+ },
+ "cma_harunobu_kukai_tama_river": {
+  "f": "assets/cma_harunobu_kukai_tama_river.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Suzuki Harunobu・クリーブランド美術館（CC0）"
+ },
+ "cma_hiroshige_kambara_evening_snow": {
+  "f": "assets/cma_hiroshige_kambara_evening_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・クリーブランド美術館（CC0）"
+ },
+ "cma_hiroshige_kiso_triptych": {
+  "f": "assets/cma_hiroshige_kiso_triptych.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1199,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・クリーブランド美術館（CC0）"
+ },
+ "cma_toyokuni_ogiya_courtesans": {
+  "f": "assets/cma_toyokuni_ogiya_courtesans.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Toyokuni・クリーブランド美術館（CC0）"
+ },
+ "cma_kumano_mandala": {
+  "f": "assets/cma_kumano_mandala.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "ndl_kii_meisho_zue_koyasan_panorama": {
+  "f": "assets/ndl_kii_meisho_zue_koyasan_panorama.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「紀伊国名所図会（三編 巻之四上 高野山）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_kii_meisho_zue_koyasan_temples": {
+  "f": "assets/ndl_kii_meisho_zue_koyasan_temples.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「紀伊国名所図会（三編 巻之四上 高野山）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_kii_meisho_zue_rocky_coast_hill": {
+  "f": "assets/ndl_kii_meisho_zue_rocky_coast_hill.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「紀伊国名所図会（初編 巻之二 海部郡）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_kii_meisho_zue_bay_view": {
+  "f": "assets/ndl_kii_meisho_zue_bay_view.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「紀伊国名所図会（初編 巻之二 海部郡）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_kii_meisho_zue_coastal_hills": {
+  "f": "assets/ndl_kii_meisho_zue_coastal_hills.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「紀伊国名所図会（初編 巻之二 海部郡）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ia_hooke_micrographia_cork_cells": {
+  "f": "assets/ia_hooke_micrographia_cork_cells.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：ロバート・フック『ミクログラフィア』（1665年）・Internet Archive / Smithsonian Libraries（パブリックドメイン）"
+ },
+ "ia_hooke_micrographia_charcoal_pores": {
+  "f": "assets/ia_hooke_micrographia_charcoal_pores.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：ロバート・フック『ミクログラフィア』（1665年）・Internet Archive / Smithsonian Libraries（パブリックドメイン）"
+ },
+ "clip:clip_bales_kobe1946_tawara_unloading": {
+  "fps": 30,
+  "n": 720,
+  "credit": "映像：米国国立公文書館「Japanese Transportation & Equipment」1946（パブリックドメイン）"
+ },
+ "clip:clip_charcoal_hopewell_collier_hearth_smoke": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
+ },
+ "clip:clip_iron_hopewell_furnace_molten_pour": {
+  "fps": 30,
+  "n": 480,
+  "credit": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
+ },
+ "clip:clip_embers_valleyforge_hearth_glow": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）"
+ },
+ "clip:clip_lab_newyork1941_water_testing": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：Prelinger Archives「City Water Supply」1941（パブリックドメイン）"
+ },
+ "clip:clip_water_newyork1941_filter_plant_aerators": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：Prelinger Archives「City Water Supply」1941（パブリックドメイン）"
+ },
+ "clip:clip_street_paris1900_champs_elysees": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国議会図書館「Champs Elysees」1900年 エジソン社（パブリックドメイン）"
+ },
+ "clip:clip_street_newyork1903_broadway_union_square": {
+  "fps": 30,
+  "n": 630,
+  "credit": "映像：米国議会図書館「Broadway & Union Square, New York」1903年（パブリックドメイン）"
+ },
+ "clip:clip_daibutsu_kamakura1957_great_buddha": {
+  "fps": 30,
+  "n": 480,
+  "credit": "映像：米国国立公文書館「You in Japan」1957（パブリックドメイン）"
+ },
+ "clip:clip_smith_us1939_forge_anvil_sparks": {
+  "fps": 30,
+  "n": 540,
+  "credit": "映像：「The City」1939（インターネット・アーカイブ、パブリックドメイン）"
+ },
+ "clip:clip_forest_japan1946_hillside_sawing_tree": {
+  "fps": 30,
+  "n": 570,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_forest_japan1946_hillside_pines_logcart": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_todaiji_nara1959_daibutsuden": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_gold_1940_molten_pour_bead": {
+  "fps": 30,
+  "n": 1380,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_lab_us1952_microscope_particles": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：Prelinger Archives（パブリックドメイン）"
+ },
+ "clip:clip_fire_japan1941_bath_stove_flames": {
+  "fps": 30,
+  "n": 600,
+  "credit": "映像：Prelinger Archives（パブリックドメイン）"
+ },
+ "clip:clip_furnace_japan1946_firebox_row": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_pottery_1919_kiln_saggers": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_coast_japan1945_sea_cliffs": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
+ },
+ "clip:clip_monks_kyoto1946_chionin_procession": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_forest_nikko1959_valley_cedar_avenue": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_mountain_nikko1959_snow_lake": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_kochi1945_city_from_castle": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
+ },
+ "clip:clip_sea_inlandsea1946_boats": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館「Hiroshima Way Of Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_market_asakusa_1959": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_shop_kyoto1959_street_shops_lanterns": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kitchen_stove_pot": {
+  "fps": 30,
+  "n": 1110,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_drawknife_us1941_shaving_horse_froe": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）"
+ },
+ "clip:clip_house_kyoto1946_family_meal_tatami": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ }
+}

@@ -6,9 +6,9 @@
  "credits": [
   "地図　Natural Earth",
   "数値　林野庁・和歌山県の資料ほか（台本による）",
-  "写真・絵画・版画　ほか",
+  "写真・絵画・版画　Eishōsai Chōki, active 1789-1823, artist、Griffith & Griffith, publisher、Katsukawa, Shunshō, 1726-1793, artist、Katsushika Taito II「A woman from Ohara on horseback」、Keystone View Company, publisher、Ludwig Pfleger、Matsumura Goshun、Mizuno Toshikataほか",
   "　（パブリックドメイン・CC0）",
-  "映像　—",
+  "映像　Prelinger Archives「City Water Supply」1941、Prelinger Archives、「The City」1939（インターネット・アーカイブ）、プレリンガー・アーカイブス「Kentucky Pioneers」1941、プレリンガー・アーカイブ、米国国立公園局「Hopewell Furnace; A Place of Opportunity」、米国国立公園局「Valley Forge Yule Log」、米国国立公文書館「Geography of the Japanese Empire」1945、米国国立公文書館「Hiroshima Way Of Life」1946、米国国立公文書館「Japan Today」1959、米国国立公文書館「Japanese Industrial Life」1946、米国国立公文書館「Japanese Transportation & Equipment」1946、米国国立公文書館、米国国立公文書館（米陸軍航空軍撮影）、米国議会図書館「Broadway & Union Square, New York」1903年、米国議会図書館「Champs Elysees」1900年 エジソン社",
   "　（いずれもパブリックドメイン）",
   "　写真・映像は参考の資料で、台本が名指しする品や場所そのものではないものを含みます",
   "音声　VOICEVOX:青山龍星",
@@ -18,11 +18,23 @@
  ],
  "scenes": [
   {
-   "layout": "card",
-   "lines": [
-    "木を焼いただけの炭が",
-    "なぜ鐘のように鳴るのか"
-   ]
+   "layout": "photo",
+   "img": "ndl_seitan_1929_kilns_smoke_forest",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "木を焼いただけの炭が",
+    "title": "なぜ鐘のように鳴るのか"
+   },
+   "source": "画像：「製炭と築窯法（静岡県内務部 編、昭和4年［1929］）口絵写真「榛原郡五和村に於ける製炭事業の状況（其の一）」」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -78,27 +90,50 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "目を閉じて聞けば",
-    "鉄の棒を叩いたよう"
-   ]
+   "layout": "photo",
+   "img": "loc_japanese_blacksmith_1905",
+   "at": [
+    1200.0,
+    628.5,
+    0
+   ],
+   "span": [
+    2189,
+    1883
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "目を閉じて聞けば",
+    "title": "鉄の棒を叩いたよう"
+   },
+   "source": "写真：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "和歌山県",
-    "紀州備長炭"
-   ]
+   "layout": "photo",
+   "img": "aic_hiroshige_kii_wakanoura",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "和歌山県",
+    "title": "紀州備長炭"
+   },
+   "source": "画像：歌川広重「Kii Province: Wakanoura Bay (Kii, Wakano」・シカゴ美術館（CC0）"
   },
   {
    "layout": "map",
    "view": {
     "c": [
-     33.95,
+     34.0,
      135.6
     ],
-    "w": 3.2
+    "w": 4.5
    },
    "source": "出典：Natural Earth（地図データ、パブリックドメイン）",
    "places": [
@@ -117,7 +152,7 @@
       135.17
      ],
      "label": "和歌山",
-     "side": 1
+     "side": -1
     },
     {
      "at": [
@@ -125,7 +160,7 @@
       135.585
      ],
      "label": "高野山",
-     "side": -1
+     "side": 1
     }
    ],
    "note": "和歌山県　黒ではなく、白い炭と呼ばれる"
@@ -156,18 +191,27 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "ところがこの炭は",
-    "焼けば焼くほど固く締まる"
-   ]
+   "layout": "clip",
+   "clip": "clip_charcoal_hopewell_collier_hearth_smoke",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "ところがこの炭は",
+    "title": "焼けば焼くほど固く締まる"
+   },
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "割れた断面は",
     "磨いたような光沢さえ放つ"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_embers_valleyforge_hearth_glow",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -176,39 +220,75 @@
    "labels": []
   },
   {
-   "layout": "card",
-   "lines": [
-    "その名は",
-    "海を越えた"
-   ]
+   "layout": "clip",
+   "clip": "clip_street_paris1900_champs_elysees",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "その名は",
+    "title": "海を越えた"
+   },
+   "source": "映像：米国議会図書館「Champs Elysees」1900年 エジソン社（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "フランスのパリ",
-    "備長炭の名を掲げた料理店"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "ニューヨークの名高い店でも",
-    "この炭で焼く料理"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "遠い国の料理人が",
-    "日本の山奥で焼かれた炭の名を"
+   "layout": "photo",
+   "img": "loc_paris_restaurant_grand_veneur_1930",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "フランスのパリ",
+    "title": "備長炭の名を掲げた料理店"
+   },
+   "source": "写真：米国議会図書館（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_street_newyork1903_broadway_union_square",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "ニューヨークの名高い店でも",
+    "title": "この炭で焼く料理"
+   },
+   "source": "映像：米国議会図書館「Broadway & Union Square, New York」1903年（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_forest_japan1946_hillside_pines_logcart",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "遠い国の料理人が",
+    "title": "日本の山奥で焼かれた炭の名を"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
    "say": "遠い国の料理人が、にほんの山奥で焼かれた炭の名を口にしているのだ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "だが、わからないことがある。"
-   ]
+   "layout": "photo",
+   "img": "met_hiroshige_miidera_bell",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "title": "だが、わからないことがある"
+   },
+   "source": "画像：歌川広重・メトロポリタン美術館（CC0）"
   },
   {
    "layout": "binchotan",
@@ -223,27 +303,60 @@
    "lines": [
     "この技を完成させたのは",
     "誰だったのか"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_embers_valleyforge_hearth_glow",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "今回は",
-    "木が石のように変わる謎"
-   ]
+   "layout": "photo",
+   "img": "met_mori_kansai_charcoal_kiln_snow",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "今回は",
+    "title": "木が石のように変わる謎"
+   },
+   "source": "画像：Mori Kansai・メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "少し長い話になる。"
-   ]
+   "layout": "photo",
+   "img": "loc_nodate_no_dogu_1819",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "title": "少し長い話になる"
+   },
+   "source": "画像：Niwa, Tōkei, 1760-1822, artist・米国議会図書館（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "腰を据えて",
     "お聞きいただけると嬉しいです。"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_charcoal_hopewell_collier_hearth_smoke",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
   },
   {
    "layout": "comment",
@@ -254,14 +367,30 @@
    "layout": "chapter",
    "num": "01",
    "title": "白い炭と黒い炭",
-   "sub": "炭とは何か"
+   "sub": "炭とは何か",
+   "bg": {
+    "clip": "clip_embers_valleyforge_hearth_glow",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "まず",
-    "炭とは何か"
-   ]
+   "layout": "photo",
+   "img": "ndl_meibutsu_zue_ikeda_zumi_shop",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "まず",
+    "title": "炭とは何か"
+   },
+   "source": "画像：「日本山海名物図会 三「池田炭」（平瀬徹斎撰・長谷川光信画、宝暦4年［1754］初刊）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -355,18 +484,40 @@
    "cap": "黒炭は400〜700度ほど（林野庁の資料）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "柔らかくて火がつきやすい",
-    "茶の湯の炭にも"
-   ]
+   "layout": "photo",
+   "img": "met_kettle_brazier_furo",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "柔らかくて火がつきやすい",
+    "title": "茶の湯の炭にも"
+   },
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "昔の家の",
-    "火鉢やこたつにも"
-   ]
+   "layout": "photo",
+   "img": "met_harunobu_kotatsu",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "昔の家の",
+    "title": "火鉢やこたつにも"
+   },
+   "source": "画像：鈴木春信・メトロポリタン美術館（CC0）"
   },
   {
    "layout": "binchotan",
@@ -488,45 +639,99 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "もとは山に生えていた木",
-    "にわかには信じがたい数字"
-   ]
+   "layout": "photo",
+   "img": "loc_woodcutter_forest_1904",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "もとは山に生えていた木",
+    "title": "にわかには信じがたい数字"
+   },
+   "source": "画像：Underwood & Underwood, publisher・米国議会図書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "火のつき方も違う。"
-   ]
+   "layout": "photo",
+   "img": "met_inro_man_blowing_brazier",
+   "at": [
+    540.5,
+    323.5,
+    0
+   ],
+   "span": [
+    1059,
+    911
+   ],
+   "stamp": "参考",
+   "text": {
+    "title": "火のつき方も違う"
+   },
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "備長炭は",
-    "火がつきにくい"
-   ]
+   "layout": "clip",
+   "clip": "clip_embers_valleyforge_hearth_glow",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "備長炭は",
+    "title": "火がつきにくい"
+   },
+   "source": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "せっかちな人には",
-    "向かない炭である。"
-   ]
+   "layout": "photo",
+   "img": "aic_harunobu_maple_fire_sake",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "せっかちな人には",
+    "title": "向かない炭"
+   },
+   "source": "画像：鈴木春信・シカゴ美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "一度おこれば",
-    "安定した火が長く続く"
-   ]
+   "layout": "clip",
+   "clip": "clip_fire_japan1941_bath_stove_flames",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "一度おこれば",
+    "title": "安定した火が長く続く"
+   },
+   "source": "映像：Prelinger Archives（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "うなぎ屋や焼き鳥の職人",
-    "団扇1本で火加減を"
-   ]
+   "layout": "photo",
+   "img": "met_toshikata_eel_master",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "うなぎ屋や焼き鳥の職人",
+    "title": "団扇1本で火加減を"
+   },
+   "source": "画像：Mizuno Toshikata・メトロポリタン美術館（CC0）"
   },
   {
    "layout": "binchotan",
@@ -569,24 +774,52 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "店先で足を止めさせる",
-    "あの香ばしさ"
-   ]
+   "layout": "photo",
+   "img": "met_hiroshige_restaurant_kawachiro",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "店先で足を止めさせる",
+    "title": "あの香ばしさ"
+   },
+   "source": "画像：歌川広重・メトロポリタン美術館（CC0）"
   },
   {
    "layout": "chapter",
    "num": "02",
    "title": "大仏と炭焼き",
-   "sub": "炭の歴史"
+   "sub": "炭の歴史",
+   "bg": {
+    "clip": "clip_todaiji_nara1959_daibutsuden",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "日本人は",
-    "いつから炭を焼いてきたのか"
+   "layout": "photo",
+   "img": "si_freer_shokunin_caster_forge",
+   "at": [
+    1200.0,
+    732.0,
+    0
    ],
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "日本人は",
+    "title": "いつから炭を焼いてきたのか"
+   },
+   "source": "画像：スミソニアン協会（CC0）",
    "say": "にほん人は、いつから炭を焼いてきたのだろうか。"
   },
   {
@@ -638,18 +871,26 @@
    "note": "林野庁の解説より"
   },
   {
-   "layout": "card",
-   "lines": [
-    "鉄を溶かし、打ち直すには",
-    "ただの薪では火が足りない"
-   ]
+   "layout": "clip",
+   "clip": "clip_smith_us1939_forge_anvil_sparks",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "鉄を溶かし、打ち直すには",
+    "title": "ただの薪では火が足りない"
+   },
+   "source": "映像：「The City」1939（インターネット・アーカイブ、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "強く安定した火を求める気持ちが",
-    "炭焼きの技を育てた"
-   ]
+   "layout": "clip",
+   "clip": "clip_iron_hopewell_furnace_molten_pour",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "強く安定した火を求める気持ちが",
+    "title": "炭焼きの技を育てた"
+   },
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -747,11 +988,14 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "大仏の鋳造で",
-    "炭を焼く技も大きく進んだ"
-   ]
+   "layout": "clip",
+   "clip": "clip_todaiji_nara1959_daibutsuden",
+   "start": 0,
+   "text": {
+    "kicker": "大仏の鋳造で",
+    "title": "炭を焼く技も大きく進んだ"
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -801,24 +1045,51 @@
    "fmt": "bc"
   },
   {
-   "layout": "card",
-   "lines": [
-    "白い灰ばかりの火鉢は",
-    "みっともない（枕草子）"
-   ]
+   "layout": "photo",
+   "img": "aic_kiyonaga_sei_shonagon",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "白い灰ばかりの火鉢は",
+    "title": "みっともない（枕草子）"
+   },
+   "source": "画像：Torii Kiyonaga「Sei Shonagon and Her Companion, from an 」・シカゴ美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "学校で習ったかたも多いだろう"
-   ]
+   "layout": "photo",
+   "img": "aic_hokusai_reading_pillow_book",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "title": "学校で習ったかたも多いだろう"
+   },
+   "source": "画像：葛飾北斎「Young woman reading \"The Pillow Book (ma」・シカゴ美術館（CC0）"
   },
   {
    "layout": "card",
    "lines": [
     "では、備長炭は",
     "いつ生まれたのか"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_todaiji_nara1959_daibutsuden",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -865,10 +1136,10 @@
    "layout": "map",
    "view": {
     "c": [
-     33.95,
+     34.0,
      135.6
     ],
-    "w": 3.2
+    "w": 4.5
    },
    "source": "出典：Natural Earth（地図データ、パブリックドメイン）",
    "places": [
@@ -893,11 +1164,22 @@
    "note": "紀州・田辺　元禄のころの話"
   },
   {
-   "layout": "card",
-   "lines": [
-    "炭を扱った商人",
-    "備中屋長左衛門"
+   "layout": "photo",
+   "img": "ndl_meibutsu_zue_ikeda_zumi_bundling",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "炭を扱った商人",
+    "title": "備中屋長左衛門"
+   },
+   "source": "画像：「日本山海名物図会 三「池田炭」（平瀬徹斎撰・長谷川光信画、宝暦4年［1754］初刊）」・国立国会図書館デジタルコレクション（パブリックドメイン）",
    "say": "紀州の田辺で炭を扱っていた備中屋チョーザエモンという商人が、自分の名を縮めて炭の名にしたという。"
   },
   {
@@ -906,21 +1188,42 @@
     "備中屋の「備」",
     "長左衛門の「長」"
    ],
+   "bg": {
+    "clip": "clip_todaiji_nara1959_daibutsuden",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
    "say": "びっちゅうやの、び、と、チョーザエモンの、ちょう。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "人の名前が",
-    "炭の名になった"
-   ]
+   "layout": "photo",
+   "img": "met_hokkei_lobster_charcoal",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "人の名前が",
+    "title": "炭の名になった"
+   },
+   "source": "画像：魚屋北渓・メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
    "lines": [
     "ただし",
     "これも通説にとどまる"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_smith_us1939_forge_anvil_sparks",
+    "a": 0.34
+   },
+   "source": "映像：「The City」1939（インターネット・アーカイブ、パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -1008,18 +1311,42 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "誰が名をつけたのか",
-    "郷土の研究者の意見は分かれる"
-   ]
+   "layout": "photo",
+   "img": "ndl_kii_meisho_zue_bay_view",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "誰が名をつけたのか",
+    "title": "郷土の研究者の意見は分かれる"
+   },
+   "source": "画像：「紀伊国名所図会（初編 巻之二 海部郡）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "長左衛門は商人",
-    "窯を焼いた人ではない、という見方も"
+   "layout": "photo",
+   "img": "loc_hibachi_five_men_1772",
+   "at": [
+    1200.0,
+    439.0,
+    0
    ],
+   "span": [
+    1529,
+    1315
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "長左衛門は商人",
+    "title": "窯を焼いた人ではない、という見方も"
+   },
+   "source": "画像：Katsukawa, Shunshō, 1726-1793, artist・米国議会図書館（パブリックドメイン）",
    "say": "チョーザエモンは商人であって、自分で窯を焼いた人ではないという見方もある。"
   },
   {
@@ -1027,20 +1354,34 @@
    "lines": [
     "技を完成させた人の顔は",
     "見えてこない"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_smith_us1939_forge_anvil_sparks",
+    "a": 0.34
+   },
+   "source": "映像：「The City」1939（インターネット・アーカイブ、パブリックドメイン）"
   },
   {
    "layout": "chapter",
    "num": "03",
    "title": "煙を読む人々",
-   "sub": "備長炭の焼き方"
+   "sub": "備長炭の焼き方",
+   "bg": {
+    "clip": "clip_charcoal_hopewell_collier_hearth_smoke",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "備長炭は",
-    "どのように焼かれるのか"
-   ]
+   "layout": "clip",
+   "clip": "clip_furnace_japan1946_firebox_row",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "備長炭は",
+    "title": "どのように焼かれるのか"
+   },
+   "source": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
   },
   {
    "layout": "aizome",
@@ -1081,25 +1422,53 @@
    "dt": 0.22
   },
   {
-   "layout": "card",
-   "lines": [
-    "始まりは",
-    "山である"
-   ]
+   "layout": "clip",
+   "clip": "clip_forest_nikko1959_valley_cedar_avenue",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "始まりは",
+    "title": "山である"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "ウバメガシ",
-    "海に近い岩山に育つ木"
-   ]
+   "layout": "photo",
+   "img": "ndl_kii_meisho_zue_rocky_coast_hill",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "ウバメガシ",
+    "title": "海に近い岩山に育つ木"
+   },
+   "source": "画像：「紀伊国名所図会（初編 巻之二 海部郡）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "炭に使える太さまで",
-    "20年から30年"
-   ]
+   "layout": "photo",
+   "img": "aic_hiroshige2_kumano_iwatake",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "炭に使える太さまで",
+    "title": "20年から30年"
+   },
+   "source": "画像：歌川広重 II (Shigenobu)「Mushroom Gathering at Kumano in Kii Prov」・シカゴ美術館（CC0）"
   },
   {
    "layout": "binchotan",
@@ -1124,11 +1493,15 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "1本ずつ",
-    "手で行う仕事"
-   ]
+   "layout": "clip",
+   "clip": "clip_drawknife_us1941_shaving_horse_froe",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "1本ずつ",
+    "title": "手で行う仕事"
+   },
+   "source": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1140,12 +1513,22 @@
    "sub": ""
   },
   {
-   "layout": "binchotan",
-   "mode": "kiln",
-   "kicker": "炭窯の断面（模式図）",
-   "stage": "load",
-   "labels": [],
-   "cont": true
+   "layout": "photo",
+   "img": "ndl_nishimuro_1923_kiln_packed_wood",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "前の炭を出したばかりの熱い窯へ",
+    "title": "木を立てて並べる（大正12年の図）"
+   },
+   "source": "画像：「西牟婁郡の林業 附・林野法規（和歌山県山林会西牟婁郡委員部 編、大正12年［1923］）「第二図 窯甲ヲ築造スル準備トシテ炭材ヲ詰込ミ骨木ヲ架シタル構造」」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1154,8 +1537,7 @@
    "stage": "load",
    "labels": [],
    "cap": "人が中に入れる熱さではない",
-   "sub": "",
-   "cont": true
+   "sub": ""
   },
   {
    "layout": "binchotan",
@@ -1184,11 +1566,15 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "ここから何日も",
-    "職人は煙とにらみ合う"
-   ]
+   "layout": "clip",
+   "clip": "clip_charcoal_hopewell_collier_hearth_smoke",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "ここから何日も",
+    "title": "職人は煙とにらみ合う"
+   },
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1239,11 +1625,22 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "急げば",
-    "炭が割れてしまう"
-   ]
+   "layout": "photo",
+   "img": "ndl_nishimuro_1923_kiln_nerashi_vents",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "急げば",
+    "title": "炭が割れてしまう"
+   },
+   "source": "画像：「西牟婁郡の林業 附・林野法規（和歌山県山林会西牟婁郡委員部 編、大正12年［1923］）「第七図 冴シ時ニ於ケル嵐穴ノ順序ヲ示ス」」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -1251,14 +1648,23 @@
     "慎重になりすぎれば",
     "締まらない"
    ],
+   "bg": {
+    "clip": "clip_charcoal_hopewell_collier_hearth_smoke",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）",
    "say": "慎重になりすぎればしまらない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "徹夜になることも",
-    "珍しくない"
-   ]
+   "layout": "clip",
+   "clip": "clip_furnace_japan1946_firebox_row",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "徹夜になることも",
+    "title": "珍しくない"
+   },
+   "source": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1268,10 +1674,14 @@
    "labels": []
   },
   {
-   "layout": "card",
-   "lines": [
-    "熱気が顔を焼く"
-   ]
+   "layout": "clip",
+   "clip": "clip_iron_hopewell_furnace_molten_pour",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "熱気が顔を焼く"
+   },
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1310,18 +1720,34 @@
    "sub": "ようやく1つの窯が終わる"
   },
   {
-   "layout": "card",
-   "lines": [
-    "焼けた炭は",
-    "1本ずつ選り分けられる"
-   ]
+   "layout": "photo",
+   "img": "ndl_nishimuro_1923_charcoal_tools",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "焼けた炭は",
+    "title": "1本ずつ選り分けられる"
+   },
+   "source": "画像：「西牟婁郡の林業 附・林野法規（和歌山県山林会西牟婁郡委員部 編、大正12年［1923］）「第八図 製炭用具」」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "太さ、長さ",
     "丸いか、割れているか"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_charcoal_hopewell_collier_hearth_smoke",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1599,25 +2025,45 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "失敗に気づくのは",
-    "10日後に窯を開けたとき"
-   ]
+   "layout": "photo",
+   "img": "ndl_nishimuro_1923_kiln_plan",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "失敗に気づくのは",
+    "title": "10日後に窯を開けたとき"
+   },
+   "source": "画像：「西牟婁郡の林業 附・林野法規（和歌山県山林会西牟婁郡委員部 編、大正12年［1923］）「第二図 炭竈構造」」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "これだけの手順を",
     "たった1人が一代で思いつけるか"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_furnace_japan1946_firebox_row",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "現代の科学は",
-    "窯の中で起きていることを"
-   ]
+   "layout": "clip",
+   "clip": "clip_lab_newyork1941_water_testing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "現代の科学は",
+    "title": "窯の中で起きていることを"
+   },
+   "source": "映像：Prelinger Archives「City Water Supply」1941（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1662,18 +2108,35 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "断面に刻まれた",
-    "生きていたころの木の姿"
-   ]
+   "layout": "photo",
+   "img": "ia_hooke_micrographia_cork_cells",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "断面に刻まれた",
+    "title": "生きていたころの木の姿"
+   },
+   "source": "画像：ロバート・フック『ミクログラフィア』（1665年）・Internet Archive / Smithsonian Libraries（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "もう1つ",
     "目に見えない変化がある"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_furnace_japan1946_firebox_row",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1706,7 +2169,7 @@
    "layout": "binchotan",
    "mode": "temp",
    "kicker": "炭を焼く温度（目安）",
-   "hi": "both",
+   "hi": "none",
    "labels": [],
    "marks": [
     [
@@ -1717,7 +2180,8 @@
      1000,
      "さらによく通す"
     ]
-   ]
+   ],
+   "cap": "焼く温度が高いほど、電気をよく通す"
   },
   {
    "layout": "binchotan",
@@ -1729,11 +2193,22 @@
    "tag": "焼き加減を、電気の流れ方でも測れる"
   },
   {
-   "layout": "card",
-   "lines": [
-    "水の匂いを取る",
-    "ご飯を炊く釜にも"
-   ]
+   "layout": "photo",
+   "img": "loc_japanese_kitchen_1900",
+   "at": [
+    1200.0,
+    629.5,
+    0
+   ],
+   "span": [
+    2193,
+    1886
+   ],
+   "text": {
+    "kicker": "水の匂いを取る",
+    "title": "ご飯を炊く釜にも"
+   },
+   "source": "写真：Griffith & Griffith, publisher・米国議会図書館（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1743,12 +2218,22 @@
    "court": true
   },
   {
-   "layout": "binchotan",
-   "mode": "pores",
-   "kicker": "炭の中の穴（模式図）",
-   "labels": [],
-   "cap": "硬い姿の中に、広い空間が隠れている",
-   "cont": true
+   "layout": "photo",
+   "img": "ia_hooke_micrographia_charcoal_pores",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "硬く締まった姿の中に",
+    "title": "目に見えない広い空間（1665年の顕微鏡図）"
+   },
+   "source": "画像：ロバート・フック『ミクログラフィア』（1665年）・Internet Archive / Smithsonian Libraries（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1780,18 +2265,34 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "叩いて選ぶ習わしは",
-    "理にかなっていた"
-   ]
+   "layout": "photo",
+   "img": "ndl_meibutsu_zue_ikeda_zumi_bundling",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "叩いて選ぶ習わしは",
+    "title": "理にかなっていた"
+   },
+   "source": "画像：「日本山海名物図会 三「池田炭」（平瀬徹斎撰・長谷川光信画、宝暦4年［1754］初刊）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "何がこの炭を",
     "ここまで硬くしたのか"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_forest_japan1946_hillside_sawing_tree",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -1819,7 +2320,12 @@
    "layout": "chapter",
    "num": "04",
    "title": "海辺の硬い木",
-   "sub": "説 1"
+   "sub": "説 1",
+   "bg": {
+    "clip": "clip_coast_japan1945_sea_cliffs",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -1847,11 +2353,23 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "潮風の吹く",
-    "痩せた岩場に根を張る"
-   ]
+   "layout": "photo",
+   "img": "ndl_kii_meisho_zue_coastal_hills",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "潮風の吹く",
+    "title": "痩せた岩場に根を張る"
+   },
+   "source": "画像：「紀伊国名所図会（初編 巻之二 海部郡）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1867,7 +2385,12 @@
     "水に沈むほど",
     "重い木だともいわれる"
    ],
-   "kicker": "説 1 · 海辺の硬い木"
+   "bg": {
+    "clip": "clip_coast_japan1945_sea_cliffs",
+    "a": 0.34
+   },
+   "kicker": "説 1 · 海辺の硬い木",
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1883,26 +2406,51 @@
     "硬い炭は",
     "硬い木から生まれる"
    ],
-   "kicker": "説 1 · 海辺の硬い木"
+   "bg": {
+    "clip": "clip_coast_japan1945_sea_cliffs",
+    "a": 0.34
+   },
+   "kicker": "説 1 · 海辺の硬い木",
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "海を見下ろす急な斜面"
-   ]
+   "layout": "clip",
+   "clip": "clip_coast_japan1945_sea_cliffs",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "海を見下ろす急な斜面"
+   },
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "祖父が斧を止め",
-    "孫に1本の木を指さして見せる"
-   ]
+   "layout": "clip",
+   "clip": "clip_forest_japan1946_hillside_sawing_tree",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "祖父が斧を止め",
+    "title": "孫に1本の木を指さして見せる"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "「お前が生まれてからの年月では足りん」"
-   ]
+   "layout": "photo",
+   "img": "ndl_seitan_1929_kiln_logs_smoke",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "title": "「お前が生まれてからの年月では足りん」"
+   },
+   "source": "画像：「製炭と築窯法（静岡県内務部 編、昭和4年［1929］）口絵写真「榛原郡五和村に於ける製炭事業と原木集材の状況」」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1914,17 +2462,33 @@
    "sub": ""
   },
   {
-   "layout": "card",
-   "lines": [
-    "曲がった幹の",
-    "冷たさと重さ"
-   ]
+   "layout": "photo",
+   "img": "met_goshun_woodcutters",
+   "at": [
+    1200.0,
+    574.0,
+    0
+   ],
+   "span": [
+    2000,
+    1720
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "曲がった幹の",
+    "title": "冷たさと重さ"
+   },
+   "source": "画像：Matsumura Goshun・メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "いつかこの木を切るのは、自分かもしれない"
-   ]
+   "layout": "clip",
+   "clip": "clip_forest_nikko1959_valley_cedar_avenue",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "いつかこの木を切るのは、自分かもしれない"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -1954,11 +2518,23 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "ウバメガシの名は",
-    "葉の形が馬の目に似ているから？"
-   ]
+   "layout": "photo",
+   "img": "met_pfleger_oak_study",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "ウバメガシの名は",
+    "title": "葉の形が馬の目に似ているから？"
+   },
+   "source": "画像：Ludwig Pfleger・メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
@@ -1966,14 +2542,30 @@
     "炭の等級にも",
     "「馬目」という呼び名"
    ],
+   "bg": {
+    "clip": "clip_forest_japan1946_hillside_pines_logcart",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
    "say": "炭の等級にもうばめという呼び名があり、ほかのカシの炭と分けて扱われてきた。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "木の違いは",
-    "昔から大切な目印"
-   ]
+   "layout": "photo",
+   "img": "met_charcoal_basket",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "木の違いは",
+    "title": "昔から大切な目印"
+   },
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
@@ -1981,14 +2573,31 @@
     "だが、この説にも",
     "弱点がある"
    ],
-   "kicker": "説 1 · 海辺の硬い木"
+   "bg": {
+    "clip": "clip_forest_japan1946_hillside_pines_logcart",
+    "a": 0.34
+   },
+   "kicker": "説 1 · 海辺の硬い木",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "ウバメガシのほかに",
-    "アラカシなどのカシの木も"
-   ]
+   "layout": "photo",
+   "img": "met_pfleger_oak_study",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "ウバメガシのほかに",
+    "title": "アラカシなどのカシの木も"
+   },
+   "source": "画像：Ludwig Pfleger・メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
@@ -1996,27 +2605,53 @@
     "和歌山県の試験",
     "カシの白炭も、同じくらいよく燃える"
    ],
-   "kicker": "説 1 · 海辺の硬い木"
+   "bg": {
+    "clip": "clip_forest_nikko1959_valley_cedar_avenue",
+    "a": 0.34
+   },
+   "kicker": "説 1 · 海辺の硬い木",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "良い木は",
-    "大きな助けになる"
-   ]
+   "layout": "photo",
+   "img": "met_sencha_charcoal_basket",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "良い木は",
+    "title": "大きな助けになる"
+   },
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
    "lines": [
     "木だけですべてが",
     "決まるわけではなさそうだ"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_forest_nikko1959_valley_cedar_avenue",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chapter",
    "num": "05",
    "title": "ねらしの炎",
-   "sub": "説 2"
+   "sub": "説 2",
+   "bg": {
+    "clip": "clip_iron_hopewell_furnace_molten_pour",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -2085,18 +2720,34 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "最後の炎で",
-    "炭を鍛え直す"
-   ]
+   "layout": "clip",
+   "clip": "clip_smith_us1939_forge_anvil_sparks",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "最後の炎で",
+    "title": "炭を鍛え直す"
+   },
+   "source": "映像：「The City」1939（インターネット・アーカイブ、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "鉄を打つ",
-    "鍛冶の仕事に似ている"
-   ]
+   "layout": "photo",
+   "img": "ndl_shokunin_utaawase_kaji_1657",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "鉄を打つ",
+    "title": "鍛冶の仕事に似ている"
+   },
+   "source": "画像：東坊城和長 書||土佐光信 画・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "bars",
@@ -2115,21 +2766,35 @@
      "hi": false
     }
    ],
-   "max": 100
+   "bg": {
+    "clip": "clip_iron_hopewell_furnace_molten_pour",
+    "a": 0.34
+   },
+   "max": 150,
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "混じりけが少ないから",
-    "煙も少なく、炎も上がりにくい"
-   ]
+   "layout": "clip",
+   "clip": "clip_embers_valleyforge_hearth_glow",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "混じりけが少ないから",
+    "title": "煙も少なく、炎も上がりにくい"
+   },
+   "source": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "静かに赤く燃え続ける姿は",
-    "激しい炎をくぐり抜けた炭だから"
-   ]
+   "layout": "clip",
+   "clip": "clip_embers_valleyforge_hearth_glow",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "静かに赤く燃え続ける姿は",
+    "title": "激しい炎をくぐり抜けた炭だから"
+   },
+   "source": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）",
+   "cont": true
   },
   {
    "layout": "binchotan",
@@ -2192,10 +2857,14 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "真夜中の窯の前"
-   ]
+   "layout": "clip",
+   "clip": "clip_embers_valleyforge_hearth_glow",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "真夜中の窯の前"
+   },
+   "source": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -2228,11 +2897,15 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "東の空が白むころ",
-    "炭は向こうが透けるような色に"
-   ]
+   "layout": "clip",
+   "clip": "clip_gold_1940_molten_pour_bead",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "東の空が白むころ",
+    "title": "炭は向こうが透けるような色に"
+   },
+   "source": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -2240,21 +2913,50 @@
     "だが、この説にも",
     "弱点がある"
    ],
-   "kicker": "説 2 · ねらしの炎"
+   "bg": {
+    "clip": "clip_iron_hopewell_furnace_molten_pour",
+    "a": 0.34
+   },
+   "kicker": "説 2 · ねらしの炎",
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "ねらしは",
-    "備長炭だけの技ではない"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "白炭は日本の各地で",
-    "空気を送って仕上げるのはどこも同じ"
+   "layout": "photo",
+   "img": "met_mori_kansai_charcoal_kiln_snow",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "ねらしは",
+    "title": "備長炭だけの技ではない"
+   },
+   "source": "画像：Mori Kansai・メトロポリタン美術館（CC0）"
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_kochi_1922_charcoal_kiln_smoke",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "白炭は日本の各地で",
+    "title": "空気を送って仕上げるのはどこも同じ"
+   },
+   "source": "画像：「高知大林区署写真帖「炭竈天井叩キ」（大正11年［1922］）」・国立国会図書館デジタルコレクション（パブリックドメイン）",
    "say": "白炭はにほんの各地で焼かれてきたし、空気を送って仕上げるのはどこも同じである。"
   },
   {
@@ -2271,27 +2973,47 @@
     "上げすぎると",
     "今度は火がつきにくくなる"
    ],
-   "kicker": "説 2 · ねらしの炎"
+   "bg": {
+    "clip": "clip_embers_valleyforge_hearth_glow",
+    "a": 0.34
+   },
+   "kicker": "説 2 · ねらしの炎",
+   "source": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "なぜ紀州の炭が",
     "最高級と呼ばれるようになったのか"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_embers_valleyforge_hearth_glow",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "火の話だけでは",
     "答えきれない"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_gold_1940_molten_pour_bead",
+    "a": 0.34
+   },
+   "source": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
   },
   {
    "layout": "chapter",
    "num": "06",
    "title": "海を渡った窯",
-   "sub": "説 3"
+   "sub": "説 3",
+   "bg": {
+    "clip": "clip_monks_kyoto1946_chionin_procession",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -2383,11 +3105,22 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "弘法大師",
-    "空海"
-   ]
+   "layout": "photo",
+   "img": "aic_kobo_daishi_portrait",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "弘法大師",
+    "title": "空海"
+   },
+   "source": "画像：シカゴ美術館（CC0）"
   },
   {
    "layout": "map",
@@ -2454,25 +3187,59 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "空海が開いた高野山",
-    "まさに紀州にある"
-   ]
+   "layout": "photo",
+   "img": "ndl_kii_meisho_zue_koyasan_panorama",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "空海が開いた高野山",
+    "title": "まさに紀州にある"
+   },
+   "source": "画像：「紀伊国名所図会（三編 巻之四上 高野山）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "山深い寺で冬を越すには",
-    "煙の少ない良い炭が"
-   ]
+   "layout": "photo",
+   "img": "ndl_kii_meisho_zue_koyasan_temples",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "山深い寺で冬を越すには",
+    "title": "煙の少ない良い炭が"
+   },
+   "source": "画像：「紀伊国名所図会（三編 巻之四上 高野山）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "窯を造る材料にも",
-    "恵まれていた"
-   ]
+   "layout": "photo",
+   "img": "ndl_kii_meisho_zue_bay_view",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "窯を造る材料にも",
+    "title": "恵まれていた"
+   },
+   "source": "画像：「紀伊国名所図会（初編 巻之二 海部郡）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -2485,27 +3252,49 @@
    "sub": "普通の土や石は崩れてしまう"
   },
   {
-   "layout": "card",
-   "lines": [
-    "紀州の山には",
-    "熱に耐える赤土と石"
-   ]
+   "layout": "photo",
+   "img": "aic_hiroshige_kii_koya_tamagawa",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "紀州の山には",
+    "title": "熱に耐える赤土と石"
+   },
+   "source": "画像：歌川広重「The Koya Jewel River in Kii Province (Ki」・シカゴ美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "備長炭は",
-    "紀州の風土から生まれる"
-   ]
+   "layout": "photo",
+   "img": "aic_hiroshige2_kishu_kata_bay",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "備長炭は",
+    "title": "紀州の風土から生まれる"
+   },
+   "source": "画像：歌川広重 II (Shigenobu)「Actual View of Kata Bay, Kishu Province 」・シカゴ美術館（CC0）"
   },
   {
    "layout": "map",
    "view": {
     "c": [
-     33.95,
+     34.0,
      135.6
     ],
-    "w": 3.2
+    "w": 4.5
    },
    "source": "出典：Natural Earth（地図データ、パブリックドメイン）",
    "places": [
@@ -2539,16 +3328,32 @@
    "say": "古くからくまのずみと呼ばれた良質な炭もあり、この地が炭どころだったことは確かである。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "雪の舞う山道"
-   ]
+   "layout": "clip",
+   "clip": "clip_mountain_nikko1959_snow_lake",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "雪の舞う山道"
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "炭を背負った男が、寺へ"
-   ]
+   "layout": "photo",
+   "img": "aic_taito_ohara_horse",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "title": "炭を背負った男が、寺へ"
+   },
+   "source": "画像：Katsushika Taito II「A woman from Ohara on horseback」・シカゴ美術館（CC0）"
   },
   {
    "layout": "binchotan",
@@ -2568,30 +3373,64 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "「どうやって焼くのか」"
-   ]
+   "layout": "photo",
+   "img": "cma_hiroshige_kiso_triptych",
+   "at": [
+    1200.0,
+    599.5,
+    0
+   ],
+   "span": [
+    2088,
+    1796
+   ],
+   "stamp": "参考",
+   "text": {
+    "title": "「どうやって焼くのか」"
+   },
+   "source": "画像：歌川広重・クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "男は笑って首を振った"
-   ]
+   "layout": "photo",
+   "img": "met_toyokuni_ohara_woodseller",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "title": "男は笑って首を振った"
+   },
+   "source": "画像：歌川豊国 I・メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
    "lines": [
     "「口で言うて",
     "伝わるもんやない」"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_monks_kyoto1946_chionin_procession",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "「窯のそばに",
     "来てもらわんと」"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_monks_kyoto1946_chionin_procession",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -2599,7 +3438,12 @@
     "だが、この説にも",
     "弱点がある"
    ],
-   "kicker": "説 3 · 海を渡った窯"
+   "bg": {
+    "clip": "clip_mountain_nikko1959_snow_lake",
+    "a": 0.34
+   },
+   "kicker": "説 3 · 海を渡った窯",
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -2607,7 +3451,12 @@
     "空海が炭焼きを伝えた話は",
     "あくまで伝承"
    ],
-   "kicker": "説 3 · 海を渡った窯"
+   "bg": {
+    "clip": "clip_mountain_nikko1959_snow_lake",
+    "a": 0.34
+   },
+   "kicker": "説 3 · 海を渡った窯",
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -2615,14 +3464,23 @@
     "確かめられる記録は",
     "見つかっていない"
    ],
-   "kicker": "説 3 · 海を渡った窯"
+   "bg": {
+    "clip": "clip_forest_nikko1959_valley_cedar_avenue",
+    "a": 0.34
+   },
+   "kicker": "説 3 · 海を渡った窯",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "名高い僧に結びつける話は",
-    "日本の各地に残る"
-   ],
+   "layout": "clip",
+   "clip": "clip_monks_kyoto1946_chionin_procession",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "名高い僧に結びつける話は",
+    "title": "日本の各地に残る"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "すばらしい技の始まりを名高い僧に結びつける話は、にほんの各地に残っている。"
   },
   {
@@ -2630,7 +3488,12 @@
    "lines": [
     "窯の土や石が",
     "炭の質をどこまで左右するのか"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_forest_nikko1959_valley_cedar_avenue",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -2663,7 +3526,12 @@
    "layout": "chapter",
    "num": "07",
    "title": "江戸が求めた火",
-   "sub": "説 4"
+   "sub": "説 4",
+   "bg": {
+    "clip": "clip_sea_inlandsea1946_boats",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館「Hiroshima Way Of Life」1946（パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -2691,11 +3559,15 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "江戸という大きな町が",
-    "この炭を育てた"
-   ]
+   "layout": "clip",
+   "clip": "clip_market_asakusa_1959",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "江戸という大きな町が",
+    "title": "この炭を育てた"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "map",
@@ -2762,25 +3634,44 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "藩にとっては",
-    "現金を得る頼みの綱"
-   ]
+   "layout": "clip",
+   "clip": "clip_sea_inlandsea1946_boats",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "藩にとっては",
+    "title": "現金を得る頼みの綱"
+   },
+   "source": "映像：米国国立公文書館「Hiroshima Way Of Life」1946（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "質が悪ければ",
-    "売れない"
-   ]
+   "layout": "photo",
+   "img": "met_charcoal_basket_2",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "質が悪ければ",
+    "title": "売れない"
+   },
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "藩は炭焼きを励まし",
-    "腕のよい職人が競い合う"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_1919_kiln_saggers",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "藩は炭焼きを励まし",
+    "title": "腕のよい職人が競い合う"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -2788,28 +3679,60 @@
     "林野庁の資料",
     "最高の白炭を焼く技が確立された"
    ],
-   "kicker": "説 4 · 江戸が求めた火"
+   "bg": {
+    "clip": "clip_sea_inlandsea1946_boats",
+    "a": 0.34
+   },
+   "kicker": "説 4 · 江戸が求めた火",
+   "source": "映像：米国国立公文書館「Hiroshima Way Of Life」1946（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "江戸の町には",
-    "火の良し悪しに厳しい人々"
-   ]
+   "layout": "photo",
+   "img": "met_hiroshige_restaurant_yaozen",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "江戸の町には",
+    "title": "火の良し悪しに厳しい人々"
+   },
+   "source": "画像：歌川広重・メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "料理屋は味を競い",
-    "客の舌は肥えていく"
-   ]
+   "layout": "photo",
+   "img": "met_hiroshige_restaurant_kawachiya",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "料理屋は味を競い",
+    "title": "客の舌は肥えていく"
+   },
+   "source": "画像：歌川広重・メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
    "lines": [
     "火持ちがよく、煙の少ない炭なら",
     "多少高くても買う店が"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_sea_inlandsea1946_boats",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Hiroshima Way Of Life」1946（パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -2854,18 +3777,33 @@
    "say": "元禄のころ、チョーザエモンが日本橋へ送った炭は大きな評判を呼んだと伝えられている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "日本橋の河岸"
+   "layout": "photo",
+   "img": "met_hokusai_edo_nihonbashi",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "title": "日本橋の河岸"
+   },
+   "source": "画像：葛飾北斎・メトロポリタン美術館（CC0）",
    "say": "日本橋のかしをのぞいてみよう。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "船から下ろされた俵",
-    "炭を2本抜き取る"
-   ]
+   "layout": "clip",
+   "clip": "clip_bales_kobe1946_tawara_unloading",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "船から下ろされた俵",
+    "title": "炭を2本抜き取る"
+   },
+   "source": "映像：米国国立公文書館「Japanese Transportation & Equipment」1946（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -2886,28 +3824,60 @@
    "say": "耳のそばで軽く打ち合わせると、かしのざわめきの中に高い音がひとつとおった。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "周りの男たちが振り返る"
-   ]
+   "layout": "photo",
+   "img": "met_eisen_nihonbashi_seiran",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "title": "周りの男たちが振り返る"
+   },
+   "source": "画像：渓斎英泉・メトロポリタン美術館（CC0）"
   },
   {
    "layout": "card",
    "lines": [
     "「どこの炭だ」"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_market_asakusa_1959",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "「紀州の、備長や」"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_market_asakusa_1959",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "船頭が胸を張って答えた"
-   ]
+   "layout": "photo",
+   "img": "aic_hiroshige_nihonbashi_snow_kura",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "title": "船頭が胸を張って答えた"
+   },
+   "source": "画像：歌川広重「Clear Weather After Snow at Nihon Bridge」・シカゴ美術館（CC0）"
   },
   {
    "layout": "binchotan",
@@ -2927,18 +3897,40 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "長く安定した火を求める客",
-    "手間のかかる白炭に高い値"
-   ]
+   "layout": "photo",
+   "img": "met_shuko_eels",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "長く安定した火を求める客",
+    "title": "手間のかかる白炭に高い値"
+   },
+   "source": "画像：Seki Shūkō・メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "難しい炭を焼き続けるには",
-    "値打ちをわかる人が必要"
-   ]
+   "layout": "photo",
+   "img": "loc_tea_ceremony_print",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "難しい炭を焼き続けるには",
+    "title": "値打ちをわかる人が必要"
+   },
+   "source": "画像：米国議会図書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -2946,7 +3938,12 @@
     "だが、この説にも",
     "弱点がある"
    ],
-   "kicker": "説 4 · 江戸が求めた火"
+   "bg": {
+    "clip": "clip_bales_kobe1946_tawara_unloading",
+    "a": 0.34
+   },
+   "kicker": "説 4 · 江戸が求めた火",
+   "source": "映像：米国国立公文書館「Japanese Transportation & Equipment」1946（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -2954,7 +3951,12 @@
     "評判が広まった理由は",
     "よくわかる"
    ],
-   "kicker": "説 4 · 江戸が求めた火"
+   "bg": {
+    "clip": "clip_bales_kobe1946_tawara_unloading",
+    "a": 0.34
+   },
+   "kicker": "説 4 · 江戸が求めた火",
+   "source": "映像：米国国立公文書館「Japanese Transportation & Equipment」1946（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -2962,14 +3964,24 @@
     "売れる前にまず",
     "鳴るほど硬い炭が焼けていなければ"
    ],
-   "kicker": "説 4 · 江戸が求めた火"
+   "bg": {
+    "clip": "clip_shop_kyoto1959_street_shops_lanterns",
+    "a": 0.34
+   },
+   "kicker": "説 4 · 江戸が求めた火",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "欲しがったから生まれたのか",
     "生まれたから欲しがられたのか"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_shop_kyoto1959_street_shops_lanterns",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -3016,7 +4028,12 @@
    "layout": "chapter",
    "num": "08",
    "title": "決着はついていない",
-   "sub": "4つの説"
+   "sub": "4つの説",
+   "bg": {
+    "clip": "clip_forest_japan1946_hillside_pines_logcart",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -3198,32 +4215,63 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "炭焼きは",
-    "記録を残しにくい仕事"
-   ]
+   "layout": "clip",
+   "clip": "clip_forest_japan1946_hillside_pines_logcart",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "炭焼きは",
+    "title": "記録を残しにくい仕事"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "窯は山の奥",
-    "焼けた炭は使えば消える"
-   ]
+   "layout": "clip",
+   "clip": "clip_forest_japan1946_hillside_sawing_tree",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "窯は山の奥",
+    "title": "焼けた炭は使えば消える"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "失敗した炭も、工夫した窯も",
-    "やがて土に戻る"
-   ]
+   "layout": "photo",
+   "img": "met_chikuun_charcoal_kiln_snow",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "失敗した炭も、工夫した窯も",
+    "title": "やがて土に戻る"
+   },
+   "source": "画像：Yamamoto Chikuun・メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "器や布なら、古い品を比べられる",
-    "火に消える物の歴史は、たどりにくい"
-   ]
+   "layout": "photo",
+   "img": "cma_seifu_brazier_coins",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "器や布なら、古い品を比べられる",
+    "title": "火に消える物の歴史は、たどりにくい"
+   },
+   "source": "画像：Seifū Yohei III・クリーブランド美術館（CC0）"
   },
   {
    "layout": "binchotan",
@@ -3235,45 +4283,79 @@
    "say": "備長炭の始まりが見えないのは、その役目をきちんと果たしてきたあかしでもあるのだ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "技を完成させた人の名は",
-    "どこにも残っていない"
-   ]
+   "layout": "photo",
+   "img": "met_kiyomitsu_dojoji_bell",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "技を完成させた人の名は",
+    "title": "どこにも残っていない"
+   },
+   "source": "画像：Torii Kiyomitsu・メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "窯の前で",
-    "煙を読み続けた誰かがいた"
-   ]
+   "layout": "clip",
+   "clip": "clip_charcoal_hopewell_collier_hearth_smoke",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "窯の前で",
+    "title": "煙を読み続けた誰かがいた"
+   },
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "諸説あり",
     "まだ解明されていない"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_forest_japan1946_hillside_pines_logcart",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "これが今",
     "誠実に言えることの全て"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_forest_japan1946_hillside_pines_logcart",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
    "layout": "chapter",
    "num": "09",
    "title": "山を残して焼く",
-   "sub": "いまの備長炭"
+   "sub": "いまの備長炭",
+   "bg": {
+    "clip": "clip_forest_nikko1959_valley_cedar_avenue",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "備長炭の技は",
-    "今も和歌山の山で"
-   ]
+   "layout": "clip",
+   "clip": "clip_forest_japan1946_hillside_pines_logcart",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "備長炭の技は",
+    "title": "今も和歌山の山で"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -3326,7 +4408,12 @@
      "hi": true
     }
    ],
-   "max": 1200
+   "bg": {
+    "clip": "clip_forest_nikko1959_valley_cedar_avenue",
+    "a": 0.34
+   },
+   "max": 1200,
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -3338,11 +4425,14 @@
    "sub": "江戸のころから大きくは変わらない"
   },
   {
-   "layout": "card",
-   "lines": [
-    "技は山を越えて",
-    "伝わりもした"
-   ]
+   "layout": "clip",
+   "clip": "clip_kochi1945_city_from_castle",
+   "start": 0,
+   "text": {
+    "kicker": "技は山を越えて",
+    "title": "伝わりもした"
+   },
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
   },
   {
    "layout": "map",
@@ -3437,25 +4527,45 @@
    "fmt": "year"
   },
   {
-   "layout": "card",
-   "lines": [
-    "巡礼の道が",
-    "炭の道にも"
-   ]
+   "layout": "photo",
+   "img": "loc_japanese_pilgrims_1904",
+   "at": [
+    1200.0,
+    628.5,
+    0
+   ],
+   "span": [
+    2189,
+    1883
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "巡礼の道が",
+    "title": "炭の道にも"
+   },
+   "source": "写真：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "しかし",
-    "行く手は平らではない"
-   ]
+   "layout": "clip",
+   "clip": "clip_kitchen_stove_pot",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "しかし",
+    "title": "行く手は平らではない"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "電気やガスが広まった昭和30年代",
-    "炭を使う家は急に減った"
-   ]
+   "layout": "clip",
+   "clip": "clip_shop_kyoto1959_street_shops_lanterns",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "電気やガスが広まった昭和30年代",
+    "title": "炭を使う家は急に減った"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "bars",
@@ -3474,13 +4584,30 @@
      "hi": true
     }
    ],
-   "max": 120
+   "bg": {
+    "clip": "clip_forest_nikko1959_valley_cedar_avenue",
+    "a": 0.34
+   },
+   "max": 120,
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "原木のウバメガシも減っている"
-   ]
+   "layout": "photo",
+   "img": "aic_hiroshige2_kumano_iwatake",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "title": "原木のウバメガシも減っている"
+   },
+   "source": "画像：歌川広重 II (Shigenobu)「Mushroom Gathering at Kumano in Kii Prov」・シカゴ美術館（CC0）"
   },
   {
    "layout": "binchotan",
@@ -3501,48 +4628,78 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "昔の知恵をもう一度",
-    "炭焼き職人に向けた山づくりの研修"
-   ]
+   "layout": "photo",
+   "img": "ndl_seitan_1929_kilns_smoke_forest",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "昔の知恵をもう一度",
+    "title": "炭焼き職人に向けた山づくりの研修"
+   },
+   "source": "画像：「製炭と築窯法（静岡県内務部 編、昭和4年［1929］）口絵写真「榛原郡五和村に於ける製炭事業の状況（其の一）」」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "それでも",
-    "窯に向かう若い人はいる"
-   ]
+   "layout": "clip",
+   "clip": "clip_drawknife_us1941_shaving_horse_froe",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "それでも",
+    "title": "窯に向かう若い人はいる"
+   },
+   "source": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "県の外から弟子入りし",
-    "技を学ぶ人も"
-   ]
+   "layout": "clip",
+   "clip": "clip_forest_japan1946_hillside_sawing_tree",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "県の外から弟子入りし",
+    "title": "技を学ぶ人も"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "ひと通りの仕事を覚えるだけで",
     "3年から5年"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_forest_japan1946_hillside_sawing_tree",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "それでもまだ",
     "一人前とは呼ばれない"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_forest_japan1946_hillside_sawing_tree",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
    "layout": "map",
    "view": {
     "c": [
-     33.95,
+     34.0,
      135.6
     ],
-    "w": 3.2
+    "w": 4.5
    },
    "source": "出典：Natural Earth（地図データ、パブリックドメイン）",
    "places": [
@@ -3563,7 +4720,12 @@
    "lines": [
     "後継ぎ探しは簡単ではない",
     "先行きを心配する声は消えていない"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_house_kyoto1946_family_meal_tatami",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -3587,10 +4749,21 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "かつては、どこの家にも炭があった"
-   ]
+   "layout": "photo",
+   "img": "loc_japanese_lady_home_1905",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "title": "かつては、どこの家にも炭があった"
+   },
+   "source": "写真：Ponting, Herbert George, photographer・米国議会図書館（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -3610,11 +4783,22 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "火箸で炭を動かす",
-    "祖母の手つき"
-   ]
+   "layout": "photo",
+   "img": "loc_hibachi_print_1794",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "火箸で炭を動かす",
+    "title": "祖母の手つき"
+   },
+   "source": "画像：Eishōsai Chōki, active 1789-1823, artist・米国議会図書館（パブリックドメイン）"
   },
   {
    "layout": "binchotan",
@@ -3625,46 +4809,91 @@
    "cap": "冷えた指先をかざすと、じんわりと"
   },
   {
-   "layout": "card",
-   "lines": [
-    "炎の見えない火は、人を黙らせた"
-   ]
+   "layout": "clip",
+   "clip": "clip_fire_japan1941_bath_stove_flames",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "炎の見えない火は、人を黙らせた"
+   },
+   "source": "映像：Prelinger Archives（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "今、炭に出会うのは",
-    "うなぎ屋や焼き鳥屋の店先"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "奥で赤く燃える炭に",
-    "目を向ける人は少ない"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "ほめられるのは",
-    "料理であり、料理人の腕"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "20年以上かけて育った木が",
-    "静かに力を使い切る"
+   "layout": "photo",
+   "img": "met_hiroshige_restaurant_musashiya",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "今、炭に出会うのは",
+    "title": "うなぎ屋や焼き鳥屋の店先"
+   },
+   "source": "画像：歌川広重・メトロポリタン美術館（CC0）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_embers_valleyforge_hearth_glow",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "奥で赤く燃える炭に",
+    "title": "目を向ける人は少ない"
+   },
+   "source": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）"
+  },
+  {
+   "layout": "photo",
+   "img": "met_hiroshige_restaurant_kawachiya",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "ほめられるのは",
+    "title": "料理であり、料理人の腕"
+   },
+   "source": "画像：歌川広重・メトロポリタン美術館（CC0）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_forest_nikko1959_valley_cedar_avenue",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "20年以上かけて育った木が",
+    "title": "静かに力を使い切る"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "そのしたで、20年以上かけて育った木が静かに力を使い切っていく。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "すごいと声高に",
-    "言う必要はないのかもしれない"
-   ]
+   "layout": "photo",
+   "img": "cma_seifu_lit_charcoal_ash_containers",
+   "at": [
+    1200.0,
+    595.0,
+    0
+   ],
+   "span": [
+    2073,
+    1782
+   ],
+   "text": {
+    "kicker": "すごいと声高に",
+    "title": "言う必要はないのかもしれない"
+   },
+   "source": "画像：Seifū Yohei III・クリーブランド美術館（CC0）"
   },
   {
    "layout": "binchotan",
@@ -3675,11 +4904,22 @@
    "cap": "黙って人を温め、最後は一握りの灰になる"
   },
   {
-   "layout": "card",
-   "lines": [
-    "その潔さに",
-    "昔の人は生き方を重ねた"
-   ]
+   "layout": "photo",
+   "img": "met_kiyonaga_girls_hibachi",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "その潔さに",
+    "title": "昔の人は生き方を重ねた"
+   },
+   "source": "画像：Torii Kiyonaga・メトロポリタン美術館（CC0）"
   },
   {
    "layout": "binchotan",
@@ -3716,11 +4956,23 @@
    "only": "shiro"
   },
   {
-   "layout": "card",
-   "lines": [
-    "あの澄んだ音は",
-    "受け継がれてきた手仕事の返事"
-   ]
+   "layout": "photo",
+   "img": "ndl_kochi_1922_charcoal_kiln_smoke",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "あの澄んだ音は",
+    "title": "受け継がれてきた手仕事の返事"
+   },
+   "source": "画像：「高知大林区署写真帖「炭竈天井叩キ」（大正11年［1922］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -3876,11 +5128,22 @@
    "only": "shiro"
   },
   {
-   "layout": "card",
-   "lines": [
-    "その音の奥に",
-    "煙を読み続けた人々の夜"
-   ]
+   "layout": "photo",
+   "img": "met_hiroshige_snow_sumida",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "その音の奥に",
+    "title": "煙を読み続けた人々の夜"
+   },
+   "source": "画像：歌川広重・メトロポリタン美術館（CC0）"
   },
   {
    "layout": "comment",
@@ -3892,7 +5155,12 @@
    "lines": [
     "それではまた、",
     "次の謎でお会いしましょう。"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_house_kyoto1946_family_meal_tatami",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   }
  ]
 }
