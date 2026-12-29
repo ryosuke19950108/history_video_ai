@@ -6,9 +6,9 @@
  "credits": [
   "地図　Natural Earth",
   "数値　高岡・関東の鋳造所の説明、研究報告ほか（台本による）",
-  "写真・絵画・版画　ほか",
+  "写真・絵画・版画　Christoph Weigel、Keystone View Company, publisher、Martin Endter、Matsumura Goshun、Nishikawa Sukenobu 西川祐信、Prince-Abbot Ryōshō、Strohmeyer & Wyman, publisher、「京都古美術入門「神護寺の梵鐘」（昭和17年［1942］）」ほか",
   "　（パブリックドメイン・CC0）",
-  "映像　—",
+  "映像　Prelinger Archives「City Water Supply」1941、「The City」1939（インターネット・アーカイブ）、プレリンガー・アーカイブス「The Woodworker」1940、プレリンガー・アーカイブス、プレリンガー・アーカイブ、米国国立公園局「Hopewell Furnace; A Place of Opportunity」、米国国立公園局「Raising the Marshall Bell at Netherlands Carillon」、米国国立公園局「Removal of Bells from the Netherlands Carillon」2019、米国国立公園局「The Netherlands Carillon: A Renewed Symbol of Friendship」、米国国立公園局「Winter Scenes in Glacier, 1920s-1930s」、米国国立公園局（イエローストーン国立公園）、米国国立公園局（バイエス・カルデラ国立保護区）、米国国立公文書館 フォード社フィルム「Casting and Milling at the Rouge」1918、米国国立公文書館 フォード社フィルム「Foundry」1921、米国国立公文書館「CCC at La Purisima」1936、米国国立公文書館「Color Story of Japan」1957 米海軍、米国国立公文書館「Color Story of Japan」1957（米海軍）、米国国立公文書館「Geography of the Japanese Empire」1945、米国国立公文書館「Hiroshima Way Of Life」1946、米国国立公文書館「Hiroshima Way of Life」1946、米国国立公文書館「Impressions of Japan」1955 USIS、米国国立公文書館「Japan Today」1959、米国国立公文書館「Japan: Our Far East Partner」（米陸軍）、米国国立公文書館「Japanese Industrial Life」1946、米国国立公文書館「Japanese Religious Customs」1946、米国国立公文書館「Kyoto Home and City Life」1946、米国国立公文書館「Kyoto, General Views」1946、米国国立公文書館「You in Japan」1957、米国国立公文書館「You in Japan」1957（米陸軍）、米国国立公文書館、米国国立公文書館（米陸軍航空軍撮影）、米国戦時情報局「Our Enemy: The Japanese」1943、米国陸軍省「Scrap For Victory!」1943、米海軍訓練映画「The Cathode Ray Oscilloscope」1944",
   "　（いずれもパブリックドメイン）",
   "　写真・映像は参考の資料で、台本が名指しする品や場所そのものではないものを含みます",
   "音声　VOICEVOX:青山龍星",
@@ -18,24 +18,27 @@
  ],
  "scenes": [
   {
-   "layout": "card",
-   "lines": [
-    "つき終えたあとも",
-    "なぜうなり続けるのか",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_lantern_hall_crowd",
+   "start": 0,
+   "text": {
+    "kicker": "つき終えたあとも",
+    "title": "なぜうなり続けるのか"
+   },
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_night_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_night_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
+   "cont": true
   },
   {
    "layout": "joya",
@@ -45,16 +48,17 @@
    "full": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_snow_vallescaldera_forest_snowfall",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局（バイエス・カルデラ国立保護区）（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_kyoto1946_roofscape_pan",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -72,162 +76,242 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_daibutsu_kamakura1957_bronze_tilt",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "西洋の教会の鐘",
-    "内側の舌が当たって鳴る",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_carillon_arlington_keyboard_bells",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "西洋の教会の鐘",
+    "title": "内側の舌が当たって鳴る"
+   },
+   "source": "映像：米国国立公園局「The Netherlands Carillon: A Renewed Symbol of Friendship」（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_carillon_arlington_keyboard_bells",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「The Netherlands Carillon: A Renewed Symbol of Friendship」（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "日本の寺の鐘は動かない",
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_temple_nara1959_todaiji",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "日本の寺の鐘は動かない"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "にほんの寺の鐘は動かない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_shrine_kyoto1946_suzu_rope_prayer",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_shrine_kyoto1946_suzu_rope_prayer",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "録音機も計測器も",
-    "ない時代から",
-    "（写真）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "昔の鋳物師たちは",
-    "音の波をどう残したのか",
-    "（写真）"
+   "layout": "photo",
+   "img": "aic_hiroshige_ueno_evening_bells",
+   "at": [
+    843.0,
+    473.0,
+    0
    ],
+   "span": [
+    1648,
+    1417
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "録音機も計測器も",
+    "title": "ない時代から"
+   },
+   "source": "画像：歌川広重・シカゴ美術館（CC0）"
+  },
+  {
+   "layout": "photo",
+   "img": "ia_encyclopedie_fonte_cloches_pouring",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "昔の鋳物師たちは",
+    "title": "音の波をどう残したのか"
+   },
+   "source": "画像：ディドロ＆ダランベール『百科全書』図版集 第5巻（1767）・Internet Archive（パブリックドメイン）",
    "say": "昔のいもじたちは、音の波をどうやって青銅の中に残したのだろう。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "狙って作ったのか",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_pour_flasks",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "狙って作ったのか"
+   },
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_pour_flasks",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "今回は",
-    "除夜の鐘のうなりの謎",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_lanterns_crowd",
+   "start": 0,
+   "text": {
+    "kicker": "今回は",
+    "title": "除夜の鐘のうなりの謎"
+   },
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "少し長い話になる。"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "腰を据えて",
     "お聞きいただけると嬉しいです。"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
    "layout": "comment",
    "text": "チャンネル登録をお願いします",
-   "sub": "気に入っていただけたら"
+   "sub": "気に入っていただけたら",
+   "bg": {
+    "clip": "clip_snow_vallescaldera_forest_snowfall",
+    "a": 0.3
+   },
+   "source": "映像：米国国立公園局（バイエス・カルデラ国立保護区）（パブリックドメイン）"
   },
   {
    "layout": "chapter",
    "num": "01",
    "title": "3つに分かれる音",
-   "sub": "梵鐘とは何か"
+   "sub": "梵鐘とは何か",
+   "bg": {
+    "clip": "clip_newyear_shrine1957_lantern_hall_crowd",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_temple_kyoto1946_toji_pagoda",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "寺でつく大きな鐘",
-    "梵鐘",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_carillon_arlington2019_bell_lowered",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "寺でつく大きな鐘",
+    "title": "梵鐘"
+   },
+   "source": "映像：米国国立公園局「Removal of Bells from the Netherlands Carillon」2019（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "銅に錫を混ぜた",
-    "青銅",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_molten_glow",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "銅に錫を混ぜた",
+    "title": "青銅"
+   },
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "高岡の梵鐘",
-    "錫はおよそ12〜15％",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_molten_glow",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "高岡の梵鐘",
+    "title": "錫はおよそ12〜15％"
+   },
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_1919_turning_bowl",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_1919_turning_bowl",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_1919_turning_bowl",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "大きな鐘は",
-    "1トンを軽く超える",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_shipyard_japan1950s_cranes_hull",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "大きな鐘は",
+    "title": "1トンを軽く超える"
+   },
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -246,10 +330,10 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_kochi1945_city_from_castle",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -260,12 +344,22 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "蓮の花をかたどった飾り",
-    "つきざ",
-    "（写真）"
+   "layout": "photo",
+   "img": "ndl_honzo_zufu_lotus_pink",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "蓮の花をかたどった飾り",
+    "title": "つきざ"
+   },
+   "source": "画像：「本草図譜 巻75 果部水果類「蓮」（岩崎灌園、江戸後期）」・国立国会図書館デジタルコレクション（パブリックドメイン）",
    "say": "蓮の花をかたどった丸い飾りで、ツキザ、という。"
   },
   {
@@ -279,16 +373,19 @@
    "strike": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_carillon_arlington_keyboard_bells",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「The Netherlands Carillon: A Renewed Symbol of Friendship」（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_carillon_arlington_keyboard_bells",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「The Netherlands Carillon: A Renewed Symbol of Friendship」（パブリックドメイン）",
+   "cont": true
   },
   {
    "layout": "joya",
@@ -318,10 +415,10 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_lantern_hall_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -345,29 +442,32 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_snow_vallescaldera_forest_snowfall",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局（バイエス・カルデラ国立保護区）（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_temple_kyoto1946_honganji_roofs",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_temple_kyoto1946_honganji_roofs",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "joya",
-   "mode": "env",
-   "kicker": "1回ついた鐘の音（模式図）",
-   "hi": 2,
-   "full": true
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_lanterns_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -390,52 +490,83 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_daibutsu_kamakura1957_great_buddha",
+   "start": 0,
+   "source": "映像：米国国立公文書館「You in Japan」1957（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_daibutsu_kamakura1957_great_buddha",
+   "start": 0,
+   "source": "映像：米国国立公文書館「You in Japan」1957（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_temple_nara1959_todaiji",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "chapter",
    "num": "02",
    "title": "698年の鐘",
-   "sub": "日本の鐘の始まり"
+   "sub": "日本の鐘の始まり",
+   "bg": {
+    "clip": "clip_temple_nara1959_todaiji",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "京都・妙心寺",
-    "国宝の鐘",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "ndl_ito_chuta_bonsho_elevation_diagram",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "京都・妙心寺",
+    "title": "国宝の鐘"
+   },
+   "source": "画像：「伊東忠太建築文献 第1巻「本邦梵鐘説」梵鐘の図（竜吟社、昭和12年［1937］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "高さ およそ1.5メートル",
-    "口の直径 86センチ",
-    "（写真）"
-   ]
+   "layout": "clip",
+   "clip": "clip_daibutsu_kamakura1957_bronze_tilt",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "高さ およそ1.5メートル",
+    "title": "口の直径 86センチ"
+   },
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "内側に",
-    "浮き出した文字",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "ndl_shuko_jisshu_myoshinji_bell_inscription_698",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "内側に",
+    "title": "浮き出した文字"
+   },
+   "source": "画像：「集古十種 鐘銘 三「京師妙心寺鐘銘」戊戌年（698）銘（松平定信編、寛政12年［1800］原刊）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -505,12 +636,14 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "作られた年がわかる鐘として",
-    "日本最古とされる",
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_temple_kyoto1959_kinkakuji",
+   "start": 0,
+   "text": {
+    "kicker": "作られた年がわかる鐘として",
+    "title": "日本最古とされる"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "作られた年がわかる鐘としては、にほんで最も古いとされる。"
   },
   {
@@ -597,44 +730,90 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "太宰府・観世音寺",
-    "よく似た古い鐘",
-    "（写真）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "2つは",
-    "兄弟のような鐘？",
-    "（写真）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "日本の鐘はどこから来たのか",
-    "（映像）"
+   "layout": "photo",
+   "img": "ndl_1934_kanzeonji_bell",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "太宰府・観世音寺",
+    "title": "よく似た古い鐘"
+   },
+   "source": "画像：「観世音寺大鏡「梵鐘」（昭和9年［1934］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_1934_kanzeonji_bell",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "2つは",
+    "title": "兄弟のような鐘？"
+   },
+   "source": "画像：「観世音寺大鏡「梵鐘」（昭和9年［1934］）」・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "cont": true
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_sea_inlandsea1946_boats",
+   "start": 0,
+   "text": {
+    "title": "日本の鐘はどこから来たのか"
+   },
+   "source": "映像：米国国立公文書館「Hiroshima Way Of Life」1946（パブリックドメイン）",
    "say": "では、にほんの鐘はどこから来たのか。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "奈良国立博物館",
-    "小さな青銅の鐘",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "met_chinese_bell_yongzhong",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "奈良国立博物館",
+    "title": "小さな青銅の鐘"
+   },
+   "source": "画像：メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "高さは",
-    "40センチに満たない",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "met_chinese_bell_yongzhong",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "高さは",
+    "title": "40センチに満たない"
+   },
+   "source": "画像：メトロポリタン美術館（CC0）",
+   "cont": true
   },
   {
    "layout": "map",
@@ -678,26 +857,31 @@
    ]
   },
   {
-   "layout": "card",
-   "lines": [
-    "日本の鐘の祖先にあたる形",
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_todaiji_nara1959_daibutsuden",
+   "start": 0,
+   "text": {
+    "title": "日本の鐘の祖先にあたる形"
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
    "say": "にほんの鐘の祖先にあたる形だと見られている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "鐘は",
-    "仏教とともに大陸から",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_monks_kyoto1946_chionin_procession",
+   "start": 0,
+   "text": {
+    "kicker": "鐘は",
+    "title": "仏教とともに大陸から"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_kyoto1946_chionin_procession",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "その後、にほんの鐘は、帯で区切った丸い胴という骨組みを守りながら作り続けられた。"
   },
   {
@@ -710,18 +894,29 @@
    "say": "胴の上のほうには、ちとよばれる小さな突起がずらりと並ぶ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "575年の小さな鐘には",
-    "この突起がない",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "cma_goryeo_bronze_temple_bell_1226",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "575年の小さな鐘には",
+    "title": "この突起がない"
+   },
+   "source": "画像：クリーブランド美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_garden_kyoto1946_pond_walk",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -744,32 +939,39 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_snow_yellowstone_falling_branch",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局（イエローストーン国立公園）（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ],
-   "say": "1300年の間に、にほんの鐘の音は少しずつ変わってきたことになる。"
+   "layout": "clip",
+   "clip": "clip_snow_yellowstone_falling_branch",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局（イエローストーン国立公園）（パブリックドメイン）",
+   "say": "1300年の間に、にほんの鐘の音は少しずつ変わってきたことになる。",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "除夜の鐘という風習",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_temple_sensoji1930s_crowd_prayer",
+   "start": 0,
+   "text": {
+    "title": "除夜の鐘という風習"
+   },
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "元は",
-    "中国・宋の禅寺の習わし",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_monks_kyoto1946_bridge_procession",
+   "start": 0,
+   "text": {
+    "kicker": "元は",
+    "title": "中国・宋の禅寺の習わし"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -813,56 +1015,71 @@
    "say": "にほんには鎌倉時代に伝わり、室町時代には大みそかの行事になったという。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_radio_tokyo1930s_joak_tower_studio",
+   "start": 0,
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "1927年",
-    "寛永寺の鐘が初めて電波に",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_radio_tokyo1930s_joak_tower_studio",
+   "start": 0,
+   "text": {
+    "kicker": "1927年",
+    "title": "寛永寺の鐘が初めて電波に"
+   },
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_newyear_tokyo1957_palace_plaza_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
    "say": "大みそかににほん中で鐘を聞く光景は、思いのほか新しいのかもしれない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_floor_moulds_pour",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_floor_moulds_pour",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）",
+   "cont": true
   },
   {
    "layout": "chapter",
    "num": "03",
    "title": "やり直しのきかない音",
-   "sub": "鐘作り"
+   "sub": "鐘作り",
+   "bg": {
+    "clip": "clip_foundry_ford1921_molten_glow",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "鐘作りは、土から始まる",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_adobe1936_laying_mud_wall",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "鐘作りは、土から始まる"
+   },
+   "source": "映像：米国国立公文書館「CCC at La Purisima」1936（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_rouge1918_moulding_flasks",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Casting and Milling at the Rouge」1918（パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -889,24 +1106,29 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_1919_factory_casting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_furnace_japan1946_firebox_row",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "温度はおよそ",
-    "1200度",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_iron_hopewell_furnace_molten_pour",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "温度はおよそ",
+    "title": "1200度"
+   },
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -915,40 +1137,48 @@
    "stage": "pour"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_rouge1918_mould_pour",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Casting and Milling at the Rouge」1918（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_rouge1918_mould_pour",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Casting and Milling at the Rouge」1918（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_tall_mould_overflow",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_smith_us1939_forge_anvil_sparks",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：「The City」1939（インターネット・アーカイブ、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_china1940_wheel_throwing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_china1940_wheel_throwing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブ（パブリックドメイン）",
+   "cont": true
   },
   {
    "layout": "joya",
@@ -965,73 +1195,86 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_factory_japan1950s_welding_sparks",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_carillon_arlington2019_bell_lowered",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「Removal of Bells from the Netherlands Carillon」2019（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_molten_glow",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "鋳上がったあとに",
-    "音は整えられない",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_molten_glow",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "鋳上がったあとに",
+    "title": "音は整えられない"
+   },
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_craft_planing_wood",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_koto_kyoto1946_strings",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Kyoto Home and City Life」1946（パブリックドメイン）",
    "say": "げんの楽器なら、張り具合を変えればいい。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_kyoto1946_shrine_bell_prayer",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_nara_nara1959_todaiji_nandaimon_daibutsuden",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_1919_factory_casting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_rouge1918_moulding_flasks",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Casting and Milling at the Rouge」1918（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_factory_japan1950s_welding_sparks",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -1039,73 +1282,109 @@
     "鐘の形と厚みのつり合い",
     "銅と錫の割合",
     "流し込むときの温度"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_foundry_ford1921_molten_glow",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_kyoto1946_heian_shrine_eaves",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "厚ければ　高い音",
     "薄ければ　低い音"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_foundry_ford1921_molten_glow",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_overflow_fire",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "1つの鐘に",
-    "およそ200の工程",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_shipyard_japan1950s_deck_work",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "1つの鐘に",
+    "title": "およそ200の工程"
+   },
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_shrine_kyoto1946_suzu_rope_prayer",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "録音もなく",
-    "図面も乏しかった時代",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "rk_weigel_bell_founder_rings_bell",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "録音もなく",
+    "title": "図面も乏しかった時代"
+   },
+   "source": "画像：Christoph Weigel・アムステルダム国立美術館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_night_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_factory_japan1950s_welding_sparks",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
   },
   {
    "layout": "chapter",
    "num": "04",
    "title": "丸くない鐘",
-   "sub": "科学の目"
+   "sub": "科学の目",
+   "bg": {
+    "clip": "clip_oscilloscope_navy1944_sine_wave",
+    "a": 0.4
+   },
+   "source": "映像：米海軍訓練映画「The Cathode Ray Oscilloscope」1944（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "鐘の音を科学の目で",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_lab_us1952_microscope",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "鐘の音を科学の目で"
+   },
+   "source": "映像：プレリンガー・アーカイブス（パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -1119,18 +1398,22 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "1秒間に",
-    "100回以上",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_oscilloscope_navy1944_sine_wave",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "1秒間に",
+    "title": "100回以上"
+   },
+   "source": "映像：米海軍訓練映画「The Cathode Ray Oscilloscope」1944（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_oscilloscope_navy1944_two_traces",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米海軍訓練映画「The Cathode Ray Oscilloscope」1944（パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -1142,10 +1425,11 @@
    "l2": "同じ高さの音"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_shipyard_japan1950s_deck_work",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -1166,13 +1450,11 @@
    "cont": true
   },
   {
-   "layout": "joya",
-   "mode": "oval",
-   "kicker": "鐘の口を下から見る（模式図・揺れは大げさに）",
-   "two": true,
-   "l1": "音 1",
-   "l2": "音 2",
-   "cont": true
+   "layout": "clip",
+   "clip": "clip_oscilloscope_navy1944_two_traces",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米海軍訓練映画「The Cathode Ray Oscilloscope」1944（パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -1181,125 +1463,172 @@
    "show": "sum"
   },
   {
-   "layout": "card",
-   "lines": [
-    "滋賀・三井寺の鐘",
-    "およそ1秒間隔のうなり",
-    "（写真）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "江戸時代の初めに作られた",
-    "音の良さで知られる鐘",
-    "（写真）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "（映像）"
+   "layout": "photo",
+   "img": "met_hiroshige_miidera_evening_bell",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "滋賀・三井寺の鐘",
+    "title": "およそ1秒間隔のうなり"
+   },
+   "source": "画像：歌川広重・メトロポリタン美術館（CC0）"
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_1915_miidera_onjoji_photos",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "江戸時代の初めに作られた",
+    "title": "音の良さで知られる鐘"
+   },
+   "source": "画像：「滋賀県写真帖「園城寺（三井寺）」（滋賀県、大正4年［1915］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_oscilloscope_navy1944_two_traces",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米海軍訓練映画「The Cathode Ray Oscilloscope」1944（パブリックドメイン）",
    "say": "耳で選ばれためいしょうの音に、数字が静かに寄り添っているようにも見える。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_nikko1959_cedar_approach_crowds",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "昔の職人は",
-    "それを狙っていたのか",
-    "（写真）"
-   ]
-  },
-  {
-   "layout": "theories",
-   "kicker": "何が鐘をうならせたのか",
-   "items": [
-    {
-     "k": "説 1",
-     "name": "手仕事の\n偶然"
-    },
-    {
-     "k": "説 2",
-     "name": "蓮の花の\n重み"
-    },
-    {
-     "k": "説 3",
-     "name": "形が\n育った"
-    },
-    {
-     "k": "説 4",
-     "name": "聞く人の\n耳"
-    }
-   ]
-  },
-  {
-   "layout": "theories",
-   "kicker": "何が鐘をうならせたのか",
-   "items": [
-    {
-     "k": "説 1",
-     "name": "手仕事の\n偶然"
-    },
-    {
-     "k": "説 2",
-     "name": "蓮の花の\n重み"
-    },
-    {
-     "k": "説 3",
-     "name": "形が\n育った"
-    },
-    {
-     "k": "説 4",
-     "name": "聞く人の\n耳"
-    }
-   ],
-   "hi": [
-    0
-   ],
+   "layout": "clip",
+   "clip": "clip_nikko1959_cedar_approach_crowds",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_forest_nikko1959_valley_cedar_avenue",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_nagano1955_basin_town",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Impressions of Japan」1955 USIS（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_newyork1941_water_testing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：Prelinger Archives「City Water Supply」1941（パブリックドメイン）"
+  },
+  {
+   "layout": "photo",
+   "img": "rk_endter_stuck_klocken_giesser",
+   "at": [
+    763.0,
+    446.5,
+    0
+   ],
+   "span": [
+    1495,
+    1286
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "昔の職人は",
+    "title": "それを狙っていたのか"
+   },
+   "source": "画像：Martin Endter・アムステルダム国立美術館（パブリックドメイン）"
+  },
+  {
+   "layout": "theories",
+   "kicker": "何が鐘をうならせたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "手仕事の\n偶然"
+    },
+    {
+     "k": "説 2",
+     "name": "蓮の花の\n重み"
+    },
+    {
+     "k": "説 3",
+     "name": "形が\n育った"
+    },
+    {
+     "k": "説 4",
+     "name": "聞く人の\n耳"
+    }
+   ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+  },
+  {
+   "layout": "theories",
+   "kicker": "何が鐘をうならせたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "手仕事の\n偶然"
+    },
+    {
+     "k": "説 2",
+     "name": "蓮の花の\n重み"
+    },
+    {
+     "k": "説 3",
+     "name": "形が\n育った"
+    },
+    {
+     "k": "説 4",
+     "name": "聞く人の\n耳"
+    }
+   ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
+   "hi": [
+    0
+   ],
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
+   "cont": true
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_foundry_rouge1918_moulding_flasks",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Casting and Milling at the Rouge」1918（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_foundry_rouge1918_moulding_flasks",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Casting and Milling at the Rouge」1918（パブリックドメイン）",
+   "cont": true
   },
   {
    "layout": "joya",
@@ -1311,43 +1640,51 @@
    "l2": "2つの音"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_kyoto1946_shrine_bell_prayer",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "高岡の作り手",
-    "真円に仕上げるとうならない",
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_pottery_1919_turning_bowl",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "高岡の作り手",
+    "title": "真円に仕上げるとうならない"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "高岡のつくりても、鐘は真円に仕上げるとうならないと語っている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_mill_us1940_woodworking_mill_machines",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_1919_handling_bowls",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_1919_handling_bowls",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_daibutsu_kamakura1957_great_buddha",
+   "start": 0,
+   "source": "映像：米国国立公文書館「You in Japan」1957（パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -1356,53 +1693,63 @@
    "p": 0
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_temple_sensoji1930s_crowd_prayer",
+   "start": 0,
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "夏の終わりの鋳物場",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_rouge1918_mould_pour",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "夏の終わりの鋳物場"
+   },
+   "source": "映像：米国国立公文書館 フォード社フィルム「Casting and Milling at the Rouge」1918（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_kyoto1946_wheel_throwing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_kyoto1946_wheel_throwing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_kyoto1946_wheel_throwing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_nikko1959_toshogu_buildings",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_lantern_hall_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_overflow_fire",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -1410,7 +1757,12 @@
     "だが、この説にも",
     "弱点がある"
    ],
-   "kicker": "説 1 · 手仕事の偶然"
+   "bg": {
+    "clip": "clip_oscilloscope_navy1944_two_traces",
+    "a": 0.34
+   },
+   "kicker": "説 1 · 手仕事の偶然",
+   "source": "映像：米海軍訓練映画「The Cathode Ray Oscilloscope」1944（パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -1426,23 +1778,29 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_lantern_hall_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
    "say": "1秒ほどの心地よいうなりが、めいしょうとして選ばれるほど何度も現れたのはなぜか。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_lantern_hall_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
+   "cont": true
   },
   {
    "layout": "chapter",
    "num": "05",
    "title": "蓮の花の重み",
-   "sub": "第2の説"
+   "sub": "第2の説",
+   "bg": {
+    "clip": "clip_temple_kyoto1946_toji_pagoda",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -1465,9 +1823,14 @@
      "name": "聞く人の\n耳"
     }
    ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
    "hi": [
     1
    ],
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
    "say": "第2の説は、ツキザに目を向ける。"
   },
   {
@@ -1481,21 +1844,35 @@
    "strike": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "つきざは",
-    "少し盛り上がっている",
-    "（写真）"
+   "layout": "photo",
+   "img": "ndl_1929_kakumanji_bell_tsukiza",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "つきざは",
+    "title": "少し盛り上がっている"
+   },
+   "source": "画像：「日本国宝全集 第37輯「七三九 銅鐘 大阪 鶴滿寺」（日本国宝全集刊行会、昭和4年［1929］）」・国立国会図書館デジタルコレクション（パブリックドメイン）",
    "say": "ツキザは、鐘の表面から少し盛り上がっている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "その分だけ",
-    "青銅が厚い",
-    "（写真）"
-   ]
+   "layout": "clip",
+   "clip": "clip_carillon_arlington2019_bell_lowered",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "その分だけ",
+    "title": "青銅が厚い"
+   },
+   "source": "映像：米国国立公園局「Removal of Bells from the Netherlands Carillon」2019（パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -1510,12 +1887,15 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "鐘の形を",
-    "コンピューターの中に再現",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_oscilloscope_navy1944_two_traces",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "鐘の形を",
+    "title": "コンピューターの中に再現"
+   },
+   "source": "映像：米海軍訓練映画「The Cathode Ray Oscilloscope」1944（パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -1534,53 +1914,90 @@
    "say": "さらに、ツキザの厚みを変えれば、うなりの間隔を調節できることも示されたのである。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "蓮の花は",
-    "音の波を刻む重り",
-    "（写真）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "寺の門前",
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "（映像）"
+   "layout": "photo",
+   "img": "ndl_honzo_zufu_lotus_pink",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "蓮の花は",
+    "title": "音の波を刻む重り"
+   },
+   "source": "画像：「本草図譜 巻75 果部水果類「蓮」（岩崎灌園、江戸後期）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_temple_nara1959_todaiji",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nara_nara1959_todaiji_nandaimon_daibutsuden",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "寺の門前"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_carillon_arlington_bell_hoist",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「Raising the Marshall Bell at Netherlands Carillon」（パブリックドメイン）",
    "say": "新しい鐘がつるされ、年老いたいもじが耳を澄ませている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_carillon_arlington2019_bell_lowered",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「Removal of Bells from the Netherlands Carillon」2019（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "つきざの",
-    "花びらに指を当てる",
-    "（写真）"
+   "layout": "photo",
+   "img": "ndl_1930_kofukuji_bell_727",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "つきざの",
+    "title": "花びらに指を当てる"
+   },
+   "source": "画像：「日本国宝全集 第43輯「八五五 銅鐘 奈良 興福寺」（日本国宝全集刊行会、昭和5年［1930］）」・国立国会図書館デジタルコレクション（パブリックドメイン）",
    "say": "いもじは答えず、ツキザの花びらに指を当てる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "ndl_1930_kofukuji_bell_727",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "source": "画像：「日本国宝全集 第43輯「八五五 銅鐘 奈良 興福寺」（日本国宝全集刊行会、昭和5年［1930］）」・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "cont": true
   },
   {
    "layout": "card",
@@ -1588,55 +2005,90 @@
     "だが、この説にも",
     "弱点がある"
    ],
-   "kicker": "説 2 · 蓮の花の重み"
+   "bg": {
+    "clip": "clip_temple_kyoto1946_toji_pagoda",
+    "a": 0.34
+   },
+   "kicker": "説 2 · 蓮の花の重み",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_lab_us1952_microscope",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス（パブリックドメイン）",
    "say": "ツキザの働きは、現代の計算によって見えてきたものだ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "職人が知っていた記録は",
-    "見つかっていない",
-    "（写真）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "蓮の花の飾りは",
-    "中国の古い鐘にも",
-    "（写真）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "（映像）"
+   "layout": "photo",
+   "img": "ia_biringuccio_pirotechnia_bell_mould_pit",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "職人が知っていた記録は",
+    "title": "見つかっていない"
+   },
+   "source": "画像：ビリングッチョ『ピロテクニア』(1550年版)・Internet Archive・ゲッティ研究所（パブリックドメイン）"
+  },
+  {
+   "layout": "photo",
+   "img": "met_chinese_bell_yongzhong",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "蓮の花の飾りは",
+    "title": "中国の古い鐘にも"
+   },
+   "source": "画像：メトロポリタン美術館（CC0）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nara_nara1959_kasuga_torii_stone_lanterns",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "にほんの職人が音のために考え出したものとは言えない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_nara_nara1959_kasuga_torii_stone_lanterns",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_nara_nara1959_kasuga_torii_stone_lanterns",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true
   },
   {
    "layout": "chapter",
    "num": "06",
    "title": "下がっていく花",
-   "sub": "第3の説"
+   "sub": "第3の説",
+   "bg": {
+    "clip": "clip_kyoto1946_roofscape_pan",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -1659,9 +2111,14 @@
      "name": "聞く人の\n耳"
     }
    ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
    "hi": [
     2
-   ]
+   ],
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -1685,24 +2142,29 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_carillon_arlington2019_bell_lowered",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「Removal of Bells from the Netherlands Carillon」2019（パブリックドメイン）",
    "say": "高岡のつくりてによれば、つく位置が高いほど音は高くなり、低いほど音も低くなる。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_carillon_arlington2019_bell_lowered",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「Removal of Bells from the Netherlands Carillon」2019（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ],
-   "say": "変わったのは、ツキザだけではない。"
+   "layout": "clip",
+   "clip": "clip_carillon_arlington2019_bell_lowered",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「Removal of Bells from the Netherlands Carillon」2019（パブリックドメイン）",
+   "say": "変わったのは、ツキザだけではない。",
+   "cont": true
   },
   {
    "layout": "joya",
@@ -1722,44 +2184,62 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "今の除夜の鐘の響きは",
-    "江戸時代くらいに定まった？",
-    "（写真）"
+   "layout": "photo",
+   "img": "met_hiroshige_zojoji_snow",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "今の除夜の鐘の響きは",
+    "title": "江戸時代くらいに定まった？"
+   },
+   "source": "画像：歌川広重・メトロポリタン美術館（CC0）",
    "say": "今の除夜の鐘の響きは江戸時代くらいに定まったのではないかと、このつくりては推し量っている。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_temple_kyoto1946_toji_pagoda",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "古い寺の鐘つき堂で、2人のいもじが話している場面を思い浮かべてみよう。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_temple_kyoto1946_toji_pagoda",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_1919_factory_casting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_1919_factory_casting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_1919_painting_cup_rim",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -1767,45 +2247,67 @@
     "だが、この説にも",
     "弱点がある"
    ],
-   "kicker": "説 3 · 形が育った"
+   "bg": {
+    "clip": "clip_kyoto1946_roofscape_pan",
+    "a": 0.34
+   },
+   "kicker": "説 3 · 形が育った",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_foundry_rouge1918_moulding_flasks",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Casting and Milling at the Rouge」1918（パブリックドメイン）",
    "say": "江戸時代に音が定まったという見方は、つくりて自身が仮の考えとして語ったものだ。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_family_japan1957_radio_low_table",
+   "start": 0,
+   "source": "映像：米国国立公文書館「You in Japan」1957（米陸軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（写真）"
+   "layout": "photo",
+   "img": "ndl_ito_chuta_bonsho_kamakura_profiles",
+   "at": [
+    1200.0,
+    711.0,
+    0
    ],
+   "span": [
+    2352,
+    2022
+   ],
+   "source": "画像：「伊東忠太建築文献 第1巻「本邦梵鐘説」鎌倉時代の梵鐘の図（竜吟社、昭和12年［1937］）」・国立国会図書館デジタルコレクション（パブリックドメイン）",
    "say": "それに、ツキザの位置が下がった理由が音のためだったとも限らない。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_carillon_arlington_keyboard_bells",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「The Netherlands Carillon: A Renewed Symbol of Friendship」（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_carillon_arlington_keyboard_bells",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「The Netherlands Carillon: A Renewed Symbol of Friendship」（パブリックドメイン）",
+   "cont": true
   },
   {
    "layout": "chapter",
    "num": "07",
    "title": "聞く人の耳",
-   "sub": "第4の説"
+   "sub": "第4の説",
+   "bg": {
+    "clip": "clip_street_kyoto1946_townspeople",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -1828,53 +2330,89 @@
      "name": "聞く人の\n耳"
     }
    ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
    "hi": [
     3
-   ]
+   ],
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_street_kyoto1946_townspeople",
+   "start": 0,
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
    "say": "にほんの鐘を育てたのは、寺や町の人々の耳だったというものである。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "兼好法師",
-    "徒然草",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "met_sukenobu_ehon_tsurezuregusa_hermitage",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "兼好法師",
+    "title": "徒然草"
+   },
+   "source": "画像：Nishikawa Sukenobu 西川祐信・メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "鐘の声は",
-    "黄鐘調（おうしきちょう）",
-    "（写真）"
+   "layout": "photo",
+   "img": "cma_goshun_essays_in_idleness_1",
+   "at": [
+    1200.0,
+    564.5,
+    0
    ],
+   "span": [
+    1966,
+    1691
+   ],
+   "text": {
+    "kicker": "鐘の声は",
+    "title": "黄鐘調（おうしきちょう）"
+   },
+   "source": "画像：Matsumura Goshun・クリーブランド美術館（CC0）",
    "say": "鐘の声は、オウシキチョウという調子であるべきだと兼好は記した。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_ladle_stream",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_forest_nikko1959_valley_cedar_avenue",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "兼好が挙げた鐘の1つ",
-    "今の妙心寺の鐘",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "ndl_shuko_jisshu_myoshinji_bell_inscription_698",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "兼好が挙げた鐘の1つ",
+    "title": "今の妙心寺の鐘"
+   },
+   "source": "画像：「集古十種 鐘銘 三「京師妙心寺鐘銘」戊戌年（698）銘（松平定信編、寛政12年［1800］原刊）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -1910,26 +2448,47 @@
    "fmt": "year"
   },
   {
-   "layout": "card",
-   "lines": [
-    "兼好にとっても",
-    "遠い昔からの声",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "met_ryosho_kenko_reading_lamplight",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "兼好にとっても",
+    "title": "遠い昔からの声"
+   },
+   "source": "画像：Prince-Abbot Ryōshō・メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_tokyo1957_nakamise",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957 米海軍（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "京都・永観堂",
-    "鐘の歩み",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "loc_chionin_great_bell_1905",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "京都・永観堂",
+    "title": "鐘の歩み"
+   },
+   "source": "画像：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -1958,18 +2517,29 @@
    "fmt": "year"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_lanterns_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "鐘に残された文",
-    "「音が滞っている」",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "ndl_1942_jingoji_bell_inscription",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "鐘に残された文",
+    "title": "「音が滞っている」"
+   },
+   "source": "画像：「京都古美術入門「神護寺の梵鐘」（昭和17年［1942］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
   },
   {
    "layout": "timeline",
@@ -1998,60 +2568,73 @@
    "fmt": "year"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_daibutsu_kamakura1957_bronze_tilt",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_daibutsu_kamakura1957_bronze_tilt",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "1トンを超える青銅を",
-    "溶かし直した",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_gold_1940_molten_pour_bead",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "1トンを超える青銅を",
+    "title": "溶かし直した"
+   },
+   "source": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_pond_visitors",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_crowd_to_gate",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_kyoto1946_shrine_bell_prayer",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_snow_vallescaldera_forest_snowfall",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局（バイエス・カルデラ国立保護区）（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_temple_sensoji1930s_crowd_prayer",
+   "start": 0,
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "35年待った音だった。"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_street_kyoto1946_townspeople",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
    "layout": "card",
@@ -2059,80 +2642,92 @@
     "だが、この説にも",
     "弱点がある"
    ],
-   "kicker": "説 4 · 聞く人の耳"
+   "bg": {
+    "clip": "clip_street_kyoto1946_townspeople",
+    "a": 0.34
+   },
+   "kicker": "説 4 · 聞く人の耳",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "徒然草が語るのは",
-    "音の高さ",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "met_sukenobu_ehon_tsurezuregusa_hermitage",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "徒然草が語るのは",
+    "title": "音の高さ"
+   },
+   "source": "画像：Nishikawa Sukenobu 西川祐信・メトロポリタン美術館（CC0）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "うなりには触れていない",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "met_sukenobu_ehon_tsurezuregusa_hermitage",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "title": "うなりには触れていない"
+   },
+   "source": "画像：Nishikawa Sukenobu 西川祐信・メトロポリタン美術館（CC0）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_oscilloscope_navy1944_sine_wave",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米海軍訓練映画「The Cathode Ray Oscilloscope」1944（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_pour_flasks",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_street_kyoto1946_old_machiya",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_meiji1957_torii_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_meiji1957_torii_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
+   "cont": true
   },
   {
    "layout": "chapter",
    "num": "08",
    "title": "決着はついていない",
-   "sub": "4つの説"
-  },
-  {
-   "layout": "theories",
-   "kicker": "何が鐘をうならせたのか",
-   "items": [
-    {
-     "k": "説 1",
-     "name": "手仕事の\n偶然"
-    },
-    {
-     "k": "説 2",
-     "name": "蓮の花の\n重み"
-    },
-    {
-     "k": "説 3",
-     "name": "形が\n育った"
-    },
-    {
-     "k": "説 4",
-     "name": "聞く人の\n耳"
-    }
-   ]
+   "sub": "4つの説",
+   "bg": {
+    "clip": "clip_snow_vallescaldera_forest_snowfall",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公園局（バイエス・カルデラ国立保護区）（パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -2155,9 +2750,41 @@
      "name": "聞く人の\n耳"
     }
    ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+  },
+  {
+   "layout": "theories",
+   "kicker": "何が鐘をうならせたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "手仕事の\n偶然"
+    },
+    {
+     "k": "説 2",
+     "name": "蓮の花の\n重み"
+    },
+    {
+     "k": "説 3",
+     "name": "形が\n育った"
+    },
+    {
+     "k": "説 4",
+     "name": "聞く人の\n耳"
+    }
+   ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
    "hi": [
     0
    ],
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
    "cont": true
   },
   {
@@ -2181,9 +2808,14 @@
      "name": "聞く人の\n耳"
     }
    ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
    "hi": [
     1
    ],
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
    "cont": true
   },
   {
@@ -2207,9 +2839,14 @@
      "name": "聞く人の\n耳"
     }
    ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
    "hi": [
     2
    ],
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
    "cont": true
   },
   {
@@ -2233,97 +2870,139 @@
      "name": "聞く人の\n耳"
     }
    ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
    "hi": [
     3
    ],
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "もしかすると",
-    "1つにつながっている",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_temple_kyoto1946_honganji_roofs",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "もしかすると",
+    "title": "1つにつながっている"
+   },
+   "source": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_kyoto1946_wheel_throwing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_charm_stall_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_rouge1918_moulding_flasks",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Casting and Milling at the Rouge」1918（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_ford1921_ladle_stream",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_shipyard_japan1950s_deck_work",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "途中を書き残した記録は",
-    "乏しい",
-    "（写真）"
-   ]
+   "layout": "photo",
+   "img": "ia_encyclopedie_fonte_cloches_mould_making",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "途中を書き残した記録は",
+    "title": "乏しい"
+   },
+   "source": "画像：ディドロ＆ダランベール『百科全書』図版集 第5巻（1767）・Internet Archive（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "諸説あり、",
     "まだ解明されていない。"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_snow_vallescaldera_forest_snowfall",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公園局（バイエス・カルデラ国立保護区）（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "これが今、",
     "誠実に言えることの全てである。"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_snow_vallescaldera_forest_snowfall",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公園局（バイエス・カルデラ国立保護区）（パブリックドメイン）"
   },
   {
    "layout": "chapter",
    "num": "09",
    "title": "消えた鐘と戻った鐘",
-   "sub": "戦争と復興"
+   "sub": "戦争と復興",
+   "bg": {
+    "clip": "clip_rebuild_japan_postwar_rubble_clearing",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ],
+   "layout": "clip",
+   "clip": "clip_miyajima1946_torii_pagoda",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
    "say": "この音が、にほんから消えかけたことがある。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "戦争中",
-    "寺の鐘が次々に差し出された",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_metal_japan1930s_scrap_collection",
+   "start": 0,
+   "text": {
+    "kicker": "戦争中",
+    "title": "寺の鐘が次々に差し出された"
+   },
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_scrap_us1943_home_sorting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国陸軍省「Scrap For Victory!」1943（パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -2332,16 +3011,16 @@
    "p": 1
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_temple_japan1930s_drum_struck",
+   "start": 0,
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_rebuild_japan_postwar_rubble_clearing",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
   },
   {
    "layout": "map",
@@ -2375,35 +3054,42 @@
    "note": "富山県"
   },
   {
-   "layout": "card",
-   "lines": [
-    "高岡",
-    "400年以上続く鋳物の町",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_steel_japan1950s_molten_rolling",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "高岡",
+    "title": "400年以上続く鋳物の町"
+   },
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "1つの工房で",
-    "年に200もの鐘",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_steel_japan1950s_molten_rolling",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "1つの工房で",
+    "title": "年に200もの鐘"
+   },
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_harbor_hiroshima1946_boats",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Hiroshima Way of Life」1946（パブリックドメイン）"
   },
   {
    "layout": "map",
    "view": {
     "c": [
-     35.6,
-     136.6
+     37.8,
+     139.5
     ],
-    "w": 12
+    "w": 9
    },
    "source": "出典：Natural Earth（地図データ、パブリックドメイン）",
    "places": [
@@ -2422,159 +3108,201 @@
       137.026
      ],
      "label": "高岡",
-     "side": 1
+     "side": -1
     }
    ],
    "note": "岩手県",
    "say": "東にほん大震災のあとには、岩手県の釜石に復興の鐘が納められた。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_temple_nara1959_todaiji",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_pottery_1919_factory_casting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_foundry_rouge1918_mould_pour",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード社フィルム「Casting and Milling at the Rouge」1918（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_carillon_arlington_bell_hoist",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「Raising the Marshall Bell at Netherlands Carillon」（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_steel_japan1950s_molten_rolling",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_daibutsu_kamakura1957_great_buddha",
+   "start": 0,
+   "source": "映像：米国国立公文書館「You in Japan」1957（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_daibutsu_kamakura1957_great_buddha",
+   "start": 0,
+   "source": "映像：米国国立公文書館「You in Japan」1957（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_heian1957_torii_approach",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_kyoto1946_rooftops",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "698年の妙心寺の鐘",
-    "長い務めを終えた",
-    "（写真）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "昭和48年",
-    "鐘つき堂から下ろされた",
-    "（写真）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "1300年前の職人の仕事が",
-    "今も耳に届く",
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "昔の大みそか",
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "card",
-   "lines": [
-    "（映像）"
+   "layout": "photo",
+   "img": "loc_kyoto_largest_bell_1896",
+   "at": [
+    1280.0,
+    720.0,
+    0
    ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "698年の妙心寺の鐘",
+    "title": "長い務めを終えた"
+   },
+   "source": "画像：Strohmeyer & Wyman, publisher・米国議会図書館（パブリックドメイン）"
+  },
+  {
+   "layout": "photo",
+   "img": "loc_chionin_great_bell_1905",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "昭和48年",
+    "title": "鐘つき堂から下ろされた"
+   },
+   "source": "画像：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_family_japan1957_radio_low_table",
+   "start": 0,
+   "source": "映像：米国国立公文書館「You in Japan」1957（米陸軍、パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_temple_kyoto1946_toji_pagoda",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_shrine_kyoto1946_suzu_rope_prayer",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "1300年前の職人の仕事が",
+    "title": "今も耳に届く"
+   },
+   "source": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_newyear_tokyo1957_kimono_girls",
+   "start": 0,
+   "text": {
+    "title": "昔の大みそか"
+   },
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957 米海軍（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_family_japan1930s_home_meal",
+   "start": 0,
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_night_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_snow_yellowstone_falling_branch",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局（イエローストーン国立公園）（パブリックドメイン）"
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_house_kyoto1946_family_meal_tatami",
+   "start": 0,
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
    "say": "家族の誰もが、そのあいだだけは話をやめていた。"
   },
   {
-   "layout": "card",
-   "lines": [
-    "鐘をつく数",
-    "108回",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_shrine_kyoto1946_suzu_rope_prayer",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "鐘をつく数",
+    "title": "108回"
+   },
+   "source": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_shrine_kyoto1946_suzu_rope_prayer",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_shrine_kyoto1946_suzu_rope_prayer",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_heian1957_torii_approach",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -2596,50 +3324,31 @@
    "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_adobe1936_laying_mud_wall",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「CCC at La Purisima」1936（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_lanterns_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_lanterns_crowd",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
+   "cont": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
-  },
-  {
-   "layout": "theories",
-   "kicker": "あなたはどの説が真実に近いと思いますか",
-   "items": [
-    {
-     "k": "説 1",
-     "name": "手仕事の\n偶然"
-    },
-    {
-     "k": "説 2",
-     "name": "蓮の花の\n重み"
-    },
-    {
-     "k": "説 3",
-     "name": "形が\n育った"
-    },
-    {
-     "k": "説 4",
-     "name": "聞く人の\n耳"
-    }
-   ]
+   "layout": "clip",
+   "clip": "clip_snow_glacier1930_buried_cabin",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「Winter Scenes in Glacier, 1920s-1930s」（パブリックドメイン）"
   },
   {
    "layout": "theories",
@@ -2662,9 +3371,41 @@
      "name": "聞く人の\n耳"
     }
    ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+  },
+  {
+   "layout": "theories",
+   "kicker": "あなたはどの説が真実に近いと思いますか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "手仕事の\n偶然"
+    },
+    {
+     "k": "説 2",
+     "name": "蓮の花の\n重み"
+    },
+    {
+     "k": "説 3",
+     "name": "形が\n育った"
+    },
+    {
+     "k": "説 4",
+     "name": "聞く人の\n耳"
+    }
+   ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
    "hi": [
     0
    ],
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
    "cont": true
   },
   {
@@ -2688,9 +3429,14 @@
      "name": "聞く人の\n耳"
     }
    ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
    "hi": [
     1
    ],
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
    "cont": true
   },
   {
@@ -2714,9 +3460,14 @@
      "name": "聞く人の\n耳"
     }
    ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
    "hi": [
     2
    ],
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
    "cont": true
   },
   {
@@ -2740,28 +3491,45 @@
      "name": "聞く人の\n耳"
     }
    ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.3
+   },
    "hi": [
     3
    ],
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）",
    "cont": true
   },
   {
    "layout": "comment",
    "text": "あなたのお考えをお聞かせください",
-   "sub": "よろしければコメント欄で"
+   "sub": "よろしければコメント欄で",
+   "bg": {
+    "clip": "clip_snow_vallescaldera_forest_snowfall",
+    "a": 0.3
+   },
+   "source": "映像：米国国立公園局（バイエス・カルデラ国立保護区）（パブリックドメイン）"
   },
   {
    "layout": "comment",
    "text": "お話も楽しみにお待ちしています",
-   "sub": "子どものころに聞いた鐘の思い出、鐘をついたことのあるかた"
+   "sub": "子どものころに聞いた鐘の思い出、鐘をついたことのあるかた",
+   "bg": {
+    "clip": "clip_snow_vallescaldera_forest_snowfall",
+    "a": 0.3
+   },
+   "source": "映像：米国国立公園局（バイエス・カルデラ国立保護区）（パブリックドメイン）"
   },
   {
-   "layout": "card",
-   "lines": [
-    "今年の大みそか",
-    "つき終えたあとの波を",
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_newyear_shrine1957_night_crowd",
+   "start": 0,
+   "text": {
+    "kicker": "今年の大みそか",
+    "title": "つき終えたあとの波を"
+   },
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   },
   {
    "layout": "joya",
@@ -2771,22 +3539,33 @@
    "full": true
   },
   {
-   "layout": "card",
-   "lines": [
-    "（映像）"
-   ]
+   "layout": "clip",
+   "clip": "clip_shipyard_japan1950s_deck_work",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
   },
   {
    "layout": "comment",
    "text": "高評価とチャンネル登録をお願いします",
-   "sub": "次の物語をつむぐ力になります"
+   "sub": "次の物語をつむぐ力になります",
+   "bg": {
+    "clip": "clip_snow_vallescaldera_forest_snowfall",
+    "a": 0.3
+   },
+   "source": "映像：米国国立公園局（バイエス・カルデラ国立保護区）（パブリックドメイン）"
   },
   {
    "layout": "card",
    "lines": [
     "それではまた、",
     "次の謎でお会いしましょう。"
-   ]
+   ],
+   "bg": {
+    "clip": "clip_newyear_shrine1957_night_crowd",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
   }
  ]
 }

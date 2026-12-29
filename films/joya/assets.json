@@ -1,1 +1,1030 @@
-{}
+{
+ "met_hiroshige_miidera_evening_bell": {
+  "f": "assets/met_hiroshige_miidera_evening_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "met_kiyomitsu_dojoji_bell": {
+  "f": "assets/met_kiyomitsu_dojoji_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Torii Kiyomitsu・メトロポリタン美術館（CC0）"
+ },
+ "met_shigemasa_daibutsu_vesper_bell": {
+  "f": "assets/met_shigemasa_daibutsu_vesper_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitao Shigemasa・メトロポリタン美術館（CC0）"
+ },
+ "aic_masanobu_brazier_bell": {
+  "f": "assets/aic_masanobu_brazier_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Okumura Masanobu「The Brazier of Elegance and the Bell of 」・シカゴ美術館（CC0）"
+ },
+ "met_harunobu_kotatsu": {
+  "f": "assets/met_harunobu_kotatsu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Suzuki Harunobu・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_new_year_eve_oji": {
+  "f": "assets/met_hiroshige_new_year_eve_oji.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "loc_new_year_home_1905": {
+  "f": "assets/loc_new_year_home_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "写真：Griffith & Griffith, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "met_zeshin_benkei_bell_box": {
+  "f": "assets/met_zeshin_benkei_bell_box.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Shibata Zeshin・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_miidera_vesper_bells_1832": {
+  "f": "assets/met_hiroshige_miidera_vesper_bells_1832.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "met_volck_bells_cast_into_cannon": {
+  "f": "assets/met_volck_bells_cast_into_cannon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Adalbert John Volck・メトロポリタン美術館（CC0）"
+ },
+ "met_ryosho_kenko_reading_lamplight": {
+  "f": "assets/met_ryosho_kenko_reading_lamplight.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Prince-Abbot Ryōshō・メトロポリタン美術館（CC0）"
+ },
+ "met_liu_yanchong_evening_bell_mist_temple": {
+  "f": "assets/met_liu_yanchong_evening_bell_mist_temple.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Liu Yanchong・メトロポリタン美術館（CC0）"
+ },
+ "met_sukenobu_ehon_tsurezuregusa_hermitage": {
+  "f": "assets/met_sukenobu_ehon_tsurezuregusa_hermitage.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Nishikawa Sukenobu 西川祐信・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_zojoji_snow": {
+  "f": "assets/met_hiroshige_zojoji_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_asakusa_kinryuzan_snow": {
+  "f": "assets/met_hiroshige_asakusa_kinryuzan_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・メトロポリタン美術館（CC0）"
+ },
+ "met_chinese_bell_yongzhong": {
+  "f": "assets/met_chinese_bell_yongzhong.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：メトロポリタン美術館（CC0）"
+ },
+ "loc_shiba_zojoji_bell_beam_1905": {
+  "f": "assets/loc_shiba_zojoji_bell_beam_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kelley, E. W.・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_chionin_great_bell_1905": {
+  "f": "assets/loc_chionin_great_bell_1905.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_hokusai_mii_evening_bell": {
+  "f": "assets/loc_hokusai_mii_evening_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika, Hokusai, 1760-1849, artist・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_harunobu_ueno_evening_bell": {
+  "f": "assets/loc_harunobu_ueno_evening_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Suzuki, Harunobu, 1725?-1770, artist・米国議会図書館（パブリックドメイン）"
+ },
+ "aic_hiroshige_ueno_evening_bells": {
+  "f": "assets/aic_hiroshige_ueno_evening_bells.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 946,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_ueno_toeizan": {
+  "f": "assets/aic_hiroshige_ueno_toeizan.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1048,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "cma_taiga_night_mooring_maple_bridge": {
+  "f": "assets/cma_taiga_night_mooring_maple_bridge.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Ike Taiga・クリーブランド美術館（CC0）"
+ },
+ "cma_goryeo_bronze_temple_bell_1226": {
+  "f": "assets/cma_goryeo_bronze_temple_bell_1226.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_goshun_essays_in_idleness_1": {
+  "f": "assets/cma_goshun_essays_in_idleness_1.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1129,
+  "layer": "seamlessphoto",
+  "credit": "画像：Matsumura Goshun・クリーブランド美術館（CC0）"
+ },
+ "rk_endter_stuck_klocken_giesser": {
+  "f": "assets/rk_endter_stuck_klocken_giesser.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1526,
+  "h": 893,
+  "layer": "seamlessphoto",
+  "credit": "画像：Martin Endter・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_weigel_bell_founder_rings_bell": {
+  "f": "assets/rk_weigel_bell_founder_rings_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Christoph Weigel・アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "ia_chladni_1787_tab7_ring_bell_modes": {
+  "f": "assets/ia_chladni_1787_tab7_ring_bell_modes.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：E. F. F. Chladni『音響理論に関する発見』(1787)・Internet Archive／ゲッティ研究所（パブリックドメイン）"
+ },
+ "ia_chladni_1787_tab5_circular_plates": {
+  "f": "assets/ia_chladni_1787_tab5_circular_plates.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：E. F. F. Chladni『音響理論に関する発見』(1787)・Internet Archive／ゲッティ研究所（パブリックドメイン）"
+ },
+ "ia_encyclopedie_fonte_cloches_mould_making": {
+  "f": "assets/ia_encyclopedie_fonte_cloches_mould_making.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：ディドロ＆ダランベール『百科全書』図版集 第5巻（1767）・Internet Archive（パブリックドメイン）"
+ },
+ "ia_encyclopedie_fonte_cloches_moulds_bells": {
+  "f": "assets/ia_encyclopedie_fonte_cloches_moulds_bells.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：ディドロ＆ダランベール『百科全書』図版集 第5巻（1767）・Internet Archive（パブリックドメイン）"
+ },
+ "ia_encyclopedie_fonte_cloches_pouring": {
+  "f": "assets/ia_encyclopedie_fonte_cloches_pouring.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：ディドロ＆ダランベール『百科全書』図版集 第5巻（1767）・Internet Archive（パブリックドメイン）"
+ },
+ "ia_biringuccio_pirotechnia_bell_mould_pit": {
+  "f": "assets/ia_biringuccio_pirotechnia_bell_mould_pit.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：ビリングッチョ『ピロテクニア』(1550年版)・Internet Archive／ゲッティ研究所（パブリックドメイン）"
+ },
+ "ndl_1942_hosenji_bell_before_donation": {
+  "f": "assets/ndl_1942_hosenji_bell_before_donation.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「宝仙寺の梵鐘献納に際して（口絵「献納の梵鐘」、昭和17年［1942］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "loc_nara_todaiji_great_bell_1890": {
+  "f": "assets/loc_nara_todaiji_great_bell_1890.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Griffith & Griffith・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_kyoto_largest_bell_1896": {
+  "f": "assets/loc_kyoto_largest_bell_1896.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Strohmeyer & Wyman, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nikko_bell_tower_1904": {
+  "f": "assets/loc_nikko_bell_tower_1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company, publisher・米国議会図書館（パブリックドメイン）"
+ },
+ "ndl_1910_usa_jingu_korean_bell": {
+  "f": "assets/ndl_1910_usa_jingu_korean_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「特別保護建造物及国宝帖 第2「銅鐘（宇佐神宮）」第二百六十一図（内務省宗教局編、明治43年［1910］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_1930_kofukuji_bell_727": {
+  "f": "assets/ndl_1930_kofukuji_bell_727.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「日本国宝全集 第43輯「八五五 銅鐘 奈良 興福寺」（日本国宝全集刊行会、昭和5年［1930］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_1929_kakumanji_bell_tsukiza": {
+  "f": "assets/ndl_1929_kakumanji_bell_tsukiza.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「日本国宝全集 第37輯「七三九 銅鐘 大阪 鶴滿寺」（日本国宝全集刊行会、昭和4年［1929］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_1942_byodoin_bell": {
+  "f": "assets/ndl_1942_byodoin_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「京都古美術入門「平等院の梵鐘」（昭和17年［1942］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_1942_jingoji_bell_inscription": {
+  "f": "assets/ndl_1942_jingoji_bell_inscription.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「京都古美術入門「神護寺の梵鐘」（昭和17年［1942］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_ito_chuta_bonsho_elevation_diagram": {
+  "f": "assets/ndl_ito_chuta_bonsho_elevation_diagram.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「伊東忠太建築文献 第1巻「本邦梵鐘説」梵鐘の図（竜吟社、昭和12年［1937］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_ito_chuta_bonsho_kamakura_profiles": {
+  "f": "assets/ndl_ito_chuta_bonsho_kamakura_profiles.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1422,
+  "layer": "seamlessphoto",
+  "credit": "画像：「伊東忠太建築文献 第1巻「本邦梵鐘説」鎌倉時代の梵鐘の図（竜吟社、昭和12年［1937］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_honzo_zufu_lotus_pink": {
+  "f": "assets/ndl_honzo_zufu_lotus_pink.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「本草図譜 巻75 果部水果類「蓮」（岩崎灌園、江戸後期）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_1934_kanzeonji_bell": {
+  "f": "assets/ndl_1934_kanzeonji_bell.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「観世音寺大鏡「梵鐘」（昭和9年［1934］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_1915_miidera_onjoji_photos": {
+  "f": "assets/ndl_1915_miidera_onjoji_photos.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「滋賀県写真帖「園城寺（三井寺）」（滋賀県、大正4年［1915］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_shuko_jisshu_myoshinji_bell_inscription_698": {
+  "f": "assets/ndl_shuko_jisshu_myoshinji_bell_inscription_698.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「集古十種 鐘銘 三「京師妙心寺鐘銘」戊戌年（698）銘（松平定信編、寛政12年［1800］原刊）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_1913_takaoka_foundry": {
+  "f": "assets/ndl_1913_takaoka_foundry.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 685,
+  "h": 425,
+  "layer": "seamlessphoto",
+  "credit": "画像：「富山県写真帖「高岡の鋳物工場」（富山県、大正2年［1913］）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "aic_shuncho_around_the_kotatsu": {
+  "f": "assets/aic_shuncho_around_the_kotatsu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 847,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsukawa Shunchô・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_year_end_fair_asakusa_snow_1856": {
+  "f": "assets/aic_hiroshige_year_end_fair_asakusa_snow_1856.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_end_of_year_market_asakusa": {
+  "f": "assets/aic_hokusai_end_of_year_market_asakusa.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "ndl_sankai_meibutsu_tatara_foot_bellows": {
+  "f": "assets/ndl_sankai_meibutsu_tatara_foot_bellows.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：「日本山海名物図会 一「鉄蹈鞴」踏みふいご（平瀬徹斎撰・長谷川光信画、宝暦4年［1754］初刊）」・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "clip:clip_newyear_meiji1957_torii_crowd": {
+  "fps": 30,
+  "n": 989,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+ },
+ "clip:clip_newyear_tokyo1957_palace_plaza_crowd": {
+  "fps": 30,
+  "n": 539,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+ },
+ "clip:clip_newyear_shrine1957_night_crowd": {
+  "fps": 30,
+  "n": 599,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+ },
+ "clip:clip_newyear_shrine1957_lantern_hall_crowd": {
+  "fps": 30,
+  "n": 329,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+ },
+ "clip:clip_newyear_shrine1957_crowd_to_gate": {
+  "fps": 30,
+  "n": 569,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+ },
+ "clip:clip_newyear_shrine1957_lanterns_crowd": {
+  "fps": 30,
+  "n": 389,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+ },
+ "clip:clip_fuji_japan1957_over_sea": {
+  "fps": 30,
+  "n": 1079,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+ },
+ "clip:clip_daibutsu_kamakura1957_bronze_tilt": {
+  "fps": 30,
+  "n": 659,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+ },
+ "clip:clip_newyear_shrine1957_charm_stall_crowd": {
+  "fps": 30,
+  "n": 719,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+ },
+ "clip:clip_newyear_shrine1957_balloon_stalls": {
+  "fps": 30,
+  "n": 899,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+ },
+ "clip:clip_newyear_shrine1957_pond_visitors": {
+  "fps": 30,
+  "n": 479,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+ },
+ "clip:clip_newyear_heian1957_torii_approach": {
+  "fps": 30,
+  "n": 899,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957（米海軍、パブリックドメイン）"
+ },
+ "clip:clip_radio_tokyo1930s_joak_tower_studio": {
+  "fps": 30,
+  "n": 449,
+  "credit": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_metal_japan1930s_scrap_collection": {
+  "fps": 30,
+  "n": 269,
+  "credit": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_temple_sensoji1930s_crowd_prayer": {
+  "fps": 30,
+  "n": 959,
+  "credit": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_temple_japan1930s_drum_struck": {
+  "fps": 30,
+  "n": 239,
+  "credit": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_family_japan1930s_home_meal": {
+  "fps": 30,
+  "n": 419,
+  "credit": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_foundry_ford1921_pour_flasks": {
+  "fps": 30,
+  "n": 599,
+  "credit": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
+ },
+ "clip:clip_foundry_ford1921_floor_moulds_pour": {
+  "fps": 30,
+  "n": 899,
+  "credit": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
+ },
+ "clip:clip_foundry_ford1921_molten_glow": {
+  "fps": 30,
+  "n": 899,
+  "credit": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
+ },
+ "clip:clip_foundry_ford1921_ladle_stream": {
+  "fps": 30,
+  "n": 299,
+  "credit": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
+ },
+ "clip:clip_foundry_ford1921_tall_mould_overflow": {
+  "fps": 30,
+  "n": 599,
+  "credit": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
+ },
+ "clip:clip_foundry_ford1921_overflow_fire": {
+  "fps": 30,
+  "n": 359,
+  "credit": "映像：米国国立公文書館 フォード社フィルム「Foundry」1921（パブリックドメイン）"
+ },
+ "clip:clip_foundry_rouge1918_moulding_flasks": {
+  "fps": 30,
+  "n": 899,
+  "credit": "映像：米国国立公文書館 フォード社フィルム「Casting and Milling at the Rouge」1918（パブリックドメイン）"
+ },
+ "clip:clip_foundry_rouge1918_mould_pour": {
+  "fps": 30,
+  "n": 539,
+  "credit": "映像：米国国立公文書館 フォード社フィルム「Casting and Milling at the Rouge」1918（パブリックドメイン）"
+ },
+ "clip:clip_carillon_arlington_new_bell_close": {
+  "fps": 30,
+  "n": 299,
+  "credit": "映像：米国国立公園局「Raising the Marshall Bell at Netherlands Carillon」（パブリックドメイン）"
+ },
+ "clip:clip_carillon_arlington_bell_hoist": {
+  "fps": 30,
+  "n": 1049,
+  "credit": "映像：米国国立公園局「Raising the Marshall Bell at Netherlands Carillon」（パブリックドメイン）"
+ },
+ "clip:clip_carillon_arlington_keyboard_bells": {
+  "fps": 30,
+  "n": 509,
+  "credit": "映像：米国国立公園局「The Netherlands Carillon: A Renewed Symbol of Friendship」（パブリックドメイン）"
+ },
+ "clip:clip_carillon_arlington2019_bell_lowered": {
+  "fps": 30,
+  "n": 1349,
+  "credit": "映像：米国国立公園局「Removal of Bells from the Netherlands Carillon」2019（パブリックドメイン）"
+ },
+ "clip:clip_snow_yellowstone_falling_branch": {
+  "fps": 30,
+  "n": 539,
+  "credit": "映像：米国国立公園局（イエローストーン国立公園）（パブリックドメイン）"
+ },
+ "clip:clip_snow_vallescaldera_forest_snowfall": {
+  "fps": 30,
+  "n": 629,
+  "credit": "映像：米国国立公園局（バイエス・カルデラ国立保護区）（パブリックドメイン）"
+ },
+ "clip:clip_snow_glacier1930_buried_cabin": {
+  "fps": 30,
+  "n": 599,
+  "credit": "映像：米国国立公園局「Winter Scenes in Glacier, 1920s-1930s」（パブリックドメイン）"
+ },
+ "clip:clip_oscilloscope_navy1944_sine_wave": {
+  "fps": 30,
+  "n": 719,
+  "credit": "映像：米海軍訓練映画「The Cathode Ray Oscilloscope」1944（パブリックドメイン）"
+ },
+ "clip:clip_oscilloscope_navy1944_two_traces": {
+  "fps": 30,
+  "n": 899,
+  "credit": "映像：米海軍訓練映画「The Cathode Ray Oscilloscope」1944（パブリックドメイン）"
+ },
+ "clip:clip_scrap_us1943_home_sorting": {
+  "fps": 30,
+  "n": 629,
+  "credit": "映像：米国陸軍省「Scrap For Victory!」1943（パブリックドメイン）"
+ },
+ "clip:clip_rebuild_japan_postwar_bulldozer_crowd": {
+  "fps": 30,
+  "n": 509,
+  "credit": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
+ },
+ "clip:clip_rebuild_japan_postwar_rubble_clearing": {
+  "fps": 30,
+  "n": 839,
+  "credit": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
+ },
+ "clip:clip_shipyard_japan1950s_cranes_hull": {
+  "fps": 30,
+  "n": 539,
+  "credit": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
+ },
+ "clip:clip_shipyard_japan1950s_deck_work": {
+  "fps": 30,
+  "n": 389,
+  "credit": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
+ },
+ "clip:clip_steel_japan1950s_molten_rolling": {
+  "fps": 30,
+  "n": 779,
+  "credit": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
+ },
+ "clip:clip_factory_japan1950s_welding_sparks": {
+  "fps": 30,
+  "n": 539,
+  "credit": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
+ },
+ "clip:clip_family_japan1957_radio_low_table": {
+  "fps": 30,
+  "n": 239,
+  "credit": "映像：米国国立公文書館「You in Japan」1957（米陸軍、パブリックドメイン）"
+ },
+ "clip:clip_adobe1936_laying_mud_wall": {
+  "fps": 30,
+  "n": 930,
+  "credit": "映像：米国国立公文書館「CCC at La Purisima」1936（パブリックドメイン）"
+ },
+ "clip:clip_craft_planing_wood": {
+  "fps": 30,
+  "n": 420,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_daibutsu_kamakura1957_great_buddha": {
+  "fps": 30,
+  "n": 480,
+  "credit": "映像：米国国立公文書館「You in Japan」1957（パブリックドメイン）"
+ },
+ "clip:clip_forest_nikko1959_valley_cedar_avenue": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_furnace_japan1946_firebox_row": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_garden_kyoto1946_pond_walk": {
+  "fps": 30,
+  "n": 630,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_gold_1940_molten_pour_bead": {
+  "fps": 30,
+  "n": 1380,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_harbor_hiroshima1946_boats": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Hiroshima Way of Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_house_kyoto1946_family_meal_tatami": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_iron_hopewell_furnace_molten_pour": {
+  "fps": 30,
+  "n": 480,
+  "credit": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
+ },
+ "clip:clip_kochi1945_city_from_castle": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
+ },
+ "clip:clip_koto_kyoto1946_strings": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：米国国立公文書館「Kyoto Home and City Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_chionin_procession": {
+  "fps": 30,
+  "n": 1590,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_heian_shrine_eaves": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_honganji_roofs": {
+  "fps": 30,
+  "n": 657,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_roofscape_pan": {
+  "fps": 30,
+  "n": 928,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_rooftops": {
+  "fps": 30,
+  "n": 1079,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_shrine_bell_prayer": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_lab_newyork1941_water_testing": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：Prelinger Archives「City Water Supply」1941（パブリックドメイン）"
+ },
+ "clip:clip_lab_us1952_microscope": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：プレリンガー・アーカイブス（パブリックドメイン）"
+ },
+ "clip:clip_mill_us1940_woodworking_mill_machines": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）"
+ },
+ "clip:clip_miyajima1946_torii_pagoda": {
+  "fps": 30,
+  "n": 1185,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_monks_kyoto1946_bridge_procession": {
+  "fps": 30,
+  "n": 1560,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_monks_kyoto1946_chionin_procession": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nagano1955_basin_town": {
+  "fps": 30,
+  "n": 615,
+  "credit": "映像：米国国立公文書館「Impressions of Japan」1955 USIS（パブリックドメイン）"
+ },
+ "clip:clip_nara_nara1959_kasuga_torii_stone_lanterns": {
+  "fps": 30,
+  "n": 570,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nara_nara1959_todaiji_nandaimon_daibutsuden": {
+  "fps": 30,
+  "n": 990,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_newyear_tokyo1957_kimono_girls": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957 米海軍（パブリックドメイン）"
+ },
+ "clip:clip_newyear_tokyo1957_nakamise": {
+  "fps": 30,
+  "n": 1110,
+  "credit": "映像：米国国立公文書館「Color Story of Japan」1957 米海軍（パブリックドメイン）"
+ },
+ "clip:clip_nikko1959_cedar_approach_crowds": {
+  "fps": 30,
+  "n": 1621,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nikko1959_toshogu_buildings": {
+  "fps": 30,
+  "n": 1531,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_1919_factory_casting": {
+  "fps": 30,
+  "n": 1110,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_1919_handling_bowls": {
+  "fps": 30,
+  "n": 690,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_1919_painting_cup_rim": {
+  "fps": 30,
+  "n": 780,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_1919_turning_bowl": {
+  "fps": 30,
+  "n": 420,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_pottery_china1940_wheel_throwing": {
+  "fps": 30,
+  "n": 870,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_pottery_kyoto1946_wheel_throwing": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_sea_inlandsea1946_boats": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館「Hiroshima Way Of Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_shrine_kyoto1946_suzu_rope_prayer": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）"
+ },
+ "clip:clip_smith_us1939_forge_anvil_sparks": {
+  "fps": 30,
+  "n": 540,
+  "credit": "映像：「The City」1939（インターネット・アーカイブ、パブリックドメイン）"
+ },
+ "clip:clip_street_kyoto1946_old_machiya": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）"
+ },
+ "clip:clip_street_kyoto1946_townspeople": {
+  "fps": 30,
+  "n": 1320,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_temple_kyoto1946_honganji_roofs": {
+  "fps": 30,
+  "n": 540,
+  "credit": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）"
+ },
+ "clip:clip_temple_kyoto1946_toji_pagoda": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_temple_kyoto1959_kinkakuji": {
+  "fps": 30,
+  "n": 570,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_temple_nara1959_todaiji": {
+  "fps": 30,
+  "n": 990,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_todaiji_nara1959_daibutsuden": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ }
+}

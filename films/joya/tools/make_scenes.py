@@ -39,7 +39,7 @@ def T(kicker=None, title=None, number=None, unit=None, caption=None, **kw): retu
 def CARD(*lines, bg=None, **kw): return {'layout': 'card', 'lines': list(lines), 'bg': bg, **kw}
 def CH(num, title, sub, bg=None): return {'layout': 'chapter', 'num': num, 'title': title, 'sub': sub, 'bg': bg, '_chbg': True}
 def THEO(kicker, items, bg=None, **kw): return {'layout': 'theories', 'kicker': kicker, 'items': items, 'bg': bg, **kw}
-def COMMENT(text, sub=None, bg=None): return {'layout': 'comment', 'text': text, 'sub': sub, 'bg': bg}
+def COMMENT(text, sub=None, bg={'clip': 'clip_snow_vallescaldera_forest_snowfall', 'a': .3}): return {'layout': 'comment', 'text': text, 'sub': sub, 'bg': bg}
 def TL(kicker, axis, step, events, **kw): return {'layout': 'timeline', 'kicker': kicker, 'axis': axis, 'step': step, 'events': events, 'fmt': 'year', 'bg': kw.pop('bg', None), **kw}
 def B(img, at=None, span=1500, a=.38): return {'img': img, 'at': at, 'span': span, 'a': a}
 def AZ(mode, kicker=None, **kw): return {'layout': 'aizome', 'mode': mode, 'kicker': kicker, 'bg': kw.pop('bg', None), **kw}
@@ -72,7 +72,8 @@ def mo(stage='empty', **kw): return JY('mold', '鐘の型（断面の模式図�
 def ev(hi=None, **kw): return JY('evol', '古い鐘と今の鐘（模式図）', hi=hi, **kw)
 def rq(p=1, **kw): return JY('req', '戦争中の金属供出（模式図）', p=p, **kw)
 TH4 = [{'k': '説 1', 'name': '手仕事の\n偶然'}, {'k': '説 2', 'name': '蓮の花の\n重み'}, {'k': '説 3', 'name': '形が\n育った'}, {'k': '説 4', 'name': '聞く人の\n耳'}]
-def th4(kicker='何が鐘をうならせたのか', hi=None, **kw): return THEO(kicker, TH4, hi=[hi] if isinstance(hi, int) else hi, **kw)
+THBG = {'clip': 'clip_newyear_shrine1957_night_crowd', 'a': .3}
+def th4(kicker='何が鐘をうならせたのか', hi=None, **kw): return THEO(kicker, TH4, hi=[hi] if isinstance(hi, int) else hi, bg=kw.pop('bg', THBG), **kw)
 N4 = ['手仕事の偶然', '蓮の花の重み', '形が育った', '聞く人の耳']
 def WK(n, *lines): return CARD(*lines, kicker=f'説 {n} · {N4[n - 1]}')
 def TLX(axis, step, events, fmt='year', note=None, kicker='鐘の歩み'): return {'layout': 'timeline', 'kicker': kicker, 'axis': axis, 'step': step, 'events': events, 'fmt': fmt, 'note': note}
@@ -92,7 +93,7 @@ OTSU = [35.013, 135.853]; HIROSHIMA = [34.395, 132.454]; NARA = [34.685, 135.805
 
 S = [
  # はじめに (1-22)
- CL('bell_strike', text=T('つき終えたあとも', 'なぜうなり続けるのか')),
+ CL('bell_open', text=T('つき終えたあとも', 'なぜうなり続けるのか')),
  CL('bell_night'),
  CL('bell_night'),
  en(2, full=True),
@@ -143,7 +144,7 @@ S = [
  CL('bell_night'),
  CL('bell_tower3'),
  CL('bell_tower3'),
- en(2, full=True),
+ CL('bell_night'),
  bt(2),
  bt('sum'),
  bt('sum'),
@@ -153,7 +154,7 @@ S = [
  # 02 698年の鐘 (58-92)
  CH('02', '698年の鐘', '日本の鐘の始まり'),
  PH('myoshinji', text=T('京都・妙心寺', '国宝の鐘')),
- PH('myoshinji', text=T('高さ およそ1.5メートル', '口の直径 86センチ')),
+ CL('bell_closeup2', text=T('高さ およそ1.5メートル', '口の直径 86センチ')),
  PH('myoshinji2', text=T('内側に', '浮き出した文字')),
  tla(698),
  tla(698, 710),
@@ -236,7 +237,7 @@ S = [
  CL('foundry_hands2'),
  ov(two=True, thick=True, l1='少し厚い所がある', l2='向きが変わると'),
  ov(two=True, l1='わずかに低い音', l2='わずかに高い音'),
- ov(two=True, l1='音 1', l2='音 2'),
+ CL('oscilloscope2'),
  bt('sum'),
  PH('miidera', text=T('滋賀・三井寺の鐘', 'およそ1秒間隔のうなり')),
  PH('miidera2', text=T('江戸時代の初めに作られた', '音の良さで知られる鐘')),
@@ -277,7 +278,7 @@ S = [
  th4(hi=1),
  pt('za', 'shumoku', strike=True),
  PH('tsukiza', text=T('つきざは', '少し盛り上がっている')),
- PH('tsukiza', text=T('その分だけ', '青銅が厚い')),
+ CL('bell_closeup', text=T('その分だけ', '青銅が厚い')),
  tp(),
  tp(hi=True),
  CL('computer', text=T('鐘の形を', 'コンピューターの中に再現')),
@@ -382,7 +383,7 @@ S = [
  CL('foundry_work', text=T('高岡', '400年以上続く鋳物の町')),
  CL('foundry_pour2', text=T('1つの工房で', '年に200もの鐘')),
  CL('hiroshima'),
- MP(JPV, '岩手県', pins=[PL(KAMAISHI, '釜石', -1, hi=1), PL(TAKAOKA, '高岡', 1)]),
+ MP({'c': [37.8, 139.5], 'w': 9}, '岩手県', pins=[PL(KAMAISHI, '釜石', -1, hi=1), PL(TAKAOKA, '高岡', -1)]),
  CL('bell_tower'),
  CL('foundry_mold'),
  CL('foundry_pour'),
