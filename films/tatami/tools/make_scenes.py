@@ -38,7 +38,7 @@ def T(kicker=None, title=None, number=None, unit=None, caption=None, **kw): retu
 def CARD(*lines, bg=None, **kw): return {'layout': 'card', 'lines': list(lines), 'bg': bg, **kw}
 def CH(num, title, sub, bg=None): return {'layout': 'chapter', 'num': num, 'title': title, 'sub': sub, 'bg': bg, '_chbg': True}
 def THEO(kicker, items, bg=None, **kw): return {'layout': 'theories', 'kicker': kicker, 'items': items, 'bg': bg, **kw}
-def COMMENT(text, sub=None, bg={'clip': 'clip_CM_BG', 'a': .3}): return {'layout': 'comment', 'text': text, 'sub': sub, 'bg': bg}
+def COMMENT(text, sub=None, bg={'clip': 'clip_room_japan1957_kimono_women_shoji', 'a': .3}): return {'layout': 'comment', 'text': text, 'sub': sub, 'bg': bg}
 def TL(kicker, axis, step, events, **kw): return {'layout': 'timeline', 'kicker': kicker, 'axis': axis, 'step': step, 'events': events, 'fmt': 'year', 'bg': kw.pop('bg', None), **kw}
 def B(img, at=None, span=1500, a=.38): return {'img': img, 'at': at, 'span': span, 'a': a}
 def AZ(mode, kicker=None, **kw): return {'layout': 'aizome', 'mode': mode, 'kicker': kicker, 'bg': kw.pop('bg', None), **kw}
@@ -71,7 +71,7 @@ def hr(hi=None, **kw): return TT('heri', '畳縁と身分（模式図）', hi=hi
 def rm(hi=None, **kw): return TT('room', '部屋の広さ（模式図）', hi=hi, **kw)
 def rn(hi=None, **kw): return TT('renew', '畳の直し方（模式図）', hi=hi, **kw)
 TH4 = [{'k': '説 1', 'name': '草の\n使い分け'}, {'k': '説 2', 'name': '湿った国の\n床'}, {'k': '説 3', 'name': '身分の\nしるし'}, {'k': '説 4', 'name': '靴を脱ぐ\n暮らし'}]
-THBG = {'clip': 'clip_TH_BG', 'a': .3}
+THBG = {'clip': 'clip_tatami_japan1955_woman_low_table_shoji', 'a': .3}
 def th4(kicker='なぜ畳は形を保ってきたのか', hi=None, **kw): return THEO(kicker, TH4, hi=[hi] if isinstance(hi, int) else hi, bg=kw.pop('bg', THBG), **kw)
 N4 = ['草の使い分け', '湿った国の床', '身分のしるし', '靴を脱ぐ暮らし']
 def WK(n, *lines): return CARD(*lines, kicker=f'説 {n} · {N4[n - 1]}')
@@ -92,7 +92,7 @@ S = [
  PH('shosoin', text=T('奈良', '正倉院')),
  PH('shosoin_bed', text=T('聖武天皇の寝台', '御床')),
  pa(core='makomo', age=.9, show=['omote', 'toko', 'heri'], subs={'omote': 'い草を織り込む', 'toko': '厚みのある芯', 'heri': '錦の布の跡'}),
- PH('shosoin_mat', text=T(None, '色は茶色に、あちこちが欠けている')),
+ CL('tatami_old', text=T(None, '色は茶色に、あちこちが欠けている')),
  CL('tatami_room'),
  CL('tatami_room', text=T(None, 'これは畳である')),
  CL('nara_temple', text=T('奈良時代', '海の向こうから学ぶ')),
@@ -300,7 +300,7 @@ S = [
  # 06 身分を映す縁 (205-232)
  CH('06', '身分を映す縁', '第3の説'),
  th4(hi=2),
- PH('heian_court', text=T('平安時代の貴族の屋敷', '畳が身分を示す')),
+ CL('court_hall2', text=T('平安時代の貴族の屋敷', '畳が身分を示す')),
  hr(0),
  hr(),
  PH('karuta', text=T(None, 'かるたの絵札')),

@@ -1,0 +1,893 @@
+{
+ "ndl_zuroku_shosoin_bed_side": {
+  "f": "assets/ndl_zuroku_shosoin_bed_side.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1860,
+  "h": 921,
+  "layer": "seamlessphoto",
+  "credit": "画像：帝室博物館・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_zuroku_shosoin_bed_top": {
+  "f": "assets/ndl_zuroku_shosoin_bed_top.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1330,
+  "h": 683,
+  "layer": "seamlessphoto",
+  "credit": "画像：帝室博物館・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_zuroku_armrest_brocade": {
+  "f": "assets/ndl_zuroku_armrest_brocade.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2330,
+  "h": 1186,
+  "layer": "seamlessphoto",
+  "credit": "画像：帝室博物館・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_zuroku_brocade_phoenix": {
+  "f": "assets/ndl_zuroku_brocade_phoenix.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2328,
+  "h": 1412,
+  "layer": "seamlessphoto",
+  "credit": "画像：帝室博物館・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_zuroku_armrest_long": {
+  "f": "assets/ndl_zuroku_armrest_long.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1939,
+  "h": 1007,
+  "layer": "seamlessphoto",
+  "credit": "画像：帝室博物館・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_zuroku_brocade_stripe": {
+  "f": "assets/ndl_zuroku_brocade_stripe.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2327,
+  "h": 1341,
+  "layer": "seamlessphoto",
+  "credit": "画像：帝室博物館・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "cma_kanemori_poet_on_tatami": {
+  "f": "assets/cma_kanemori_poet_on_tatami.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1734,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_36poets_screen": {
+  "f": "assets/cma_36poets_screen.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 2220,
+  "layer": "seamlessphoto",
+  "credit": "画像：Tatebayashi Kagei・クリーブランド美術館（CC0）"
+ },
+ "cma_eizan_tea_ceremony": {
+  "f": "assets/cma_eizan_tea_ceremony.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2088,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kikukawa Eizan・クリーブランド美術館（CC0）"
+ },
+ "aic_shinsai_empress_komyo": {
+  "f": "assets/aic_shinsai_empress_komyo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1889,
+  "layer": "seamlessphoto",
+  "credit": "画像：Ryuryukyo Shinsai・シカゴ美術館（CC0）"
+ },
+ "ndl_shokunin_tatami_maker": {
+  "f": "assets/ndl_shokunin_tatami_maker.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1552,
+  "h": 2318,
+  "layer": "seamlessphoto",
+  "credit": "画像：久保田米斎 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_honzozufu_igusa": {
+  "f": "assets/ndl_honzozufu_igusa.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1295,
+  "h": 2224,
+  "layer": "seamlessphoto",
+  "credit": "画像：岩崎常正 著・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_honzozufu_makomo": {
+  "f": "assets/ndl_honzozufu_makomo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1940,
+  "layer": "seamlessphoto",
+  "credit": "画像：岩崎常正 著・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_kojiki_ototachibana_tatami": {
+  "f": "assets/ndl_kojiki_ototachibana_tatami.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1707,
+  "layer": "seamlessphoto",
+  "credit": "画像：本居宣長 [訓]・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_kojiki_watatsumi_tatami": {
+  "f": "assets/ndl_kojiki_watatsumi_tatami.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1536,
+  "layer": "seamlessphoto",
+  "credit": "画像：本居宣長 [訓]・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_shokunihongi_hata_tora": {
+  "f": "assets/ndl_shokunihongi_hata_tora.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1453,
+  "h": 2108,
+  "layer": "seamlessphoto",
+  "credit": "画像：菅野真道 等著、立野春節 校・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_engishiki_kamonryo_igusa_field": {
+  "f": "assets/ndl_engishiki_kamonryo_igusa_field.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1558,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：皇典講究所, 全国神職会 校訂・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_nanto_todaiji_daibutsuden": {
+  "f": "assets/ndl_nanto_todaiji_daibutsuden.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2330,
+  "h": 1380,
+  "layer": "seamlessphoto",
+  "credit": "画像：東京美術学校 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_nanto_todaiji_daibutsu": {
+  "f": "assets/ndl_nanto_todaiji_daibutsu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1378,
+  "h": 2042,
+  "layer": "seamlessphoto",
+  "credit": "画像：東京美術学校 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_nanto_saikyo_shosoin_building": {
+  "f": "assets/ndl_nanto_saikyo_shosoin_building.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1620,
+  "h": 1024,
+  "layer": "seamlessphoto",
+  "credit": "画像：佐々木恒清 著・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "aic_hiroshige_genji_hahakigi_tatami": {
+  "f": "assets/aic_hiroshige_genji_hahakigi_tatami.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 1046,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_komachi_on_tatami": {
+  "f": "assets/aic_hokusai_komachi_on_tatami.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 843,
+  "h": 1194,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_kiyonaga_sei_shonagon": {
+  "f": "assets/aic_kiyonaga_sei_shonagon.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1629,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：Torii Kiyonaga・シカゴ美術館（CC0）"
+ },
+ "aic_shuncho_kotatsu_room": {
+  "f": "assets/aic_shuncho_kotatsu_room.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 847,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsukawa Shunchô・シカゴ美術館（CC0）"
+ },
+ "aic_genji_screen_17c": {
+  "f": "assets/aic_genji_screen_17c.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 733,
+  "layer": "seamlessphoto",
+  "credit": "画像：シカゴ美術館（CC0）"
+ },
+ "ndl_zenken_ototachibana_waves": {
+  "f": "assets/ndl_zenken_ototachibana_waves.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1562,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：菊池容斎 (武保) 著・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_zenken_yamatotakeru": {
+  "f": "assets/ndl_zenken_yamatotakeru.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1562,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：菊池容斎 (武保) 著・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_shukojisshu_shomu_portrait": {
+  "f": "assets/ndl_shukojisshu_shomu_portrait.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1748,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：松平定信 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "aic_harunobu_andon_lamp": {
+  "f": "assets/aic_harunobu_andon_lamp.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 2315,
+  "layer": "seamlessphoto",
+  "credit": "画像：Suzuki Harunobu・シカゴ美術館（CC0）"
+ },
+ "aic_harunobu_tatami_room_reading": {
+  "f": "assets/aic_harunobu_tatami_room_reading.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 843,
+  "h": 1107,
+  "layer": "seamlessphoto",
+  "credit": "画像：Suzuki Harunobu・シカゴ美術館（CC0）"
+ },
+ "aic_harunobu_tatami_room_floss": {
+  "f": "assets/aic_harunobu_tatami_room_floss.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 2214,
+  "layer": "seamlessphoto",
+  "credit": "画像：Suzuki Harunobu・シカゴ美術館（CC0）"
+ },
+ "ndl_judokyohan_ukiotoshi": {
+  "f": "assets/ndl_judokyohan_ukiotoshi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1076,
+  "h": 716,
+  "layer": "seamlessphoto",
+  "credit": "画像：横山作次郎, 大島英助 著・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_zuroku_kyosoku_lacquer": {
+  "f": "assets/ndl_zuroku_kyosoku_lacquer.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1427,
+  "h": 2034,
+  "layer": "seamlessphoto",
+  "credit": "画像：帝室博物館・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_zuroku_kyosoku_shitan": {
+  "f": "assets/ndl_zuroku_kyosoku_shitan.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2328,
+  "h": 1037,
+  "layer": "seamlessphoto",
+  "credit": "画像：帝室博物館・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "aic_utamaro_susuharai_tatami_lifted": {
+  "f": "assets/aic_utamaro_susuharai_tatami_lifted.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1686,
+  "h": 896,
+  "layer": "seamlessphoto",
+  "credit": "画像：Kitagawa Utamaro・シカゴ美術館（CC0）"
+ },
+ "ndl_engishiki_kamon_mat_labor": {
+  "f": "assets/ndl_engishiki_kamon_mat_labor.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1439,
+  "h": 2400,
+  "layer": "seamlessphoto",
+  "credit": "画像：皇典講究所, 全国神職会 校訂・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "clip:clip_food_family_meal": {
+  "fps": 30,
+  "n": 1620,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_meal_kyoto1946_table_dishes": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kitchen_cutting_vegetables": {
+  "fps": 30,
+  "n": 1590,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_house_kyoto1946_futon_tatami_room": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_family_japan1957_radio_low_table": {
+  "fps": 30,
+  "n": 239,
+  "credit": "映像：米国国立公文書館「You in Japan」1957（米陸軍、パブリックドメイン）"
+ },
+ "clip:clip_family_japan1930s_home_meal": {
+  "fps": 30,
+  "n": 419,
+  "credit": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_koto_kyoto1946_strings": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：米国国立公文書館「Kyoto Home and City Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_basket_weaver_floor": {
+  "fps": 30,
+  "n": 690,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_woodblock_printer_kneeling": {
+  "fps": 30,
+  "n": 1560,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_painter_floor": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_bamboo_fan_ribs": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）"
+ },
+ "clip:clip_rope_usa1942_hand_twisting_fiber": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館「Hemp for Victory」1942（米国農務省）（パブリックドメイン）"
+ },
+ "clip:clip_rope_usa1942_ropewalk": {
+  "fps": 30,
+  "n": 1380,
+  "credit": "映像：米国国立公文書館「Hemp for Victory」1942（米国農務省）（パブリックドメイン）"
+ },
+ "clip:clip_straw_japan1946_ricks": {
+  "fps": 30,
+  "n": 510,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_straw_japan1959_sheaves_drying": {
+  "fps": 30,
+  "n": 1425,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1946_family_planting": {
+  "fps": 30,
+  "n": 1320,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1946_group_planting": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1946_threshing": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1946_sunset_fields": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1946_terraces_straw": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1959_ox_plow_planting": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_dry_grain_mats": {
+  "fps": 30,
+  "n": 1050,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_dry_grain_sun": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_todaiji_nara1959_daibutsuden": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_nara_nara1959_deer_park_feeding": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nara_nara1959_kasuga_torii_stone_lanterns": {
+  "fps": 30,
+  "n": 570,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_daibutsu_kamakura1957_great_buddha": {
+  "fps": 30,
+  "n": 480,
+  "credit": "映像：米国国立公文書館「You in Japan」1957（パブリックドメイン）"
+ },
+ "clip:clip_farm_japan1946_farmhouse_kura": {
+  "fps": 30,
+  "n": 570,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_heian_shrine_halls": {
+  "fps": 30,
+  "n": 1230,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_kyoto1946_heian_shrine_eaves": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_lab_us1952_microscope": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：プレリンガー・アーカイブス（パブリックドメイン）"
+ },
+ "clip:clip_lab_newyork1941_water_testing": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：Prelinger Archives「City Water Supply」1941（パブリックドメイン）"
+ },
+ "clip:clip_lab_microbes": {
+  "fps": 30,
+  "n": 450,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_street_kyoto1946_old_machiya": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）"
+ },
+ "clip:clip_street_kyoto1946_townspeople": {
+  "fps": 30,
+  "n": 1320,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_castle_nagoya1945_white_keep": {
+  "fps": 30,
+  "n": 1290,
+  "credit": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
+ },
+ "clip:clip_village_japan1943_thatching": {
+  "fps": 30,
+  "n": 1290,
+  "credit": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_homecraft_japan1943_nori_frames": {
+  "fps": 30,
+  "n": 1260,
+  "credit": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_japan1943_thatched_village_timber": {
+  "fps": 30,
+  "n": 1314,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_garden_kyoto1946_pond_walk": {
+  "fps": 30,
+  "n": 630,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_judo_kyoto1946_throws_tatami_court": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館（U.S. Army Air Forces、パブリックドメイン）"
+ },
+ "clip:clip_judo_kyoto1946_grips_closeup": {
+  "fps": 30,
+  "n": 570,
+  "credit": "映像：米国国立公文書館（U.S. Army Air Forces、パブリックドメイン）"
+ },
+ "clip:clip_quake_niigata1964_flooded_street_wading": {
+  "fps": 30,
+  "n": 480,
+  "credit": "映像：米国国立公文書館／米空軍（U.S. Air Force、パブリックドメイン）"
+ },
+ "clip:clip_quake_niigata1964_water_ration_line": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館／米空軍（U.S. Air Force、パブリックドメイン）"
+ },
+ "clip:clip_quake_niigata1964_trucks_flooded_road": {
+  "fps": 30,
+  "n": 901,
+  "credit": "映像：米国国立公文書館／米空軍（U.S. Air Force、パブリックドメイン）"
+ },
+ "clip:clip_quake_niigata1964_wading_shop_street": {
+  "fps": 30,
+  "n": 691,
+  "credit": "映像：米国国立公文書館／米空軍（U.S. Air Force、パブリックドメイン）"
+ },
+ "clip:clip_quake_niigata1964_debris_belongings": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館／米空軍（U.S. Air Force、パブリックドメイン）"
+ },
+ "clip:clip_quake_niigata1964_damaged_street": {
+  "fps": 30,
+  "n": 661,
+  "credit": "映像：米国国立公文書館／米空軍（U.S. Air Force、パブリックドメイン）"
+ },
+ "clip:clip_quake_niigata1964_broken_pavement_repair": {
+  "fps": 30,
+  "n": 661,
+  "credit": "映像：米国国立公文書館／米空軍（U.S. Air Force、パブリックドメイン）"
+ },
+ "clip:clip_quake_niigata1964_collapsed_bridge": {
+  "fps": 30,
+  "n": 901,
+  "credit": "映像：米国国立公文書館／米空軍（U.S. Air Force、パブリックドメイン）"
+ },
+ "clip:clip_tatami_japan1955_hall_seated_meeting": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国広報文化庁／米国国立公文書館（U.S. Information Agency、パブリックドメイン）"
+ },
+ "clip:clip_tatami_japan1955_dancer_kneeling": {
+  "fps": 30,
+  "n": 1110,
+  "credit": "映像：米国広報文化庁／米国国立公文書館（U.S. Information Agency、パブリックドメイン）"
+ },
+ "clip:clip_tatami_japan1955_dancer_fan": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国広報文化庁／米国国立公文書館（U.S. Information Agency、パブリックドメイン）"
+ },
+ "clip:clip_tatami_japan1955_woman_low_table_shoji": {
+  "fps": 30,
+  "n": 1202,
+  "credit": "映像：米国広報文化庁／米国国立公文書館（U.S. Information Agency、パブリックドメイン）"
+ },
+ "clip:clip_genkan_japan1940_children_shoes": {
+  "fps": 30,
+  "n": 511,
+  "credit": "映像：ERPI Classroom Films／Prelinger Archives（ERPI Classroom Films、パブリックドメイン）"
+ },
+ "clip:clip_meal_japan1940_grandmother_boy_low_table": {
+  "fps": 30,
+  "n": 511,
+  "credit": "映像：ERPI Classroom Films／Prelinger Archives（ERPI Classroom Films、パブリックドメイン）"
+ },
+ "clip:clip_tatami_japan1940_mother_sewing_altar": {
+  "fps": 30,
+  "n": 751,
+  "credit": "映像：ERPI Classroom Films／Prelinger Archives（ERPI Classroom Films、パブリックドメイン）"
+ },
+ "clip:clip_meal_japan1940_family_dinner_floor": {
+  "fps": 30,
+  "n": 781,
+  "credit": "映像：ERPI Classroom Films／Prelinger Archives（ERPI Classroom Films、パブリックドメイン）"
+ },
+ "clip:clip_futon_japan1940_bedtime_family": {
+  "fps": 30,
+  "n": 931,
+  "credit": "映像：ERPI Classroom Films／Prelinger Archives（ERPI Classroom Films、パブリックドメイン）"
+ },
+ "clip:clip_flood_newengland1938_rain_river": {
+  "fps": 30,
+  "n": 901,
+  "credit": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）"
+ },
+ "clip:clip_flood_newengland1938_flooded_town_boat": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）"
+ },
+ "clip:clip_cleanup_newengland1938_storm_debris": {
+  "fps": 30,
+  "n": 841,
+  "credit": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）"
+ },
+ "clip:clip_flood_pennsylvania1936_flooded_streets": {
+  "fps": 30,
+  "n": 1050,
+  "credit": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）"
+ },
+ "clip:clip_flood_pennsylvania1936_raging_river": {
+  "fps": 30,
+  "n": 646,
+  "credit": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）"
+ },
+ "clip:clip_typhoon_pacific1944_storm_waves": {
+  "fps": 30,
+  "n": 721,
+  "credit": "映像：米国国立公文書館／米海軍（U.S. Navy、パブリックドメイン）"
+ },
+ "clip:clip_family_japan1960_hearth_grandmother_child": {
+  "fps": 30,
+  "n": 1260,
+  "credit": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）"
+ },
+ "clip:clip_house_japan1960_genkan_shoes_tatami_guest": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）"
+ },
+ "clip:clip_tea_japan1960_bow_temae": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）"
+ },
+ "clip:clip_tea_japan1960_whisk_serve": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）"
+ },
+ "clip:clip_tea_japan1960_guests_drink_bow": {
+  "fps": 30,
+  "n": 1170,
+  "credit": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）"
+ },
+ "clip:clip_field_japan1959_hillside_terrace_plots": {
+  "fps": 30,
+  "n": 781,
+  "credit": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）"
+ },
+ "clip:clip_inn_japan1957_sukiyaki_tatami_dinner": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米陸軍／米国国立公文書館（U.S. Army Signal Corps、パブリックドメイン）"
+ },
+ "clip:clip_inn_japan1957_shoes_off_entrance": {
+  "fps": 30,
+  "n": 362,
+  "credit": "映像：米陸軍／米国国立公文書館（U.S. Army Signal Corps、パブリックドメイン）"
+ },
+ "clip:clip_room_japan1957_kimono_women_shoji": {
+  "fps": 30,
+  "n": 556,
+  "credit": "映像：米陸軍／米国国立公文書館（U.S. Army Signal Corps、パブリックドメイン）"
+ },
+ "clip:clip_weaving_japan1946_bamboo_strips_kneeling": {
+  "fps": 30,
+  "n": 468,
+  "credit": "映像：米国国立公文書館（U.S. Army Air Forces、パブリックドメイン）"
+ },
+ "clip:clip_carpenters1955_raising_frame": {
+  "fps": 30,
+  "n": 720,
+  "credit": "映像：米国国立公文書館「Impressions of Japan」1955（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_bamboo_splitting_floor": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_bamboo_splitting_hands": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_craft_kyoto1946_fan_folding": {
+  "fps": 30,
+  "n": 450,
+  "credit": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）"
+ },
+ "clip:clip_drawknife_us1941_shaving_horse_froe": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）"
+ },
+ "clip:clip_embers_valleyforge_hearth_glow": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）"
+ },
+ "clip:clip_farm_japan1943_thatched_houses": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_japan1943_wood_bamboo_crafts": {
+  "fps": 30,
+  "n": 931,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_lab_cultures": {
+  "fps": 30,
+  "n": 510,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_lab_us1952_microscope_particles": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：Prelinger Archives（パブリックドメイン）"
+ },
+ "clip:clip_mill_us1940_woodworking_mill_machines": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）"
+ },
+ "clip:clip_nara1959_kasuga_torii_lanterns": {
+  "fps": 30,
+  "n": 601,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nara_nara1959_todaiji_nandaimon_daibutsuden": {
+  "fps": 30,
+  "n": 990,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_oscilloscope_navy1944_sine_wave": {
+  "fps": 30,
+  "n": 719,
+  "credit": "映像：米海軍訓練映画「The Cathode Ray Oscilloscope」1944（パブリックドメイン）"
+ },
+ "clip:clip_plane_us1940_bench_hand_plane": {
+  "fps": 30,
+  "n": 720,
+  "credit": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）"
+ },
+ "clip:clip_procession_kyoto1946_priests": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）"
+ },
+ "clip:clip_sea_inlandsea1946_boats": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館「Hiroshima Way Of Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_shipyard_japan1950s_deck_work": {
+  "fps": 30,
+  "n": 389,
+  "credit": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
+ },
+ "clip:clip_shrine_heian1946_halls": {
+  "fps": 30,
+  "n": 1320,
+  "credit": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）"
+ },
+ "clip:clip_snow_glacier1930_buried_cabin": {
+  "fps": 30,
+  "n": 599,
+  "credit": "映像：米国国立公園局「Winter Scenes in Glacier, 1920s-1930s」（パブリックドメイン）"
+ },
+ "clip:clip_temple_nara1959_todaiji": {
+  "fps": 30,
+  "n": 990,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_tropics_canal_market": {
+  "fps": 30,
+  "n": 540,
+  "credit": "映像：プレリンガー・アーカイブ（パブリックドメイン）"
+ },
+ "clip:clip_village_japan1943_thatch_work": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：米国国立公文書館「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_village_korea1950s_paddy_thatch": {
+  "fps": 30,
+  "n": 1440,
+  "credit": "映像：米国国立公文書館「Big Picture: Korea Today」1950年代（パブリックドメイン）"
+ }
+}

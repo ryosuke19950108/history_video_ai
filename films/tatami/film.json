@@ -1,0 +1,7567 @@
+{
+ "title": "正倉院の畳はなぜ今の畳と似ているのか",
+ "title_en": "The Shosoin Tatami: Why Has It Kept Its Form?",
+ "dur": 1529.05,
+ "fps": 30,
+ "scenes": [
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_hall_seated_meeting",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "1200年以上前の畳が",
+    "title": "なぜ今の畳と似ているのか"
+   },
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s01",
+   "line": "1200年以上前の畳が、なぜ今の畳とこれほどよく似ているのだろうか。",
+   "t0": 0.0,
+   "t1": 5.855,
+   "voice": 0.3,
+   "vdur": 5.355
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_nanto_saikyo_shosoin_building",
+   "at": [
+    810.0,
+    512.0,
+    0
+   ],
+   "span": [
+    1587,
+    1365
+   ],
+   "text": {
+    "kicker": "奈良",
+    "title": "正倉院"
+   },
+   "source": "画像：佐々木恒清 著・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "say": "奈良のショウソウインに、古い畳の残りが伝わっている。",
+   "id": "s02",
+   "line": "奈良の正倉院に、古い畳の残りが伝わっている。",
+   "t0": 5.855,
+   "t1": 10.138,
+   "voice": 6.055,
+   "vdur": 3.883
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_zuroku_shosoin_bed_side",
+   "at": [
+    930.0,
+    460.5,
+    0
+   ],
+   "span": [
+    1604,
+    1379
+   ],
+   "text": {
+    "kicker": "聖武天皇の寝台",
+    "title": "御床"
+   },
+   "source": "画像：帝室博物館・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s03",
+   "line": "聖武天皇の寝台の上に据えられていたとされるものだ。",
+   "t0": 10.138,
+   "t1": 14.239,
+   "voice": 10.338,
+   "vdur": 3.701
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "core": "makomo",
+   "age": 0.9,
+   "show": [
+    "omote",
+    "toko",
+    "heri"
+   ],
+   "subs": {
+    "omote": "い草を織り込む",
+    "toko": "厚みのある芯",
+    "heri": "錦の布の跡"
+   },
+   "say": "おもてにはい草が織り込まれ、その下には厚みのある芯があり、へりには錦の布がついていた跡がある。",
+   "id": "s04",
+   "line": "表にはい草が織り込まれ、その下には厚みのある芯があり、縁には錦の布がついていた跡がある。",
+   "t0": 14.239,
+   "t1": 21.7,
+   "voice": 14.439,
+   "vdur": 7.061
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_family_japan1960_hearth_grandmother_child",
+   "start": 0,
+   "text": {
+    "title": "色は茶色に、あちこちが欠けている"
+   },
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "id": "s05",
+   "line": "色はすっかり茶色に変わり、あちこちが欠けている。",
+   "t0": 21.7,
+   "t1": 26.148,
+   "voice": 21.9,
+   "vdur": 3.648
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+   "start": 0,
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "say": "それでも、にほん人なら誰もがひと目でわかるはずだ。",
+   "id": "s06",
+   "line": "それでも、日本人なら誰もがひと目でわかるはずだ。",
+   "t0": 26.148,
+   "t1": 30.532,
+   "voice": 26.348,
+   "vdur": 3.584
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+   "start": 0,
+   "text": {
+    "title": "これは畳である"
+   },
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s07",
+   "line": "これは畳である、と。",
+   "t0": 30.532,
+   "t1": 33.497,
+   "voice": 30.732,
+   "vdur": 2.165
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_todaiji_nara1959_daibutsuden",
+   "start": 0,
+   "text": {
+    "kicker": "奈良時代",
+    "title": "海の向こうから学ぶ"
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "say": "奈良時代のにほんは、海の向こうから多くのものを学んだ。",
+   "id": "s08",
+   "line": "奈良時代の日本は、海の向こうから多くのものを学んだ。",
+   "t0": 33.497,
+   "t1": 38.047,
+   "voice": 33.697,
+   "vdur": 4.085
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_todaiji_nara1959_daibutsuden",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "cont": true,
+   "id": "s09",
+   "line": "文字も寺の建て方も、暦も役所の仕組みもそうである。",
+   "t0": 38.047,
+   "t1": 42.597,
+   "voice": 38.247,
+   "vdur": 3.861
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_sea_inlandsea1946_boats",
+   "start": 0,
+   "text": {
+    "kicker": "畳は",
+    "title": "古代の中国から見つかっていない"
+   },
+   "source": "映像：米国国立公文書館「Hiroshima Way Of Life」1946（パブリックドメイン）",
+   "id": "s10",
+   "line": "ところが畳は、古代の中国からは見つかっていないと報じられている。",
+   "t0": 42.597,
+   "t1": 48.058,
+   "voice": 42.797,
+   "vdur": 4.661
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_group_planting",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "日本で育った敷物"
+   },
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "say": "大陸に手本を求めた時代に、にほんで育った敷物があったらしい。",
+   "id": "s11",
+   "line": "大陸に手本を求めた時代に、日本で育った敷物があったらしい。",
+   "t0": 48.058,
+   "t1": 53.162,
+   "voice": 48.258,
+   "vdur": 4.704
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_us1952_microscope",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "2026年",
+    "title": "正倉院事務所が調査結果を公表"
+   },
+   "source": "映像：プレリンガー・アーカイブス（パブリックドメイン）",
+   "say": "2026年、宮内庁のショウソウイン事務所が、この畳を詳しく調べた結果を公表した。",
+   "id": "s12",
+   "line": "2026年、宮内庁の正倉院事務所が、この畳を詳しく調べた結果を公表した。",
+   "t0": 53.162,
+   "t1": 60.474,
+   "voice": 53.362,
+   "vdur": 6.912
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_us1952_microscope",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス（パブリックドメイン）",
+   "cont": true,
+   "id": "s13",
+   "line": "そこには驚くような技が記されていた。",
+   "t0": 60.474,
+   "t1": 64.154,
+   "voice": 60.674,
+   "vdur": 2.88
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_weaving_japan1946_bamboo_strips_kneeling",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "江戸時代に生まれたとされた織り方",
+    "title": "すでに使われていた"
+   },
+   "source": "映像：米国国立公文書館（U.S. Army Air Forces、パブリックドメイン）",
+   "id": "s14",
+   "line": "江戸時代に考え出されたと伝えられてきた織り方が、すでにこの古い畳に使われていたのである。",
+   "t0": 64.154,
+   "t1": 70.687,
+   "voice": 64.354,
+   "vdur": 6.133
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_weaving_japan1946_bamboo_strips_kneeling",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "800年以上も早い"
+   },
+   "source": "映像：米国国立公文書館（U.S. Army Air Forces、パブリックドメイン）",
+   "cont": true,
+   "id": "s15",
+   "line": "800年以上も早い。",
+   "t0": 70.687,
+   "t1": 73.364,
+   "voice": 70.887,
+   "vdur": 1.877
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_house_japan1960_genkan_shoes_tatami_guest",
+   "start": 0,
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "id": "s16",
+   "line": "椅子の暮らしが広まり、家の中から和室が減っていく今も、私たちは畳の匂いに足を止める。",
+   "t0": 73.364,
+   "t1": 80.665,
+   "voice": 73.564,
+   "vdur": 6.901
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_house_japan1960_genkan_shoes_tatami_guest",
+   "start": 0,
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "cont": true,
+   "id": "s17",
+   "line": "なぜこの敷物だけが、これほど長く形を保ってきたのか。",
+   "t0": 80.665,
+   "t1": 85.732,
+   "voice": 80.865,
+   "vdur": 4.267
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_house_kyoto1946_futon_tatami_room",
+   "start": 0,
+   "text": {
+    "kicker": "今回は",
+    "title": "正倉院の畳 変わらない形の謎"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "say": "今回はショウソウインの畳に残された、変わらない形の謎に迫っていく。",
+   "id": "s18",
+   "line": "今回は正倉院の畳に残された、変わらない形の謎に迫っていく。",
+   "t0": 85.732,
+   "t1": 91.284,
+   "voice": 85.932,
+   "vdur": 5.152
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "少し長い話になる。"
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.34
+   },
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s19",
+   "line": "少し長い話になる。",
+   "t0": 91.284,
+   "t1": 93.844,
+   "voice": 91.484,
+   "vdur": 1.76
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "腰を据えて",
+    "お聞きいただけると嬉しいです。"
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.34
+   },
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s20",
+   "line": "腰を据えてお聞きいただけると嬉しいです。",
+   "t0": 93.844,
+   "t1": 97.545,
+   "voice": 94.044,
+   "vdur": 2.901
+  },
+  {
+   "layout": "comment",
+   "text": "チャンネル登録をお願いします",
+   "sub": "気に入っていただけたら",
+   "bg": {
+    "clip": "clip_room_japan1957_kimono_women_shoji",
+    "a": 0.3
+   },
+   "source": "映像：米陸軍・米国国立公文書館（U.S. Army Signal Corps、パブリックドメイン）",
+   "id": "s21",
+   "line": "気に入っていただけたら、チャンネル登録をお願いします。",
+   "t0": 97.545,
+   "t1": 102.089,
+   "voice": 97.745,
+   "vdur": 3.744
+  },
+  {
+   "layout": "chapter",
+   "num": "01",
+   "title": "重ねるから畳",
+   "sub": "畳とは何か",
+   "bg": {
+    "clip": "clip_straw_japan1959_sheaves_drying",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s22",
+   "line": "重ねるから畳",
+   "t0": 102.089,
+   "t1": 104.361,
+   "voice": 102.289,
+   "vdur": 1.472
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_woodblock_printer_kneeling",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s23",
+   "line": "まず、畳とは何かを確かめておきたい。",
+   "t0": 104.361,
+   "t1": 108.5,
+   "voice": 104.561,
+   "vdur": 3.339
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "id": "s24",
+   "line": "今の畳は、大きく3つの部分からできている。",
+   "t0": 108.5,
+   "t1": 112.863,
+   "voice": 108.7,
+   "vdur": 3.563
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "hi": "omote",
+   "cont": true,
+   "id": "s25",
+   "line": "い草を織った表面が畳表。",
+   "t0": 112.863,
+   "t1": 116.127,
+   "voice": 113.063,
+   "vdur": 2.464
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "hi": "toko",
+   "say": "厚みを出す芯がタタミドコ。",
+   "cont": true,
+   "id": "s26",
+   "line": "厚みを出す芯が畳床。",
+   "t0": 116.127,
+   "t1": 119.007,
+   "voice": 116.327,
+   "vdur": 2.08
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "hi": "heri",
+   "say": "そして、ながいへんを包む布がたたみべりである。",
+   "cont": true,
+   "id": "s27",
+   "line": "そして、長い辺を包む布が畳縁である。",
+   "t0": 119.007,
+   "t1": 123.242,
+   "voice": 119.207,
+   "vdur": 3.435
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_dancer_kneeling",
+   "start": 0,
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "say": "目に見えるのはおもてとへりだけだが、踏んだときの柔らかさはなかのとこが生み出している。",
+   "id": "s28",
+   "line": "目に見えるのは表と縁だけだが、踏んだときの柔らかさは中の床が生み出している。",
+   "t0": 123.242,
+   "t1": 129.157,
+   "voice": 123.442,
+   "vdur": 5.515
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_straw_japan1959_sheaves_drying",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "畳",
+    "title": "たたむ・重ねる"
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s29",
+   "line": "畳という字は、たたむ、重ねるという意味を持つ。",
+   "t0": 129.157,
+   "t1": 133.84,
+   "voice": 129.357,
+   "vdur": 3.893
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_straw_japan1959_sheaves_drying",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "cont": true,
+   "id": "s30",
+   "line": "もともとは今のような厚い敷物だけを指す言葉ではなかった。",
+   "t0": 133.84,
+   "t1": 138.524,
+   "voice": 134.04,
+   "vdur": 3.915
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_straw_japan1959_sheaves_drying",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "cont": true,
+   "id": "s31",
+   "line": "薄い敷物を何枚か重ねたものを、広く畳と呼んでいたようだ。",
+   "t0": 138.524,
+   "t1": 143.436,
+   "voice": 138.724,
+   "vdur": 4.512
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_kojiki_watatsumi_tatami",
+   "at": [
+    1200.0,
+    768.0,
+    0
+   ],
+   "span": [
+    2352,
+    2022
+   ],
+   "text": {
+    "kicker": "古事記",
+    "title": "菅の畳・皮の畳・絹の畳"
+   },
+   "source": "画像：本居宣長 [訓]・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "say": "古事記には、すがを使った畳や獣の皮の畳、絹の畳まで登場する。",
+   "id": "s32",
+   "line": "古事記には、菅を使った畳や獣の皮の畳、絹の畳まで登場する。",
+   "t0": 143.436,
+   "t1": 149.585,
+   "voice": 143.636,
+   "vdur": 5.749
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_zenken_ototachibana_waves",
+   "at": [
+    781.0,
+    1200.0,
+    0
+   ],
+   "span": [
+    1530,
+    1316
+   ],
+   "text": {
+    "title": "波の上に幾重もの畳"
+   },
+   "source": "画像：菊池容斎 (武保) 著・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s33",
+   "line": "旅の途中の海で、波の上に幾重もの畳を敷いたという場面もある。",
+   "t0": 149.585,
+   "t1": 154.764,
+   "voice": 149.785,
+   "vdur": 4.779
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_zenken_ototachibana_waves",
+   "at": [
+    781.0,
+    1200.0,
+    0
+   ],
+   "span": [
+    1530,
+    1316
+   ],
+   "source": "画像：菊池容斎 (武保) 著・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "cont": true,
+   "id": "s34",
+   "line": "畳は、神話の時代から物語の中にあった。",
+   "t0": 154.764,
+   "t1": 158.791,
+   "voice": 154.964,
+   "vdur": 3.627
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1959_ox_plow_planting",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "い草",
+    "title": "水辺を好む草"
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "say": "おもてに使われるい草は、水辺を好む草である。",
+   "id": "s35",
+   "line": "表に使われるい草は、水辺を好む草である。",
+   "t0": 158.791,
+   "t1": 163.111,
+   "voice": 158.991,
+   "vdur": 3.52
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_honzozufu_igusa",
+   "at": [
+    647.5,
+    1112.0,
+    0
+   ],
+   "span": [
+    1269,
+    1091
+   ],
+   "source": "画像：岩崎常正 著・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s36",
+   "line": "茎は細く長く、竹のような節がない。",
+   "t0": 163.111,
+   "t1": 166.85,
+   "voice": 163.311,
+   "vdur": 3.339
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_honzozufu_igusa",
+   "at": [
+    647.5,
+    1112.0,
+    0
+   ],
+   "span": [
+    1269,
+    1091
+   ],
+   "text": {
+    "title": "中に白い綿のような組織"
+   },
+   "source": "画像：岩崎常正 著・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "say": "中には白いわたのような組織が詰まっている。",
+   "cont": true,
+   "id": "s37",
+   "line": "中には白い綿のような組織が詰まっている。",
+   "t0": 166.85,
+   "t1": 170.551,
+   "voice": 167.05,
+   "vdur": 2.901
+  },
+  {
+   "layout": "photo",
+   "img": "aic_harunobu_andon_lamp",
+   "at": [
+    843.0,
+    1157.5,
+    0
+   ],
+   "span": [
+    1652,
+    1420
+   ],
+   "text": {
+    "kicker": "い草の芯",
+    "title": "行灯の灯心"
+   },
+   "source": "画像：鈴木春信・シカゴ美術館（CC0）",
+   "id": "s38",
+   "line": "昔の人は、この白い芯を抜いて行灯の火をともす灯心にも使った。",
+   "t0": 170.551,
+   "t1": 175.975,
+   "voice": 170.751,
+   "vdur": 5.024
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_embers_valleyforge_hearth_glow",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）",
+   "id": "s39",
+   "line": "家を照らし、家に敷かれる。",
+   "t0": 175.975,
+   "t1": 179.196,
+   "voice": 176.175,
+   "vdur": 2.421
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_embers_valleyforge_hearth_glow",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）",
+   "cont": true,
+   "id": "s40",
+   "line": "い草は暮らしの足元と手元を支えてきた草なのだ。",
+   "t0": 179.196,
+   "t1": 183.409,
+   "voice": 179.396,
+   "vdur": 3.413
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_dancer_fan",
+   "start": 0,
+   "text": {
+    "kicker": "青々とした緑から",
+    "title": "ゆっくり飴色へ"
+   },
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "say": "い草で織ったおもては、青々とした緑からゆっくりと飴色に変わっていく。",
+   "id": "s41",
+   "line": "い草で織った表は、青々とした緑からゆっくりと飴色に変わっていく。",
+   "t0": 183.409,
+   "t1": 188.886,
+   "voice": 183.609,
+   "vdur": 5.077
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_dancer_fan",
+   "start": 0,
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s42",
+   "line": "新しい畳の青さは半年もすれば落ち着き、やがて日に焼けた柔らかな色になる。",
+   "t0": 188.886,
+   "t1": 194.918,
+   "voice": 189.086,
+   "vdur": 5.632
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_family_japan1960_hearth_grandmother_child",
+   "start": 0,
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "id": "s43",
+   "line": "色が変わることを傷みと見るか、味わいと見るか。",
+   "t0": 194.918,
+   "t1": 199.345,
+   "voice": 195.118,
+   "vdur": 3.627
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_family_japan1960_hearth_grandmother_child",
+   "start": 0,
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "cont": true,
+   "id": "s44",
+   "line": "畳は、年を取る姿まで人に見せてくれる敷物でもある。",
+   "t0": 199.345,
+   "t1": 204.348,
+   "voice": 199.545,
+   "vdur": 4.203
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_judo_kyoto1946_throws_tatami_court",
+   "start": 0,
+   "text": {
+    "kicker": "海外の辞書にも",
+    "title": "tatami"
+   },
+   "source": "映像：米国国立公文書館（U.S. Army Air Forces、パブリックドメイン）",
+   "id": "s45",
+   "line": "今では、tatamiという言葉は海外の辞書にも載っている。",
+   "t0": 204.348,
+   "t1": 208.935,
+   "voice": 204.548,
+   "vdur": 3.787
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_judo_kyoto1946_throws_tatami_court",
+   "start": 0,
+   "source": "映像：米国国立公文書館（U.S. Army Air Forces、パブリックドメイン）",
+   "cont": true,
+   "id": "s46",
+   "line": "柔道の広まりとともに、畳は世界の人々が踏みしめるものにもなった。",
+   "t0": 208.935,
+   "t1": 214.263,
+   "voice": 209.135,
+   "vdur": 4.928
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_futon_japan1940_bedtime_family",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "id": "s47",
+   "line": "床に敷き、靴を脱いで上がり、座って眠る。",
+   "t0": 214.263,
+   "t1": 218.892,
+   "voice": 214.463,
+   "vdur": 3.829
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_meal_japan1940_family_dinner_floor",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "id": "s48",
+   "line": "1つの敷物がこれほど多くの役目を担う例は、そう多くないだろう。",
+   "t0": 218.892,
+   "t1": 224.092,
+   "voice": 219.092,
+   "vdur": 4.8
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_terraces_straw",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "id": "s49",
+   "line": "草の敷物そのものの歴史は、もっと古い。",
+   "t0": 224.092,
+   "t1": 228.103,
+   "voice": 224.292,
+   "vdur": 3.211
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_dry_grain_mats",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "敷物の2つの仲間",
+    "title": "織った筵 と 編んだ薦"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s50",
+   "line": "敷物には2つの仲間がある。",
+   "t0": 228.103,
+   "t1": 231.09,
+   "voice": 228.303,
+   "vdur": 2.187
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_dry_grain_mats",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s51",
+   "line": "1つは布のように織った筵、もう1つは糸でからげて編んだ薦である。",
+   "t0": 231.09,
+   "t1": 236.365,
+   "voice": 231.29,
+   "vdur": 4.875
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rope_usa1942_hand_twisting_fiber",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "薦を編む技",
+    "title": "縄文時代の終わりごろ"
+   },
+   "source": "映像：米国国立公文書館「Hemp for Victory」1942（米国農務省）（パブリックドメイン）",
+   "say": "ショウソウインの報告によれば、薦を編む技は縄文時代の終わりごろにはすでにあった。",
+   "id": "s52",
+   "line": "正倉院の報告によれば、薦を編む技は縄文時代の終わりごろにはすでにあった。",
+   "t0": 236.365,
+   "t1": 242.568,
+   "voice": 236.565,
+   "vdur": 5.803
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_family_planting",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "草を織る筵",
+    "title": "弥生時代の北部九州"
+   },
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "id": "s53",
+   "line": "草を織る筵も、弥生時代の北部九州で見つかっている。",
+   "t0": 242.568,
+   "t1": 247.251,
+   "voice": 242.768,
+   "vdur": 4.224
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rope_usa1942_ropewalk",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Hemp for Victory」1942（米国農務省）（パブリックドメイン）",
+   "id": "s54",
+   "line": "文字を持つ前から、人々は草を編み、草を織って暮らしていたのだ。",
+   "t0": 247.251,
+   "t1": 252.558,
+   "voice": 247.451,
+   "vdur": 4.907
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nara_nara1959_kasuga_torii_stone_lanterns",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s55",
+   "line": "その畳の、奈良時代の実物を、これから少し近くで見ていきたい。",
+   "t0": 252.558,
+   "t1": 257.975,
+   "voice": 252.758,
+   "vdur": 4.949
+  },
+  {
+   "layout": "chapter",
+   "num": "02",
+   "title": "光明皇后の贈り物",
+   "sub": "奈良時代",
+   "bg": {
+    "clip": "clip_todaiji_nara1959_daibutsuden",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s56",
+   "line": "光明皇后の贈り物",
+   "t0": 257.975,
+   "t1": 260.706,
+   "voice": 258.175,
+   "vdur": 1.931
+  },
+  {
+   "layout": "timeline",
+   "kicker": "正倉院の宝物",
+   "axis": [
+    715,
+    780
+   ],
+   "step": 5,
+   "events": [
+    {
+     "y": 724,
+     "label": "聖武天皇が即位",
+     "sub": "",
+     "side": -1,
+     "hi": false
+    },
+    {
+     "y": 752,
+     "label": "大仏の開眼",
+     "sub": "東大寺",
+     "side": 1,
+     "hi": false
+    },
+    {
+     "y": 756,
+     "label": "宝物を大仏に納める",
+     "sub": "光明皇后",
+     "side": -1,
+     "hi": true
+    },
+    {
+     "y": 770,
+     "label": "秦刀良に位",
+     "sub": "畳作りの職人",
+     "side": 1,
+     "hi": false
+    }
+   ],
+   "fmt": "year",
+   "id": "s57",
+   "line": "時は奈良時代、756年にさかのぼる。",
+   "t0": 260.706,
+   "t1": 265.056,
+   "voice": 260.906,
+   "vdur": 3.733
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_todaiji_nara1959_daibutsuden",
+   "start": 0,
+   "text": {
+    "kicker": "光明皇后",
+    "title": "夫の愛した品々を大仏に"
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s58",
+   "line": "聖武天皇を見送った光明皇后は、夫の愛した品々を東大寺の大仏に納めた。",
+   "t0": 265.056,
+   "t1": 271.792,
+   "voice": 265.256,
+   "vdur": 6.336
+  },
+  {
+   "layout": "photo",
+   "img": "aic_shinsai_empress_komyo",
+   "at": [
+    843.0,
+    944.5,
+    0
+   ],
+   "span": [
+    1652,
+    1420
+   ],
+   "text": {
+    "title": "思い出して胸が砕けそうになる"
+   },
+   "source": "画像：Ryuryukyo Shinsai・シカゴ美術館（CC0）",
+   "id": "s59",
+   "line": "そばに置いておけば、思い出して胸が砕けそうになる。",
+   "t0": 271.792,
+   "t1": 276.325,
+   "voice": 271.992,
+   "vdur": 3.733
+  },
+  {
+   "layout": "photo",
+   "img": "aic_shinsai_empress_komyo",
+   "at": [
+    843.0,
+    944.5,
+    0
+   ],
+   "span": [
+    1652,
+    1420
+   ],
+   "text": {
+    "title": "目録に残る言葉"
+   },
+   "source": "画像：Ryuryukyo Shinsai・シカゴ美術館（CC0）",
+   "cont": true,
+   "id": "s60",
+   "line": "そんな心を込めた言葉が、目録に残されている。",
+   "t0": 276.325,
+   "t1": 280.469,
+   "voice": 276.525,
+   "vdur": 3.744
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_nanto_saikyo_shosoin_building",
+   "at": [
+    810.0,
+    512.0,
+    0
+   ],
+   "span": [
+    1587,
+    1365
+   ],
+   "text": {
+    "title": "正倉院の宝物の始まり"
+   },
+   "source": "画像：佐々木恒清 著・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "say": "これがショウソウインの宝物の始まりとなった。",
+   "id": "s61",
+   "line": "これが正倉院の宝物の始まりとなった。",
+   "t0": 280.469,
+   "t1": 284.245,
+   "voice": 280.669,
+   "vdur": 2.976
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_farm_japan1946_farmhouse_kura",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "id": "s62",
+   "line": "その品々の中に、木の寝台があった。",
+   "t0": 284.245,
+   "t1": 288.181,
+   "voice": 284.445,
+   "vdur": 3.136
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_zuroku_shosoin_bed_top",
+   "at": [
+    665.0,
+    341.5,
+    0
+   ],
+   "span": [
+    1189,
+    1023
+   ],
+   "text": {
+    "kicker": "木の寝台",
+    "title": "御床"
+   },
+   "source": "画像：帝室博物館・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "say": "ごしょうと呼ばれている。",
+   "id": "s63",
+   "line": "御床と呼ばれている。",
+   "t0": 288.181,
+   "t1": 290.517,
+   "voice": 288.381,
+   "vdur": 1.536
+  },
+  {
+   "layout": "tatami",
+   "mode": "bed",
+   "kicker": "御床と畳（模式図・寸法は報告による）",
+   "mat": false,
+   "id": "s64",
+   "line": "長さは237センチ余り、幅は118センチ余り、高さは38センチ余り。",
+   "t0": 290.517,
+   "t1": 298.17,
+   "voice": 290.717,
+   "vdur": 7.253
+  },
+  {
+   "layout": "tatami",
+   "mode": "bed",
+   "kicker": "御床と畳（模式図・寸法は報告による）",
+   "mat": false,
+   "cont": true,
+   "id": "s65",
+   "line": "細い木を並べた簡素な台で、飾りはほとんどない。",
+   "t0": 298.17,
+   "t1": 302.671,
+   "voice": 298.37,
+   "vdur": 3.701
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_daibutsu_kamakura1957_great_buddha",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "驚くほどつつましい姿"
+   },
+   "source": "映像：米国国立公文書館「You in Japan」1957（パブリックドメイン）",
+   "id": "s66",
+   "line": "大仏を造らせた天皇の寝台としては、驚くほどつつましい姿である。",
+   "t0": 302.671,
+   "t1": 308.362,
+   "voice": 302.871,
+   "vdur": 5.291
+  },
+  {
+   "layout": "tatami",
+   "mode": "bed",
+   "kicker": "御床と畳（模式図・寸法は報告による）",
+   "say": "この台の上に載っていたのが、ごしょうの畳である。",
+   "id": "s67",
+   "line": "この台の上に載っていたのが、御床の畳である。",
+   "t0": 308.362,
+   "t1": 312.661,
+   "voice": 308.562,
+   "vdur": 3.499
+  },
+  {
+   "layout": "tatami",
+   "mode": "bed",
+   "kicker": "御床と畳（模式図・寸法は報告による）",
+   "w2": "畳の幅 およそ118センチ",
+   "cont": true,
+   "id": "s68",
+   "line": "残っているのは一部だけだが、幅は最も大きい所でおよそ118センチ。",
+   "t0": 312.661,
+   "t1": 318.965,
+   "voice": 312.861,
+   "vdur": 5.504
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_basket_weaver_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "寝台の幅とほぼぴたりと合う"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s69",
+   "line": "寝台の幅とほぼぴたりと合う。",
+   "t0": 318.965,
+   "t1": 322.058,
+   "voice": 319.165,
+   "vdur": 2.293
+  },
+  {
+   "layout": "tatami",
+   "mode": "bed",
+   "kicker": "御床と畳（模式図・寸法は報告による）",
+   "thick": true,
+   "id": "s70",
+   "line": "厚さは6センチほどあった。",
+   "t0": 322.058,
+   "t1": 324.895,
+   "voice": 322.258,
+   "vdur": 2.037
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_room_japan1957_kimono_women_shoji",
+   "start": 0,
+   "text": {
+    "kicker": "昔ながらの畳",
+    "title": "厚さ5〜6センチ"
+   },
+   "source": "映像：米陸軍・米国国立公文書館（U.S. Army Signal Corps、パブリックドメイン）",
+   "id": "s71",
+   "line": "私たちの家にある昔ながらの畳も、だいたい5センチから6センチの厚みである。",
+   "t0": 324.895,
+   "t1": 330.842,
+   "voice": 325.095,
+   "vdur": 5.547
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_room_japan1957_kimono_women_shoji",
+   "start": 0,
+   "source": "映像：米陸軍・米国国立公文書館（U.S. Army Signal Corps、パブリックドメイン）",
+   "cont": true,
+   "id": "s72",
+   "line": "寸法まで近いのだ。",
+   "t0": 330.842,
+   "t1": 333.391,
+   "voice": 331.042,
+   "vdur": 1.749
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_kyoto1946_heian_shrine_halls",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "当時の畳は",
+    "title": "部屋に敷き詰めない"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s73",
+   "line": "当時の畳は、部屋に敷き詰めるものではなかった。",
+   "t0": 333.391,
+   "t1": 337.743,
+   "voice": 333.591,
+   "vdur": 3.552
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_kyoto1946_heian_shrine_halls",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s74",
+   "line": "板の床の上で、座る場所や眠る場所にだけ置く特別な敷物である。",
+   "t0": 337.743,
+   "t1": 343.103,
+   "voice": 337.943,
+   "vdur": 4.96
+  },
+  {
+   "layout": "photo",
+   "img": "cma_kanemori_poet_on_tatami",
+   "at": [
+    1200.0,
+    867.0,
+    0
+   ],
+   "span": [
+    2352,
+    2022
+   ],
+   "text": {
+    "title": "限られた身分の人々"
+   },
+   "source": "画像：クリーブランド美術館（CC0）",
+   "id": "s75",
+   "line": "使えたのは、限られた身分の人々だった。",
+   "t0": 343.103,
+   "t1": 347.071,
+   "voice": 343.303,
+   "vdur": 3.168
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_threshing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "草の敷物は国の税にも"
+   },
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "id": "s76",
+   "line": "一方で、草の敷物は国の税としても集められていた。",
+   "t0": 347.071,
+   "t1": 351.663,
+   "voice": 347.271,
+   "vdur": 4.192
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_engishiki_kamonryo_igusa_field",
+   "at": [
+    779.0,
+    1200.0,
+    0
+   ],
+   "span": [
+    1526,
+    1313
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "木の札",
+    "title": "畳や薦の枚数"
+   },
+   "source": "画像：皇典講究所, 全国神職会 校訂・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "say": "各地の遺跡からは、畳や薦の枚数を書きつけた木のふだが出てくる。",
+   "id": "s77",
+   "line": "各地の遺跡からは、畳や薦の枚数を書きつけた木の札が出てくる。",
+   "t0": 351.663,
+   "t1": 356.724,
+   "voice": 351.863,
+   "vdur": 4.661
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_engishiki_kamonryo_igusa_field",
+   "at": [
+    779.0,
+    1200.0,
+    0
+   ],
+   "span": [
+    1526,
+    1313
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "埼玉県で見つかった",
+    "title": "8世紀初めの札"
+   },
+   "source": "画像：皇典講究所, 全国神職会 校訂・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "say": "埼玉県で見つかった8世紀はじめのふだもその1つだ。",
+   "cont": true,
+   "id": "s78",
+   "line": "埼玉県で見つかった8世紀初めの札もその1つだ。",
+   "t0": 356.724,
+   "t1": 361.074,
+   "voice": 356.924,
+   "vdur": 3.861
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_straw_japan1959_sheaves_drying",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "say": "みやこから遠く離れた村の湿地でも、税のために草を刈り、編み続ける人々がいたのである。",
+   "id": "s79",
+   "line": "都から遠く離れた村の湿地でも、税のために草を刈り、編み続ける人々がいたのである。",
+   "t0": 361.074,
+   "t1": 368.098,
+   "voice": 361.274,
+   "vdur": 6.624
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_shokunihongi_hata_tora",
+   "at": [
+    726.5,
+    1054.0,
+    0
+   ],
+   "span": [
+    1423,
+    1224
+   ],
+   "source": "画像：菅野真道 等著、立野春節 校・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s80",
+   "line": "畳を作る職人の名も、記録に残っている。",
+   "t0": 368.098,
+   "t1": 371.975,
+   "voice": 368.298,
+   "vdur": 3.477
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_shokunihongi_hata_tora",
+   "at": [
+    726.5,
+    1054.0,
+    0
+   ],
+   "span": [
+    1423,
+    1224
+   ],
+   "text": {
+    "kicker": "続日本紀",
+    "title": "備前の国から来た 秦刀良"
+   },
+   "source": "画像：菅野真道 等著、立野春節 校・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "say": "続にほん紀という国の歴史書によれば、備前の国からみやこへ来たはたのとらという人がいた。",
+   "cont": true,
+   "id": "s81",
+   "line": "続日本紀という国の歴史書によれば、備前の国から都へ来た秦刀良という人がいた。",
+   "t0": 371.975,
+   "t1": 378.37,
+   "voice": 372.175,
+   "vdur": 5.995
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_bamboo_splitting_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "狭い畳づくりが得意",
+    "title": "役所に40年余り"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s82",
+   "line": "狭い畳を作るのが得意で、役所に40年余りも勤めたという。",
+   "t0": 378.37,
+   "t1": 383.901,
+   "voice": 378.57,
+   "vdur": 5.131
+  },
+  {
+   "layout": "timeline",
+   "kicker": "正倉院の宝物",
+   "axis": [
+    715,
+    780
+   ],
+   "step": 5,
+   "events": [
+    {
+     "y": 724,
+     "label": "聖武天皇が即位",
+     "sub": "",
+     "side": -1,
+     "hi": false
+    },
+    {
+     "y": 752,
+     "label": "大仏の開眼",
+     "sub": "東大寺",
+     "side": 1,
+     "hi": false
+    },
+    {
+     "y": 756,
+     "label": "宝物を大仏に納める",
+     "sub": "光明皇后",
+     "side": -1,
+     "hi": false
+    },
+    {
+     "y": 770,
+     "label": "秦刀良に位",
+     "sub": "畳作りの職人",
+     "side": 1,
+     "hi": true
+    }
+   ],
+   "fmt": "year",
+   "id": "s83",
+   "line": "その長い働きが認められ、770年に貴族に準じる位を与えられた。",
+   "t0": 383.901,
+   "t1": 389.912,
+   "voice": 384.101,
+   "vdur": 5.611
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_bamboo_splitting_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s84",
+   "line": "歴史に名を残すのは、政治家や僧ばかりではない。",
+   "t0": 389.912,
+   "t1": 394.424,
+   "voice": 390.112,
+   "vdur": 3.712
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_bamboo_splitting_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "cont": true,
+   "id": "s85",
+   "line": "畳を作り続けた人の名も、確かに刻まれていたのである。",
+   "t0": 394.424,
+   "t1": 399.427,
+   "voice": 394.624,
+   "vdur": 4.203
+  },
+  {
+   "layout": "chapter",
+   "num": "03",
+   "title": "見えない所の手仕事",
+   "sub": "畳のつくり",
+   "bg": {
+    "clip": "clip_craft_kyoto1946_basket_weaver_floor",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s86",
+   "line": "見えない所の手仕事",
+   "t0": 399.427,
+   "t1": 401.987,
+   "voice": 399.627,
+   "vdur": 1.76
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_village_japan1943_thatching",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "say": "では、ショウソウインの畳はどのように作られていたのか。",
+   "id": "s87",
+   "line": "では、正倉院の畳はどのように作られていたのか。",
+   "t0": 401.987,
+   "t1": 406.47,
+   "voice": 402.187,
+   "vdur": 3.893
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_village_japan1943_thatching",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "cont": true,
+   "id": "s88",
+   "line": "目に見えない所から順にのぞいてみたい。",
+   "t0": 406.47,
+   "t1": 409.937,
+   "voice": 406.67,
+   "vdur": 2.667
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "hi": "toko",
+   "core": "wara",
+   "flat": true,
+   "id": "s89",
+   "line": "まず芯である。",
+   "t0": 409.937,
+   "t1": 411.964,
+   "voice": 410.137,
+   "vdur": 1.227
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_straw_japan1946_ricks",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "今の畳の芯は藁"
+   },
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "id": "s90",
+   "line": "今の畳の芯といえば、長く藁が使われてきた。",
+   "t0": 411.964,
+   "t1": 416.076,
+   "voice": 412.164,
+   "vdur": 3.712
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "hi": "toko",
+   "core": "makomo",
+   "id": "s91",
+   "line": "ところが、この畳の芯は藁ではない。",
+   "t0": 416.076,
+   "t1": 419.788,
+   "voice": 416.276,
+   "vdur": 2.912
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_honzozufu_makomo",
+   "at": [
+    1200.0,
+    970.0,
+    0
+   ],
+   "span": [
+    2352,
+    2022
+   ],
+   "text": {
+    "kicker": "マコモ",
+    "title": "水辺の草"
+   },
+   "source": "画像：岩崎常正 著・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s92",
+   "line": "マコモという水辺の草の葉を、麻などの糸で編んだものだった。",
+   "t0": 419.788,
+   "t1": 424.433,
+   "voice": 419.988,
+   "vdur": 4.245
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1959_ox_plow_planting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s93",
+   "line": "葉の断面は曲がった形をしていて、重ねると空気を含み、ふんわりとした弾力が出る。",
+   "t0": 424.433,
+   "t1": 431.094,
+   "voice": 424.633,
+   "vdur": 6.261
+  },
+  {
+   "layout": "tatami",
+   "mode": "core",
+   "kicker": "正倉院の畳の芯（模式図）",
+   "stage": 1,
+   "id": "s94",
+   "line": "編んだマコモを3枚重ね、両端を折り返して真ん中で突き合わせる。",
+   "t0": 431.094,
+   "t1": 436.262,
+   "voice": 431.294,
+   "vdur": 4.768
+  },
+  {
+   "layout": "tatami",
+   "mode": "core",
+   "kicker": "正倉院の畳の芯（模式図）",
+   "stage": 2,
+   "cont": true,
+   "id": "s95",
+   "line": "そうして6層の厚みを作っていた可能性が高いとされる。",
+   "t0": 436.262,
+   "t1": 440.934,
+   "voice": 436.462,
+   "vdur": 3.872
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "hi": "omote",
+   "core": "makomo",
+   "say": "次におもてである。",
+   "id": "s96",
+   "line": "次に表である。",
+   "t0": 440.934,
+   "t1": 443.174,
+   "voice": 441.134,
+   "vdur": 1.44
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_weaving_japan1946_bamboo_strips_kneeling",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（U.S. Army Air Forces、パブリックドメイン）",
+   "id": "s97",
+   "line": "こちらはい草を織ったものだ。",
+   "t0": 443.174,
+   "t1": 445.926,
+   "voice": 443.374,
+   "vdur": 1.952
+  },
+  {
+   "layout": "tatami",
+   "mode": "weave",
+   "kicker": "畳表の目（模式図）",
+   "id": "s98",
+   "line": "糸の間にい草を1本ずつ通し、強く打ち込んで詰めていく。",
+   "t0": 445.926,
+   "t1": 450.742,
+   "voice": 446.126,
+   "vdur": 4.416
+  },
+  {
+   "layout": "tatami",
+   "mode": "weave",
+   "kicker": "畳表の目（模式図）",
+   "n": 20,
+   "cont": true,
+   "id": "s99",
+   "line": "その密度は、1センチの間におよそ20本。",
+   "t0": 450.742,
+   "t1": 455.092,
+   "voice": 450.942,
+   "vdur": 3.616
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_weaving_japan1946_bamboo_strips_kneeling",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "きわめて高い密度"
+   },
+   "source": "映像：米国国立公文書館（U.S. Army Air Forces、パブリックドメイン）",
+   "id": "s100",
+   "line": "調査の報告は、きわめて高いと記している。",
+   "t0": 455.092,
+   "t1": 459.295,
+   "voice": 455.292,
+   "vdur": 3.403
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_weaving_japan1946_bamboo_strips_kneeling",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（U.S. Army Air Forces、パブリックドメイン）",
+   "cont": true,
+   "id": "s101",
+   "line": "滑らかで肌に心地よい面は、この根気から生まれていた。",
+   "t0": 459.295,
+   "t1": 464.17,
+   "voice": 459.495,
+   "vdur": 4.075
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "core": "makomo",
+   "show": [
+    "omote",
+    "toko",
+    "heri",
+    "ura"
+   ],
+   "subs": {
+    "heri": "錦"
+   },
+   "say": "裏にはあさの布が張られ、へりには錦がつけられた。",
+   "id": "s102",
+   "line": "裏には麻布が張られ、縁には錦がつけられた。",
+   "t0": 464.17,
+   "t1": 468.742,
+   "voice": 464.37,
+   "vdur": 3.776
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1940_mother_sewing_altar",
+   "start": 0,
+   "text": {
+    "title": "場所に応じて違う糸で縫い止める"
+   },
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "id": "s103",
+   "line": "層がずれないように、場所に応じて違う糸で縫い止めてある。",
+   "t0": 468.742,
+   "t1": 473.531,
+   "voice": 468.942,
+   "vdur": 3.989
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1940_mother_sewing_altar",
+   "start": 0,
+   "text": {
+    "kicker": "紫色の革紐",
+    "title": "寝台にくくりつける"
+   },
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "cont": true,
+   "id": "s104",
+   "line": "さらに紫色の革紐が畳を貫き、寝台にくくりつける造りになっていたらしい。",
+   "t0": 473.531,
+   "t1": 479.915,
+   "voice": 473.731,
+   "vdur": 5.984
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_house_kyoto1946_futon_tatami_room",
+   "start": 0,
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s105",
+   "line": "寝返りを打っても動かないようにという心配りだろう。",
+   "t0": 479.915,
+   "t1": 484.15,
+   "voice": 480.115,
+   "vdur": 3.435
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_homecraft_japan1943_nori_frames",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "id": "s106",
+   "line": "この仕事にどれほどの手間がかかったのか。",
+   "t0": 484.15,
+   "t1": 487.521,
+   "voice": 484.35,
+   "vdur": 2.571
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_engishiki_kamon_mat_labor",
+   "at": [
+    719.5,
+    1200.0,
+    0
+   ],
+   "span": [
+    1410,
+    1212
+   ],
+   "text": {
+    "kicker": "延喜式",
+    "title": "平安時代の決まり"
+   },
+   "source": "画像：皇典講究所, 全国神職会 校訂・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s107",
+   "line": "平安時代の決まりを集めた延喜式に、手がかりがある。",
+   "t0": 487.521,
+   "t1": 491.825,
+   "voice": 487.721,
+   "vdur": 3.904
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_engishiki_kamon_mat_labor",
+   "at": [
+    719.5,
+    1200.0,
+    0
+   ],
+   "span": [
+    1410,
+    1212
+   ],
+   "text": {
+    "kicker": "長さ9尺 幅5尺の敷物1枚",
+    "title": "10人分の仕事"
+   },
+   "source": "画像：皇典講究所, 全国神職会 校訂・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "cont": true,
+   "id": "s108",
+   "line": "長さ9尺、幅5尺のい草の敷物を1枚織るのに、10人分の仕事が要ると記されている。",
+   "t0": 491.825,
+   "t1": 499.073,
+   "voice": 492.025,
+   "vdur": 6.848
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_basket_weaver_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "5人が織り",
+    "title": "5人がい草を整える"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s109",
+   "line": "5人が織り、5人がい草を整える。",
+   "t0": 499.073,
+   "t1": 502.977,
+   "voice": 499.273,
+   "vdur": 3.104
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_basket_weaver_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "say": "おもてだけでこの人数だ。",
+   "cont": true,
+   "id": "s110",
+   "line": "表だけでこの人数だ。",
+   "t0": 502.977,
+   "t1": 505.601,
+   "voice": 503.177,
+   "vdur": 1.824
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_fan_folding",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）",
+   "id": "s111",
+   "line": "芯を編み、縫い合わせ、布をつける手間は別である。",
+   "t0": 505.601,
+   "t1": 510.161,
+   "voice": 505.801,
+   "vdur": 4.16
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_straw_japan1959_sheaves_drying",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s112",
+   "line": "い草を刈り、乾かし、長さをそろえる。",
+   "t0": 510.161,
+   "t1": 514.694,
+   "voice": 510.361,
+   "vdur": 3.733
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_bamboo_fan_ribs",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）",
+   "id": "s113",
+   "line": "糸を張って織り、芯を編んで重ね、縫い止める。",
+   "t0": 514.694,
+   "t1": 519.291,
+   "voice": 514.894,
+   "vdur": 3.797
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_house_kyoto1946_futon_tatami_room",
+   "start": 0,
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s114",
+   "line": "どれか1つが雑なら、寝心地はたちまち悪くなる。",
+   "t0": 519.291,
+   "t1": 523.728,
+   "voice": 519.491,
+   "vdur": 3.637
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_painter_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s115",
+   "line": "これほどの組み立てを、誰がどこで考え出したのだろうか。",
+   "t0": 523.728,
+   "t1": 528.345,
+   "voice": 523.928,
+   "vdur": 4.181
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_newyork1941_water_testing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "2026年の調査",
+    "title": "さらに細かな所まで"
+   },
+   "source": "映像：Prelinger Archives「City Water Supply」1941（パブリックドメイン）",
+   "id": "s116",
+   "line": "2026年に公表された調査は、さらに細かな所まで光を当てた。",
+   "t0": 528.345,
+   "t1": 534.206,
+   "voice": 528.545,
+   "vdur": 5.461
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_newyork1941_water_testing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：Prelinger Archives「City Water Supply」1941（パブリックドメイン）",
+   "cont": true,
+   "id": "s117",
+   "line": "調べに加わったのは、考古学や歴史の研究者だけではない。",
+   "t0": 534.206,
+   "t1": 539.065,
+   "voice": 534.406,
+   "vdur": 4.459
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_woodblock_printer_kneeling",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "い草の加工に携わる人",
+    "title": "伊勢神宮の品々を手がける技師"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s118",
+   "line": "い草の加工に携わる人や、伊勢神宮の品々を手がける技師も招かれた。",
+   "t0": 539.065,
+   "t1": 544.745,
+   "voice": 539.265,
+   "vdur": 5.28
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_woodblock_printer_kneeling",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "cont": true,
+   "id": "s119",
+   "line": "古い敷物を、今まさに作っている人の目で見てもらったのである。",
+   "t0": 544.745,
+   "t1": 549.993,
+   "voice": 544.945,
+   "vdur": 4.448
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_us1952_microscope",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "破片を顕微鏡でのぞく"
+   },
+   "source": "映像：プレリンガー・アーカイブス（パブリックドメイン）",
+   "id": "s120",
+   "line": "まず、欠け落ちたわずかな破片を薄く削り、顕微鏡でのぞいた。",
+   "t0": 549.993,
+   "t1": 555.577,
+   "voice": 550.193,
+   "vdur": 5.184
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_us1952_microscope",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "表はい草",
+    "title": "芯はマコモ"
+   },
+   "source": "映像：プレリンガー・アーカイブス（パブリックドメイン）",
+   "say": "おもてはい草、芯はマコモ。",
+   "cont": true,
+   "id": "s121",
+   "line": "表はい草、芯はマコモ。",
+   "t0": 555.577,
+   "t1": 558.83,
+   "voice": 555.777,
+   "vdur": 2.453
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_microbes",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブ（パブリックドメイン）",
+   "id": "s122",
+   "line": "細胞の並び方が、それぞれの草の特徴と一致した。",
+   "t0": 558.83,
+   "t1": 563.422,
+   "voice": 559.03,
+   "vdur": 4.192
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_microbes",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブ（パブリックドメイン）",
+   "cont": true,
+   "id": "s123",
+   "line": "1200年以上たっても、植物は自分が何者かを覚えていたのだ。",
+   "t0": 563.422,
+   "t1": 568.793,
+   "voice": 563.622,
+   "vdur": 4.971
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_zuroku_armrest_brocade",
+   "at": [
+    1165.0,
+    593.0,
+    0
+   ],
+   "span": [
+    2066,
+    1776
+   ],
+   "text": {
+    "kicker": "聖武天皇の肘つき",
+    "title": "エックス線で中を調べる"
+   },
+   "source": "画像：帝室博物館・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s124",
+   "line": "聖武天皇が使ったとされる肘つきも、エックス線で中を調べている。",
+   "t0": 568.793,
+   "t1": 574.164,
+   "voice": 568.993,
+   "vdur": 4.971
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_us1952_microscope_particles",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "マコモの芯とい草の筵"
+   },
+   "source": "映像：Prelinger Archives（パブリックドメイン）",
+   "id": "s125",
+   "line": "美しい錦に包まれた中から現れたのは、やはりマコモの芯とい草の筵だった。",
+   "t0": 574.164,
+   "t1": 580.356,
+   "voice": 574.364,
+   "vdur": 5.792
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_us1952_microscope_particles",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：Prelinger Archives（パブリックドメイン）",
+   "cont": true,
+   "id": "s126",
+   "line": "芯で支え、滑らかな筵でくるむ。",
+   "t0": 580.356,
+   "t1": 584.335,
+   "voice": 580.556,
+   "vdur": 3.179
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_house_kyoto1946_futon_tatami_room",
+   "start": 0,
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s127",
+   "line": "寝る道具にも、もたれる道具にも、同じ考え方が通っていたのである。",
+   "t0": 584.335,
+   "t1": 589.706,
+   "voice": 584.535,
+   "vdur": 4.971
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_basket_weaver_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "say": "そして、おもての織り方に目が留まった。",
+   "id": "s128",
+   "line": "そして、表の織り方に目が留まった。",
+   "t0": 589.706,
+   "t1": 593.525,
+   "voice": 589.906,
+   "vdur": 3.019
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_basket_weaver_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "中継ぎ",
+    "title": "い草をつなぎながら織る"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "cont": true,
+   "id": "s129",
+   "line": "中継ぎと呼ばれる技である。",
+   "t0": 593.525,
+   "t1": 596.277,
+   "voice": 593.725,
+   "vdur": 1.952
+  },
+  {
+   "layout": "tatami",
+   "mode": "splice",
+   "kicker": "中継ぎ（模式図）",
+   "stage": "short",
+   "id": "s130",
+   "line": "寝台の幅は120センチ近い。",
+   "t0": 596.277,
+   "t1": 599.765,
+   "voice": 596.477,
+   "vdur": 2.688
+  },
+  {
+   "layout": "tatami",
+   "mode": "splice",
+   "kicker": "中継ぎ（模式図）",
+   "stage": "short",
+   "cont": true,
+   "id": "s131",
+   "line": "1本のい草では長さが足りない。",
+   "t0": 599.765,
+   "t1": 602.944,
+   "voice": 599.965,
+   "vdur": 2.379
+  },
+  {
+   "layout": "tatami",
+   "mode": "splice",
+   "kicker": "中継ぎ（模式図）",
+   "stage": "join",
+   "cont": true,
+   "id": "s132",
+   "line": "そこで途中でい草とい草を重ね、つなぎながら織っていく。",
+   "t0": 602.944,
+   "t1": 607.515,
+   "voice": 603.144,
+   "vdur": 4.171
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_bamboo_splitting_hands",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "つなぎ目は2か所"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s133",
+   "line": "しかも、つなぎ目は2か所あった。",
+   "t0": 607.515,
+   "t1": 610.896,
+   "voice": 607.715,
+   "vdur": 2.581
+  },
+  {
+   "layout": "tatami",
+   "mode": "splice",
+   "kicker": "中継ぎ（模式図）",
+   "stage": "cut",
+   "say": "裏にでたイグサの端は、よく切れる刃物で斜めに削ぎ落とされていた。",
+   "id": "s134",
+   "line": "裏に出たい草の端は、よく切れる刃物で斜めに削ぎ落とされていた。",
+   "t0": 610.896,
+   "t1": 615.904,
+   "voice": 611.096,
+   "vdur": 4.608
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_basket_weaver_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s135",
+   "line": "この技には、長さを補う以上の意味がある。",
+   "t0": 615.904,
+   "t1": 620.128,
+   "voice": 616.104,
+   "vdur": 3.424
+  },
+  {
+   "layout": "tatami",
+   "mode": "splice",
+   "kicker": "中継ぎ（模式図）",
+   "stage": "taper",
+   "id": "s136",
+   "line": "い草は、根元が太く先が細い。",
+   "t0": 620.128,
+   "t1": 623.68,
+   "voice": 620.328,
+   "vdur": 2.752
+  },
+  {
+   "layout": "tatami",
+   "mode": "splice",
+   "kicker": "中継ぎ（模式図）",
+   "stage": "taper",
+   "cont": true,
+   "id": "s137",
+   "line": "つなぐことで、太さのそろった真ん中のよい所だけを選んで使える。",
+   "t0": 623.68,
+   "t1": 628.752,
+   "voice": 623.88,
+   "vdur": 4.672
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1940_mother_sewing_altar",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "say": "目がそろい、丈夫で美しいおもてになるのである。",
+   "id": "s138",
+   "line": "目がそろい、丈夫で美しい表になるのである。",
+   "t0": 628.752,
+   "t1": 633.115,
+   "voice": 628.952,
+   "vdur": 3.563
+  },
+  {
+   "layout": "map",
+   "view": {
+    "c": [
+     34.6,
+     134.0
+    ],
+    "w": 9
+   },
+   "source": "出典：Natural Earth（地図データ、パブリックドメイン）",
+   "places": [
+    {
+     "at": [
+      34.49,
+      133.36
+     ],
+     "label": "備後",
+     "side": -1,
+     "col": "gold"
+    },
+    {
+     "at": [
+      34.689,
+      135.84
+     ],
+     "label": "奈良",
+     "side": 1
+    }
+   ],
+   "note": "広島県 備後地方",
+   "say": "広島県の備後地方には、中継ぎのおもては江戸時代の初めにこの地で考え出されたという話が伝わる。",
+   "id": "s139",
+   "line": "広島県の備後地方には、中継ぎの表は江戸時代の初めにこの地で考え出されたという話が伝わる。",
+   "t0": 633.115,
+   "t1": 640.587,
+   "voice": 633.315,
+   "vdur": 7.072
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_japan1943_wood_bamboo_crafts",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s140",
+   "line": "備後の職人が磨き上げた技であることは間違いない。",
+   "t0": 640.587,
+   "t1": 644.992,
+   "voice": 640.787,
+   "vdur": 3.605
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nara_nara1959_deer_park_feeding",
+   "start": 0,
+   "text": {
+    "title": "はるか昔の都にも"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "ただ、それよりはるか昔のみやこにも、同じ工夫を知る人がいた。",
+   "id": "s141",
+   "line": "ただ、それよりはるか昔の都にも、同じ工夫を知る人がいた。",
+   "t0": 644.992,
+   "t1": 650.256,
+   "voice": 645.192,
+   "vdur": 4.864
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nara_nara1959_deer_park_feeding",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s142",
+   "line": "技は受け継がれたのか、一度忘れられて再び見いだされたのか。",
+   "t0": 650.256,
+   "t1": 655.006,
+   "voice": 650.456,
+   "vdur": 4.331
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nara_nara1959_deer_park_feeding",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s143",
+   "line": "それを教えてくれる記録は、今のところ見当たらない。",
+   "t0": 655.006,
+   "t1": 659.571,
+   "voice": 655.206,
+   "vdur": 3.765
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_bamboo_fan_ribs",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）",
+   "say": "今の職人は、裏にでたイグサの端を手で引きちぎって整えるという。",
+   "id": "s144",
+   "line": "今の職人は、裏に出たい草の端を手で引きちぎって整えるという。",
+   "t0": 659.571,
+   "t1": 664.792,
+   "voice": 659.771,
+   "vdur": 4.821
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_plane_us1940_bench_hand_plane",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "よく研いだ薄い刃で切りそろえる"
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "say": "ショウソウインの敷物では、よく研いだ薄い刃で切りそろえた跡が残っていた。",
+   "id": "s145",
+   "line": "正倉院の敷物では、よく研いだ薄い刃で切りそろえた跡が残っていた。",
+   "t0": 664.792,
+   "t1": 670.475,
+   "voice": 664.992,
+   "vdur": 5.056
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_plane_us1940_bench_hand_plane",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "cont": true,
+   "id": "s146",
+   "line": "同じ技でも、最後のひと手間だけが違う。",
+   "t0": 670.475,
+   "t1": 674.422,
+   "voice": 670.675,
+   "vdur": 3.147
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_bamboo_fan_ribs",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）",
+   "id": "s147",
+   "line": "似ているからこそ、その小さな違いが古代の職人の息づかいを伝えてくれるのである。",
+   "t0": 674.422,
+   "t1": 680.379,
+   "voice": 674.622,
+   "vdur": 5.557
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_dancer_kneeling",
+   "start": 0,
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s148",
+   "line": "似ているのは見た目だけではなかった。",
+   "t0": 680.379,
+   "t1": 683.504,
+   "voice": 680.579,
+   "vdur": 2.325
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s149",
+   "line": "では、なぜ畳は変わらずにいられたのか。",
+   "t0": 683.504,
+   "t1": 687.355,
+   "voice": 683.704,
+   "vdur": 3.051
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s150",
+   "line": "4つの見方を並べてみたい。",
+   "t0": 687.355,
+   "t1": 690.256,
+   "voice": 687.555,
+   "vdur": 2.101
+  },
+  {
+   "layout": "chapter",
+   "num": "04",
+   "title": "草の性質が決めた形",
+   "sub": "第1の説",
+   "bg": {
+    "clip": "clip_rice_japan1946_group_planting",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "id": "s151",
+   "line": "草の性質が決めた形",
+   "t0": 690.256,
+   "t1": 693.061,
+   "voice": 690.456,
+   "vdur": 2.005
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "hi": [
+    0
+   ],
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s152",
+   "line": "第1の説は、材料の使い分けが初めから理にかなっていたというものである。",
+   "t0": 693.061,
+   "t1": 699.088,
+   "voice": 693.261,
+   "vdur": 5.227
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "hi": "omote",
+   "core": "makomo",
+   "subs": {
+    "omote": "滑らかない草"
+   },
+   "say": "肌に触れるおもてには、滑らかない草。",
+   "id": "s153",
+   "line": "肌に触れる表には、滑らかない草。",
+   "t0": 699.088,
+   "t1": 702.864,
+   "voice": 699.288,
+   "vdur": 2.976
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "hi": "toko",
+   "core": "makomo",
+   "subs": {
+    "toko": "弾力のある草"
+   },
+   "cont": true,
+   "id": "s154",
+   "line": "体を支える芯には、弾力のある草。",
+   "t0": 702.864,
+   "t1": 706.896,
+   "voice": 703.064,
+   "vdur": 3.232
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1940_mother_sewing_altar",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "id": "s155",
+   "line": "役目の違う素材を重ね、縫い合わせて1枚にする。",
+   "t0": 706.896,
+   "t1": 711.536,
+   "voice": 707.096,
+   "vdur": 3.84
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1940_mother_sewing_altar",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "cont": true,
+   "id": "s156",
+   "line": "調査の報告も、素材の性質がはっきりと使い分けられていたと述べている。",
+   "t0": 711.536,
+   "t1": 717.024,
+   "voice": 711.736,
+   "vdur": 5.088
+  },
+  {
+   "layout": "tatami",
+   "mode": "core",
+   "kicker": "正倉院の畳の芯（模式図）",
+   "stage": 2,
+   "labels": [],
+   "id": "s157",
+   "line": "芯の編み目の幅がそろっていないのも、寝心地を考えた工夫だった可能性があるという。",
+   "t0": 717.024,
+   "t1": 723.387,
+   "voice": 717.224,
+   "vdur": 5.963
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_painter_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s158",
+   "line": "最初の組み合わせがよくできていたから、大きく変える必要がなかったという考え方だ。",
+   "t0": 723.387,
+   "t1": 729.462,
+   "voice": 723.587,
+   "vdur": 5.675
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_sunset_fields",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "id": "s159",
+   "line": "い草には、人を落ち着かせる力もあるらしい。",
+   "t0": 729.462,
+   "t1": 733.569,
+   "voice": 729.662,
+   "vdur": 3.307
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_newyork1941_water_testing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "2026年 九州大学などの研究",
+    "title": "い草の敷物と化学繊維の敷物"
+   },
+   "source": "映像：Prelinger Archives「City Water Supply」1941（パブリックドメイン）",
+   "id": "s160",
+   "line": "2026年に発表された九州大学などの研究では、い草の敷物と化学繊維の敷物で人の様子を比べた。",
+   "t0": 733.569,
+   "t1": 742.14,
+   "voice": 733.769,
+   "vdur": 8.171
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_newyork1941_water_testing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "緊張や不安がやわらいだ"
+   },
+   "source": "映像：Prelinger Archives「City Water Supply」1941（パブリックドメイン）",
+   "cont": true,
+   "id": "s161",
+   "line": "い草を使ったときは、緊張や不安がやわらいだと答える傾向があったという。",
+   "t0": 742.14,
+   "t1": 747.852,
+   "voice": 742.34,
+   "vdur": 5.312
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lab_newyork1941_water_testing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "参加者は17人",
+    "title": "これだけでは言い切れない"
+   },
+   "source": "映像：Prelinger Archives「City Water Supply」1941（パブリックドメイン）",
+   "cont": true,
+   "id": "s162",
+   "line": "参加したのは17人なので、これだけで言い切ることはできない。",
+   "t0": 747.852,
+   "t1": 752.869,
+   "voice": 748.052,
+   "vdur": 4.288
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_dancer_fan",
+   "start": 0,
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s163",
+   "line": "それでも、畳の部屋でほっと息をつく感覚には覚えがあるはずだ。",
+   "t0": 752.869,
+   "t1": 757.994,
+   "voice": 753.069,
+   "vdur": 4.725
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_family_planting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "id": "s164",
+   "line": "湿地の朝を思い浮かべてみたい。",
+   "t0": 757.994,
+   "t1": 761.119,
+   "voice": 758.194,
+   "vdur": 2.325
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_family_planting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "cont": true,
+   "id": "s165",
+   "line": "母親が腰まで水につかり、マコモの葉を刈っている。",
+   "t0": 761.119,
+   "t1": 765.706,
+   "voice": 761.319,
+   "vdur": 3.787
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_family_planting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "say": "子どもは土手に座り、たばねたイグサに頬を当てる。",
+   "cont": true,
+   "id": "s166",
+   "line": "子どもは土手に座り、束ねたい草に頬を当てる。",
+   "t0": 765.706,
+   "t1": 770.143,
+   "voice": 765.906,
+   "vdur": 3.637
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_family_planting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "cont": true,
+   "id": "s167",
+   "line": "こっちはつるつるしてる。",
+   "t0": 770.143,
+   "t1": 772.586,
+   "voice": 770.343,
+   "vdur": 1.643
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_family_planting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "cont": true,
+   "id": "s168",
+   "line": "母親は笑って、だから上に敷くんだよ、と答えた。",
+   "t0": 772.586,
+   "t1": 777.327,
+   "voice": 772.786,
+   "vdur": 4.341
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_family_planting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "cont": true,
+   "id": "s169",
+   "line": "誰に教わらなくても、手と頬は草の違いを知っていたのである。",
+   "t0": 777.327,
+   "t1": 782.143,
+   "voice": 777.527,
+   "vdur": 4.416
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_bamboo_fan_ribs",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）",
+   "say": "理にかなった形は、つくりてが替わっても引き継がれやすい。",
+   "id": "s170",
+   "line": "理にかなった形は、作り手が替わっても引き継がれやすい。",
+   "t0": 782.143,
+   "t1": 786.794,
+   "voice": 782.343,
+   "vdur": 3.851
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_bamboo_fan_ribs",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）",
+   "say": "試しに別の草をおもてに使えば、肌触りが悪いとすぐにわかる。",
+   "cont": true,
+   "id": "s171",
+   "line": "試しに別の草を表に使えば、肌触りが悪いとすぐにわかる。",
+   "t0": 786.794,
+   "t1": 791.77,
+   "voice": 786.994,
+   "vdur": 4.576
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_bamboo_fan_ribs",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）",
+   "cont": true,
+   "id": "s172",
+   "line": "芯を薄くすれば、腰が痛いと叱られる。",
+   "t0": 791.77,
+   "t1": 795.823,
+   "voice": 791.97,
+   "vdur": 3.253
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_bamboo_fan_ribs",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Arts and Crafts, Kyoto」1946（パブリックドメイン）",
+   "cont": true,
+   "id": "s173",
+   "line": "使う人の体が、いつも同じ答えへと職人を導いたのかもしれない。",
+   "t0": 795.823,
+   "t1": 801.279,
+   "voice": 796.023,
+   "vdur": 5.056
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "だが、この説にも",
+    "弱点がある"
+   ],
+   "bg": {
+    "clip": "clip_rice_japan1946_sunset_fields",
+    "a": 0.34
+   },
+   "kicker": "説 1 · 草の使い分け",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "id": "s174",
+   "line": "だが、この説にも弱点がある。",
+   "t0": 801.279,
+   "t1": 804.724,
+   "voice": 801.479,
+   "vdur": 2.645
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "hi": "toko",
+   "core": "wara",
+   "subs": {
+    "toko": "後の時代は藁"
+   },
+   "id": "s175",
+   "line": "芯の材料は、後の時代にマコモから藁へと変わっていった。",
+   "t0": 804.724,
+   "t1": 809.401,
+   "voice": 804.924,
+   "vdur": 4.277
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "hi": "toko",
+   "core": "board",
+   "subs": {
+    "toko": "今は木の繊維の板・樹脂も"
+   },
+   "cont": true,
+   "id": "s176",
+   "line": "今では、木の繊維の板や軽い樹脂を使った畳も多い。",
+   "t0": 809.401,
+   "t1": 814.35,
+   "voice": 809.601,
+   "vdur": 4.149
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_mill_us1940_woodworking_mill_machines",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s177",
+   "line": "素材の組み合わせが決め手なら、中身が替わっても畳が畳であり続けたことを説明しきれないのだ。",
+   "t0": 814.35,
+   "t1": 821.246,
+   "voice": 814.55,
+   "vdur": 6.496
+  },
+  {
+   "layout": "chapter",
+   "num": "05",
+   "title": "湿った国の床",
+   "sub": "第2の説",
+   "bg": {
+    "clip": "clip_flood_newengland1938_rain_river",
+    "a": 0.4
+   },
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s178",
+   "line": "湿った国の床",
+   "t0": 821.246,
+   "t1": 823.582,
+   "voice": 821.446,
+   "vdur": 1.536
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "hi": [
+    1
+   ],
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "say": "第2の説は、にほんの気候と家の造りに理由を求める。",
+   "id": "s179",
+   "line": "第2の説は、日本の気候と家の造りに理由を求める。",
+   "t0": 823.582,
+   "t1": 828.457,
+   "voice": 823.782,
+   "vdur": 4.075
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_newengland1938_rain_river",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "蒸し暑い夏、冷える冬"
+   },
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "say": "にほんの夏は蒸し暑く、冬は冷える。",
+   "id": "s180",
+   "line": "日本の夏は蒸し暑く、冬は冷える。",
+   "t0": 828.457,
+   "t1": 832.297,
+   "voice": 828.657,
+   "vdur": 3.04
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_newengland1938_rain_river",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "cont": true,
+   "id": "s181",
+   "line": "石や土の床に直に座れば、体は冷え、湿気も上がってくる。",
+   "t0": 832.297,
+   "t1": 837.817,
+   "voice": 832.497,
+   "vdur": 5.12
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_kyoto1946_heian_shrine_halls",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "地面から離した高い床"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s182",
+   "line": "そこで人々は、地面から離した高い床に木の板を張った。",
+   "t0": 837.817,
+   "t1": 842.516,
+   "voice": 838.017,
+   "vdur": 4.299
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_kyoto1946_heian_shrine_halls",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s183",
+   "line": "板の床は風が通る。",
+   "t0": 842.516,
+   "t1": 845.119,
+   "voice": 842.716,
+   "vdur": 1.803
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_farm_japan1946_farmhouse_kura",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "id": "s184",
+   "line": "だが、そのままでは硬くて冷たい。",
+   "t0": 845.119,
+   "t1": 848.682,
+   "voice": 845.319,
+   "vdur": 2.763
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_farm_japan1946_farmhouse_kura",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "cont": true,
+   "id": "s185",
+   "line": "板の上で体を受け止めてくれるものが必要だったのである。",
+   "t0": 848.682,
+   "t1": 853.162,
+   "voice": 848.882,
+   "vdur": 3.68
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_dry_grain_mats",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s186",
+   "line": "草を編んだ敷物なら、空気を含んで冷たさをやわらげる。",
+   "t0": 853.162,
+   "t1": 857.754,
+   "voice": 853.362,
+   "vdur": 4.192
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_sunset_fields",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "say": "い草は水辺の草だから、にほんの湿地でいくらでも育った。",
+   "id": "s187",
+   "line": "い草は水辺の草だから、日本の湿地でいくらでも育った。",
+   "t0": 857.754,
+   "t1": 862.304,
+   "voice": 857.954,
+   "vdur": 4.128
+  },
+  {
+   "layout": "map",
+   "view": {
+    "c": [
+     34.75,
+     135.7
+    ],
+    "w": 2.4
+   },
+   "source": "出典：Natural Earth（地図データ、パブリックドメイン）",
+   "places": [
+    {
+     "at": [
+      34.9,
+      135.78
+     ],
+     "label": "山城の国　い草の田",
+     "side": 1,
+     "col": "gold"
+    },
+    {
+     "at": [
+      34.66,
+      135.6
+     ],
+     "label": "河内の国　マコモの沼",
+     "side": -1,
+     "col": "gold"
+    }
+   ],
+   "note": "延喜式に記された草の産地",
+   "id": "s188",
+   "line": "延喜式には、山城の国に役所のい草の田があり、河内の国には広大なマコモの沼があったことも記されている。",
+   "t0": 862.304,
+   "t1": 870.683,
+   "voice": 862.504,
+   "vdur": 7.979
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_threshing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "id": "s189",
+   "line": "国を挙げて草の敷物を作っていたのだ。",
+   "t0": 870.683,
+   "t1": 874.299,
+   "voice": 870.883,
+   "vdur": 2.816
+  },
+  {
+   "layout": "photo",
+   "img": "cma_36poets_screen",
+   "at": [
+    1200.0,
+    1110.0,
+    0
+   ],
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "万葉集",
+    "title": "薦を編む手を恋心に重ねた歌"
+   },
+   "source": "画像：Tatebayashi Kagei・クリーブランド美術館（CC0）",
+   "id": "s190",
+   "line": "万葉集にも、薦を編む手の動きを恋心に重ねた歌がある。",
+   "t0": 874.299,
+   "t1": 879.538,
+   "voice": 874.499,
+   "vdur": 4.512
+  },
+  {
+   "layout": "photo",
+   "img": "cma_36poets_screen",
+   "at": [
+    1200.0,
+    1110.0,
+    0
+   ],
+   "span": [
+    2352,
+    2022
+   ],
+   "stamp": "参考",
+   "source": "画像：Tatebayashi Kagei・クリーブランド美術館（CC0）",
+   "cont": true,
+   "id": "s191",
+   "line": "編み目を数えるように、会えない日を数えたのだろうか。",
+   "t0": 879.538,
+   "t1": 883.693,
+   "voice": 879.738,
+   "vdur": 3.755
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_japan1943_thatched_village_timber",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s192",
+   "line": "草の敷物を作る姿は、歌に詠まれるほど見慣れた暮らしの風景だった。",
+   "t0": 883.693,
+   "t1": 889.298,
+   "voice": 883.893,
+   "vdur": 5.205
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_street_kyoto1946_old_machiya",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）",
+   "id": "s193",
+   "line": "梅雨の夜の屋敷を想像してみよう。",
+   "t0": 889.298,
+   "t1": 892.583,
+   "voice": 889.498,
+   "vdur": 2.485
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_street_kyoto1946_old_machiya",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）",
+   "cont": true,
+   "id": "s194",
+   "line": "雨が軒を打ち続けている。",
+   "t0": 892.583,
+   "t1": 895.367,
+   "voice": 892.783,
+   "vdur": 1.984
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1940_mother_sewing_altar",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "id": "s195",
+   "line": "板の床に触れると、しっとりと湿って冷たい。",
+   "t0": 895.367,
+   "t1": 899.463,
+   "voice": 895.567,
+   "vdur": 3.296
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1940_mother_sewing_altar",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "cont": true,
+   "id": "s196",
+   "line": "年老いた役人が、すり切れた敷物をもう1枚重ねて腰を下ろす。",
+   "t0": 899.463,
+   "t1": 904.716,
+   "voice": 899.663,
+   "vdur": 4.853
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1940_mother_sewing_altar",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "cont": true,
+   "id": "s197",
+   "line": "重ねた分だけ、床の冷たさが遠のいていく。",
+   "t0": 904.716,
+   "t1": 908.993,
+   "voice": 904.916,
+   "vdur": 3.477
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1940_mother_sewing_altar",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "cont": true,
+   "id": "s198",
+   "line": "畳とは重ねることだという言葉の意味を、その背中が教えてくれるようである。",
+   "t0": 908.993,
+   "t1": 914.502,
+   "voice": 909.193,
+   "vdur": 5.109
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "だが、この説にも",
+    "弱点がある"
+   ],
+   "bg": {
+    "clip": "clip_flood_newengland1938_rain_river",
+    "a": 0.34
+   },
+   "kicker": "説 2 · 湿った国の床",
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s199",
+   "line": "だが、この説にも弱点がある。",
+   "t0": 914.502,
+   "t1": 917.947,
+   "voice": 914.702,
+   "vdur": 2.645
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_village_korea1950s_paddy_thatch",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "蒸し暑い土地は日本だけではない"
+   },
+   "source": "映像：米国国立公文書館「Big Picture: Korea Today」1950年代（パブリックドメイン）",
+   "say": "蒸し暑くて草のよく育つ土地は、にほんだけではない。",
+   "id": "s200",
+   "line": "蒸し暑くて草のよく育つ土地は、日本だけではない。",
+   "t0": 917.947,
+   "t1": 922.438,
+   "voice": 918.147,
+   "vdur": 3.691
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_village_korea1950s_paddy_thatch",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "アジアに広がる草の敷物"
+   },
+   "source": "映像：米国国立公文書館「Big Picture: Korea Today」1950年代（パブリックドメイン）",
+   "cont": true,
+   "id": "s201",
+   "line": "アジアの広い地域に、草を編んだ敷物の文化がある。",
+   "t0": 922.438,
+   "t1": 927.217,
+   "voice": 922.638,
+   "vdur": 3.979
+  },
+  {
+   "layout": "photo",
+   "img": "aic_harunobu_tatami_room_floss",
+   "at": [
+    843.0,
+    1107.0,
+    0
+   ],
+   "span": [
+    1652,
+    1420
+   ],
+   "stamp": "参考",
+   "text": {
+    "title": "薄くて巻き取れる形"
+   },
+   "source": "画像：鈴木春信・シカゴ美術館（CC0）",
+   "id": "s202",
+   "line": "その多くは、薄くて巻き取れる形のまま使われてきた。",
+   "t0": 927.217,
+   "t1": 931.567,
+   "voice": 927.417,
+   "vdur": 3.947
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_village_japan1943_thatching",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "なぜ日本でだけ厚い畳に"
+   },
+   "source": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "say": "なぜにほんでだけ、厚い芯を持つ畳へと育ったのか。",
+   "id": "s203",
+   "line": "なぜ日本でだけ、厚い芯を持つ畳へと育ったのか。",
+   "t0": 931.567,
+   "t1": 936.361,
+   "voice": 931.767,
+   "vdur": 4.213
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_pennsylvania1936_raging_river",
+   "start": 0,
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s204",
+   "line": "気候の話だけでは答えが出ないのである。",
+   "t0": 936.361,
+   "t1": 939.881,
+   "voice": 936.561,
+   "vdur": 2.72
+  },
+  {
+   "layout": "chapter",
+   "num": "06",
+   "title": "身分を映す縁",
+   "sub": "第3の説",
+   "bg": {
+    "clip": "clip_kyoto1946_heian_shrine_halls",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "身分を映すへり",
+   "id": "s205",
+   "line": "身分を映す縁",
+   "t0": 939.881,
+   "t1": 942.121,
+   "voice": 940.081,
+   "vdur": 1.44
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "hi": [
+    2
+   ],
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "say": "第3の説は、畳が人の位をおもてすものだったことに注目する。",
+   "id": "s206",
+   "line": "第3の説は、畳が人の位を表すものだったことに注目する。",
+   "t0": 942.121,
+   "t1": 947.518,
+   "voice": 942.321,
+   "vdur": 4.597
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_kyoto1946_heian_shrine_eaves",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "平安時代の貴族の屋敷",
+    "title": "畳が身分を示す"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s207",
+   "line": "平安時代の貴族の屋敷では、畳は座る人の身分を示していた。",
+   "t0": 947.518,
+   "t1": 952.921,
+   "voice": 947.718,
+   "vdur": 5.003
+  },
+  {
+   "layout": "tatami",
+   "mode": "heri",
+   "kicker": "畳縁と身分（模式図）",
+   "hi": 0,
+   "say": "へりのがらには決まりがあり、最も格の高い色鮮やかなへりは、天皇や神仏などのためのものとされた。",
+   "id": "s208",
+   "line": "縁の柄には決まりがあり、最も格の高い色鮮やかな縁は、天皇や神仏などのためのものとされた。",
+   "t0": 952.921,
+   "t1": 960.638,
+   "voice": 953.121,
+   "vdur": 7.317
+  },
+  {
+   "layout": "tatami",
+   "mode": "heri",
+   "kicker": "畳縁と身分（模式図）",
+   "say": "その下に、親王や大臣のへり、公卿のへりと続いていく。",
+   "cont": true,
+   "id": "s209",
+   "line": "その下に、親王や大臣の縁、公卿の縁と続いていく。",
+   "t0": 960.638,
+   "t1": 965.678,
+   "voice": 960.838,
+   "vdur": 4.64
+  },
+  {
+   "layout": "photo",
+   "img": "aic_hokusai_komachi_on_tatami",
+   "at": [
+    421.5,
+    597.0,
+    0
+   ],
+   "span": [
+    826,
+    710
+   ],
+   "text": {
+    "title": "かるたの絵札"
+   },
+   "source": "画像：葛飾北斎・シカゴ美術館（CC0）",
+   "say": "かるたのえふだで、天皇や姫君が厚い畳に座っている姿を思い出すかたもいるだろう。",
+   "id": "s210",
+   "line": "かるたの絵札で、天皇や姫君が厚い畳に座っている姿を思い出すかたもいるだろう。",
+   "t0": 965.678,
+   "t1": 972.073,
+   "voice": 965.878,
+   "vdur": 5.995
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_kyoto1946_heian_shrine_eaves",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s211",
+   "line": "形に意味があれば、勝手に変えることは許されない。",
+   "t0": 972.073,
+   "t1": 976.606,
+   "voice": 972.273,
+   "vdur": 3.733
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_kyoto1946_heian_shrine_eaves",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "寸法もへりも、しきたりとして守られていく。",
+   "cont": true,
+   "id": "s212",
+   "line": "寸法も縁も、しきたりとして守られていく。",
+   "t0": 976.606,
+   "t1": 980.702,
+   "voice": 976.806,
+   "vdur": 3.296
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_procession_kyoto1946_priests",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）",
+   "id": "s213",
+   "line": "伝統が長く続くとき、そこにはしばしば格式という見えない枠がある。",
+   "t0": 980.702,
+   "t1": 986.073,
+   "voice": 980.902,
+   "vdur": 4.971
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_zuroku_shosoin_bed_side",
+   "at": [
+    930.0,
+    460.5,
+    0
+   ],
+   "span": [
+    1604,
+    1379
+   ],
+   "text": {
+    "title": "仏教の戒律の書物に沿っていた？"
+   },
+   "source": "画像：帝室博物館・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "say": "ショウソウインの畳も、寸法や色が仏教の戒律の書物に沿っていた可能性があると指摘された。",
+   "id": "s214",
+   "line": "正倉院の畳も、寸法や色が仏教の戒律の書物に沿っていた可能性があると指摘された。",
+   "t0": 986.073,
+   "t1": 993.065,
+   "voice": 986.273,
+   "vdur": 6.592
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_zuroku_shosoin_bed_side",
+   "at": [
+    930.0,
+    460.5,
+    0
+   ],
+   "span": [
+    1604,
+    1379
+   ],
+   "source": "画像：帝室博物館・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "cont": true,
+   "id": "s215",
+   "line": "天皇の寝台の敷物さえ、決まりごとの中にあったのかもしれない。",
+   "t0": 993.065,
+   "t1": 998.041,
+   "voice": 993.265,
+   "vdur": 4.576
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_castle_nagoya1945_white_keep",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）",
+   "id": "s216",
+   "line": "この感覚は、のちの世にも形を変えて残っていく。",
+   "t0": 998.041,
+   "t1": 1002.585,
+   "voice": 998.241,
+   "vdur": 3.744
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_castle_nagoya1945_white_keep",
+   "start": 0,
+   "text": {
+    "kicker": "江戸時代",
+    "title": "城の畳を取り仕切る武士"
+   },
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）",
+   "cont": true,
+   "id": "s217",
+   "line": "江戸時代には、城の畳を取り仕切る役目の武士までいた。",
+   "t0": 1002.585,
+   "t1": 1007.38,
+   "voice": 1002.785,
+   "vdur": 4.107
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tea_japan1960_bow_temae",
+   "start": 0,
+   "text": {
+    "kicker": "茶の湯",
+    "title": "畳の目で道具の位置を決める"
+   },
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "id": "s218",
+   "line": "茶の湯の席では、畳の目を数えて道具を置く場所を決める。",
+   "t0": 1007.38,
+   "t1": 1012.415,
+   "voice": 1007.58,
+   "vdur": 4.235
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tea_japan1960_bow_temae",
+   "start": 0,
+   "text": {
+    "title": "縁を踏まない"
+   },
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "say": "へりを踏まないようにと教えられて育ったかたも多いはずだ。",
+   "cont": true,
+   "id": "s219",
+   "line": "縁を踏まないようにと教えられて育ったかたも多いはずだ。",
+   "t0": 1012.415,
+   "t1": 1016.631,
+   "voice": 1012.615,
+   "vdur": 3.659
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tea_japan1960_bow_temae",
+   "start": 0,
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "cont": true,
+   "id": "s220",
+   "line": "畳は、座る場所であると同時に、ふるまいを整える物差しでもあったのである。",
+   "t0": 1016.631,
+   "t1": 1022.535,
+   "voice": 1016.831,
+   "vdur": 5.504
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_hall_seated_meeting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s221",
+   "line": "宴の支度をする屋敷をのぞいてみたい。",
+   "t0": 1022.535,
+   "t1": 1026.034,
+   "voice": 1022.735,
+   "vdur": 2.699
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_hall_seated_meeting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s222",
+   "line": "若い役人が、畳を抱えて広間を行き来している。",
+   "t0": 1026.034,
+   "t1": 1030.653,
+   "voice": 1026.234,
+   "vdur": 3.819
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_hall_seated_meeting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s223",
+   "line": "待て、と年長の男が呼び止めた。",
+   "t0": 1030.653,
+   "t1": 1034.333,
+   "voice": 1030.853,
+   "vdur": 2.88
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_hall_seated_meeting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "say": "そのへりは、あのかたの席には置けない。",
+   "cont": true,
+   "id": "s224",
+   "line": "その縁は、あのかたの席には置けない。",
+   "t0": 1034.333,
+   "t1": 1038.034,
+   "voice": 1034.533,
+   "vdur": 2.901
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_hall_seated_meeting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s225",
+   "line": "若者は青ざめて運び直す。",
+   "t0": 1038.034,
+   "t1": 1041.042,
+   "voice": 1038.234,
+   "vdur": 2.208
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_hall_seated_meeting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s226",
+   "line": "人が座る前から、畳は誰がどこに座るのかを静かに語っていたのである。",
+   "t0": 1041.042,
+   "t1": 1046.658,
+   "voice": 1041.242,
+   "vdur": 5.216
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "だが、この説にも",
+    "弱点がある"
+   ],
+   "bg": {
+    "clip": "clip_kyoto1946_heian_shrine_eaves",
+    "a": 0.34
+   },
+   "kicker": "説 3 · 身分のしるし",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s227",
+   "line": "だが、この説にも弱点がある。",
+   "t0": 1046.658,
+   "t1": 1050.103,
+   "voice": 1046.858,
+   "vdur": 2.645
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_hall_seated_meeting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s228",
+   "line": "畳の使われ方は、その後に大きく変わった。",
+   "t0": 1050.103,
+   "t1": 1054.37,
+   "voice": 1050.303,
+   "vdur": 3.467
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_hall_seated_meeting",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "室町時代のころから",
+    "title": "部屋いっぱいに敷き詰める座敷"
+   },
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s229",
+   "line": "室町時代のころから、部屋いっぱいに畳を敷き詰める座敷が広まっていく。",
+   "t0": 1054.37,
+   "t1": 1059.869,
+   "voice": 1054.57,
+   "vdur": 5.099
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_hall_seated_meeting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "say": "へりの決まりも、時代とともに曖昧になった。",
+   "cont": true,
+   "id": "s230",
+   "line": "縁の決まりも、時代とともに曖昧になった。",
+   "t0": 1059.869,
+   "t1": 1063.869,
+   "voice": 1060.069,
+   "vdur": 3.2
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_street_kyoto1946_townspeople",
+   "start": 0,
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s231",
+   "line": "格式が薄れても、畳は残った。",
+   "t0": 1063.869,
+   "t1": 1067.656,
+   "voice": 1064.069,
+   "vdur": 2.987
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_street_kyoto1946_townspeople",
+   "start": 0,
+   "text": {
+    "title": "町の長屋にまで"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "cont": true,
+   "id": "s232",
+   "line": "身分のしるしだったことだけでは、町の長屋にまで広がった理由を語れない。",
+   "t0": 1067.656,
+   "t1": 1073.059,
+   "voice": 1067.856,
+   "vdur": 5.003
+  },
+  {
+   "layout": "chapter",
+   "num": "07",
+   "title": "靴を脱ぐ暮らし",
+   "sub": "第4の説",
+   "bg": {
+    "clip": "clip_house_japan1960_genkan_shoes_tatami_guest",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "id": "s233",
+   "line": "靴を脱ぐ暮らし",
+   "t0": 1073.059,
+   "t1": 1075.224,
+   "voice": 1073.259,
+   "vdur": 1.365
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "hi": [
+    3
+   ],
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s234",
+   "line": "第4の説は、人の暮らし方に目を向ける。",
+   "t0": 1075.224,
+   "t1": 1079.277,
+   "voice": 1075.424,
+   "vdur": 3.253
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_inn_japan1957_shoes_off_entrance",
+   "start": 0,
+   "source": "映像：米陸軍・米国国立公文書館（U.S. Army Signal Corps、パブリックドメイン）",
+   "id": "s235",
+   "line": "履物を脱ぎ、床に座り、床で眠る。",
+   "t0": 1079.277,
+   "t1": 1083.512,
+   "voice": 1079.477,
+   "vdur": 3.435
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_inn_japan1957_shoes_off_entrance",
+   "start": 0,
+   "source": "映像：米陸軍・米国国立公文書館（U.S. Army Signal Corps、パブリックドメイン）",
+   "cont": true,
+   "id": "s236",
+   "line": "その習慣が畳を支えてきたというものだ。",
+   "t0": 1083.512,
+   "t1": 1087.32,
+   "voice": 1083.712,
+   "vdur": 3.008
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_food_family_meal",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s237",
+   "line": "椅子と寝台の暮らしなら、敷物は足元を飾るだけでいい。",
+   "t0": 1087.32,
+   "t1": 1091.976,
+   "voice": 1087.52,
+   "vdur": 4.256
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_food_family_meal",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s238",
+   "line": "だが、床に座る人にとって敷物は椅子であり、布団の下の台でもある。",
+   "t0": 1091.976,
+   "t1": 1097.805,
+   "voice": 1092.176,
+   "vdur": 5.429
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_futon_japan1940_bedtime_family",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "id": "s239",
+   "line": "畳が1枚あれば、昼は客を迎え、夜は家族が眠る。",
+   "t0": 1097.805,
+   "t1": 1103.037,
+   "voice": 1098.005,
+   "vdur": 4.832
+  },
+  {
+   "layout": "tatami",
+   "mode": "room",
+   "kicker": "部屋の広さ（模式図）",
+   "id": "s240",
+   "line": "狭い家で広く暮らすための知恵が、この四角い形に詰まっていた。",
+   "t0": 1103.037,
+   "t1": 1108.194,
+   "voice": 1103.237,
+   "vdur": 4.757
+  },
+  {
+   "layout": "tatami",
+   "mode": "renew",
+   "kicker": "畳の直し方（模式図）",
+   "id": "s241",
+   "line": "しかも畳は、傷んだ所だけを直せる。",
+   "t0": 1108.194,
+   "t1": 1112.194,
+   "voice": 1108.394,
+   "vdur": 3.2
+  },
+  {
+   "layout": "tatami",
+   "mode": "renew",
+   "kicker": "畳の直し方（模式図）",
+   "hi": 0,
+   "say": "おもてが日に焼けたら裏返し、それも擦り切れたら新しいおもてに張り替える。",
+   "cont": true,
+   "id": "s242",
+   "line": "表が日に焼けたら裏返し、それも擦り切れたら新しい表に張り替える。",
+   "t0": 1112.194,
+   "t1": 1117.735,
+   "voice": 1112.394,
+   "vdur": 5.141
+  },
+  {
+   "layout": "tatami",
+   "mode": "renew",
+   "kicker": "畳の直し方（模式図）",
+   "hi": 2,
+   "cont": true,
+   "id": "s243",
+   "line": "芯はそのまま使い続けられる。",
+   "t0": 1117.735,
+   "t1": 1120.818,
+   "voice": 1117.935,
+   "vdur": 2.283
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_basket_weaver_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s244",
+   "line": "長く使うことを前提にした造りが、つつましい暮らしによく合っていたのだろう。",
+   "t0": 1120.818,
+   "t1": 1126.423,
+   "voice": 1121.018,
+   "vdur": 5.205
+  },
+  {
+   "layout": "tatami",
+   "mode": "room",
+   "kicker": "部屋の広さ（模式図）",
+   "hi": 6,
+   "say": "部屋の広さを6畳や8畳と数える習慣も、畳が暮らしの単位になったあかしである。",
+   "id": "s245",
+   "line": "部屋の広さを6畳や8畳と数える習慣も、畳が暮らしの単位になった証しである。",
+   "t0": 1126.423,
+   "t1": 1132.903,
+   "voice": 1126.623,
+   "vdur": 6.08
+  },
+  {
+   "layout": "photo",
+   "img": "aic_shuncho_kotatsu_room",
+   "at": [
+    843.0,
+    423.5,
+    0
+   ],
+   "span": [
+    1475,
+    1269
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "江戸時代の中ごろ",
+    "title": "庶民の家に畳"
+   },
+   "source": "画像：Katsukawa Shunchô・シカゴ美術館（CC0）",
+   "id": "s246",
+   "line": "庶民の家に畳が届いたのは、江戸時代の中ごろからとされる。",
+   "t0": 1132.903,
+   "t1": 1137.762,
+   "voice": 1133.103,
+   "vdur": 4.459
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_farm_japan1943_thatched_houses",
+   "start": 0,
+   "text": {
+    "kicker": "農村では",
+    "title": "明治になってから"
+   },
+   "source": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "id": "s247",
+   "line": "農村ではさらに遅く、明治になってからの所も多かった。",
+   "t0": 1137.762,
+   "t1": 1142.482,
+   "voice": 1137.962,
+   "vdur": 4.32
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_farm_japan1943_thatched_houses",
+   "start": 0,
+   "source": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "cont": true,
+   "id": "s248",
+   "line": "それまでは板の間に筵を敷いて暮らしていたのである。",
+   "t0": 1142.482,
+   "t1": 1146.546,
+   "voice": 1142.682,
+   "vdur": 3.264
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_family_japan1960_hearth_grandmother_child",
+   "start": 0,
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "id": "s249",
+   "line": "初めて畳を入れた日の嬉しさは、どれほどのものだっただろうか。",
+   "t0": 1146.546,
+   "t1": 1151.73,
+   "voice": 1146.746,
+   "vdur": 4.384
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_snow_glacier1930_buried_cabin",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公園局「Winter Scenes in Glacier, 1920s-1930s」（パブリックドメイン）",
+   "id": "s250",
+   "line": "冬の朝、足の裏に触れる床がもう冷たくない。",
+   "t0": 1151.73,
+   "t1": 1156.263,
+   "voice": 1151.93,
+   "vdur": 3.733
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_family_japan1960_hearth_grandmother_child",
+   "start": 0,
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "id": "s251",
+   "line": "それだけで、家の中の景色まで変わって見えたに違いない。",
+   "t0": 1156.263,
+   "t1": 1161.17,
+   "voice": 1156.463,
+   "vdur": 4.107
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_family_japan1960_hearth_grandmother_child",
+   "start": 0,
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "cont": true,
+   "id": "s252",
+   "line": "土間から上がる足どりも、いくらか弾んだことだろう。",
+   "t0": 1161.17,
+   "t1": 1165.458,
+   "voice": 1161.37,
+   "vdur": 3.488
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_shokunin_tatami_maker",
+   "at": [
+    776.0,
+    1159.0,
+    0
+   ],
+   "span": [
+    1520,
+    1308
+   ],
+   "text": {
+    "kicker": "江戸の長屋",
+    "title": "年の瀬"
+   },
+   "source": "画像：久保田米斎 編・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s253",
+   "line": "江戸の長屋の年の瀬を思い描いてみよう。",
+   "t0": 1165.458,
+   "t1": 1168.919,
+   "voice": 1165.658,
+   "vdur": 2.795
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_shokunin_tatami_maker",
+   "at": [
+    776.0,
+    1159.0,
+    0
+   ],
+   "span": [
+    1520,
+    1308
+   ],
+   "source": "画像：久保田米斎 編・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "cont": true,
+   "id": "s254",
+   "line": "畳屋が、張り替えたばかりの1枚をどんと落とし込む。",
+   "t0": 1168.919,
+   "t1": 1173.17,
+   "voice": 1169.119,
+   "vdur": 3.851
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_house_japan1960_genkan_shoes_tatami_guest",
+   "start": 0,
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "id": "s255",
+   "line": "青い匂いが、狭い部屋いっぱいに広がった。",
+   "t0": 1173.17,
+   "t1": 1177.277,
+   "voice": 1173.37,
+   "vdur": 3.307
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_genkan_japan1940_children_shoes",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "id": "s256",
+   "line": "子どもが寝転がり、父親も仕事着のまま横になる。",
+   "t0": 1177.277,
+   "t1": 1181.906,
+   "voice": 1177.477,
+   "vdur": 3.829
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_genkan_japan1940_children_shoes",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "cont": true,
+   "id": "s257",
+   "line": "女房が笑いながら叱る。",
+   "t0": 1181.906,
+   "t1": 1184.658,
+   "voice": 1182.106,
+   "vdur": 1.952
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_genkan_japan1940_children_shoes",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "cont": true,
+   "id": "s258",
+   "line": "せっかくの新しい畳に、その足で上がらないでおくれよ。",
+   "t0": 1184.658,
+   "t1": 1189.408,
+   "voice": 1184.858,
+   "vdur": 4.16
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "だが、この説にも",
+    "弱点がある"
+   ],
+   "bg": {
+    "clip": "clip_family_japan1960_hearth_grandmother_child",
+    "a": 0.34
+   },
+   "kicker": "説 4 · 靴を脱ぐ暮らし",
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "id": "s259",
+   "line": "だが、この説にも弱点がある。",
+   "t0": 1189.408,
+   "t1": 1192.853,
+   "voice": 1189.608,
+   "vdur": 2.645
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_meal_japan1940_grandmother_boy_low_table",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "id": "s260",
+   "line": "床に座る暮らしがあったから畳が育ったのか。",
+   "t0": 1192.853,
+   "t1": 1196.842,
+   "voice": 1193.053,
+   "vdur": 3.189
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_meal_japan1940_grandmother_boy_low_table",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "cont": true,
+   "id": "s261",
+   "line": "畳があったから床に座る暮らしが続いたのか。",
+   "t0": 1196.842,
+   "t1": 1200.831,
+   "voice": 1197.042,
+   "vdur": 3.189
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_meal_japan1940_grandmother_boy_low_table",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "cont": true,
+   "id": "s262",
+   "line": "どちらが先だったのかは見えてこない。",
+   "t0": 1200.831,
+   "t1": 1204.052,
+   "voice": 1201.031,
+   "vdur": 2.421
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tropics_canal_market",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブ（パブリックドメイン）",
+   "id": "s263",
+   "line": "それに、床に座る文化は世界のほかの土地にもある。",
+   "t0": 1204.052,
+   "t1": 1208.26,
+   "voice": 1204.252,
+   "vdur": 3.808
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tropics_canal_market",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブ（パブリックドメイン）",
+   "cont": true,
+   "id": "s264",
+   "line": "その全てで、畳のような敷物が生まれたわけではないのである。",
+   "t0": 1208.26,
+   "t1": 1213.055,
+   "voice": 1208.46,
+   "vdur": 4.395
+  },
+  {
+   "layout": "chapter",
+   "num": "08",
+   "title": "決着はついていない",
+   "sub": "4つの説",
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.4
+   },
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s265",
+   "line": "決着はついていない",
+   "t0": 1213.055,
+   "t1": 1215.54,
+   "voice": 1213.255,
+   "vdur": 1.685
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s266",
+   "line": "4つの説を並べてみると、どれにもうなずける根拠があり、どれも決め手を欠いている。",
+   "t0": 1215.54,
+   "t1": 1222.137,
+   "voice": 1215.74,
+   "vdur": 6.197
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "hi": [
+    0
+   ],
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s267",
+   "line": "草の使い分けが見事だったのか。",
+   "t0": 1222.137,
+   "t1": 1225.23,
+   "voice": 1222.337,
+   "vdur": 2.293
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "hi": [
+    1
+   ],
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s268",
+   "line": "湿った国の床が求めたのだろうか。",
+   "t0": 1225.23,
+   "t1": 1228.611,
+   "voice": 1225.43,
+   "vdur": 2.581
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "hi": [
+    2
+   ],
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s269",
+   "line": "身分のしるしとして形が守られたのか。",
+   "t0": 1228.611,
+   "t1": 1232.11,
+   "voice": 1228.811,
+   "vdur": 2.699
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "hi": [
+    3
+   ],
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s270",
+   "line": "それとも、靴を脱いで座る暮らしが支え続けたのか。",
+   "t0": 1232.11,
+   "t1": 1236.75,
+   "voice": 1232.31,
+   "vdur": 3.84
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_house_kyoto1946_futon_tatami_room",
+   "start": 0,
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s271",
+   "line": "どれか1つではないのだろう。",
+   "t0": 1236.75,
+   "t1": 1239.449,
+   "voice": 1236.95,
+   "vdur": 1.899
+  },
+  {
+   "layout": "timeline",
+   "kicker": "畳を使った人々（目安）",
+   "axis": [
+    700,
+    1900
+   ],
+   "step": 100,
+   "events": [
+    {
+     "y": 756,
+     "label": "天皇の寝台の敷物",
+     "sub": "奈良時代",
+     "side": -1,
+     "hi": true
+    },
+    {
+     "y": 1000,
+     "label": "貴族の座る場所",
+     "sub": "平安時代",
+     "side": 1,
+     "hi": false
+    },
+    {
+     "y": 1450,
+     "label": "座敷に敷き詰める",
+     "sub": "室町時代",
+     "side": -1,
+     "hi": false
+    },
+    {
+     "y": 1750,
+     "label": "町の人々の寝床",
+     "sub": "江戸時代の中ごろ",
+     "side": 1,
+     "hi": false
+    }
+   ],
+   "fmt": "year",
+   "id": "s272",
+   "line": "初めは天皇の眠りを支える敷物だった。",
+   "t0": 1239.449,
+   "t1": 1243.321,
+   "voice": 1239.649,
+   "vdur": 3.072
+  },
+  {
+   "layout": "timeline",
+   "kicker": "畳を使った人々（目安）",
+   "axis": [
+    700,
+    1900
+   ],
+   "step": 100,
+   "events": [
+    {
+     "y": 756,
+     "label": "天皇の寝台の敷物",
+     "sub": "奈良時代",
+     "side": -1,
+     "hi": false
+    },
+    {
+     "y": 1000,
+     "label": "貴族の座る場所",
+     "sub": "平安時代",
+     "side": 1,
+     "hi": true
+    },
+    {
+     "y": 1450,
+     "label": "座敷に敷き詰める",
+     "sub": "室町時代",
+     "side": -1,
+     "hi": true
+    },
+    {
+     "y": 1750,
+     "label": "町の人々の寝床",
+     "sub": "江戸時代の中ごろ",
+     "side": 1,
+     "hi": true
+    }
+   ],
+   "fmt": "year",
+   "cont": true,
+   "id": "s273",
+   "line": "やがて貴族の座る場所になり、武士の座敷に敷き詰められ、町の人々の寝床になる。",
+   "t0": 1243.321,
+   "t1": 1249.716,
+   "voice": 1243.521,
+   "vdur": 5.995
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_street_kyoto1946_old_machiya",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）",
+   "id": "s274",
+   "line": "使う人も使い方も、時代ごとに入れ替わった。",
+   "t0": 1249.716,
+   "t1": 1253.993,
+   "voice": 1249.916,
+   "vdur": 3.477
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_street_kyoto1946_old_machiya",
+   "start": 0,
+   "source": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）",
+   "cont": true,
+   "id": "s275",
+   "line": "理由は1つずつ違っていても、そのたびに誰かがこの敷物を必要としたのである。",
+   "t0": 1253.993,
+   "t1": 1259.886,
+   "voice": 1254.193,
+   "vdur": 5.493
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "say": "それでも、おもてに草を織り、芯で支えてへりで留めるという骨組みだけは残ったのである。",
+   "id": "s276",
+   "line": "それでも、表に草を織り、芯で支えて縁で留めるという骨組みだけは残ったのである。",
+   "t0": 1259.886,
+   "t1": 1266.451,
+   "voice": 1260.086,
+   "vdur": 6.165
+  },
+  {
+   "layout": "tatami",
+   "mode": "parts",
+   "kicker": "畳のつくり（模式図）",
+   "hi": "toko",
+   "core": "makomo",
+   "subs": {
+    "toko": "奈良の畳の芯はマコモ"
+   },
+   "cont": true,
+   "id": "s277",
+   "line": "奈良の畳の芯はマコモで、今の畳とは中身が違う。",
+   "t0": 1266.451,
+   "t1": 1271.024,
+   "voice": 1266.651,
+   "vdur": 4.149
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_temple_nara1959_todaiji",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s278",
+   "line": "ずっと同じ形で続いたと言い切ることもできない。",
+   "t0": 1271.024,
+   "t1": 1274.885,
+   "voice": 1271.224,
+   "vdur": 3.061
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_temple_nara1959_todaiji",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s279",
+   "line": "間をつなぐ古い畳が、ほとんど残っていないからだ。",
+   "t0": 1274.885,
+   "t1": 1279.101,
+   "voice": 1275.085,
+   "vdur": 3.808
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "諸説あり、",
+    "まだ解明されていない。"
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.34
+   },
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s280",
+   "line": "諸説あり、まだ解明されていない。",
+   "t0": 1279.101,
+   "t1": 1282.696,
+   "voice": 1279.301,
+   "vdur": 2.795
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "これが今、",
+    "誠実に言えることの全てである。"
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.34
+   },
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s281",
+   "line": "これが今、誠実に言えることの全てである。",
+   "t0": 1282.696,
+   "t1": 1286.749,
+   "voice": 1282.896,
+   "vdur": 3.253
+  },
+  {
+   "layout": "chapter",
+   "num": "09",
+   "title": "揺れた産地",
+   "sub": "い草の今",
+   "bg": {
+    "clip": "clip_rice_japan1959_ox_plow_planting",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s282",
+   "line": "揺れた産地",
+   "t0": 1286.749,
+   "t1": 1288.69,
+   "voice": 1286.949,
+   "vdur": 1.141
+  },
+  {
+   "layout": "map",
+   "view": {
+    "c": [
+     32.9,
+     131.0
+    ],
+    "w": 5
+   },
+   "source": "出典：Natural Earth（地図データ、パブリックドメイン）",
+   "places": [
+    {
+     "at": [
+      32.507,
+      130.6
+     ],
+     "label": "八代",
+     "side": -1,
+     "col": "gold"
+    },
+    {
+     "at": [
+      32.8,
+      130.71
+     ],
+     "label": "熊本",
+     "side": 1
+    }
+   ],
+   "note": "熊本県 八代地方",
+   "say": "今、にほんのい草の大半は、熊本県のやつしろ地方で育てられている。",
+   "id": "s283",
+   "line": "今、日本のい草の大半は、熊本県の八代地方で育てられている。",
+   "t0": 1288.69,
+   "t1": 1294.605,
+   "voice": 1288.89,
+   "vdur": 5.515
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1959_ox_plow_planting",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "冬の冷たい田に植え",
+    "title": "夏の盛りに刈り取る"
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "say": "冬の冷たい田に苗を植え、なつのさかりに刈り取る。",
+   "id": "s284",
+   "line": "冬の冷たい田に苗を植え、夏の盛りに刈り取る。",
+   "t0": 1294.605,
+   "t1": 1299.256,
+   "voice": 1294.805,
+   "vdur": 3.851
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_group_planting",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "泥を溶かした水にくぐらせる"
+   },
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "id": "s285",
+   "line": "刈った草は泥を溶かした水にくぐらせてから乾かす。",
+   "t0": 1299.256,
+   "t1": 1303.395,
+   "voice": 1299.456,
+   "vdur": 3.339
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_group_planting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "cont": true,
+   "id": "s286",
+   "line": "こうすると色と香りが整うのだという。",
+   "t0": 1303.395,
+   "t1": 1306.883,
+   "voice": 1303.595,
+   "vdur": 2.688
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_dancer_kneeling",
+   "start": 0,
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s287",
+   "line": "畳の部屋に入ったときの、あの懐かしい匂いの正体でもある。",
+   "t0": 1306.883,
+   "t1": 1311.7,
+   "voice": 1307.083,
+   "vdur": 4.331
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_field_japan1959_hillside_terrace_plots",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）",
+   "id": "s288",
+   "line": "だが、産地は細り続けてきた。",
+   "t0": 1311.7,
+   "t1": 1315.156,
+   "voice": 1311.9,
+   "vdur": 2.656
+  },
+  {
+   "layout": "bars",
+   "kicker": "熊本県のい草農家（農林水産省の統計）",
+   "items": [
+    {
+     "label": "2015年",
+     "value": 536,
+     "text": "536戸",
+     "hi": false
+    },
+    {
+     "label": "2025年",
+     "value": 223,
+     "text": "223戸",
+     "hi": true
+    }
+   ],
+   "bg": {
+    "clip": "clip_rice_japan1959_ox_plow_planting",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s289",
+   "line": "農林水産省の統計によれば、熊本県のい草農家は2015年に536戸あった。",
+   "t0": 1315.156,
+   "t1": 1322.543,
+   "voice": 1315.356,
+   "vdur": 6.987
+  },
+  {
+   "layout": "bars",
+   "kicker": "熊本県のい草農家（農林水産省の統計）",
+   "items": [
+    {
+     "label": "2015年",
+     "value": 536,
+     "text": "536戸",
+     "hi": false
+    },
+    {
+     "label": "2025年",
+     "value": 223,
+     "text": "223戸",
+     "hi": true
+    }
+   ],
+   "bg": {
+    "clip": "clip_rice_japan1959_ox_plow_planting",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "cont": true,
+   "id": "s290",
+   "line": "それが2025年には223戸。",
+   "t0": 1322.543,
+   "t1": 1326.426,
+   "voice": 1322.743,
+   "vdur": 3.083
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rice_japan1946_terraces_straw",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "10年で半分以下"
+   },
+   "source": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）",
+   "id": "s291",
+   "line": "わずか10年で半分以下になったのである。",
+   "t0": 1326.426,
+   "t1": 1329.967,
+   "voice": 1326.626,
+   "vdur": 2.741
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_shipyard_japan1950s_deck_work",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）",
+   "id": "s292",
+   "line": "和室のない家が増え、海外から安い畳表も入ってくる。",
+   "t0": 1329.967,
+   "t1": 1335.039,
+   "voice": 1330.167,
+   "vdur": 4.672
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_pennsylvania1936_raging_river",
+   "start": 0,
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s293",
+   "line": "そこへ、災いが重なった。",
+   "t0": 1335.039,
+   "t1": 1338.602,
+   "voice": 1335.239,
+   "vdur": 2.763
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_quake_niigata1964_flooded_street_wading",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "2025年夏",
+    "title": "豪雨"
+   },
+   "source": "映像：米国国立公文書館・米空軍（U.S. Air Force、パブリックドメイン）",
+   "id": "s294",
+   "line": "2025年の夏には豪雨に見舞われた。",
+   "t0": 1338.602,
+   "t1": 1342.41,
+   "voice": 1338.802,
+   "vdur": 3.008
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_quake_niigata1964_debris_belongings",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "2026年7月",
+    "title": "熊本で大きな地震"
+   },
+   "source": "映像：米国国立公文書館・米空軍（U.S. Air Force、パブリックドメイン）",
+   "id": "s295",
+   "line": "そして2026年7月、熊本を大きな地震が襲う。",
+   "t0": 1342.41,
+   "t1": 1347.427,
+   "voice": 1342.61,
+   "vdur": 4.608
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_quake_niigata1964_debris_belongings",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館・米空軍（U.S. Air Force、パブリックドメイン）",
+   "cont": true,
+   "id": "s296",
+   "line": "刈り取りを終えたばかりのい草を前に、織機が倒れ、作業場が崩れた農家もあった。",
+   "t0": 1347.427,
+   "t1": 1353.854,
+   "voice": 1347.627,
+   "vdur": 6.027
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_basket_weaver_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s297",
+   "line": "織機は特殊な機械で、直せる人も少ない。",
+   "t0": 1353.854,
+   "t1": 1358.099,
+   "voice": 1354.054,
+   "vdur": 3.445
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_quake_niigata1964_trucks_flooded_road",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館・米空軍（U.S. Air Force、パブリックドメイン）",
+   "id": "s298",
+   "line": "田に水を引く用水路も傷ついた。",
+   "t0": 1358.099,
+   "t1": 1361.395,
+   "voice": 1358.299,
+   "vdur": 2.496
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_quake_niigata1964_water_ration_line",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館・米空軍（U.S. Air Force、パブリックドメイン）",
+   "id": "s299",
+   "line": "それでも前を向くと語る農家の声が伝えられている。",
+   "t0": 1361.395,
+   "t1": 1365.566,
+   "voice": 1361.595,
+   "vdur": 3.371
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_weaving_japan1946_bamboo_strips_kneeling",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（U.S. Army Air Forces、パブリックドメイン）",
+   "id": "s300",
+   "line": "技をつなぐ動きもある。",
+   "t0": 1365.566,
+   "t1": 1368.147,
+   "voice": 1365.766,
+   "vdur": 1.781
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_carpenters1955_raising_frame",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "2020年 ユネスコ無形文化遺産",
+    "title": "木造建築を受け継ぐ職人の技"
+   },
+   "source": "映像：米国国立公文書館「Impressions of Japan」1955（パブリックドメイン）",
+   "id": "s301",
+   "line": "2020年、畳を作る技は、木造建築を支える職人の技の1つとしてユネスコの無形文化遺産に登録された。",
+   "t0": 1368.147,
+   "t1": 1377.358,
+   "voice": 1368.347,
+   "vdur": 8.811
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_homecraft_japan1943_nori_frames",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "備後",
+    "title": "手織りの中継ぎ表"
+   },
+   "source": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "say": "備後では、手織りの中継ぎのおもてを織る技を受け継ぐ人がいる。",
+   "id": "s302",
+   "line": "備後では、手織りの中継ぎの表を織る技を受け継ぐ人がいる。",
+   "t0": 1377.358,
+   "t1": 1382.163,
+   "voice": 1377.558,
+   "vdur": 4.405
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_kyoto1946_heian_shrine_eaves",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "そのおもては、文化財の建物にも使われてきた。",
+   "id": "s303",
+   "line": "その表は、文化財の建物にも使われてきた。",
+   "t0": 1382.163,
+   "t1": 1386.6,
+   "voice": 1382.363,
+   "vdur": 3.637
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nara_nara1959_todaiji_nandaimon_daibutsuden",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "い草とい草をつなぐあの工夫は、奈良のみやこで終わってはいなかった。",
+   "id": "s304",
+   "line": "い草とい草をつなぐあの工夫は、奈良の都で終わってはいなかった。",
+   "t0": 1386.6,
+   "t1": 1392.04,
+   "voice": 1386.8,
+   "vdur": 4.64
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_bamboo_splitting_hands",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "ショウソウインの調査に、い草に携わる今のつくりてが加わったことも思い出したい。",
+   "id": "s305",
+   "line": "正倉院の調査に、い草に携わる今の作り手が加わったことも思い出したい。",
+   "t0": 1392.04,
+   "t1": 1398.029,
+   "voice": 1392.24,
+   "vdur": 5.589
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_craft_kyoto1946_bamboo_splitting_hands",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s306",
+   "line": "古い畳の前に立ち、ここはこう織ったのだろうと読み解けるのは、同じ草を手で扱ってきた人だけである。",
+   "t0": 1398.029,
+   "t1": 1405.426,
+   "voice": 1398.229,
+   "vdur": 6.997
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_hall_seated_meeting",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s307",
+   "line": "技が今も生きているからこそ、1200年以上前の声を聞くことができた。",
+   "t0": 1405.426,
+   "t1": 1411.042,
+   "voice": 1405.626,
+   "vdur": 5.216
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+   "start": 0,
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s308",
+   "line": "私たちにとって、畳はあまりに身近なものだった。",
+   "t0": 1411.042,
+   "t1": 1415.725,
+   "voice": 1411.242,
+   "vdur": 3.883
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_garden_kyoto1946_pond_walk",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s309",
+   "line": "夏休みの昼下がり、祖父母の家の座敷に寝転んだ記憶はないだろうか。",
+   "t0": 1415.725,
+   "t1": 1421.277,
+   "voice": 1415.925,
+   "vdur": 5.152
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_meal_japan1940_grandmother_boy_low_table",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "id": "s310",
+   "line": "頬に畳の目の跡がつき、起き上がると笑われた。",
+   "t0": 1421.277,
+   "t1": 1425.714,
+   "voice": 1421.477,
+   "vdur": 3.637
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_dry_grain_sun",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "大掃除の日"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s311",
+   "line": "大掃除の日には、畳を上げて庭に干し、棒で叩いて埃を出した。",
+   "t0": 1425.714,
+   "t1": 1431.351,
+   "voice": 1425.914,
+   "vdur": 5.237
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+   "start": 0,
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s312",
+   "line": "畳の下から古い新聞が出てきて、つい読みふけってしまった。",
+   "t0": 1431.351,
+   "t1": 1436.546,
+   "voice": 1431.551,
+   "vdur": 4.395
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_cleanup_newengland1938_storm_debris",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s313",
+   "line": "そんな光景を覚えているかたもいるだろう。",
+   "t0": 1436.546,
+   "t1": 1440.045,
+   "voice": 1436.746,
+   "vdur": 2.699
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rope_usa1942_hand_twisting_fiber",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Hemp for Victory」1942（米国農務省）（パブリックドメイン）",
+   "id": "s314",
+   "line": "あの頬に残った目の1つ1つに、い草を織る手があった。",
+   "t0": 1440.045,
+   "t1": 1444.861,
+   "voice": 1440.245,
+   "vdur": 4.107
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nara_nara1959_todaiji_nandaimon_daibutsuden",
+   "start": 0,
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s315",
+   "line": "その織り方は、大仏を造った天皇の寝台にまでつながっている。",
+   "t0": 1444.861,
+   "t1": 1450.386,
+   "voice": 1445.061,
+   "vdur": 4.725
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_room_japan1957_kimono_women_shoji",
+   "start": 0,
+   "source": "映像：米陸軍・米国国立公文書館（U.S. Army Signal Corps、パブリックドメイン）",
+   "id": "s316",
+   "line": "すごいと声高に言う必要はないのかもしれない。",
+   "t0": 1450.386,
+   "t1": 1454.397,
+   "voice": 1450.586,
+   "vdur": 3.211
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_room_japan1957_kimono_women_shoji",
+   "start": 0,
+   "source": "映像：米陸軍・米国国立公文書館（U.S. Army Signal Corps、パブリックドメイン）",
+   "cont": true,
+   "id": "s317",
+   "line": "畳は踏まれるためにある。",
+   "t0": 1454.397,
+   "t1": 1456.978,
+   "voice": 1454.597,
+   "vdur": 1.781
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_futon_japan1940_bedtime_family",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "id": "s318",
+   "line": "踏まれながら、人の眠りと暮らしを黙って支えてきた。",
+   "t0": 1456.978,
+   "t1": 1461.597,
+   "voice": 1457.178,
+   "vdur": 3.819
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_futon_japan1940_bedtime_family",
+   "start": 0,
+   "source": "映像：ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films、パブリックドメイン）",
+   "cont": true,
+   "id": "s319",
+   "line": "1200年以上も前の人が横になって感じた柔らかさを、私たちの背中も知っているのだ。",
+   "t0": 1461.597,
+   "t1": 1468.408,
+   "voice": 1461.797,
+   "vdur": 6.411
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s320",
+   "line": "さて、あなたはどの説が真実に近いと思うだろうか。",
+   "t0": 1468.408,
+   "t1": 1473.304,
+   "voice": 1468.608,
+   "vdur": 4.096
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "hi": [
+    0
+   ],
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s321",
+   "line": "草の使い分けが見事だったのか。",
+   "t0": 1473.304,
+   "t1": 1476.397,
+   "voice": 1473.504,
+   "vdur": 2.293
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "hi": [
+    1
+   ],
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s322",
+   "line": "湿った国の床が求めたのだろうか。",
+   "t0": 1476.397,
+   "t1": 1479.778,
+   "voice": 1476.597,
+   "vdur": 2.581
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "hi": [
+    2
+   ],
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s323",
+   "line": "身分のしるしが形を守ったのか。",
+   "t0": 1479.778,
+   "t1": 1483.074,
+   "voice": 1479.978,
+   "vdur": 2.496
+  },
+  {
+   "layout": "theories",
+   "kicker": "なぜ畳は形を保ってきたのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "草の\n使い分け"
+    },
+    {
+     "k": "説 2",
+     "name": "湿った国の\n床"
+    },
+    {
+     "k": "説 3",
+     "name": "身分の\nしるし"
+    },
+    {
+     "k": "説 4",
+     "name": "靴を脱ぐ\n暮らし"
+    }
+   ],
+   "bg": {
+    "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+    "a": 0.3
+   },
+   "hi": [
+    3
+   ],
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "cont": true,
+   "id": "s324",
+   "line": "それとも、靴を脱ぐ暮らしが支えたのか。",
+   "t0": 1483.074,
+   "t1": 1486.967,
+   "voice": 1483.274,
+   "vdur": 3.093
+  },
+  {
+   "layout": "comment",
+   "text": "あなたのお考えをお聞かせください",
+   "sub": "よろしければコメント欄で",
+   "bg": {
+    "clip": "clip_room_japan1957_kimono_women_shoji",
+    "a": 0.3
+   },
+   "source": "映像：米陸軍・米国国立公文書館（U.S. Army Signal Corps、パブリックドメイン）",
+   "id": "s325",
+   "line": "よろしければコメント欄で、あなたのお考えをお聞かせください。",
+   "t0": 1486.967,
+   "t1": 1492.066,
+   "voice": 1487.167,
+   "vdur": 4.299
+  },
+  {
+   "layout": "comment",
+   "text": "畳の部屋の思い出もお待ちしています",
+   "sub": "い草の産地にゆかりのあるかたのお話も",
+   "bg": {
+    "clip": "clip_room_japan1957_kimono_women_shoji",
+    "a": 0.3
+   },
+   "source": "映像：米陸軍・米国国立公文書館（U.S. Army Signal Corps、パブリックドメイン）",
+   "id": "s326",
+   "line": "畳の部屋の思い出や、い草の産地にゆかりのあるかたのお話も、楽しみにお待ちしています。",
+   "t0": 1492.066,
+   "t1": 1499.154,
+   "voice": 1492.266,
+   "vdur": 6.688
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tatami_japan1955_woman_low_table_shoji",
+   "start": 0,
+   "source": "映像：米国広報文化庁・米国国立公文書館（U.S. Information Agency、パブリックドメイン）",
+   "id": "s327",
+   "line": "もしお近くに畳の部屋があったら、手のひらでそっとなでてみてください。",
+   "t0": 1499.154,
+   "t1": 1504.371,
+   "voice": 1499.354,
+   "vdur": 4.683
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_village_japan1943_thatching",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "id": "s328",
+   "line": "その細かな目の並びは、遠い奈良の職人が見ていた景色かもしれない。",
+   "t0": 1504.371,
+   "t1": 1509.603,
+   "voice": 1504.571,
+   "vdur": 4.832
+  },
+  {
+   "layout": "comment",
+   "text": "高評価とチャンネル登録をお願いします",
+   "sub": "次の物語をつむぐ力になります",
+   "bg": {
+    "clip": "clip_room_japan1957_kimono_women_shoji",
+    "a": 0.3
+   },
+   "source": "映像：米陸軍・米国国立公文書館（U.S. Army Signal Corps、パブリックドメイン）",
+   "id": "s329",
+   "line": "この動画が少しでも面白かったなら、高評価とチャンネル登録をしていただけると、次の物語をつむぐ力になります。",
+   "t0": 1509.603,
+   "t1": 1518.003,
+   "voice": 1509.803,
+   "vdur": 8.0
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "それではまた、",
+    "次の謎でお会いしましょう。"
+   ],
+   "bg": {
+    "clip": "clip_house_kyoto1946_futon_tatami_room",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s330",
+   "line": "それではまた、次の謎でお会いしましょう。",
+   "t0": 1518.003,
+   "t1": 1522.05,
+   "voice": 1518.203,
+   "vdur": 2.997
+  }
+ ],
+ "end": {
+  "t0": 1522.05,
+  "t1": 1529.05
+ },
+ "subs": [
+  [
+   0.3,
+   6.055,
+   "1200年以上前の畳が、なぜ今の畳とこれほどよく似ているのだろうか。"
+  ],
+  [
+   6.055,
+   10.338,
+   "奈良の正倉院に、古い畳の残りが伝わっている。"
+  ],
+  [
+   10.338,
+   14.439,
+   "聖武天皇の寝台の上に据えられていたとされるものだ。"
+  ],
+  [
+   14.439,
+   18.772,
+   "表にはい草が織り込まれ、その下には厚みのある芯があり、"
+  ],
+  [
+   18.772,
+   21.9,
+   "縁には錦の布がついていた跡がある。"
+  ],
+  [
+   21.9,
+   26.148,
+   "色はすっかり茶色に変わり、あちこちが欠けている。"
+  ],
+  [
+   26.348,
+   30.532,
+   "それでも、日本人なら誰もがひと目でわかるはずだ。"
+  ],
+  [
+   30.732,
+   33.497,
+   "これは畳である、と。"
+  ],
+  [
+   33.697,
+   38.247,
+   "奈良時代の日本は、海の向こうから多くのものを学んだ。"
+  ],
+  [
+   38.247,
+   42.708,
+   "文字も寺の建て方も、暦も役所の仕組みもそうである。"
+  ],
+  [
+   42.797,
+   48.058,
+   "ところが畳は、古代の中国からは見つかっていないと報じられている。"
+  ],
+  [
+   48.258,
+   53.362,
+   "大陸に手本を求めた時代に、日本で育った敷物があったらしい。"
+  ],
+  [
+   53.362,
+   56.818,
+   "2026年、宮内庁の正倉院事務所が、"
+  ],
+  [
+   56.818,
+   60.674,
+   "この畳を詳しく調べた結果を公表した。"
+  ],
+  [
+   60.674,
+   64.154,
+   "そこには驚くような技が記されていた。"
+  ],
+  [
+   64.354,
+   67.699,
+   "江戸時代に考え出されたと伝えられてきた織り方が、"
+  ],
+  [
+   67.699,
+   70.887,
+   "すでにこの古い畳に使われていたのである。"
+  ],
+  [
+   70.887,
+   73.364,
+   "800年以上も早い。"
+  ],
+  [
+   73.564,
+   78.0,
+   "椅子の暮らしが広まり、家の中から和室が減っていく今も、"
+  ],
+  [
+   78.0,
+   80.865,
+   "私たちは畳の匂いに足を止める。"
+  ],
+  [
+   80.865,
+   85.732,
+   "なぜこの敷物だけが、これほど長く形を保ってきたのか。"
+  ],
+  [
+   85.932,
+   91.484,
+   "今回は正倉院の畳に残された、変わらない形の謎に迫っていく。"
+  ],
+  [
+   91.484,
+   93.844,
+   "少し長い話になる。"
+  ],
+  [
+   94.044,
+   97.545,
+   "腰を据えてお聞きいただけると嬉しいです。"
+  ],
+  [
+   97.745,
+   102.089,
+   "気に入っていただけたら、チャンネル登録をお願いします。"
+  ],
+  [
+   102.289,
+   104.361,
+   "重ねるから畳"
+  ],
+  [
+   104.561,
+   108.5,
+   "まず、畳とは何かを確かめておきたい。"
+  ],
+  [
+   108.7,
+   112.863,
+   "今の畳は、大きく3つの部分からできている。"
+  ],
+  [
+   113.063,
+   116.127,
+   "い草を織った表面が畳表。"
+  ],
+  [
+   116.327,
+   119.007,
+   "厚みを出す芯が畳床。"
+  ],
+  [
+   119.207,
+   123.242,
+   "そして、長い辺を包む布が畳縁である。"
+  ],
+  [
+   123.442,
+   125.619,
+   "目に見えるのは表と縁だけだが、"
+  ],
+  [
+   125.619,
+   129.357,
+   "踏んだときの柔らかさは中の床が生み出している。"
+  ],
+  [
+   129.357,
+   133.85,
+   "畳という字は、たたむ、重ねるという意味を持つ。"
+  ],
+  [
+   134.04,
+   138.555,
+   "もともとは今のような厚い敷物だけを指す言葉ではなかった。"
+  ],
+  [
+   138.724,
+   143.636,
+   "薄い敷物を何枚か重ねたものを、広く畳と呼んでいたようだ。"
+  ],
+  [
+   143.636,
+   149.785,
+   "古事記には、菅を使った畳や獣の皮の畳、絹の畳まで登場する。"
+  ],
+  [
+   149.785,
+   154.964,
+   "旅の途中の海で、波の上に幾重もの畳を敷いたという場面もある。"
+  ],
+  [
+   154.964,
+   158.991,
+   "畳は、神話の時代から物語の中にあった。"
+  ],
+  [
+   158.991,
+   163.111,
+   "表に使われるい草は、水辺を好む草である。"
+  ],
+  [
+   163.311,
+   167.05,
+   "茎は細く長く、竹のような節がない。"
+  ],
+  [
+   167.05,
+   170.551,
+   "中には白い綿のような組織が詰まっている。"
+  ],
+  [
+   170.751,
+   176.175,
+   "昔の人は、この白い芯を抜いて行灯の火をともす灯心にも使った。"
+  ],
+  [
+   176.175,
+   179.196,
+   "家を照らし、家に敷かれる。"
+  ],
+  [
+   179.396,
+   183.409,
+   "い草は暮らしの足元と手元を支えてきた草なのだ。"
+  ],
+  [
+   183.609,
+   189.086,
+   "い草で織った表は、青々とした緑からゆっくりと飴色に変わっていく。"
+  ],
+  [
+   189.086,
+   192.058,
+   "新しい畳の青さは半年もすれば落ち着き、"
+  ],
+  [
+   192.058,
+   195.118,
+   "やがて日に焼けた柔らかな色になる。"
+  ],
+  [
+   195.118,
+   199.345,
+   "色が変わることを傷みと見るか、味わいと見るか。"
+  ],
+  [
+   199.545,
+   204.348,
+   "畳は、年を取る姿まで人に見せてくれる敷物でもある。"
+  ],
+  [
+   204.548,
+   208.935,
+   "今では、tatamiという言葉は海外の辞書にも載っている。"
+  ],
+  [
+   209.135,
+   214.463,
+   "柔道の広まりとともに、畳は世界の人々が踏みしめるものにもなった。"
+  ],
+  [
+   214.463,
+   218.892,
+   "床に敷き、靴を脱いで上がり、座って眠る。"
+  ],
+  [
+   219.092,
+   224.292,
+   "1つの敷物がこれほど多くの役目を担う例は、そう多くないだろう。"
+  ],
+  [
+   224.292,
+   228.103,
+   "草の敷物そのものの歴史は、もっと古い。"
+  ],
+  [
+   228.303,
+   231.09,
+   "敷物には2つの仲間がある。"
+  ],
+  [
+   231.29,
+   236.565,
+   "1つは布のように織った筵、もう1つは糸でからげて編んだ薦である。"
+  ],
+  [
+   236.565,
+   238.338,
+   "正倉院の報告によれば、"
+  ],
+  [
+   238.338,
+   242.768,
+   "薦を編む技は縄文時代の終わりごろにはすでにあった。"
+  ],
+  [
+   242.768,
+   247.451,
+   "草を織る筵も、弥生時代の北部九州で見つかっている。"
+  ],
+  [
+   247.451,
+   252.758,
+   "文字を持つ前から、人々は草を編み、草を織って暮らしていたのだ。"
+  ],
+  [
+   252.758,
+   258.175,
+   "その畳の、奈良時代の実物を、これから少し近くで見ていきたい。"
+  ],
+  [
+   258.175,
+   260.706,
+   "光明皇后の贈り物"
+  ],
+  [
+   260.906,
+   265.239,
+   "時は奈良時代、756年にさかのぼる。"
+  ],
+  [
+   265.256,
+   271.992,
+   "聖武天皇を見送った光明皇后は、夫の愛した品々を東大寺の大仏に納めた。"
+  ],
+  [
+   271.992,
+   276.325,
+   "そばに置いておけば、思い出して胸が砕けそうになる。"
+  ],
+  [
+   276.525,
+   280.669,
+   "そんな心を込めた言葉が、目録に残されている。"
+  ],
+  [
+   280.669,
+   284.245,
+   "これが正倉院の宝物の始まりとなった。"
+  ],
+  [
+   284.445,
+   288.181,
+   "その品々の中に、木の寝台があった。"
+  ],
+  [
+   288.381,
+   290.517,
+   "御床と呼ばれている。"
+  ],
+  [
+   290.717,
+   298.37,
+   "長さは237センチ余り、幅は118センチ余り、高さは38センチ余り。"
+  ],
+  [
+   298.37,
+   302.671,
+   "細い木を並べた簡素な台で、飾りはほとんどない。"
+  ],
+  [
+   302.871,
+   308.562,
+   "大仏を造らせた天皇の寝台としては、驚くほどつつましい姿である。"
+  ],
+  [
+   308.562,
+   312.661,
+   "この台の上に載っていたのが、御床の畳である。"
+  ],
+  [
+   312.861,
+   318.965,
+   "残っているのは一部だけだが、幅は最も大きい所でおよそ118センチ。"
+  ],
+  [
+   319.165,
+   322.058,
+   "寝台の幅とほぼぴたりと合う。"
+  ],
+  [
+   322.258,
+   324.895,
+   "厚さは6センチほどあった。"
+  ],
+  [
+   325.095,
+   327.493,
+   "私たちの家にある昔ながらの畳も、"
+  ],
+  [
+   327.493,
+   331.042,
+   "だいたい5センチから6センチの厚みである。"
+  ],
+  [
+   331.042,
+   333.391,
+   "寸法まで近いのだ。"
+  ],
+  [
+   333.591,
+   337.743,
+   "当時の畳は、部屋に敷き詰めるものではなかった。"
+  ],
+  [
+   337.943,
+   343.303,
+   "板の床の上で、座る場所や眠る場所にだけ置く特別な敷物である。"
+  ],
+  [
+   343.303,
+   347.071,
+   "使えたのは、限られた身分の人々だった。"
+  ],
+  [
+   347.271,
+   351.863,
+   "一方で、草の敷物は国の税としても集められていた。"
+  ],
+  [
+   351.863,
+   356.924,
+   "各地の遺跡からは、畳や薦の枚数を書きつけた木の札が出てくる。"
+  ],
+  [
+   356.924,
+   361.274,
+   "埼玉県で見つかった8世紀初めの札もその1つだ。"
+  ],
+  [
+   361.274,
+   363.758,
+   "都から遠く離れた村の湿地でも、"
+  ],
+  [
+   363.758,
+   368.298,
+   "税のために草を刈り、編み続ける人々がいたのである。"
+  ],
+  [
+   368.298,
+   372.175,
+   "畳を作る職人の名も、記録に残っている。"
+  ],
+  [
+   372.175,
+   374.857,
+   "続日本紀という国の歴史書によれば、"
+  ],
+  [
+   374.857,
+   378.57,
+   "備前の国から都へ来た秦刀良という人がいた。"
+  ],
+  [
+   378.57,
+   384.101,
+   "狭い畳を作るのが得意で、役所に40年余りも勤めたという。"
+  ],
+  [
+   384.101,
+   390.112,
+   "その長い働きが認められ、770年に貴族に準じる位を与えられた。"
+  ],
+  [
+   390.112,
+   394.424,
+   "歴史に名を残すのは、政治家や僧ばかりではない。"
+  ],
+  [
+   394.624,
+   399.427,
+   "畳を作り続けた人の名も、確かに刻まれていたのである。"
+  ],
+  [
+   399.627,
+   401.987,
+   "見えない所の手仕事"
+  ],
+  [
+   402.187,
+   406.67,
+   "では、正倉院の畳はどのように作られていたのか。"
+  ],
+  [
+   406.67,
+   409.937,
+   "目に見えない所から順にのぞいてみたい。"
+  ],
+  [
+   410.137,
+   411.964,
+   "まず芯である。"
+  ],
+  [
+   412.164,
+   416.276,
+   "今の畳の芯といえば、長く藁が使われてきた。"
+  ],
+  [
+   416.276,
+   419.788,
+   "ところが、この畳の芯は藁ではない。"
+  ],
+  [
+   419.988,
+   424.633,
+   "マコモという水辺の草の葉を、麻などの糸で編んだものだった。"
+  ],
+  [
+   424.633,
+   427.202,
+   "葉の断面は曲がった形をしていて、"
+  ],
+  [
+   427.202,
+   431.294,
+   "重ねると空気を含み、ふんわりとした弾力が出る。"
+  ],
+  [
+   431.294,
+   436.462,
+   "編んだマコモを3枚重ね、両端を折り返して真ん中で突き合わせる。"
+  ],
+  [
+   436.462,
+   440.934,
+   "そうして6層の厚みを作っていた可能性が高いとされる。"
+  ],
+  [
+   441.134,
+   443.174,
+   "次に表である。"
+  ],
+  [
+   443.374,
+   445.926,
+   "こちらはい草を織ったものだ。"
+  ],
+  [
+   446.126,
+   450.942,
+   "糸の間にい草を1本ずつ通し、強く打ち込んで詰めていく。"
+  ],
+  [
+   450.942,
+   455.158,
+   "その密度は、1センチの間におよそ20本。"
+  ],
+  [
+   455.292,
+   459.295,
+   "調査の報告は、きわめて高いと記している。"
+  ],
+  [
+   459.495,
+   464.17,
+   "滑らかで肌に心地よい面は、この根気から生まれていた。"
+  ],
+  [
+   464.37,
+   468.746,
+   "裏には麻布が張られ、縁には錦がつけられた。"
+  ],
+  [
+   468.942,
+   473.531,
+   "層がずれないように、場所に応じて違う糸で縫い止めてある。"
+  ],
+  [
+   473.731,
+   476.125,
+   "さらに紫色の革紐が畳を貫き、"
+  ],
+  [
+   476.125,
+   480.115,
+   "寝台にくくりつける造りになっていたらしい。"
+  ],
+  [
+   480.115,
+   484.15,
+   "寝返りを打っても動かないようにという心配りだろう。"
+  ],
+  [
+   484.35,
+   487.521,
+   "この仕事にどれほどの手間がかかったのか。"
+  ],
+  [
+   487.721,
+   492.025,
+   "平安時代の決まりを集めた延喜式に、手がかりがある。"
+  ],
+  [
+   492.025,
+   495.792,
+   "長さ9尺、幅5尺のい草の敷物を1枚織るのに、"
+  ],
+  [
+   495.792,
+   499.273,
+   "10人分の仕事が要ると記されている。"
+  ],
+  [
+   499.273,
+   502.977,
+   "5人が織り、5人がい草を整える。"
+  ],
+  [
+   503.177,
+   505.601,
+   "表だけでこの人数だ。"
+  ],
+  [
+   505.801,
+   510.361,
+   "芯を編み、縫い合わせ、布をつける手間は別である。"
+  ],
+  [
+   510.361,
+   514.694,
+   "い草を刈り、乾かし、長さをそろえる。"
+  ],
+  [
+   514.894,
+   519.291,
+   "糸を張って織り、芯を編んで重ね、縫い止める。"
+  ],
+  [
+   519.491,
+   523.728,
+   "どれか1つが雑なら、寝心地はたちまち悪くなる。"
+  ],
+  [
+   523.928,
+   528.545,
+   "これほどの組み立てを、誰がどこで考え出したのだろうか。"
+  ],
+  [
+   528.545,
+   534.406,
+   "2026年に公表された調査は、さらに細かな所まで光を当てた。"
+  ],
+  [
+   534.406,
+   539.265,
+   "調べに加わったのは、考古学や歴史の研究者だけではない。"
+  ],
+  [
+   539.265,
+   544.945,
+   "い草の加工に携わる人や、伊勢神宮の品々を手がける技師も招かれた。"
+  ],
+  [
+   544.945,
+   549.993,
+   "古い敷物を、今まさに作っている人の目で見てもらったのである。"
+  ],
+  [
+   550.193,
+   555.777,
+   "まず、欠け落ちたわずかな破片を薄く削り、顕微鏡でのぞいた。"
+  ],
+  [
+   555.777,
+   558.83,
+   "表はい草、芯はマコモ。"
+  ],
+  [
+   559.03,
+   563.622,
+   "細胞の並び方が、それぞれの草の特徴と一致した。"
+  ],
+  [
+   563.622,
+   568.993,
+   "1200年以上たっても、植物は自分が何者かを覚えていたのだ。"
+  ],
+  [
+   568.993,
+   574.364,
+   "聖武天皇が使ったとされる肘つきも、エックス線で中を調べている。"
+  ],
+  [
+   574.364,
+   577.343,
+   "美しい錦に包まれた中から現れたのは、"
+  ],
+  [
+   577.343,
+   580.556,
+   "やはりマコモの芯とい草の筵だった。"
+  ],
+  [
+   580.556,
+   584.335,
+   "芯で支え、滑らかな筵でくるむ。"
+  ],
+  [
+   584.535,
+   589.906,
+   "寝る道具にも、もたれる道具にも、同じ考え方が通っていたのである。"
+  ],
+  [
+   589.906,
+   593.525,
+   "そして、表の織り方に目が留まった。"
+  ],
+  [
+   593.725,
+   596.277,
+   "中継ぎと呼ばれる技である。"
+  ],
+  [
+   596.477,
+   599.765,
+   "寝台の幅は120センチ近い。"
+  ],
+  [
+   599.965,
+   602.944,
+   "1本のい草では長さが足りない。"
+  ],
+  [
+   603.144,
+   607.715,
+   "そこで途中でい草とい草を重ね、つなぎながら織っていく。"
+  ],
+  [
+   607.715,
+   610.896,
+   "しかも、つなぎ目は2か所あった。"
+  ],
+  [
+   611.096,
+   616.104,
+   "裏に出たい草の端は、よく切れる刃物で斜めに削ぎ落とされていた。"
+  ],
+  [
+   616.104,
+   620.128,
+   "この技には、長さを補う以上の意味がある。"
+  ],
+  [
+   620.328,
+   623.68,
+   "い草は、根元が太く先が細い。"
+  ],
+  [
+   623.88,
+   628.952,
+   "つなぐことで、太さのそろった真ん中のよい所だけを選んで使える。"
+  ],
+  [
+   628.952,
+   633.115,
+   "目がそろい、丈夫で美しい表になるのである。"
+  ],
+  [
+   633.315,
+   637.333,
+   "広島県の備後地方には、中継ぎの表は江戸時代の初めに"
+  ],
+  [
+   637.333,
+   640.787,
+   "この地で考え出されたという話が伝わる。"
+  ],
+  [
+   640.787,
+   644.992,
+   "備後の職人が磨き上げた技であることは間違いない。"
+  ],
+  [
+   645.192,
+   650.456,
+   "ただ、それよりはるか昔の都にも、同じ工夫を知る人がいた。"
+  ],
+  [
+   650.456,
+   655.206,
+   "技は受け継がれたのか、一度忘れられて再び見いだされたのか。"
+  ],
+  [
+   655.206,
+   659.571,
+   "それを教えてくれる記録は、今のところ見当たらない。"
+  ],
+  [
+   659.771,
+   664.992,
+   "今の職人は、裏に出たい草の端を手で引きちぎって整えるという。"
+  ],
+  [
+   664.992,
+   670.648,
+   "正倉院の敷物では、よく研いだ薄い刃で切りそろえた跡が残っていた。"
+  ],
+  [
+   670.675,
+   674.422,
+   "同じ技でも、最後のひと手間だけが違う。"
+  ],
+  [
+   674.622,
+   677.045,
+   "似ているからこそ、その小さな違いが"
+  ],
+  [
+   677.045,
+   680.579,
+   "古代の職人の息づかいを伝えてくれるのである。"
+  ],
+  [
+   680.579,
+   683.504,
+   "似ているのは見た目だけではなかった。"
+  ],
+  [
+   683.704,
+   687.355,
+   "では、なぜ畳は変わらずにいられたのか。"
+  ],
+  [
+   687.555,
+   690.256,
+   "4つの見方を並べてみたい。"
+  ],
+  [
+   690.456,
+   693.061,
+   "草の性質が決めた形"
+  ],
+  [
+   693.261,
+   695.949,
+   "第1の説は、材料の使い分けが初めから"
+  ],
+  [
+   695.949,
+   699.088,
+   "理にかなっていたというものである。"
+  ],
+  [
+   699.288,
+   702.864,
+   "肌に触れる表には、滑らかない草。"
+  ],
+  [
+   703.064,
+   706.896,
+   "体を支える芯には、弾力のある草。"
+  ],
+  [
+   707.096,
+   711.536,
+   "役目の違う素材を重ね、縫い合わせて1枚にする。"
+  ],
+  [
+   711.736,
+   717.224,
+   "調査の報告も、素材の性質がはっきりと使い分けられていたと述べている。"
+  ],
+  [
+   717.224,
+   719.908,
+   "芯の編み目の幅がそろっていないのも、"
+  ],
+  [
+   719.908,
+   723.587,
+   "寝心地を考えた工夫だった可能性があるという。"
+  ],
+  [
+   723.587,
+   726.283,
+   "最初の組み合わせがよくできていたから、"
+  ],
+  [
+   726.283,
+   729.662,
+   "大きく変える必要がなかったという考え方だ。"
+  ],
+  [
+   729.662,
+   733.569,
+   "い草には、人を落ち着かせる力もあるらしい。"
+  ],
+  [
+   733.769,
+   737.855,
+   "2026年に発表された九州大学などの研究では、"
+  ],
+  [
+   737.855,
+   742.34,
+   "い草の敷物と化学繊維の敷物で人の様子を比べた。"
+  ],
+  [
+   742.34,
+   744.92,
+   "い草を使ったときは、緊張や不安がや"
+  ],
+  [
+   744.92,
+   748.052,
+   "わらいだと答える傾向があったという。"
+  ],
+  [
+   748.052,
+   752.94,
+   "参加したのは17人なので、これだけで言い切ることはできない。"
+  ],
+  [
+   753.069,
+   758.194,
+   "それでも、畳の部屋でほっと息をつく感覚には覚えがあるはずだ。"
+  ],
+  [
+   758.194,
+   761.119,
+   "湿地の朝を思い浮かべてみたい。"
+  ],
+  [
+   761.319,
+   765.706,
+   "母親が腰まで水につかり、マコモの葉を刈っている。"
+  ],
+  [
+   765.906,
+   770.143,
+   "子どもは土手に座り、束ねたい草に頬を当てる。"
+  ],
+  [
+   770.343,
+   772.586,
+   "こっちはつるつるしてる。"
+  ],
+  [
+   772.786,
+   777.527,
+   "母親は笑って、だから上に敷くんだよ、と答えた。"
+  ],
+  [
+   777.527,
+   782.343,
+   "誰に教わらなくても、手と頬は草の違いを知っていたのである。"
+  ],
+  [
+   782.343,
+   786.794,
+   "理にかなった形は、作り手が替わっても引き継がれやすい。"
+  ],
+  [
+   786.994,
+   791.97,
+   "試しに別の草を表に使えば、肌触りが悪いとすぐにわかる。"
+  ],
+  [
+   791.97,
+   795.823,
+   "芯を薄くすれば、腰が痛いと叱られる。"
+  ],
+  [
+   796.023,
+   801.479,
+   "使う人の体が、いつも同じ答えへと職人を導いたのかもしれない。"
+  ],
+  [
+   801.479,
+   804.724,
+   "だが、この説にも弱点がある。"
+  ],
+  [
+   804.924,
+   809.601,
+   "芯の材料は、後の時代にマコモから藁へと変わっていった。"
+  ],
+  [
+   809.601,
+   814.35,
+   "今では、木の繊維の板や軽い樹脂を使った畳も多い。"
+  ],
+  [
+   814.55,
+   816.715,
+   "素材の組み合わせが決め手なら、"
+  ],
+  [
+   816.715,
+   821.446,
+   "中身が替わっても畳が畳であり続けたことを説明しきれないのだ。"
+  ],
+  [
+   821.446,
+   823.582,
+   "湿った国の床"
+  ],
+  [
+   823.782,
+   828.457,
+   "第2の説は、日本の気候と家の造りに理由を求める。"
+  ],
+  [
+   828.657,
+   832.297,
+   "日本の夏は蒸し暑く、冬は冷える。"
+  ],
+  [
+   832.497,
+   838.017,
+   "石や土の床に直に座れば、体は冷え、湿気も上がってくる。"
+  ],
+  [
+   838.017,
+   842.716,
+   "そこで人々は、地面から離した高い床に木の板を張った。"
+  ],
+  [
+   842.716,
+   845.119,
+   "板の床は風が通る。"
+  ],
+  [
+   845.319,
+   848.682,
+   "だが、そのままでは硬くて冷たい。"
+  ],
+  [
+   848.882,
+   853.162,
+   "板の上で体を受け止めてくれるものが必要だったのである。"
+  ],
+  [
+   853.362,
+   857.954,
+   "草を編んだ敷物なら、空気を含んで冷たさをやわらげる。"
+  ],
+  [
+   857.954,
+   862.504,
+   "い草は水辺の草だから、日本の湿地でいくらでも育った。"
+  ],
+  [
+   862.504,
+   866.015,
+   "延喜式には、山城の国に役所のい草の田があり、"
+  ],
+  [
+   866.015,
+   870.883,
+   "河内の国には広大なマコモの沼があったことも記されている。"
+  ],
+  [
+   870.883,
+   874.299,
+   "国を挙げて草の敷物を作っていたのだ。"
+  ],
+  [
+   874.499,
+   879.611,
+   "万葉集にも、薦を編む手の動きを恋心に重ねた歌がある。"
+  ],
+  [
+   879.738,
+   883.893,
+   "編み目を数えるように、会えない日を数えたのだろうか。"
+  ],
+  [
+   883.893,
+   889.498,
+   "草の敷物を作る姿は、歌に詠まれるほど見慣れた暮らしの風景だった。"
+  ],
+  [
+   889.498,
+   892.583,
+   "梅雨の夜の屋敷を想像してみよう。"
+  ],
+  [
+   892.783,
+   895.367,
+   "雨が軒を打ち続けている。"
+  ],
+  [
+   895.567,
+   899.463,
+   "板の床に触れると、しっとりと湿って冷たい。"
+  ],
+  [
+   899.663,
+   904.916,
+   "年老いた役人が、すり切れた敷物をもう1枚重ねて腰を下ろす。"
+  ],
+  [
+   904.916,
+   908.993,
+   "重ねた分だけ、床の冷たさが遠のいていく。"
+  ],
+  [
+   909.193,
+   911.889,
+   "畳とは重ねることだという言葉の意味を、"
+  ],
+  [
+   911.889,
+   914.702,
+   "その背中が教えてくれるようである。"
+  ],
+  [
+   914.702,
+   917.947,
+   "だが、この説にも弱点がある。"
+  ],
+  [
+   918.147,
+   922.438,
+   "蒸し暑くて草のよく育つ土地は、日本だけではない。"
+  ],
+  [
+   922.638,
+   927.217,
+   "アジアの広い地域に、草を編んだ敷物の文化がある。"
+  ],
+  [
+   927.417,
+   931.767,
+   "その多くは、薄くて巻き取れる形のまま使われてきた。"
+  ],
+  [
+   931.767,
+   936.561,
+   "なぜ日本でだけ、厚い芯を持つ畳へと育ったのか。"
+  ],
+  [
+   936.561,
+   939.881,
+   "気候の話だけでは答えが出ないのである。"
+  ],
+  [
+   940.081,
+   942.121,
+   "身分を映す縁"
+  ],
+  [
+   942.321,
+   947.518,
+   "第3の説は、畳が人の位を表すものだったことに注目する。"
+  ],
+  [
+   947.718,
+   953.121,
+   "平安時代の貴族の屋敷では、畳は座る人の身分を示していた。"
+  ],
+  [
+   953.121,
+   957.445,
+   "縁の柄には決まりがあり、最も格の高い色鮮やかな縁は、"
+  ],
+  [
+   957.445,
+   960.838,
+   "天皇や神仏などのためのものとされた。"
+  ],
+  [
+   960.838,
+   965.878,
+   "その下に、親王や大臣の縁、公卿の縁と続いていく。"
+  ],
+  [
+   965.878,
+   968.718,
+   "かるたの絵札で、天皇や姫君が厚い畳に"
+  ],
+  [
+   968.718,
+   972.273,
+   "座っている姿を思い出すかたもいるだろう。"
+  ],
+  [
+   972.273,
+   976.606,
+   "形に意味があれば、勝手に変えることは許されない。"
+  ],
+  [
+   976.806,
+   980.702,
+   "寸法も縁も、しきたりとして守られていく。"
+  ],
+  [
+   980.902,
+   986.273,
+   "伝統が長く続くとき、そこにはしばしば格式という見えない枠がある。"
+  ],
+  [
+   986.273,
+   989.823,
+   "正倉院の畳も、寸法や色が仏教の戒律の書物に"
+  ],
+  [
+   989.823,
+   993.265,
+   "沿っていた可能性があると指摘された。"
+  ],
+  [
+   993.265,
+   998.241,
+   "天皇の寝台の敷物さえ、決まりごとの中にあったのかもしれない。"
+  ],
+  [
+   998.241,
+   1002.585,
+   "この感覚は、のちの世にも形を変えて残っていく。"
+  ],
+  [
+   1002.785,
+   1007.492,
+   "江戸時代には、城の畳を取り仕切る役目の武士までいた。"
+  ],
+  [
+   1007.58,
+   1012.415,
+   "茶の湯の席では、畳の目を数えて道具を置く場所を決める。"
+  ],
+  [
+   1012.615,
+   1016.831,
+   "縁を踏まないようにと教えられて育ったかたも多いはずだ。"
+  ],
+  [
+   1016.831,
+   1019.125,
+   "畳は、座る場所であると同時に、"
+  ],
+  [
+   1019.125,
+   1022.735,
+   "ふるまいを整える物差しでもあったのである。"
+  ],
+  [
+   1022.735,
+   1026.034,
+   "宴の支度をする屋敷をのぞいてみたい。"
+  ],
+  [
+   1026.234,
+   1030.653,
+   "若い役人が、畳を抱えて広間を行き来している。"
+  ],
+  [
+   1030.853,
+   1034.333,
+   "待て、と年長の男が呼び止めた。"
+  ],
+  [
+   1034.533,
+   1038.034,
+   "その縁は、あのかたの席には置けない。"
+  ],
+  [
+   1038.234,
+   1041.042,
+   "若者は青ざめて運び直す。"
+  ],
+  [
+   1041.242,
+   1046.858,
+   "人が座る前から、畳は誰がどこに座るのかを静かに語っていたのである。"
+  ],
+  [
+   1046.858,
+   1050.103,
+   "だが、この説にも弱点がある。"
+  ],
+  [
+   1050.303,
+   1054.37,
+   "畳の使われ方は、その後に大きく変わった。"
+  ],
+  [
+   1054.57,
+   1060.069,
+   "室町時代のころから、部屋いっぱいに畳を敷き詰める座敷が広まっていく。"
+  ],
+  [
+   1060.069,
+   1063.869,
+   "縁の決まりも、時代とともに曖昧になった。"
+  ],
+  [
+   1064.069,
+   1067.656,
+   "格式が薄れても、畳は残った。"
+  ],
+  [
+   1067.856,
+   1070.143,
+   "身分のしるしだったことだけでは、"
+  ],
+  [
+   1070.143,
+   1073.259,
+   "町の長屋にまで広がった理由を語れない。"
+  ],
+  [
+   1073.259,
+   1075.224,
+   "靴を脱ぐ暮らし"
+  ],
+  [
+   1075.424,
+   1079.277,
+   "第4の説は、人の暮らし方に目を向ける。"
+  ],
+  [
+   1079.477,
+   1083.512,
+   "履物を脱ぎ、床に座り、床で眠る。"
+  ],
+  [
+   1083.712,
+   1087.32,
+   "その習慣が畳を支えてきたというものだ。"
+  ],
+  [
+   1087.52,
+   1092.176,
+   "椅子と寝台の暮らしなら、敷物は足元を飾るだけでいい。"
+  ],
+  [
+   1092.176,
+   1098.005,
+   "だが、床に座る人にとって敷物は椅子であり、布団の下の台でもある。"
+  ],
+  [
+   1098.005,
+   1103.237,
+   "畳が1枚あれば、昼は客を迎え、夜は家族が眠る。"
+  ],
+  [
+   1103.237,
+   1108.394,
+   "狭い家で広く暮らすための知恵が、この四角い形に詰まっていた。"
+  ],
+  [
+   1108.394,
+   1112.194,
+   "しかも畳は、傷んだ所だけを直せる。"
+  ],
+  [
+   1112.394,
+   1117.935,
+   "表が日に焼けたら裏返し、それも擦り切れたら新しい表に張り替える。"
+  ],
+  [
+   1117.935,
+   1120.818,
+   "芯はそのまま使い続けられる。"
+  ],
+  [
+   1121.018,
+   1123.269,
+   "長く使うことを前提にした造りが、"
+  ],
+  [
+   1123.269,
+   1126.623,
+   "つつましい暮らしによく合っていたのだろう。"
+  ],
+  [
+   1126.623,
+   1129.745,
+   "部屋の広さを6畳や8畳と数える習慣も、"
+  ],
+  [
+   1129.745,
+   1133.103,
+   "畳が暮らしの単位になった証しである。"
+  ],
+  [
+   1133.103,
+   1137.962,
+   "庶民の家に畳が届いたのは、江戸時代の中ごろからとされる。"
+  ],
+  [
+   1137.962,
+   1142.682,
+   "農村ではさらに遅く、明治になってからの所も多かった。"
+  ],
+  [
+   1142.682,
+   1146.546,
+   "それまでは板の間に筵を敷いて暮らしていたのである。"
+  ],
+  [
+   1146.746,
+   1151.73,
+   "初めて畳を入れた日の嬉しさは、どれほどのものだっただろうか。"
+  ],
+  [
+   1151.93,
+   1156.263,
+   "冬の朝、足の裏に触れる床がもう冷たくない。"
+  ],
+  [
+   1156.463,
+   1161.17,
+   "それだけで、家の中の景色まで変わって見えたに違いない。"
+  ],
+  [
+   1161.37,
+   1165.458,
+   "土間から上がる足どりも、いくらか弾んだことだろう。"
+  ],
+  [
+   1165.658,
+   1169.053,
+   "江戸の長屋の年の瀬を思い描いてみよう。"
+  ],
+  [
+   1169.119,
+   1173.37,
+   "畳屋が、張り替えたばかりの1枚をどんと落とし込む。"
+  ],
+  [
+   1173.37,
+   1177.277,
+   "青い匂いが、狭い部屋いっぱいに広がった。"
+  ],
+  [
+   1177.477,
+   1181.906,
+   "子どもが寝転がり、父親も仕事着のまま横になる。"
+  ],
+  [
+   1182.106,
+   1184.658,
+   "女房が笑いながら叱る。"
+  ],
+  [
+   1184.858,
+   1189.608,
+   "せっかくの新しい畳に、その足で上がらないでおくれよ。"
+  ],
+  [
+   1189.608,
+   1192.853,
+   "だが、この説にも弱点がある。"
+  ],
+  [
+   1193.053,
+   1196.842,
+   "床に座る暮らしがあったから畳が育ったのか。"
+  ],
+  [
+   1197.042,
+   1200.831,
+   "畳があったから床に座る暮らしが続いたのか。"
+  ],
+  [
+   1201.031,
+   1204.052,
+   "どちらが先だったのかは見えてこない。"
+  ],
+  [
+   1204.252,
+   1208.46,
+   "それに、床に座る文化は世界のほかの土地にもある。"
+  ],
+  [
+   1208.46,
+   1213.255,
+   "その全てで、畳のような敷物が生まれたわけではないのである。"
+  ],
+  [
+   1213.255,
+   1215.54,
+   "決着はついていない"
+  ],
+  [
+   1215.74,
+   1219.923,
+   "4つの説を並べてみると、どれにもうなずける根拠があり、"
+  ],
+  [
+   1219.923,
+   1222.337,
+   "どれも決め手を欠いている。"
+  ],
+  [
+   1222.337,
+   1225.23,
+   "草の使い分けが見事だったのか。"
+  ],
+  [
+   1225.43,
+   1228.611,
+   "湿った国の床が求めたのだろうか。"
+  ],
+  [
+   1228.811,
+   1232.11,
+   "身分のしるしとして形が守られたのか。"
+  ],
+  [
+   1232.31,
+   1236.75,
+   "それとも、靴を脱いで座る暮らしが支え続けたのか。"
+  ],
+  [
+   1236.95,
+   1239.449,
+   "どれか1つではないのだろう。"
+  ],
+  [
+   1239.649,
+   1243.321,
+   "初めは天皇の眠りを支える敷物だった。"
+  ],
+  [
+   1243.521,
+   1245.73,
+   "やがて貴族の座る場所になり、"
+  ],
+  [
+   1245.73,
+   1249.916,
+   "武士の座敷に敷き詰められ、町の人々の寝床になる。"
+  ],
+  [
+   1249.916,
+   1253.993,
+   "使う人も使い方も、時代ごとに入れ替わった。"
+  ],
+  [
+   1254.193,
+   1256.272,
+   "理由は1つずつ違っていても、"
+  ],
+  [
+   1256.272,
+   1260.086,
+   "そのたびに誰かがこの敷物を必要としたのである。"
+  ],
+  [
+   1260.086,
+   1261.983,
+   "それでも、表に草を織り、"
+  ],
+  [
+   1261.983,
+   1266.651,
+   "芯で支えて縁で留めるという骨組みだけは残ったのである。"
+  ],
+  [
+   1266.651,
+   1271.224,
+   "奈良の畳の芯はマコモで、今の畳とは中身が違う。"
+  ],
+  [
+   1271.224,
+   1274.885,
+   "ずっと同じ形で続いたと言い切ることもできない。"
+  ],
+  [
+   1275.085,
+   1279.301,
+   "間をつなぐ古い畳が、ほとんど残っていないからだ。"
+  ],
+  [
+   1279.301,
+   1282.696,
+   "諸説あり、まだ解明されていない。"
+  ],
+  [
+   1282.896,
+   1286.749,
+   "これが今、誠実に言えることの全てである。"
+  ],
+  [
+   1286.949,
+   1288.749,
+   "揺れた産地"
+  ],
+  [
+   1288.89,
+   1294.805,
+   "今、日本のい草の大半は、熊本県の八代地方で育てられている。"
+  ],
+  [
+   1294.805,
+   1299.256,
+   "冬の冷たい田に苗を植え、夏の盛りに刈り取る。"
+  ],
+  [
+   1299.456,
+   1303.395,
+   "刈った草は泥を溶かした水にくぐらせてから乾かす。"
+  ],
+  [
+   1303.595,
+   1306.883,
+   "こうすると色と香りが整うのだという。"
+  ],
+  [
+   1307.083,
+   1311.9,
+   "畳の部屋に入ったときの、あの懐かしい匂いの正体でもある。"
+  ],
+  [
+   1311.9,
+   1315.156,
+   "だが、産地は細り続けてきた。"
+  ],
+  [
+   1315.356,
+   1322.743,
+   "農林水産省の統計によれば、熊本県のい草農家は2015年に536戸あった。"
+  ],
+  [
+   1322.743,
+   1326.426,
+   "それが2025年には223戸。"
+  ],
+  [
+   1326.626,
+   1329.967,
+   "わずか10年で半分以下になったのである。"
+  ],
+  [
+   1330.167,
+   1335.239,
+   "和室のない家が増え、海外から安い畳表も入ってくる。"
+  ],
+  [
+   1335.239,
+   1338.602,
+   "そこへ、災いが重なった。"
+  ],
+  [
+   1338.802,
+   1342.41,
+   "2025年の夏には豪雨に見舞われた。"
+  ],
+  [
+   1342.61,
+   1347.627,
+   "そして2026年7月、熊本を大きな地震が襲う。"
+  ],
+  [
+   1347.627,
+   1350.482,
+   "刈り取りを終えたばかりのい草を前に、"
+  ],
+  [
+   1350.482,
+   1354.054,
+   "織機が倒れ、作業場が崩れた農家もあった。"
+  ],
+  [
+   1354.054,
+   1358.099,
+   "織機は特殊な機械で、直せる人も少ない。"
+  ],
+  [
+   1358.299,
+   1361.395,
+   "田に水を引く用水路も傷ついた。"
+  ],
+  [
+   1361.595,
+   1365.566,
+   "それでも前を向くと語る農家の声が伝えられている。"
+  ],
+  [
+   1365.766,
+   1368.147,
+   "技をつなぐ動きもある。"
+  ],
+  [
+   1368.347,
+   1373.561,
+   "2020年、畳を作る技は、木造建築を支える職人の技の1つと"
+  ],
+  [
+   1373.561,
+   1377.558,
+   "してユネスコの無形文化遺産に登録された。"
+  ],
+  [
+   1377.558,
+   1382.363,
+   "備後では、手織りの中継ぎの表を織る技を受け継ぐ人がいる。"
+  ],
+  [
+   1382.363,
+   1386.6,
+   "その表は、文化財の建物にも使われてきた。"
+  ],
+  [
+   1386.8,
+   1392.04,
+   "い草とい草をつなぐあの工夫は、奈良の都で終わってはいなかった。"
+  ],
+  [
+   1392.24,
+   1398.229,
+   "正倉院の調査に、い草に携わる今の作り手が加わったことも思い出したい。"
+  ],
+  [
+   1398.229,
+   1402.602,
+   "古い畳の前に立ち、ここはこう織ったのだろうと読み解けるのは、"
+  ],
+  [
+   1402.602,
+   1405.626,
+   "同じ草を手で扱ってきた人だけである。"
+  ],
+  [
+   1405.626,
+   1411.242,
+   "技が今も生きているからこそ、1200年以上前の声を聞くことができた。"
+  ],
+  [
+   1411.242,
+   1415.725,
+   "私たちにとって、畳はあまりに身近なものだった。"
+  ],
+  [
+   1415.925,
+   1421.477,
+   "夏休みの昼下がり、祖父母の家の座敷に寝転んだ記憶はないだろうか。"
+  ],
+  [
+   1421.477,
+   1425.714,
+   "頬に畳の目の跡がつき、起き上がると笑われた。"
+  ],
+  [
+   1425.914,
+   1431.551,
+   "大掃除の日には、畳を上げて庭に干し、棒で叩いて埃を出した。"
+  ],
+  [
+   1431.551,
+   1436.546,
+   "畳の下から古い新聞が出てきて、つい読みふけってしまった。"
+  ],
+  [
+   1436.746,
+   1440.045,
+   "そんな光景を覚えているかたもいるだろう。"
+  ],
+  [
+   1440.245,
+   1444.952,
+   "あの頬に残った目の1つ1つに、い草を織る手があった。"
+  ],
+  [
+   1445.061,
+   1450.386,
+   "その織り方は、大仏を造った天皇の寝台にまでつながっている。"
+  ],
+  [
+   1450.586,
+   1454.397,
+   "すごいと声高に言う必要はないのかもしれない。"
+  ],
+  [
+   1454.597,
+   1456.978,
+   "畳は踏まれるためにある。"
+  ],
+  [
+   1457.178,
+   1461.597,
+   "踏まれながら、人の眠りと暮らしを黙って支えてきた。"
+  ],
+  [
+   1461.797,
+   1465.863,
+   "1200年以上も前の人が横になって感じた柔らかさを、"
+  ],
+  [
+   1465.863,
+   1468.608,
+   "私たちの背中も知っているのだ。"
+  ],
+  [
+   1468.608,
+   1473.304,
+   "さて、あなたはどの説が真実に近いと思うだろうか。"
+  ],
+  [
+   1473.504,
+   1476.397,
+   "草の使い分けが見事だったのか。"
+  ],
+  [
+   1476.597,
+   1479.778,
+   "湿った国の床が求めたのだろうか。"
+  ],
+  [
+   1479.978,
+   1483.074,
+   "身分のしるしが形を守ったのか。"
+  ],
+  [
+   1483.274,
+   1486.967,
+   "それとも、靴を脱ぐ暮らしが支えたのか。"
+  ],
+  [
+   1487.167,
+   1492.066,
+   "よろしければコメント欄で、あなたのお考えをお聞かせください。"
+  ],
+  [
+   1492.266,
+   1496.884,
+   "畳の部屋の思い出や、い草の産地にゆかりのあるかたのお話も、"
+  ],
+  [
+   1496.884,
+   1499.354,
+   "楽しみにお待ちしています。"
+  ],
+  [
+   1499.354,
+   1504.571,
+   "もしお近くに畳の部屋があったら、手のひらでそっとなでてみてください。"
+  ],
+  [
+   1504.571,
+   1509.803,
+   "その細かな目の並びは、遠い奈良の職人が見ていた景色かもしれない。"
+  ],
+  [
+   1509.803,
+   1512.369,
+   "この動画が少しでも面白かったなら、"
+  ],
+  [
+   1512.369,
+   1515.539,
+   "高評価とチャンネル登録をしていただけると、"
+  ],
+  [
+   1515.539,
+   1518.203,
+   "次の物語をつむぐ力になります。"
+  ],
+  [
+   1518.203,
+   1521.8,
+   "それではまた、次の謎でお会いしましょう。"
+  ]
+ ],
+ "style": {
+  "_about": "Single source of truth for the channel look (handbook 5-4: measured values turned into conditions). The page, the checks and the mix read this file; do not hard-code these values elsewhere. Measurements: config/style_measurements.json.",
+  "style": "lamplit-archive",
+  "frame": {
+   "w": 1920,
+   "h": 1080,
+   "fps": 30,
+   "margin": 80,
+   "content_bottom": 900,
+   "subtitle_baseline": 1000
+  },
+  "palette": {
+   "ground": "#2B2926",
+   "panel": "#17140F",
+   "hairline": "#4A4236",
+   "text": "#FFFCF5",
+   "dim": "#E8E0D2",
+   "faint": "#8E8473",
+   "gold": "#F7D47E",
+   "red": "#F07A5C",
+   "teal": "#8FE0E2",
+   "paper": "#CBBE9E",
+   "paper_edge": "#5E5444",
+   "ink": "#2A2118"
+  },
+  "grade": {
+   "photo": "saturate(0.82) contrast(1.08) brightness(0.8) sepia(0.14)",
+   "map": "grayscale(1) invert(1) brightness(0.55) contrast(1.2) sepia(0.3)",
+   "vignette_edge_alpha": 0.65,
+   "grain_alpha": 0.16,
+   "lamp_alpha": 0.2,
+   "lamp_rgb": [
+    214,
+    170,
+    104
+   ],
+   "terrain": "grayscale(1) brightness(0.48) contrast(1.15) sepia(0.4)",
+   "old_photo": "grayscale(1) contrast(1.1) brightness(0.72) sepia(0.22)",
+   "exposure": 1.35,
+   "backdrop_alpha": 0.38
+  },
+  "type": {
+   "heading": "SerifJP",
+   "body": "SansJP",
+   "mono": "PlexMono",
+   "subtitle_px": 44,
+   "text_scale": 1.15,
+   "text_min_px": 26,
+   "subtitle_safe_width": 1500
+  },
+  "motion": {
+   "transition": "lamp-dim dissolve: the outgoing layout dims toward the ground while the incoming one rises from it",
+   "transition_s": 0.7,
+   "photo_push_max": 1.06,
+   "map_push_max": 1.6,
+   "lead_in_s": 0.35,
+   "tail_s": 0.45,
+   "gap_in_paragraph_s": 0.4,
+   "readable_hold": true
+  },
+  "sound": {
+   "music_below_voice_db": 14,
+   "transition_sound": false,
+   "voice_speaker": "青山龍星",
+   "voice_style": "ノーマル",
+   "speed_scale": 1.0,
+   "credit": "VOICEVOX:青山龍星"
+  },
+  "conditions": {
+   "_from": "measurements (51 reference frames, 17 videos): luma mean 34.5, dark 82.4 %, light 2.0 %, bright 0 %, warm 55 % / cool 42 % of coloured pixels, coloured share 15 %, vignette 2.68",
+   "frame_luma_mean_max": 75,
+   "light_frame_ratio_max": 0.4,
+   "bright_frame_ratio_max": 0.05,
+   "warm_over_cool_min": 1.0,
+   "coloured_share_range": [
+    0.05,
+    0.7
+   ],
+   "vignette_range": [
+    1.3,
+    4.0
+   ],
+   "scene_chars_range": [
+    10,
+    70
+   ],
+   "subtitle_always_on": true,
+   "frame_luma_mean_min": 45,
+   "_brighter": "2026-11-28: the owner found the Izumo film too dark (mean luma 33). Grade raised (photo brightness 0.62→0.8, vignette edge 0.85→0.65, exposure 1.3→1.35, backdrop under cards 0.24→0.38); test frames went from 36–76 to 56–109. Conditions below follow. 2026-11-28 otoshiana: diagram/card scenes were too dark (mean luma 34) → palette.ground #0D0C0B→#2B2926, lamp_alpha 0.12→0.2 (mean 58). The warm lamp over a lighter ground makes most pixels count as coloured, so conditions.coloured_share_range max 0.3→0.7 (measured 0.63)."
+  }
+ },
+ "chapter_label": "CHAPTER",
+ "credits": [
+  "地図　Natural Earth",
+  "数値　宮内庁正倉院事務所の調査報告、延喜式、農林水産省の統計ほか（台本による）",
+  "写真・絵画・版画　Katsukawa Shunchô、Ryuryukyo Shinsai、Tatebayashi Kagei、久保田米斎 編、佐々木恒清 著、岩崎常正 著、帝室博物館、本居宣長 [訓]ほか",
+  "　（パブリックドメイン・CC0）",
+  "映像　ERPI Classroom Films・Prelinger Archives（ERPI Classroom Films）、Prelinger Archives「City Water Supply」1941、Prelinger Archives、プレリンガー・アーカイブス「Our Enemy: The Japanese」1943、プレリンガー・アーカイブス「The Woodworker」1940、プレリンガー・アーカイブス、プレリンガー・アーカイブ、米国公共事業促進局（U.S. Works Progress Administration）、米国国立公園局「Valley Forge Yule Log」、米国国立公園局「Winter Scenes in Glacier, 1920s-1930s」、米国国立公文書館「Arts and Crafts, Kyoto」1946、米国国立公文書館「Big Picture: Korea Today」1950年代、米国国立公文書館「Geography of the Japanese Empire」1945、米国国立公文書館「Hemp for Victory」1942（米国農務省）、米国国立公文書館「Hiroshima Way Of Life」1946、米国国立公文書館「Impressions of Japan」1955、米国国立公文書館「Japan Today」1959、米国国立公文書館「Japan: Our Far East Partner」（米陸軍）、米国国立公文書館「Japanese Agricultural Life」1946、米国国立公文書館「Japanese Religious Customs」1946、米国国立公文書館「Kyoto, General Views」1946、米国国立公文書館「You in Japan」1957、米国国立公文書館・米空軍（U.S. Air Force）、米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）、米国国立公文書館（U.S. Army Air Forces）、米国国立公文書館、米国国立公文書館（米陸軍航空軍撮影）、米国広報文化庁・米国国立公文書館（U.S. Information Agency）、米陸軍・米国国立公文書館（U.S. Army Signal Corps）",
+  "　（いずれもパブリックドメイン）",
+  "　写真・映像は参考の資料で、台本が名指しする品や場所そのものではないものを含みます",
+  "音声　VOICEVOX:青山龍星",
+  "畳のつくり・芯・目・中継ぎ・御床・畳縁・部屋などの図は、",
+  "台本の説明をもとにした模式図です。",
+  "色や形、寸法の一部は目安です。"
+ ]
+}
