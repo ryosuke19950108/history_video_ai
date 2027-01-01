@@ -73,7 +73,7 @@ def th4(kicker='木のアーチはどこから来たのか', hi=None, **kw): ret
 N4 = ['湖の橋の絵', '猿橋', '長崎の眼鏡橋', '岩国の大工の技']
 def WK(n, *lines): return CARD(*lines, kicker=f'説 {n} · {N4[n - 1]}')
 def TLX(axis, step, events, fmt='year', note=None, kicker='錦帯橋のはじまり'): return {'layout': 'timeline', 'kicker': kicker, 'axis': axis, 'step': step, 'events': events, 'fmt': fmt, 'note': note}
-def e(y, label, sub, side, hi=False): return {'y': y, 'label': label, 'sub': sub, 'side': side, 'hi': hi}
+def e(y, label, sub, side, hi=False, dy=0): return {'y': y, 'label': label, 'sub': sub, 'side': side, 'hi': hi, 'dy': dy}
 TA = [e(1639, '橋があった記録', '岩国市の記録', -1), e(1659, '架けた橋が流される', '1657年に架橋', 1), e(1673, '錦帯橋が完成', '6月着工・10月完成', -1), e(1674, '洪水で流され架け直す', '', 1), e(1699, '最も古い構造の図面', '', -1)]
 def tla(*hi, note=None): return TLX([1630, 1710], 10, [dict(x, hi=True) if x['y'] in hi else x for x in TA], note=note)
 TB = [e(1673, '創建', '江戸時代', -1), e(1950, 'キジア台風で流失', '276年目', 1), e(1953, '木の橋で再建', '', -1), e(2001, '平成の架け替え', '3年がかり', 1), e(2050, '次の架け替え（見込み）', '2050年代の初め', -1)]

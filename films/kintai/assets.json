@@ -1,0 +1,926 @@
+{
+ "loc_iwakuni1904": {
+  "f": "assets/loc_iwakuni1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Underwood & Underwood・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_pilebridge1911": {
+  "f": "assets/loc_pilebridge1911.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 918,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "aic_hiroshige2_kintai": {
+  "f": "assets/aic_hiroshige2_kintai.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige II (Shigenobu)・シカゴ美術館（CC0）"
+ },
+ "aic_monkeybridge_hokkei": {
+  "f": "assets/aic_monkeybridge_hokkei.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Totoya Hokkei・シカゴ美術館（CC0）"
+ },
+ "aic_monkeybridge_taito": {
+  "f": "assets/aic_monkeybridge_taito.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Taito II・シカゴ美術館（CC0）"
+ },
+ "cma_hokusai_kintai": {
+  "f": "assets/cma_hokusai_kintai.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・クリーブランド美術館（CC0）"
+ },
+ "cma_westlake_taiga": {
+  "f": "assets/cma_westlake_taiga.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1067,
+  "layer": "seamlessphoto",
+  "credit": "画像：Ike Taiga・クリーブランド美術館（CC0）"
+ },
+ "cma_westlake_pano1": {
+  "f": "assets/cma_westlake_pano1.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_westlake_pano2": {
+  "f": "assets/cma_westlake_pano2.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_westlake_pano3": {
+  "f": "assets/cma_westlake_pano3.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_westlake_pano4": {
+  "f": "assets/cma_westlake_pano4.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：クリーブランド美術館（CC0）"
+ },
+ "cma_monkeybridge_taito": {
+  "f": "assets/cma_monkeybridge_taito.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Taito II・クリーブランド美術館（CC0）"
+ },
+ "ndl_hiroshige_rokujuyoshu_iwakuni": {
+  "f": "assets/ndl_hiroshige_rokujuyoshu_iwakuni.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：広重・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_kintai_tomie_1852": {
+  "f": "assets/ndl_kintai_tomie_1852.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：香蝶楼国貞,一寿斎国貞・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_kikkawa_hiroie": {
+  "f": "assets/ndl_kikkawa_hiroie.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：吉川家編纂所 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "aic_hokusai_yatsuhashi": {
+  "f": "assets/aic_hokusai_yatsuhashi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_togetsukyo": {
+  "f": "assets/aic_hokusai_togetsukyo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_yahagi": {
+  "f": "assets/aic_hokusai_yahagi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_ryogoku": {
+  "f": "assets/aic_hiroshige_ryogoku.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_ohashi_shower": {
+  "f": "assets/aic_hiroshige_ohashi_shower.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_sanjo": {
+  "f": "assets/aic_hiroshige_sanjo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_kameido": {
+  "f": "assets/aic_hiroshige_kameido.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_meguro_taiko": {
+  "f": "assets/aic_hiroshige_meguro_taiko.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_kiyonaga_nihonbashi": {
+  "f": "assets/aic_kiyonaga_nihonbashi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Torii Kiyonaga・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_kyobashi": {
+  "f": "assets/aic_hiroshige_kyobashi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "aic_hokusai_ryogoku": {
+  "f": "assets/aic_hokusai_ryogoku.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Katsushika Hokusai・シカゴ美術館（CC0）"
+ },
+ "rk_kintai_photo": {
+  "f": "assets/rk_kintai_photo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2247,
+  "h": 1338,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_nagasaki_bridges": {
+  "f": "assets/rk_nagasaki_bridges.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_pontdugard_photo": {
+  "f": "assets/rk_pontdugard_photo.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1196,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_pontdugard_photo2": {
+  "f": "assets/rk_pontdugard_photo2.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_pontdugard_photo3": {
+  "f": "assets/rk_pontdugard_photo3.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_carpenters_japan": {
+  "f": "assets/rk_carpenters_japan.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_nihonbashi_print": {
+  "f": "assets/rk_nihonbashi_print.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "rk_nagasaki_view": {
+  "f": "assets/rk_nagasaki_view.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：アムステルダム国立美術館（パブリックドメイン）"
+ },
+ "ndl_kintai_photo1918": {
+  "f": "assets/ndl_kintai_photo1918.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：西田繁造 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_xihu_zenzu": {
+  "f": "assets/ndl_xihu_zenzu.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：清梁詩正奉敕撰・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_xihu_sudi": {
+  "f": "assets/ndl_xihu_sudi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：清梁詩正奉敕撰・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_xihu_islands": {
+  "f": "assets/ndl_xihu_islands.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：清梁詩正奉敕撰・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_xihu_santan": {
+  "f": "assets/ndl_xihu_santan.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：清梁詩正奉敕撰・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "loc_westlake_hangchow": {
+  "f": "assets/loc_westlake_hangchow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1437,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_summerpalace_bridge": {
+  "f": "assets/loc_summerpalace_bridge.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_carpenter1904": {
+  "f": "assets/loc_carpenter1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Underwood & Underwood・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_carpenters_plane1904": {
+  "f": "assets/loc_carpenters_plane1904.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_53arch_bridge": {
+  "f": "assets/loc_53arch_bridge.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Underwood & Underwood・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_saruhashi_hiroshige": {
+  "f": "assets/loc_saruhashi_hiroshige.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：歌川広重・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_nagasaki_map1801": {
+  "f": "assets/loc_nagasaki_map1801.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "aic_hiroshige_okazaki_procession": {
+  "f": "assets/aic_hiroshige_okazaki_procession.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Utagawa Hiroshige・シカゴ美術館（CC0）"
+ },
+ "ia_arch_pressure_lines": {
+  "f": "assets/ia_arch_pressure_lines.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1681,
+  "h": 997,
+  "layer": "seamlessphoto",
+  "credit": "画像：Jerome Sondericker『Graphic Statics』1903年・Internet Archive（パブリックドメイン）"
+ },
+ "ia_arch_voussoir_fig": {
+  "f": "assets/ia_arch_voussoir_fig.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 1541,
+  "h": 828,
+  "layer": "seamlessphoto",
+  "credit": "画像：Jerome Sondericker『Graphic Statics』1903年・Internet Archive（パブリックドメイン）"
+ },
+ "clip:clip_station_iwakuni1946_repatriates_platform": {
+  "fps": 30,
+  "n": 749,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）"
+ },
+ "clip:clip_bridge_yura1946_log_trestle": {
+  "fps": 30,
+  "n": 704,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）"
+ },
+ "clip:clip_bridge_yura1946_cart_truck_crossing": {
+  "fps": 30,
+  "n": 344,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）"
+ },
+ "clip:clip_river_yura1946_wide_river_hills": {
+  "fps": 30,
+  "n": 569,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）"
+ },
+ "clip:clip_bridge_yura1946_washed_out_remains": {
+  "fps": 30,
+  "n": 479,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）"
+ },
+ "clip:clip_bridge_kyoto1946_willow_brook_footbridge": {
+  "fps": 30,
+  "n": 404,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）"
+ },
+ "clip:clip_bridge_kyoto1946_pedestrians_railing": {
+  "fps": 30,
+  "n": 254,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）"
+ },
+ "clip:clip_bridge_tokyo1957_palace_moat_stone_arch": {
+  "fps": 30,
+  "n": 704,
+  "credit": "映像：米国国立公文書館（米陸軍、パブリックドメイン）"
+ },
+ "clip:clip_flood_ohio1937_river_overflow_fields": {
+  "fps": 30,
+  "n": 869,
+  "credit": "映像：米国公共事業促進局（1937年、パブリックドメイン）"
+ },
+ "clip:clip_flood_ohio1937_aerial_submerged_town": {
+  "fps": 30,
+  "n": 599,
+  "credit": "映像：米国公共事業促進局（1937年、パブリックドメイン）"
+ },
+ "clip:clip_flood_ohio1937_houses_wreckage": {
+  "fps": 30,
+  "n": 1139,
+  "credit": "映像：米国公共事業促進局（1937年、パブリックドメイン）"
+ },
+ "clip:clip_boat_ohio1937_rowboat_rescue": {
+  "fps": 30,
+  "n": 1199,
+  "credit": "映像：米国公共事業促進局（1937年、パブリックドメイン）"
+ },
+ "clip:clip_flood_ohio1937_sandbag_levee": {
+  "fps": 30,
+  "n": 659,
+  "credit": "映像：米国公共事業促進局（1937年、パブリックドメイン）"
+ },
+ "clip:clip_flood_ohio1937_aftermath_debris_clearing": {
+  "fps": 30,
+  "n": 839,
+  "credit": "映像：米国公共事業促進局（1937年、パブリックドメイン）"
+ },
+ "clip:clip_flood_stfrancis1928_torrent_closeup": {
+  "fps": 30,
+  "n": 509,
+  "credit": "映像：「Destruction of a Dam」（1928年頃、パブリックドメイン）"
+ },
+ "clip:clip_flood_stfrancis1928_wave_down_valley": {
+  "fps": 30,
+  "n": 614,
+  "credit": "映像：「Destruction of a Dam」（1928年頃、パブリックドメイン）"
+ },
+ "clip:clip_flood_stfrancis1928_scoured_valley": {
+  "fps": 30,
+  "n": 1064,
+  "credit": "映像：「Destruction of a Dam」（1928年頃、パブリックドメイン）"
+ },
+ "clip:clip_flood_stfrancis1928_rescuers_wading": {
+  "fps": 30,
+  "n": 839,
+  "credit": "映像：「Destruction of a Dam」（1928年頃、パブリックドメイン）"
+ },
+ "clip:clip_flood_stfrancis1928_wrecked_houses": {
+  "fps": 30,
+  "n": 1079,
+  "credit": "映像：「Destruction of a Dam」（1928年頃、パブリックドメイン）"
+ },
+ "clip:clip_bridge_stfrancis1928_wrecked_bridge": {
+  "fps": 30,
+  "n": 449,
+  "credit": "映像：「Destruction of a Dam」（1928年頃、パブリックドメイン）"
+ },
+ "clip:clip_forest_us1946_pine_forest_vista": {
+  "fps": 30,
+  "n": 599,
+  "credit": "映像：Vocational Guidance Films（1946年、パブリックドメイン）"
+ },
+ "clip:clip_forest_us1946_mountain_conifers": {
+  "fps": 30,
+  "n": 929,
+  "credit": "映像：Vocational Guidance Films（1946年、パブリックドメイン）"
+ },
+ "clip:clip_logging_us1946_felling_big_tree": {
+  "fps": 30,
+  "n": 599,
+  "credit": "映像：Vocational Guidance Films（1946年、パブリックドメイン）"
+ },
+ "clip:clip_logs_us1946_log_pond_rafts": {
+  "fps": 30,
+  "n": 479,
+  "credit": "映像：Vocational Guidance Films（1946年、パブリックドメイン）"
+ },
+ "clip:clip_lumber_us1946_drying_yard_stacks": {
+  "fps": 30,
+  "n": 899,
+  "credit": "映像：Vocational Guidance Films（1946年、パブリックドメイン）"
+ },
+ "clip:clip_festival_japan1920_street_crowd": {
+  "fps": 30,
+  "n": 839,
+  "credit": "映像：米国国立公文書館 フォード映画コレクション（1920年、パブリックドメイン）"
+ },
+ "clip:clip_tourists_nikko1959_school_group_families": {
+  "fps": 30,
+  "n": 749,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_students_kamakura1959_school_trip_street_crowd": {
+  "fps": 30,
+  "n": 284,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_garden_kyoto1959_wisteria_pond_visitors": {
+  "fps": 30,
+  "n": 1199,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_students_kyoto1959_kinkakuji_school_crowd": {
+  "fps": 30,
+  "n": 539,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_cherry_tokyo1959_blossoms_temple_crowd": {
+  "fps": 30,
+  "n": 719,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_students_kamakura1959_school_trip_daibutsu": {
+  "fps": 30,
+  "n": 959,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_aqueduct_mexico1921_guadalupe_old_arches": {
+  "fps": 30,
+  "n": 359,
+  "credit": "映像：米国国立公文書館 フォード映画コレクション（1921年、パブリックドメイン）"
+ },
+ "clip:clip_canal_xochimilco1921_boats_footbridge": {
+  "fps": 30,
+  "n": 1049,
+  "credit": "映像：米国国立公文書館 フォード映画コレクション（1921年、パブリックドメイン）"
+ },
+ "clip:clip_carp_japan1943_logs_timber_work": {
+  "fps": 30,
+  "n": 750,
+  "credit": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_carp_japan1943_workshop_boards_floor": {
+  "fps": 30,
+  "n": 1230,
+  "credit": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_carpenters1955_raising_frame": {
+  "fps": 30,
+  "n": 720,
+  "credit": "映像：米国国立公文書館「Impressions of Japan」1955（パブリックドメイン）"
+ },
+ "clip:clip_drawknife_us1941_shaving_horse_froe": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）"
+ },
+ "clip:clip_frame_japan1946_lath_shed": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館「Japan: Miscellaneous Targets, Sports and Industry」1946（パブリックドメイン）"
+ },
+ "clip:clip_frame_us1940_house_framing": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）"
+ },
+ "clip:clip_log_us1941_log_wall_notching": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）"
+ },
+ "clip:clip_logging_us1940_redwood_felling_saw": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：プレリンガー・アーカイブス「Redwood Saga」（パブリックドメイン）"
+ },
+ "clip:clip_lumber_us1940_sawmill_boards_stacks": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：プレリンガー・アーカイブス「Redwood Saga」（パブリックドメイン）"
+ },
+ "clip:clip_mill_us1940_woodworking_mill_machines": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）"
+ },
+ "clip:clip_plane_us1940_bench_hand_plane": {
+  "fps": 30,
+  "n": 720,
+  "credit": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）"
+ },
+ "clip:clip_saw_us1940_handsaw_bench": {
+  "fps": 30,
+  "n": 930,
+  "credit": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）"
+ },
+ "clip:clip_maizuru1946_sawmill_logs": {
+  "fps": 30,
+  "n": 1104,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_forest_japan1946_hillside_pines_logcart": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_hiroshima1946_tree_felling_saw": {
+  "fps": 30,
+  "n": 736,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_hiroshima1946_hillside_logs_clearing": {
+  "fps": 30,
+  "n": 751,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_niihama1946_pine_trees_trimming": {
+  "fps": 30,
+  "n": 1410,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_smith_us1939_forge_anvil_sparks": {
+  "fps": 30,
+  "n": 540,
+  "credit": "映像：「The City」1939（インターネット・アーカイブ、パブリックドメイン）"
+ },
+ "clip:clip_iron_hopewell_furnace_molten_pour": {
+  "fps": 30,
+  "n": 480,
+  "credit": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）"
+ },
+ "clip:clip_flood_newengland1938_flooded_town_boat": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）"
+ },
+ "clip:clip_flood_newengland1938_rain_river": {
+  "fps": 30,
+  "n": 901,
+  "credit": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）"
+ },
+ "clip:clip_flood_pennsylvania1936_flooded_streets": {
+  "fps": 30,
+  "n": 1050,
+  "credit": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）"
+ },
+ "clip:clip_flood_pennsylvania1936_raging_river": {
+  "fps": 30,
+  "n": 646,
+  "credit": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）"
+ },
+ "clip:clip_cleanup_newengland1938_storm_debris": {
+  "fps": 30,
+  "n": 841,
+  "credit": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）"
+ },
+ "clip:clip_quake_niigata1964_collapsed_bridge": {
+  "fps": 30,
+  "n": 901,
+  "credit": "映像：米国国立公文書館／米空軍（U.S. Air Force、パブリックドメイン）"
+ },
+ "clip:clip_hozu1900_boat_rapids": {
+  "fps": 30,
+  "n": 1801,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_hozu1900_log_raft_rapids": {
+  "fps": 30,
+  "n": 480,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_castle_nagoya1945_white_keep": {
+  "fps": 30,
+  "n": 1290,
+  "credit": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
+ },
+ "clip:clip_kochi1945_city_from_castle": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）"
+ },
+ "clip:clip_procession_kyoto1946_bridge": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）"
+ },
+ "clip:clip_garden_kyoto1959_stepping_stones_pond": {
+  "fps": 30,
+  "n": 1620,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_garden_nikko1959_pond_azaleas": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_garden_kyoto1946_pond_walk": {
+  "fps": 30,
+  "n": 630,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_street_kyoto1946_old_machiya": {
+  "fps": 30,
+  "n": 1080,
+  "credit": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）"
+ },
+ "clip:clip_street_kyoto1946_townspeople": {
+  "fps": 30,
+  "n": 1320,
+  "credit": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）"
+ },
+ "clip:clip_rome1900_arch_colosseum": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：米国国立公文書館「Venice, Rome, Japan, etc.」1900（パブリックドメイン）"
+ },
+ "clip:clip_harbor_hiroshima1946_boats": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Hiroshima Way of Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_sea_inlandsea1946_boats": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：米国国立公文書館「Hiroshima Way Of Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_miyajima1946_torii_pagoda": {
+  "fps": 30,
+  "n": 1185,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_rebuild_japan_postwar_rubble_clearing": {
+  "fps": 30,
+  "n": 839,
+  "credit": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）"
+ },
+ "clip:clip_nikko1959_valley_cedar_torii": {
+  "fps": 30,
+  "n": 901,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_torii_nikko1959_chuzenji": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_street_kyoto1959_shops": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ }
+}

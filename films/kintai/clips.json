@@ -1,0 +1,310 @@
+{
+ "clip_station_iwakuni1946_repatriates_platform": {
+  "ss": 0,
+  "dur": 24.98
+ },
+ "clip_bridge_yura1946_log_trestle": {
+  "ss": 0,
+  "dur": 23.47
+ },
+ "clip_bridge_yura1946_cart_truck_crossing": {
+  "ss": 0,
+  "dur": 11.46
+ },
+ "clip_river_yura1946_wide_river_hills": {
+  "ss": 0,
+  "dur": 18.97
+ },
+ "clip_bridge_yura1946_washed_out_remains": {
+  "ss": 0,
+  "dur": 15.97
+ },
+ "clip_bridge_kyoto1946_willow_brook_footbridge": {
+  "ss": 0,
+  "dur": 13.46
+ },
+ "clip_bridge_kyoto1946_pedestrians_railing": {
+  "ss": 0,
+  "dur": 8.46
+ },
+ "clip_bridge_tokyo1957_palace_moat_stone_arch": {
+  "ss": 0,
+  "dur": 23.47
+ },
+ "clip_flood_ohio1937_river_overflow_fields": {
+  "ss": 0,
+  "dur": 28.98
+ },
+ "clip_flood_ohio1937_aerial_submerged_town": {
+  "ss": 0,
+  "dur": 19.97
+ },
+ "clip_flood_ohio1937_houses_wreckage": {
+  "ss": 0,
+  "dur": 37.95
+ },
+ "clip_boat_ohio1937_rowboat_rescue": {
+  "ss": 0,
+  "dur": 39.96
+ },
+ "clip_flood_ohio1937_sandbag_levee": {
+  "ss": 0,
+  "dur": 21.97
+ },
+ "clip_flood_ohio1937_aftermath_debris_clearing": {
+  "ss": 0,
+  "dur": 27.98
+ },
+ "clip_flood_stfrancis1928_torrent_closeup": {
+  "ss": 0,
+  "dur": 16.97
+ },
+ "clip_flood_stfrancis1928_wave_down_valley": {
+  "ss": 0,
+  "dur": 20.47
+ },
+ "clip_flood_stfrancis1928_scoured_valley": {
+  "ss": 0,
+  "dur": 35.45
+ },
+ "clip_flood_stfrancis1928_rescuers_wading": {
+  "ss": 0,
+  "dur": 27.98
+ },
+ "clip_flood_stfrancis1928_wrecked_houses": {
+  "ss": 0,
+  "dur": 35.95
+ },
+ "clip_bridge_stfrancis1928_wrecked_bridge": {
+  "ss": 0,
+  "dur": 14.97
+ },
+ "clip_forest_us1946_pine_forest_vista": {
+  "ss": 0,
+  "dur": 19.97
+ },
+ "clip_forest_us1946_mountain_conifers": {
+  "ss": 0,
+  "dur": 30.98
+ },
+ "clip_logging_us1946_felling_big_tree": {
+  "ss": 0,
+  "dur": 19.97
+ },
+ "clip_logs_us1946_log_pond_rafts": {
+  "ss": 0,
+  "dur": 15.97
+ },
+ "clip_lumber_us1946_drying_yard_stacks": {
+  "ss": 0,
+  "dur": 29.98
+ },
+ "clip_festival_japan1920_street_crowd": {
+  "ss": 0,
+  "dur": 27.95
+ },
+ "clip_tourists_nikko1959_school_group_families": {
+  "ss": 0,
+  "dur": 24.98
+ },
+ "clip_students_kamakura1959_school_trip_street_crowd": {
+  "ss": 0,
+  "dur": 9.46
+ },
+ "clip_garden_kyoto1959_wisteria_pond_visitors": {
+  "ss": 0,
+  "dur": 39.96
+ },
+ "clip_students_kyoto1959_kinkakuji_school_crowd": {
+  "ss": 0,
+  "dur": 17.97
+ },
+ "clip_cherry_tokyo1959_blossoms_temple_crowd": {
+  "ss": 0,
+  "dur": 23.97
+ },
+ "clip_students_kamakura1959_school_trip_daibutsu": {
+  "ss": 0,
+  "dur": 31.98
+ },
+ "clip_aqueduct_mexico1921_guadalupe_old_arches": {
+  "ss": 0,
+  "dur": 11.95
+ },
+ "clip_canal_xochimilco1921_boats_footbridge": {
+  "ss": 0,
+  "dur": 34.95
+ },
+ "clip_carp_japan1943_logs_timber_work": {
+  "ss": 0,
+  "dur": 25
+ },
+ "clip_carp_japan1943_workshop_boards_floor": {
+  "ss": 0,
+  "dur": 41
+ },
+ "clip_carpenters1955_raising_frame": {
+  "ss": 0,
+  "dur": 24
+ },
+ "clip_drawknife_us1941_shaving_horse_froe": {
+  "ss": 0,
+  "dur": 38
+ },
+ "clip_frame_japan1946_lath_shed": {
+  "ss": 0,
+  "dur": 34
+ },
+ "clip_frame_us1940_house_framing": {
+  "ss": 0,
+  "dur": 38
+ },
+ "clip_log_us1941_log_wall_notching": {
+  "ss": 0,
+  "dur": 34
+ },
+ "clip_logging_us1940_redwood_felling_saw": {
+  "ss": 0,
+  "dur": 45
+ },
+ "clip_lumber_us1940_sawmill_boards_stacks": {
+  "ss": 0,
+  "dur": 50
+ },
+ "clip_mill_us1940_woodworking_mill_machines": {
+  "ss": 0,
+  "dur": 30
+ },
+ "clip_plane_us1940_bench_hand_plane": {
+  "ss": 0,
+  "dur": 24
+ },
+ "clip_saw_us1940_handsaw_bench": {
+  "ss": 0,
+  "dur": 31
+ },
+ "clip_maizuru1946_sawmill_logs": {
+  "ss": 0,
+  "dur": 36.8
+ },
+ "clip_forest_japan1946_hillside_pines_logcart": {
+  "ss": 0,
+  "dur": 36
+ },
+ "clip_hiroshima1946_tree_felling_saw": {
+  "ss": 0,
+  "dur": 24.52
+ },
+ "clip_hiroshima1946_hillside_logs_clearing": {
+  "ss": 0,
+  "dur": 25.23
+ },
+ "clip_niihama1946_pine_trees_trimming": {
+  "ss": 0,
+  "dur": 47.01
+ },
+ "clip_smith_us1939_forge_anvil_sparks": {
+  "ss": 0,
+  "dur": 18
+ },
+ "clip_iron_hopewell_furnace_molten_pour": {
+  "ss": 0,
+  "dur": 16
+ },
+ "clip_flood_newengland1938_flooded_town_boat": {
+  "ss": 0,
+  "dur": 40.007
+ },
+ "clip_flood_newengland1938_rain_river": {
+  "ss": 0,
+  "dur": 30.03
+ },
+ "clip_flood_pennsylvania1936_flooded_streets": {
+  "ss": 0,
+  "dur": 35.0
+ },
+ "clip_flood_pennsylvania1936_raging_river": {
+  "ss": 0,
+  "dur": 21.52
+ },
+ "clip_cleanup_newengland1938_storm_debris": {
+  "ss": 0,
+  "dur": 28.028
+ },
+ "clip_quake_niigata1964_collapsed_bridge": {
+  "ss": 0,
+  "dur": 30.03
+ },
+ "clip_hozu1900_boat_rapids": {
+  "ss": 0,
+  "dur": 60.02
+ },
+ "clip_hozu1900_log_raft_rapids": {
+  "ss": 0,
+  "dur": 16.43
+ },
+ "clip_castle_nagoya1945_white_keep": {
+  "ss": 0,
+  "dur": 43
+ },
+ "clip_kochi1945_city_from_castle": {
+  "ss": 0,
+  "dur": 28
+ },
+ "clip_procession_kyoto1946_bridge": {
+  "ss": 0,
+  "dur": 45.0
+ },
+ "clip_garden_kyoto1959_stepping_stones_pond": {
+  "ss": 0,
+  "dur": 54
+ },
+ "clip_garden_nikko1959_pond_azaleas": {
+  "ss": 0,
+  "dur": 28
+ },
+ "clip_garden_kyoto1946_pond_walk": {
+  "ss": 0,
+  "dur": 21
+ },
+ "clip_street_kyoto1946_old_machiya": {
+  "ss": 0,
+  "dur": 36
+ },
+ "clip_street_kyoto1946_townspeople": {
+  "ss": 0,
+  "dur": 44
+ },
+ "clip_rome1900_arch_colosseum": {
+  "ss": 0,
+  "dur": 34
+ },
+ "clip_harbor_hiroshima1946_boats": {
+  "ss": 0,
+  "dur": 50.0
+ },
+ "clip_sea_inlandsea1946_boats": {
+  "ss": 0,
+  "dur": 32.0
+ },
+ "clip_miyajima1946_torii_pagoda": {
+  "ss": 0,
+  "dur": 39.51
+ },
+ "clip_rebuild_japan_postwar_rubble_clearing": {
+  "ss": 0,
+  "dur": 27.98
+ },
+ "clip_nikko1959_valley_cedar_torii": {
+  "ss": 0,
+  "dur": 30.03
+ },
+ "clip_torii_nikko1959_chuzenji": {
+  "ss": 0,
+  "dur": 38.0
+ },
+ "clip_street_kyoto1959_shops": {
+  "ss": 0,
+  "dur": 30
+ }
+}

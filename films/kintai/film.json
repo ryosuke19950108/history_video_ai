@@ -1,0 +1,8130 @@
+{
+ "title": "錦帯橋 木のアーチはどこから来たのか",
+ "title_en": "Kintai Bridge: Where Did the Wooden Arch Come From?",
+ "dur": 1527.28,
+ "fps": 30,
+ "scenes": [
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_yura1946_log_trestle",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "木の橋なのに",
+    "title": "なぜ下に柱が1本もないのか"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s01",
+   "line": "木の橋なのに、なぜ下に柱が1本もないのだろうか。",
+   "t0": 0.0,
+   "t1": 4.921,
+   "voice": 0.3,
+   "vdur": 4.021
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_river_yura1946_wide_river_hills",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s02",
+   "line": "山口県岩国市を流れる錦川に、5つの橋が連なって架かっている。",
+   "t0": 4.921,
+   "t1": 10.59,
+   "voice": 5.121,
+   "vdur": 5.269
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_hiroshige_rokujuyoshu_iwakuni",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "山口県岩国市",
+    "title": "錦帯橋"
+   },
+   "source": "画像：広重・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s03",
+   "line": "錦帯橋である。",
+   "t0": 10.59,
+   "t1": 12.798,
+   "voice": 10.79,
+   "vdur": 1.408
+  },
+  {
+   "layout": "kintai",
+   "mode": "bridge",
+   "kicker": "錦帯橋のかたち（模式図）",
+   "hi": "arch",
+   "id": "s04",
+   "line": "真ん中の3つは、虹のように大きく反り上がった木のアーチだ。",
+   "t0": 12.798,
+   "t1": 17.811,
+   "voice": 12.998,
+   "vdur": 4.213
+  },
+  {
+   "layout": "kintai",
+   "mode": "bridge",
+   "kicker": "錦帯橋のかたち（模式図）",
+   "hi": "span",
+   "cont": true,
+   "id": "s05",
+   "line": "石の橋脚から次の橋脚まで、およそ35メートル。",
+   "t0": 17.811,
+   "t1": 22.828,
+   "voice": 18.011,
+   "vdur": 4.32
+  },
+  {
+   "layout": "kintai",
+   "mode": "bridge",
+   "kicker": "錦帯橋のかたち（模式図）",
+   "hi": "span",
+   "names": false,
+   "say": "そのあいだには、支えになる柱がどこにも見当たらない。",
+   "cont": true,
+   "id": "s06",
+   "line": "その間には、支えになる柱がどこにも見当たらない。",
+   "t0": 22.828,
+   "t1": 27.457,
+   "voice": 23.028,
+   "vdur": 3.829
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lumber_us1946_drying_yard_stacks",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "木はまっすぐ伸びる"
+   },
+   "source": "映像：Vocational Guidance Films（1946年、パブリックドメイン）",
+   "id": "s07",
+   "line": "木は、まっすぐ伸びるものだ。",
+   "t0": 27.457,
+   "t1": 30.593,
+   "voice": 27.657,
+   "vdur": 2.336
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lumber_us1946_drying_yard_stacks",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：Vocational Guidance Films（1946年、パブリックドメイン）",
+   "cont": true,
+   "id": "s08",
+   "line": "長さにも限りがある。",
+   "t0": 30.593,
+   "t1": 33.068,
+   "voice": 30.793,
+   "vdur": 1.675
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_hozu1900_log_raft_rapids",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "35メートルの丸太",
+    "title": "そう簡単には手に入らない"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s09",
+   "line": "まして35メートルもの丸太など、そう簡単に手に入るものではない。",
+   "t0": 33.068,
+   "t1": 38.215,
+   "voice": 33.268,
+   "vdur": 4.747
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_yura1946_log_trestle",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "ふつうの木の橋",
+    "title": "川に杭を打ち、短い木を渡す"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s10",
+   "line": "ふつうなら川の中に何本も杭を打ち、その上に短い木を渡していく。",
+   "t0": 38.215,
+   "t1": 43.884,
+   "voice": 38.415,
+   "vdur": 5.269
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_yura1946_log_trestle",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "cont": true,
+   "id": "s11",
+   "line": "長いあいだ、木の橋とはそういうものだった。",
+   "t0": 43.884,
+   "t1": 47.948,
+   "voice": 44.084,
+   "vdur": 3.264
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_tokyo1957_palace_moat_stone_arch",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "石のアーチは世界の各地に"
+   },
+   "source": "映像：米国国立公文書館（米陸軍、パブリックドメイン）",
+   "id": "s12",
+   "line": "石のアーチなら、世界の各地にある。",
+   "t0": 47.948,
+   "t1": 51.585,
+   "voice": 48.148,
+   "vdur": 2.837
+  },
+  {
+   "layout": "photo",
+   "img": "rk_pontdugard_photo",
+   "at": [
+    1200.0,
+    598.0,
+    0
+   ],
+   "span": [
+    2083,
+    1791
+   ],
+   "text": {
+    "kicker": "古代ローマ",
+    "title": "谷をまたぐ水の道"
+   },
+   "source": "画像：アムステルダム国立美術館（パブリックドメイン）",
+   "id": "s13",
+   "line": "古代ローマの人々は石を積み、谷をまたぐ水の道を築いた。",
+   "t0": 51.585,
+   "t1": 56.732,
+   "voice": 51.785,
+   "vdur": 4.747
+  },
+  {
+   "layout": "photo",
+   "img": "rk_nagasaki_bridges",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "長崎",
+    "title": "石の眼鏡橋"
+   },
+   "source": "画像：アムステルダム国立美術館（パブリックドメイン）",
+   "say": "にほんでも、長崎に石の眼鏡橋が架けられている。",
+   "id": "s14",
+   "line": "日本でも、長崎に石の眼鏡橋が架けられている。",
+   "t0": 56.732,
+   "t1": 61.004,
+   "voice": 56.932,
+   "vdur": 3.872
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_carp_japan1943_logs_timber_work",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "岩国の大工",
+    "title": "同じ弓の形を木で"
+   },
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "id": "s15",
+   "line": "ところが岩国の大工は、同じ弓の形を木で組み上げた。",
+   "t0": 61.004,
+   "t1": 65.754,
+   "voice": 61.204,
+   "vdur": 4.171
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_street_kyoto1946_old_machiya",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "1673年",
+    "title": "江戸時代の初め"
+   },
+   "source": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）",
+   "id": "s16",
+   "line": "1673年、江戸時代の初めのことである。",
+   "t0": 65.754,
+   "t1": 70.304,
+   "voice": 65.954,
+   "vdur": 4.085
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_river_yura1946_wide_river_hills",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "276年",
+    "title": "洪水に流されなかった"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s17",
+   "line": "しかもこの橋は、一度流されたあとに架け直されてから、276年ものあいだ洪水に流されなかった。",
+   "t0": 70.304,
+   "t1": 78.352,
+   "voice": 70.504,
+   "vdur": 7.648
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_pennsylvania1936_raging_river",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "暴れ川・錦川"
+   },
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s18",
+   "line": "暴れ川と呼ばれた錦川の上で、である。",
+   "t0": 78.352,
+   "t1": 82.587,
+   "voice": 78.552,
+   "vdur": 3.435
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_kyoto1946_pedestrians_railing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s19",
+   "line": "では、いったい誰が何を見て、この形を思いついたのか。",
+   "t0": 82.587,
+   "t1": 87.67,
+   "voice": 82.787,
+   "vdur": 4.565
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "木のアーチをどう考え出したのか",
+    "伝える記録は残っていない"
+   ],
+   "bg": {
+    "clip": "clip_river_yura1946_wide_river_hills",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s20",
+   "line": "実は、木のアーチをどう考え出したのかを伝える記録は残っていない。",
+   "t0": 87.67,
+   "t1": 93.217,
+   "voice": 87.87,
+   "vdur": 4.747
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_hozu1900_boat_rapids",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "今回は",
+    "title": "錦帯橋 木の橋の謎"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s21",
+   "line": "今回は、岩国の川に架かる木の橋の謎に迫っていく。",
+   "t0": 93.217,
+   "t1": 97.809,
+   "voice": 93.417,
+   "vdur": 4.192
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "少し長い話になる。"
+   ],
+   "bg": {
+    "clip": "clip_river_yura1946_wide_river_hills",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s22",
+   "line": "少し長い話になる。",
+   "t0": 97.809,
+   "t1": 100.369,
+   "voice": 98.009,
+   "vdur": 1.76
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "腰を据えて",
+    "お聞きいただけると嬉しいです。"
+   ],
+   "bg": {
+    "clip": "clip_bridge_kyoto1946_willow_brook_footbridge",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s23",
+   "line": "腰を据えてお聞きいただけると嬉しいです。",
+   "t0": 100.369,
+   "t1": 104.07,
+   "voice": 100.569,
+   "vdur": 2.901
+  },
+  {
+   "layout": "comment",
+   "text": "チャンネル登録をお願いします",
+   "sub": "気に入っていただけたら",
+   "bg": {
+    "clip": "clip_bridge_kyoto1946_willow_brook_footbridge",
+    "a": 0.3
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s24",
+   "line": "気に入っていただけたら、チャンネル登録をお願いします。",
+   "t0": 104.07,
+   "t1": 108.614,
+   "voice": 104.27,
+   "vdur": 3.744
+  },
+  {
+   "layout": "chapter",
+   "num": "01",
+   "title": "流される橋",
+   "sub": "なぜ橋が必要だったのか",
+   "bg": {
+    "clip": "clip_river_yura1946_wide_river_hills",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s25",
+   "line": "流される橋",
+   "t0": 108.614,
+   "t1": 110.726,
+   "voice": 108.814,
+   "vdur": 1.312
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_hozu1900_boat_rapids",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s26",
+   "line": "まず、この橋がなぜ必要だったのかを見ておきたい。",
+   "t0": 110.726,
+   "t1": 114.87,
+   "voice": 110.926,
+   "vdur": 3.744
+  },
+  {
+   "layout": "photo",
+   "img": "loc_iwakuni1904",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "岩国の町",
+    "title": "錦川で2つに分かれていた"
+   },
+   "source": "画像：Underwood & Underwood・米国議会図書館（パブリックドメイン）",
+   "id": "s27",
+   "line": "岩国の町は、錦川によって2つに分かれていた。",
+   "t0": 114.87,
+   "t1": 119.499,
+   "voice": 115.07,
+   "vdur": 3.829
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_castle_nagoya1945_white_keep",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "山の側",
+    "title": "領主の館と上級の武士の屋敷"
+   },
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）",
+   "say": "山の側には領主のやかたと上級の武士の屋敷がある。",
+   "id": "s28",
+   "line": "山の側には領主の館と上級の武士の屋敷がある。",
+   "t0": 119.499,
+   "t1": 124.011,
+   "voice": 119.699,
+   "vdur": 3.712
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_street_kyoto1946_townspeople",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "向かい側",
+    "title": "ほかの武士や町の人々"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s29",
+   "line": "川を挟んだ向かい側には、ほかの武士や町の人々が暮らしていた。",
+   "t0": 124.011,
+   "t1": 128.976,
+   "voice": 124.211,
+   "vdur": 4.565
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_procession_kyoto1946_bridge",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）",
+   "id": "s30",
+   "line": "お城へ通うにも、用事を届けるにも、川を渡らなければならない。",
+   "t0": 128.976,
+   "t1": 134.283,
+   "voice": 129.176,
+   "vdur": 4.907
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_kyoto1946_pedestrians_railing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "橋は町をつなぐ背骨"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s31",
+   "line": "橋は、町を1つにつなぐ背骨だったのである。",
+   "t0": 134.283,
+   "t1": 138.539,
+   "voice": 134.483,
+   "vdur": 3.456
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_stfrancis1928_wave_down_valley",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：「Destruction of a Dam」（1928年頃、パブリックドメイン）",
+   "id": "s32",
+   "line": "ところが、この川が手ごわかった。",
+   "t0": 138.539,
+   "t1": 141.952,
+   "voice": 138.739,
+   "vdur": 2.613
+  },
+  {
+   "layout": "kintai",
+   "mode": "bridge",
+   "kicker": "錦帯橋のかたち（模式図）",
+   "hi": "width",
+   "names": false,
+   "id": "s33",
+   "line": "川幅はおよそ200メートル。",
+   "t0": 141.952,
+   "t1": 144.96,
+   "voice": 142.152,
+   "vdur": 2.208
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_newengland1938_rain_river",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "山に大雨が降れば"
+   },
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s34",
+   "line": "山に大雨が降れば、水は一気にふくれ上がる。",
+   "t0": 144.96,
+   "t1": 149.312,
+   "voice": 145.16,
+   "vdur": 3.552
+  },
+  {
+   "layout": "timeline",
+   "kicker": "錦帯橋のはじまり",
+   "axis": [
+    1630,
+    1710
+   ],
+   "step": 10,
+   "events": [
+    {
+     "y": 1639,
+     "label": "橋があった記録",
+     "sub": "岩国市の記録",
+     "side": -1,
+     "hi": true,
+     "dy": 0
+    },
+    {
+     "y": 1659,
+     "label": "架けた橋が流される",
+     "sub": "1657年に架橋",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1673,
+     "label": "錦帯橋が完成",
+     "sub": "6月着工・10月完成",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1674,
+     "label": "洪水で流され架け直す",
+     "sub": "",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1699,
+     "label": "最も古い構造の図面",
+     "sub": "",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "id": "s35",
+   "line": "岩国市の記録によれば、1639年にはすでに橋があったことがわかる。",
+   "t0": 149.312,
+   "t1": 155.355,
+   "voice": 149.512,
+   "vdur": 5.643
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_ohio1937_river_overflow_fields",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国公共事業促進局（1937年、パブリックドメイン）",
+   "id": "s36",
+   "line": "だが、ほどなく流されてしまった。",
+   "t0": 155.355,
+   "t1": 158.811,
+   "voice": 155.555,
+   "vdur": 2.656
+  },
+  {
+   "layout": "timeline",
+   "kicker": "錦帯橋のはじまり",
+   "axis": [
+    1630,
+    1710
+   ],
+   "step": 10,
+   "events": [
+    {
+     "y": 1639,
+     "label": "橋があった記録",
+     "sub": "岩国市の記録",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1659,
+     "label": "架けた橋が流される",
+     "sub": "1657年に架橋",
+     "side": 1,
+     "hi": true,
+     "dy": 0
+    },
+    {
+     "y": 1673,
+     "label": "錦帯橋が完成",
+     "sub": "6月着工・10月完成",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1674,
+     "label": "洪水で流され架け直す",
+     "sub": "",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1699,
+     "label": "最も古い構造の図面",
+     "sub": "",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "id": "s37",
+   "line": "1657年に架けた橋も、わずか2年後の洪水で姿を消している。",
+   "t0": 158.811,
+   "t1": 164.886,
+   "voice": 159.011,
+   "vdur": 5.675
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_boat_ohio1937_rowboat_rescue",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "橋が流されるたび",
+    "title": "渡し舟に頼った"
+   },
+   "source": "映像：米国公共事業促進局（1937年、パブリックドメイン）",
+   "id": "s38",
+   "line": "橋が流されるたびに、人々は渡し舟に頼った。",
+   "t0": 164.886,
+   "t1": 169.43,
+   "voice": 165.086,
+   "vdur": 3.744
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_boat_ohio1937_rowboat_rescue",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "2艘の舟だけで"
+   },
+   "source": "映像：米国公共事業促進局（1937年、パブリックドメイン）",
+   "cont": true,
+   "id": "s39",
+   "line": "2艘の舟だけで人々を運んでいた時期がある。",
+   "t0": 169.43,
+   "t1": 173.291,
+   "voice": 169.63,
+   "vdur": 3.061
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_ohio1937_houses_wreckage",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "水が増えれば舟も出せない"
+   },
+   "source": "映像：米国公共事業促進局（1937年、パブリックドメイン）",
+   "id": "s40",
+   "line": "水が増えれば、その舟も出せない。",
+   "t0": 173.291,
+   "t1": 176.811,
+   "voice": 173.491,
+   "vdur": 2.72
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_street_kyoto1959_shops",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s41",
+   "line": "向こう岸の家の明かりは見えているのに、帰ることができない夜もあっただろう。",
+   "t0": 176.811,
+   "t1": 182.182,
+   "voice": 177.011,
+   "vdur": 4.971
+  },
+  {
+   "layout": "kintai",
+   "mode": "posts",
+   "kicker": "流された理由（模式図）",
+   "id": "s42",
+   "line": "流された大きな理由は、川の中に立てた柱にあったと考えられる。",
+   "t0": 182.182,
+   "t1": 187.489,
+   "voice": 182.382,
+   "vdur": 4.907
+  },
+  {
+   "layout": "kintai",
+   "mode": "posts",
+   "kicker": "流された理由（模式図）",
+   "cont": true,
+   "id": "s43",
+   "line": "柱が多ければ、流れてきた木や枝がひっかかる。",
+   "t0": 187.489,
+   "t1": 191.905,
+   "voice": 187.689,
+   "vdur": 3.616
+  },
+  {
+   "layout": "kintai",
+   "mode": "posts",
+   "kicker": "流された理由（模式図）",
+   "fail": true,
+   "cont": true,
+   "id": "s44",
+   "line": "そこに水の力がかかり、やがて橋ごと持っていかれてしまう。",
+   "t0": 191.905,
+   "t1": 196.699,
+   "voice": 192.105,
+   "vdur": 4.331
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_pennsylvania1936_flooded_streets",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s45",
+   "line": "どうすれば流されない橋を造れるのか。",
+   "t0": 196.699,
+   "t1": 200.166,
+   "voice": 196.899,
+   "vdur": 2.667
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_hiroshige_rokujuyoshu_iwakuni",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "3代目の領主",
+    "title": "吉川広嘉"
+   },
+   "source": "画像：広重・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "say": "3代目の領主、キッカワヒロヨシは長く頭を悩ませたと伝えられている。",
+   "id": "s46",
+   "line": "3代目の領主、吉川広嘉は長く頭を悩ませたと伝えられている。",
+   "t0": 200.166,
+   "t1": 205.878,
+   "voice": 200.366,
+   "vdur": 5.312
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "川の中の柱を減らせばいい"
+   ],
+   "bg": {
+    "clip": "clip_hozu1900_boat_rapids",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s47",
+   "line": "それなら、川の中の柱を減らせばいい。",
+   "t0": 205.878,
+   "t1": 209.931,
+   "voice": 206.078,
+   "vdur": 3.253
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "柱を減らせば",
+    "橋の木は長い距離を渡らなければならない"
+   ],
+   "bg": {
+    "clip": "clip_hozu1900_boat_rapids",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s48",
+   "line": "だが柱を減らせば、橋の木はそのぶん長い距離を渡らなければならなくなる。",
+   "t0": 209.931,
+   "t1": 215.798,
+   "voice": 210.131,
+   "vdur": 5.067
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "柱を立てれば流される。"
+   ],
+   "bg": {
+    "clip": "clip_lumber_us1946_drying_yard_stacks",
+    "a": 0.34
+   },
+   "source": "映像：Vocational Guidance Films（1946年、パブリックドメイン）",
+   "id": "s49",
+   "line": "柱を立てれば流される。",
+   "t0": 215.798,
+   "t1": 218.443,
+   "voice": 215.998,
+   "vdur": 1.845
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "柱をなくせば届かない。"
+   ],
+   "bg": {
+    "clip": "clip_lumber_us1946_drying_yard_stacks",
+    "a": 0.34
+   },
+   "source": "映像：Vocational Guidance Films（1946年、パブリックドメイン）",
+   "id": "s50",
+   "line": "柱をなくせば届かない。",
+   "t0": 218.443,
+   "t1": 221.088,
+   "voice": 218.643,
+   "vdur": 1.845
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_newengland1938_rain_river",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s51",
+   "line": "岩国の人々は、この2つの間で長く苦しんでいた。",
+   "t0": 221.088,
+   "t1": 225.838,
+   "voice": 221.288,
+   "vdur": 4.075
+  },
+  {
+   "layout": "chapter",
+   "num": "02",
+   "title": "1673年の秋",
+   "sub": "完成、そして流失",
+   "bg": {
+    "clip": "clip_castle_nagoya1945_white_keep",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）",
+   "id": "s52",
+   "line": "1673年の秋",
+   "t0": 225.838,
+   "t1": 228.985,
+   "voice": 226.038,
+   "vdur": 2.347
+  },
+  {
+   "layout": "timeline",
+   "kicker": "錦帯橋のはじまり",
+   "axis": [
+    1630,
+    1710
+   ],
+   "step": 10,
+   "events": [
+    {
+     "y": 1639,
+     "label": "橋があった記録",
+     "sub": "岩国市の記録",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1659,
+     "label": "架けた橋が流される",
+     "sub": "1657年に架橋",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1673,
+     "label": "錦帯橋が完成",
+     "sub": "6月着工・10月完成",
+     "side": -1,
+     "hi": true,
+     "dy": 0
+    },
+    {
+     "y": 1674,
+     "label": "洪水で流され架け直す",
+     "sub": "",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1699,
+     "label": "最も古い構造の図面",
+     "sub": "",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "id": "s53",
+   "line": "答えが形になったのは、1673年である。",
+   "t0": 228.985,
+   "t1": 233.558,
+   "voice": 229.185,
+   "vdur": 4.064
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_tokyo1957_palace_moat_stone_arch",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "6月 橋脚の工事",
+    "title": "10月 完成"
+   },
+   "source": "映像：米国国立公文書館（米陸軍、パブリックドメイン）",
+   "id": "s54",
+   "line": "この年の6月に橋脚の工事が始まり、10月には橋が完成した。",
+   "t0": 233.558,
+   "t1": 239.153,
+   "voice": 233.758,
+   "vdur": 5.195
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_tokyo1957_palace_moat_stone_arch",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "わずか3か月あまり"
+   },
+   "source": "映像：米国国立公文書館（米陸軍、パブリックドメイン）",
+   "cont": true,
+   "id": "s55",
+   "line": "わずか3か月あまりのことだった。",
+   "t0": 239.153,
+   "t1": 242.257,
+   "voice": 239.353,
+   "vdur": 2.304
+  },
+  {
+   "layout": "kintai",
+   "mode": "bridge",
+   "kicker": "錦帯橋のかたち（模式図）",
+   "show": [
+    "piers"
+   ],
+   "names": false,
+   "note": "石を積んだ4つの橋脚（模式図）",
+   "id": "s56",
+   "line": "広い川の中に、石を積んだ4つの橋脚が立つ。",
+   "t0": 242.257,
+   "t1": 246.993,
+   "voice": 242.457,
+   "vdur": 3.936
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_hozu1900_boat_rapids",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s57",
+   "line": "上から見ると舟のように先がとがり、流れを左右に受け流す形をしていた。",
+   "t0": 246.993,
+   "t1": 252.822,
+   "voice": 247.193,
+   "vdur": 5.429
+  },
+  {
+   "layout": "kintai",
+   "mode": "bridge",
+   "kicker": "錦帯橋のかたち（模式図）",
+   "hi": "arch",
+   "show": [
+    "piers",
+    "arches"
+   ],
+   "say": "そのあいだに、3つの木のアーチが架かったのである。",
+   "id": "s58",
+   "line": "その間に、3つの木のアーチが架かったのである。",
+   "t0": 252.822,
+   "t1": 257.131,
+   "voice": 253.022,
+   "vdur": 3.509
+  },
+  {
+   "layout": "kintai",
+   "mode": "bridge",
+   "kicker": "錦帯橋のかたち（模式図）",
+   "hi": "ends",
+   "say": "両側の岸に近い2つは、柱で支えるそりばしになっている。",
+   "cont": true,
+   "id": "s59",
+   "line": "両側の岸に近い2つは、柱で支える反り橋になっている。",
+   "t0": 257.131,
+   "t1": 262.147,
+   "voice": 257.331,
+   "vdur": 4.523
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_yura1946_log_trestle",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s60",
+   "line": "どれほどの喜びだったことだろう。",
+   "t0": 262.147,
+   "t1": 265.112,
+   "voice": 262.347,
+   "vdur": 2.165
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_pennsylvania1936_raging_river",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s61",
+   "line": "だが、その喜びは長く続かなかった。",
+   "t0": 265.112,
+   "t1": 269.133,
+   "voice": 265.312,
+   "vdur": 3.221
+  },
+  {
+   "layout": "timeline",
+   "kicker": "錦帯橋のはじまり",
+   "axis": [
+    1630,
+    1710
+   ],
+   "step": 10,
+   "events": [
+    {
+     "y": 1639,
+     "label": "橋があった記録",
+     "sub": "岩国市の記録",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1659,
+     "label": "架けた橋が流される",
+     "sub": "1657年に架橋",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1673,
+     "label": "錦帯橋が完成",
+     "sub": "6月着工・10月完成",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1674,
+     "label": "洪水で流され架け直す",
+     "sub": "",
+     "side": 1,
+     "hi": true,
+     "dy": 0
+    },
+    {
+     "y": 1699,
+     "label": "最も古い構造の図面",
+     "sub": "",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "id": "s62",
+   "line": "翌年の5月、洪水が橋を押し流したのである。",
+   "t0": 269.133,
+   "t1": 273.706,
+   "voice": 269.333,
+   "vdur": 3.787
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_stfrancis1928_torrent_closeup",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "完成から8か月ほど"
+   },
+   "source": "映像：「Destruction of a Dam」（1928年頃、パブリックドメイン）",
+   "id": "s63",
+   "line": "完成から8か月ほどしかたっていなかった。",
+   "t0": 273.706,
+   "t1": 277.45,
+   "voice": 273.906,
+   "vdur": 2.944
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_newengland1938_rain_river",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s64",
+   "line": "ふつうなら、ここであきらめてもおかしくない。",
+   "t0": 277.45,
+   "t1": 281.29,
+   "voice": 277.65,
+   "vdur": 3.04
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "無謀な思いつきだったと",
+    "言われただろう"
+   ],
+   "bg": {
+    "clip": "clip_castle_nagoya1945_white_keep",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）",
+   "id": "s65",
+   "line": "無謀な思いつきだったと言われただろう。",
+   "t0": 281.29,
+   "t1": 284.554,
+   "voice": 281.49,
+   "vdur": 2.464
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_carp_japan1943_workshop_boards_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "同じ年のうちに架け直す"
+   },
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "id": "s66",
+   "line": "ところが岩国の人々は、同じ年のうちに橋を架け直している。",
+   "t0": 284.554,
+   "t1": 289.637,
+   "voice": 284.754,
+   "vdur": 4.459
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_carp_japan1943_workshop_boards_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "cont": true,
+   "id": "s67",
+   "line": "もちろん、ただ元に戻したわけではない。",
+   "t0": 289.637,
+   "t1": 293.52,
+   "voice": 289.837,
+   "vdur": 3.083
+  },
+  {
+   "layout": "kintai",
+   "mode": "piertop",
+   "kicker": "橋脚のまわり（模式図）",
+   "stones": true,
+   "id": "s68",
+   "line": "橋脚のまわりの川底が水にえぐられないように、石を敷き詰めた。",
+   "t0": 293.52,
+   "t1": 298.603,
+   "voice": 293.72,
+   "vdur": 4.683
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_aqueduct_mexico1921_guadalupe_old_arches",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "石積みの技を学ぶ",
+    "title": "2人の家臣を近江へ"
+   },
+   "source": "映像：米国国立公文書館 フォード映画コレクション（1921年、パブリックドメイン）",
+   "id": "s69",
+   "line": "さらに、石積みの技を学ばせるため、2人の家臣を近江へ送り出している。",
+   "t0": 298.603,
+   "t1": 304.603,
+   "voice": 298.803,
+   "vdur": 5.6
+  },
+  {
+   "layout": "map",
+   "view": {
+    "c": [
+     34.3,
+     134.2
+    ],
+    "w": 13
+   },
+   "source": "出典：Natural Earth（地図データ、パブリックドメイン）",
+   "places": [
+    {
+     "at": [
+      34.166,
+      132.178
+     ],
+     "label": "岩国",
+     "side": 1
+    },
+    {
+     "at": [
+      35.02,
+      136.0
+     ],
+     "label": "近江（今の滋賀県）",
+     "side": 1,
+     "col": "gold"
+    }
+   ],
+   "note": "近江",
+   "id": "s70",
+   "line": "今の滋賀県である。",
+   "t0": 304.603,
+   "t1": 306.939,
+   "voice": 304.803,
+   "vdur": 1.536
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_aqueduct_mexico1921_guadalupe_old_arches",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "川底の守りをいっそう固める"
+   },
+   "source": "映像：米国国立公文書館 フォード映画コレクション（1921年、パブリックドメイン）",
+   "id": "s71",
+   "line": "2人は免状を得て戻り、川底の守りはいっそう固められた。",
+   "t0": 306.939,
+   "t1": 312.272,
+   "voice": 307.139,
+   "vdur": 4.533
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_kyoto1946_pedestrians_railing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "276年",
+    "title": "流されずに立ち続けた"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s72",
+   "line": "この橋が、276年のあいだ流されることなく立ち続けた。",
+   "t0": 312.272,
+   "t1": 317.355,
+   "voice": 312.472,
+   "vdur": 4.608
+  },
+  {
+   "layout": "photo",
+   "img": "rk_kintai_photo",
+   "at": [
+    1123.5,
+    669.0,
+    0
+   ],
+   "span": [
+    2202,
+    1893
+   ],
+   "text": {
+    "kicker": "明治から昭和へ",
+    "title": "川の上にあった錦帯橋"
+   },
+   "source": "画像：アムステルダム国立美術館（パブリックドメイン）",
+   "id": "s73",
+   "line": "江戸の世が終わり、明治から昭和へと時代が移っても、錦帯橋は川の上にあったのである。",
+   "t0": 317.355,
+   "t1": 324.24,
+   "voice": 317.555,
+   "vdur": 6.485
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_logs_us1946_log_pond_rafts",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：Vocational Guidance Films（1946年、パブリックドメイン）",
+   "id": "s74",
+   "line": "ただし、同じ木がずっと残っていたわけではない。",
+   "t0": 324.24,
+   "t1": 328.485,
+   "voice": 324.44,
+   "vdur": 3.445
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "アーチの橋は",
+    "およそ20年に一度",
+    "架け替えられてきた"
+   ],
+   "bg": {
+    "clip": "clip_castle_nagoya1945_white_keep",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）",
+   "id": "s75",
+   "line": "岩国市と山口県の報告書によれば、アーチの橋はおよそ20年に一度の割合で架け替えられてきた。",
+   "t0": 328.485,
+   "t1": 335.861,
+   "voice": 328.685,
+   "vdur": 6.976
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_pennsylvania1936_raging_river",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "雨に濡れ、日に焼かれて傷む"
+   },
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s76",
+   "line": "木は雨に濡れ、日に焼かれて傷んでいく。",
+   "t0": 335.861,
+   "t1": 339.658,
+   "voice": 336.061,
+   "vdur": 2.997
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_plane_us1940_bench_hand_plane",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "傷みきる前に新しくする"
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s77",
+   "line": "だから傷みきる前に、人の手で新しくする。",
+   "t0": 339.658,
+   "t1": 343.797,
+   "voice": 339.858,
+   "vdur": 3.339
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "276年とは",
+    "橋を守り続けた人々の時間"
+   ],
+   "bg": {
+    "clip": "clip_street_kyoto1946_old_machiya",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）",
+   "id": "s78",
+   "line": "276年とは、木の寿命ではなく、橋を守り続けた人々の時間なのである。",
+   "t0": 343.797,
+   "t1": 350.512,
+   "voice": 343.997,
+   "vdur": 6.315
+  },
+  {
+   "layout": "photo",
+   "img": "aic_hiroshige_okazaki_procession",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "江戸時代",
+    "title": "渡れたのは武士や許された商人"
+   },
+   "source": "画像：歌川広重・シカゴ美術館（CC0）",
+   "id": "s79",
+   "line": "江戸時代にこの橋を渡れたのは、武士や許された商人に限られていた。",
+   "t0": 350.512,
+   "t1": 355.973,
+   "voice": 350.712,
+   "vdur": 4.917
+  },
+  {
+   "layout": "photo",
+   "img": "aic_hiroshige2_kintai",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "source": "画像：歌川広重 II (Shigenobu)・シカゴ美術館（CC0）",
+   "id": "s80",
+   "line": "町の人々は川岸から、あの反り上がった木の弓を見上げていたのだろう。",
+   "t0": 355.973,
+   "t1": 361.237,
+   "voice": 356.173,
+   "vdur": 4.864
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_kyoto1946_willow_brook_footbridge",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "誰もが渡れるように"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s81",
+   "line": "誰もが渡れるようになったのは、武士の時代が終わってからのことである。",
+   "t0": 361.237,
+   "t1": 366.528,
+   "voice": 361.437,
+   "vdur": 4.491
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_students_kyoto1959_kinkakuji_school_crowd",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "買い物や通学の道に"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s82",
+   "line": "やがて橋は、買い物や通学の道になっていった。",
+   "t0": 366.528,
+   "t1": 371.093,
+   "voice": 366.728,
+   "vdur": 3.765
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "その木は",
+    "どのように組まれているのか"
+   ],
+   "bg": {
+    "clip": "clip_street_kyoto1946_old_machiya",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Kyoto, General Views」1946（パブリックドメイン）",
+   "id": "s83",
+   "line": "では、その木はどのように組まれているのか。",
+   "t0": 371.093,
+   "t1": 374.944,
+   "voice": 371.293,
+   "vdur": 3.051
+  },
+  {
+   "layout": "photo",
+   "img": "loc_iwakuni1904",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "title": "橋の裏側へ"
+   },
+   "source": "画像：Underwood & Underwood・米国議会図書館（パブリックドメイン）",
+   "id": "s84",
+   "line": "橋の裏側へ回ってみよう。",
+   "t0": 374.944,
+   "t1": 377.781,
+   "voice": 375.144,
+   "vdur": 2.037
+  },
+  {
+   "layout": "chapter",
+   "num": "03",
+   "title": "少しずつ迫り出す木",
+   "sub": "錦帯橋の組み方",
+   "bg": {
+    "clip": "clip_carpenters1955_raising_frame",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館「Impressions of Japan」1955（パブリックドメイン）",
+   "id": "s85",
+   "line": "少しずつ迫り出す木",
+   "t0": 377.781,
+   "t1": 380.17,
+   "voice": 377.981,
+   "vdur": 1.589
+  },
+  {
+   "layout": "photo",
+   "img": "rk_kintai_photo",
+   "at": [
+    1123.5,
+    669.0,
+    0
+   ],
+   "span": [
+    2202,
+    1893
+   ],
+   "text": {
+    "kicker": "下から見上げると",
+    "title": "太い弓の骨組みが5本"
+   },
+   "source": "画像：アムステルダム国立美術館（パブリックドメイン）",
+   "id": "s86",
+   "line": "錦帯橋を下から見上げると、太い弓のような骨組みが5本並んでいる。",
+   "t0": 380.17,
+   "t1": 385.669,
+   "voice": 380.37,
+   "vdur": 5.099
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lumber_us1940_sawmill_boards_stacks",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "1本の木を曲げたものではない"
+   },
+   "source": "映像：プレリンガー・アーカイブス「Redwood Saga」（パブリックドメイン）",
+   "id": "s87",
+   "line": "太い弓といっても、1本の木を曲げたものではない。",
+   "t0": 385.669,
+   "t1": 390.106,
+   "voice": 385.869,
+   "vdur": 3.637
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_lumber_us1940_sawmill_boards_stacks",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "まっすぐな角材"
+   },
+   "source": "映像：プレリンガー・アーカイブス「Redwood Saga」（パブリックドメイン）",
+   "cont": true,
+   "id": "s88",
+   "line": "使われているのは、まっすぐな角材である。",
+   "t0": 390.106,
+   "t1": 394.01,
+   "voice": 390.306,
+   "vdur": 3.104
+  },
+  {
+   "layout": "bars",
+   "kicker": "角材の大きさ",
+   "items": [
+    {
+     "label": "太さ（一辺）",
+     "value": 0.17,
+     "text": "17センチあまり",
+     "hi": false
+    },
+    {
+     "label": "長さ",
+     "value": 8,
+     "text": "6〜8メートル",
+     "hi": true
+    },
+    {
+     "label": "アーチの幅",
+     "value": 35,
+     "text": "およそ35メートル",
+     "hi": false
+    }
+   ],
+   "bg": {
+    "clip": "clip_carp_japan1943_logs_timber_work",
+    "a": 0.34
+   },
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "id": "s89",
+   "line": "太さは一辺が17センチあまり。",
+   "t0": 394.01,
+   "t1": 397.381,
+   "voice": 394.21,
+   "vdur": 2.571
+  },
+  {
+   "layout": "bars",
+   "kicker": "角材の大きさ",
+   "items": [
+    {
+     "label": "太さ（一辺）",
+     "value": 0.17,
+     "text": "17センチあまり",
+     "hi": false
+    },
+    {
+     "label": "長さ",
+     "value": 8,
+     "text": "6〜8メートル",
+     "hi": true
+    },
+    {
+     "label": "アーチの幅",
+     "value": 35,
+     "text": "およそ35メートル",
+     "hi": false
+    }
+   ],
+   "bg": {
+    "clip": "clip_carp_japan1943_logs_timber_work",
+    "a": 0.34
+   },
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "cont": true,
+   "id": "s90",
+   "line": "長さは6メートルから8メートルほど。",
+   "t0": 397.381,
+   "t1": 400.837,
+   "voice": 397.581,
+   "vdur": 2.656
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_forest_us1946_pine_forest_vista",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "思いのほか細い木"
+   },
+   "source": "映像：Vocational Guidance Films（1946年、パブリックドメイン）",
+   "id": "s91",
+   "line": "人が抱えて見上げるような巨木ではなく、思いのほか細い木だ。",
+   "t0": 400.837,
+   "t1": 405.728,
+   "voice": 401.037,
+   "vdur": 4.491
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_forest_us1946_pine_forest_vista",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "アカマツとケヤキ"
+   },
+   "source": "映像：Vocational Guidance Films（1946年、パブリックドメイン）",
+   "cont": true,
+   "id": "s92",
+   "line": "主にアカマツとケヤキが使われている。",
+   "t0": 405.728,
+   "t1": 408.971,
+   "voice": 405.928,
+   "vdur": 2.443
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "この短い木で",
+    "どうやって35メートルを渡るのか"
+   ],
+   "bg": {
+    "clip": "clip_bridge_yura1946_log_trestle",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s93",
+   "line": "この短い木で、どうやって35メートルを渡るのか。",
+   "t0": 408.971,
+   "t1": 413.728,
+   "voice": 409.171,
+   "vdur": 3.957
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "工夫は",
+    "重ね方にあった"
+   ],
+   "bg": {
+    "clip": "clip_bridge_yura1946_log_trestle",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s94",
+   "line": "工夫は、重ね方にあった。",
+   "t0": 413.728,
+   "t1": 416.928,
+   "voice": 413.928,
+   "vdur": 2.4
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 1,
+   "lab": false,
+   "id": "s95",
+   "line": "まず橋脚の石の上から、最初の木を川の中央に向かって突き出す。",
+   "t0": 416.928,
+   "t1": 422.213,
+   "voice": 417.128,
+   "vdur": 4.885
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 2,
+   "cont": true,
+   "id": "s96",
+   "line": "その上に、2本目を重ねる。",
+   "t0": 422.213,
+   "t1": 425.488,
+   "voice": 422.413,
+   "vdur": 2.475
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 2,
+   "cont": true,
+   "id": "s97",
+   "line": "ぴたりとそろえて重ねるのではない。",
+   "t0": 425.488,
+   "t1": 428.453,
+   "voice": 425.688,
+   "vdur": 2.165
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_plane_us1940_bench_hand_plane",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s98",
+   "line": "長さの3ぶんの1ほど、前へずらすのである。",
+   "t0": 428.453,
+   "t1": 432.805,
+   "voice": 428.653,
+   "vdur": 3.552
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 4,
+   "id": "s99",
+   "line": "3本目も、4本目も、同じように少しずつ迫り出していく。",
+   "t0": 432.805,
+   "t1": 437.866,
+   "voice": 433.005,
+   "vdur": 4.661
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 6,
+   "wedge": false,
+   "say": "ただ重ねるだけなら、木はまっすぐななめうえへ伸びてしまう。",
+   "cont": true,
+   "id": "s100",
+   "line": "ただ重ねるだけなら、木はまっすぐ斜め上へ伸びてしまう。",
+   "t0": 437.866,
+   "t1": 442.216,
+   "voice": 438.066,
+   "vdur": 3.936
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 11,
+   "start": 0.2,
+   "per": 0.05,
+   "say": "そこでキトキノアイダに、くさびを挟む。",
+   "cont": true,
+   "id": "s101",
+   "line": "そこで木と木の間に、くさびを挟む。",
+   "t0": 442.216,
+   "t1": 445.949,
+   "voice": 442.416,
+   "vdur": 2.933
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_drawknife_us1941_shaving_horse_froe",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）",
+   "id": "s102",
+   "line": "薄い三角形の木片だ。",
+   "t0": 445.949,
+   "t1": 448.904,
+   "voice": 446.149,
+   "vdur": 2.155
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 11,
+   "start": 0.1,
+   "per": 0.03,
+   "id": "s103",
+   "line": "これで上の木の角度がわずかに寝る。",
+   "t0": 448.904,
+   "t1": 452.061,
+   "voice": 449.104,
+   "vdur": 2.357
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 11,
+   "start": 0.1,
+   "per": 0.35,
+   "cont": true,
+   "id": "s104",
+   "line": "1段ごとに少しずつ傾きがゆるやかになり、11段目まで重ねると、なめらかな弓の線が生まれる。",
+   "t0": 452.061,
+   "t1": 459.629,
+   "voice": 452.261,
+   "vdur": 7.168
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_saw_us1940_handsaw_bench",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "まっすぐな木だけで曲線を"
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s105",
+   "line": "まっすぐな木だけで、曲線を作り出しているのである。",
+   "t0": 459.629,
+   "t1": 463.981,
+   "voice": 459.829,
+   "vdur": 3.552
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 11,
+   "both": true,
+   "start": 0.1,
+   "per": 0.05,
+   "lab": false,
+   "id": "s106",
+   "line": "同じことを、反対側の橋脚からも行う。",
+   "t0": 463.981,
+   "t1": 468.205,
+   "voice": 464.181,
+   "vdur": 3.424
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_carpenters1955_raising_frame",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Impressions of Japan」1955（パブリックドメイン）",
+   "say": "両側から伸びてきた木が川の真ん中で近づいたとき、そのあいだに大きな棟木を入れる。",
+   "id": "s107",
+   "line": "両側から伸びてきた木が川の真ん中で近づいたとき、その間に大きな棟木を入れる。",
+   "t0": 468.205,
+   "t1": 474.386,
+   "voice": 468.405,
+   "vdur": 5.781
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 11,
+   "both": true,
+   "start": 0.05,
+   "per": 0.02,
+   "key": true,
+   "keyAt": 0.2,
+   "lab": false,
+   "id": "s108",
+   "line": "ここで初めて、左右の木は1つのアーチになる。",
+   "t0": 474.386,
+   "t1": 478.736,
+   "voice": 474.586,
+   "vdur": 3.605
+  },
+  {
+   "layout": "kintai",
+   "mode": "bind",
+   "kicker": "木をつなぐ部材（模式図）",
+   "hi": "dabo",
+   "id": "s109",
+   "line": "重ねた木がすべっては元も子もない。",
+   "t0": 478.736,
+   "t1": 481.947,
+   "voice": 478.936,
+   "vdur": 2.411
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_log_us1941_log_wall_notching",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）",
+   "say": "だからキトキノアイダには、ダボと呼ばれる小さな木の栓を仕込む。",
+   "id": "s110",
+   "line": "だから木と木の間には、だぼと呼ばれる小さな木の栓を仕込む。",
+   "t0": 481.947,
+   "t1": 486.688,
+   "voice": 482.147,
+   "vdur": 4.341
+  },
+  {
+   "layout": "kintai",
+   "mode": "bind",
+   "kicker": "木をつなぐ部材（模式図）",
+   "hi": "band",
+   "say": "外側は鉄の帯でぐるりと巻いて束ね、カスガイという鉄の金具で縫いとめる。",
+   "id": "s111",
+   "line": "外側は鉄の帯でぐるりと巻いて束ね、かすがいという鉄の金具で縫いとめる。",
+   "t0": 486.688,
+   "t1": 492.229,
+   "voice": 486.888,
+   "vdur": 5.141
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_smith_us1939_forge_anvil_sparks",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "鉄もまた陰で大切な役目"
+   },
+   "source": "映像：「The City」1939（インターネット・アーカイブ、パブリックドメイン）",
+   "id": "s112",
+   "line": "木だけの橋だと思われがちだが、鉄もまた陰で大切な役目を果たしているのだ。",
+   "t0": 492.229,
+   "t1": 497.941,
+   "voice": 492.429,
+   "vdur": 5.312
+  },
+  {
+   "layout": "kintai",
+   "mode": "bind",
+   "kicker": "木をつなぐ部材（模式図）",
+   "hi": "kasugai",
+   "count": true,
+   "say": "平成の架け替えで使われた釘とカスガイは、5つの橋を合わせて2万8000本あまりにもなった。",
+   "id": "s113",
+   "line": "平成の架け替えで使われた釘とかすがいは、5つの橋を合わせて2万8000本あまりにもなった。",
+   "t0": 497.941,
+   "t1": 504.773,
+   "voice": 498.141,
+   "vdur": 6.432
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_frame_us1940_house_framing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s114",
+   "line": "さらに、橋の横腹にはV字の形をした木が並んでいる。",
+   "t0": 504.773,
+   "t1": 509.429,
+   "voice": 504.973,
+   "vdur": 4.256
+  },
+  {
+   "layout": "kintai",
+   "mode": "kuragi",
+   "kicker": "鞍木と助木（模式図）",
+   "hi": "kuragi",
+   "say": "鞍のように見えるため、クラギと呼ばれる。",
+   "id": "s115",
+   "line": "鞍のように見えるため、鞍木と呼ばれる。",
+   "t0": 509.429,
+   "t1": 513.162,
+   "voice": 509.629,
+   "vdur": 2.933
+  },
+  {
+   "layout": "kintai",
+   "mode": "kuragi",
+   "kicker": "鞍木と助木（模式図）",
+   "hi": "suke",
+   "say": "細い木を骨組みに沿わせたスケギもある。",
+   "cont": true,
+   "id": "s116",
+   "line": "細い木を骨組みに沿わせた助木もある。",
+   "t0": 513.162,
+   "t1": 516.607,
+   "voice": 513.362,
+   "vdur": 2.645
+  },
+  {
+   "layout": "kintai",
+   "mode": "kuragi",
+   "kicker": "鞍木と助木（模式図）",
+   "later": true,
+   "cont": true,
+   "id": "s117",
+   "line": "どちらも最初の橋にはなかったとされる。",
+   "t0": 516.607,
+   "t1": 520.042,
+   "voice": 516.807,
+   "vdur": 2.635
+  },
+  {
+   "layout": "kintai",
+   "mode": "kuragi",
+   "kicker": "鞍木と助木（模式図）",
+   "later": true,
+   "cont": true,
+   "id": "s118",
+   "line": "創建からおよそ10年後に考え出され、次の架け替えで加えられたものだ。",
+   "t0": 520.042,
+   "t1": 525.562,
+   "voice": 520.242,
+   "vdur": 5.12
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_hiroshima1946_tree_felling_saw",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "狂いが許されない"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s119",
+   "line": "作業には、狂いが許されない。",
+   "t0": 525.562,
+   "t1": 529.029,
+   "voice": 525.762,
+   "vdur": 2.667
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_hiroshima1946_tree_felling_saw",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "のこぎりの刃1枚の厚み",
+    "title": "橋の高さが5ミリ変わる"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s120",
+   "line": "岩国市の資料には、のこぎりの刃1枚の厚みが違うだけで、橋の高さが5ミリ変わるとある。",
+   "t0": 529.029,
+   "t1": 535.936,
+   "voice": 529.229,
+   "vdur": 6.507
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_plane_us1940_bench_hand_plane",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s121",
+   "line": "大工は木が沈むぶんまで見込んで、ほんのわずかに長く作っておくという。",
+   "t0": 535.936,
+   "t1": 541.296,
+   "voice": 536.136,
+   "vdur": 4.96
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_drawknife_us1941_shaving_horse_froe",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "いきなり川の上では組まない"
+   },
+   "source": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）",
+   "id": "s122",
+   "line": "川の上でいきなり組むわけでもない。",
+   "t0": 541.296,
+   "t1": 544.421,
+   "voice": 541.496,
+   "vdur": 2.325
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_drawknife_us1941_shaving_horse_froe",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "まず陸の上で一度組む"
+   },
+   "source": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）",
+   "say": "まず丘の上で、すべての木を一度組んでみる。",
+   "cont": true,
+   "id": "s123",
+   "line": "まず陸の上で、すべての木を一度組んでみる。",
+   "t0": 544.421,
+   "t1": 548.602,
+   "voice": 544.621,
+   "vdur": 3.381
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_drawknife_us1941_shaving_horse_froe",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "陸組み"
+   },
+   "source": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）",
+   "say": "オカグミと呼ばれる作業だ。",
+   "cont": true,
+   "id": "s124",
+   "line": "陸組みと呼ばれる作業だ。",
+   "t0": 548.602,
+   "t1": 551.247,
+   "voice": 548.802,
+   "vdur": 1.845
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_log_us1941_log_wall_notching",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）",
+   "id": "s125",
+   "line": "木と木がきちんとかみ合うかを確かめ、鉄の帯の長さもここで測る。",
+   "t0": 551.247,
+   "t1": 556.308,
+   "voice": 551.447,
+   "vdur": 4.661
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_log_us1941_log_wall_notching",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "解いて川へ運び、組み上げる"
+   },
+   "source": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）",
+   "say": "それからほどいて川へ運び、もう一度組み上げる。",
+   "cont": true,
+   "id": "s126",
+   "line": "それから解いて川へ運び、もう一度組み上げる。",
+   "t0": 556.308,
+   "t1": 560.671,
+   "voice": 556.508,
+   "vdur": 3.563
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_newengland1938_rain_river",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s127",
+   "line": "手間を惜しめば、川の真ん中で木が届かないという取り返しのつかないことになる。",
+   "t0": 560.671,
+   "t1": 566.266,
+   "voice": 560.871,
+   "vdur": 5.195
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 11,
+   "both": true,
+   "start": 0.05,
+   "per": 0.02,
+   "key": true,
+   "keyAt": 0.2,
+   "lab": false,
+   "id": "s128",
+   "line": "迫り出して傾け、くさびを挟んで束ねる。",
+   "t0": 566.266,
+   "t1": 570.309,
+   "voice": 566.466,
+   "vdur": 3.243
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 11,
+   "both": true,
+   "start": 0.05,
+   "per": 0.02,
+   "key": true,
+   "keyAt": 0.2,
+   "lab": false,
+   "cont": true,
+   "id": "s129",
+   "line": "どれか1つが欠けても、川の真ん中で木と木が出会うことはない。",
+   "t0": 570.309,
+   "t1": 575.04,
+   "voice": 570.509,
+   "vdur": 4.331
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "これほどの仕組みを",
+    "1人の頭の中だけで",
+    "思い描けるものだろうか"
+   ],
+   "bg": {
+    "clip": "clip_carp_japan1943_logs_timber_work",
+    "a": 0.34
+   },
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "id": "s130",
+   "line": "これほどの仕組みを、はたして1人の頭の中だけで思い描けるものだろうか。",
+   "t0": 575.04,
+   "t1": 580.389,
+   "voice": 575.24,
+   "vdur": 4.949
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_mill_us1940_woodworking_mill_machines",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "現代の技術者たち"
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s131",
+   "line": "現代の技術者たちも、この橋の強さに引きつけられてきた。",
+   "t0": 580.389,
+   "t1": 585.296,
+   "voice": 580.589,
+   "vdur": 4.107
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_mill_us1940_woodworking_mill_machines",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "昭和の半ばから",
+    "title": "大学の研究者とともに"
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "cont": true,
+   "id": "s132",
+   "line": "昭和の半ばから、岩国市は大学の研究者とともに橋の強さを調べ続けている。",
+   "t0": 585.296,
+   "t1": 591.659,
+   "voice": 585.496,
+   "vdur": 5.963
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_frame_us1940_house_framing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "5年に一度",
+    "title": "たわみや揺れを測る"
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s133",
+   "line": "今は5年に一度、たわみや揺れを測る。",
+   "t0": 591.659,
+   "t1": 595.648,
+   "voice": 591.859,
+   "vdur": 3.189
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_festival_japan1920_street_crowd",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "重りの役目は人が務める"
+   },
+   "source": "映像：米国国立公文書館 フォード映画コレクション（1920年、パブリックドメイン）",
+   "id": "s134",
+   "line": "面白いのは、重りの役目を人が務めることだ。",
+   "t0": 595.648,
+   "t1": 600.021,
+   "voice": 595.848,
+   "vdur": 3.573
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_students_kamakura1959_school_trip_street_crowd",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "地元の高校生",
+    "title": "およそ120人"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s135",
+   "line": "地元の高校生およそ120人が橋の上に並び、歩き、立ち止まる。",
+   "t0": 600.021,
+   "t1": 606.256,
+   "voice": 600.221,
+   "vdur": 5.835
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_students_kamakura1959_school_trip_street_crowd",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s136",
+   "line": "そのとき橋がどれだけ沈み、どう揺れるのかを確かめるのである。",
+   "t0": 606.256,
+   "t1": 611.419,
+   "voice": 606.456,
+   "vdur": 4.363
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_ohio1937_sandbag_levee",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "土を詰めた袋を載せる試験"
+   },
+   "source": "映像：米国公共事業促進局（1937年、パブリックドメイン）",
+   "id": "s137",
+   "line": "土を詰めた袋を載せる試験も行われた。",
+   "t0": 611.419,
+   "t1": 615.174,
+   "voice": 611.619,
+   "vdur": 2.955
+  },
+  {
+   "layout": "kintai",
+   "mode": "load",
+   "kicker": "力の流れ（模式図）",
+   "sand": true,
+   "id": "s138",
+   "line": "1つのアーチが、60トンの重さに耐えられることが確かめられている。",
+   "t0": 615.174,
+   "t1": 620.257,
+   "voice": 615.374,
+   "vdur": 4.683
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_frame_us1940_house_framing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "平成の架け替え",
+    "title": "さらに踏み込んだ実験"
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s139",
+   "line": "平成の架け替えでは、さらに踏み込んだ実験が行われた。",
+   "t0": 620.257,
+   "t1": 624.881,
+   "voice": 620.457,
+   "vdur": 4.224
+  },
+  {
+   "layout": "kintai",
+   "mode": "compare",
+   "kicker": "平成の実験（模式図）",
+   "say": "クラギとスケギを外し、創建のころの姿に近づけて比べたのである。",
+   "id": "s140",
+   "line": "鞍木と助木を外し、創建のころの姿に近づけて比べたのである。",
+   "t0": 624.881,
+   "t1": 630.209,
+   "voice": 625.081,
+   "vdur": 4.928
+  },
+  {
+   "layout": "kintai",
+   "mode": "compare",
+   "kicker": "平成の実験（模式図）",
+   "cont": true,
+   "id": "s141",
+   "line": "すると、同じ重さをかけたときの変形が2倍から3倍に増えた。",
+   "t0": 630.209,
+   "t1": 635.302,
+   "voice": 630.409,
+   "vdur": 4.693
+  },
+  {
+   "layout": "kintai",
+   "mode": "compare",
+   "kicker": "平成の実験（模式図）",
+   "cont": true,
+   "id": "s142",
+   "line": "橋はやわらかくなり、揺れやすくなってしまう。",
+   "t0": 635.302,
+   "t1": 639.43,
+   "voice": 635.502,
+   "vdur": 3.328
+  },
+  {
+   "layout": "kintai",
+   "mode": "compare",
+   "kicker": "平成の実験（模式図）",
+   "cont": true,
+   "id": "s143",
+   "line": "加えられた木の重さは、全体のおよそ12パーセントにすぎない。",
+   "t0": 639.43,
+   "t1": 644.331,
+   "voice": 639.63,
+   "vdur": 4.501
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_plane_us1940_bench_hand_plane",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "力任せに固めたのではない"
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s144",
+   "line": "江戸の大工は、太い木に替えて力任せに固めたのではなかった。",
+   "t0": 644.331,
+   "t1": 649.348,
+   "voice": 644.531,
+   "vdur": 4.459
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "細い木を",
+    "効くところにだけ足した"
+   ],
+   "bg": {
+    "clip": "clip_carp_japan1943_logs_timber_work",
+    "a": 0.34
+   },
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "id": "s145",
+   "line": "細い木を、効くところにだけ足したのである。",
+   "t0": 649.348,
+   "t1": 653.049,
+   "voice": 649.548,
+   "vdur": 2.901
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_kyoto1946_willow_brook_footbridge",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s146",
+   "line": "コンピューターも計算書もない時代に、足の裏で感じた揺れを頼りに、ここまでたどり着いたのだろうか。",
+   "t0": 653.049,
+   "t1": 660.382,
+   "voice": 653.249,
+   "vdur": 6.933
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_mill_us1940_woodworking_mill_machines",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "早稲田大学の研究",
+    "title": "まぎれもないアーチ"
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s147",
+   "line": "模型を使った早稲田大学の研究では、錦帯橋が力の伝わり方から見ても、まぎれもないアーチであることが示された。",
+   "t0": 660.382,
+   "t1": 669.07,
+   "voice": 660.582,
+   "vdur": 8.288
+  },
+  {
+   "layout": "kintai",
+   "mode": "load",
+   "kicker": "力の流れ（模式図）",
+   "id": "s148",
+   "line": "橋の上から押す力は、木の中を伝わって橋脚へ流れていく。",
+   "t0": 669.07,
+   "t1": 674.185,
+   "voice": 669.27,
+   "vdur": 4.715
+  },
+  {
+   "layout": "kintai",
+   "mode": "load",
+   "kicker": "力の流れ（模式図）",
+   "cont": true,
+   "id": "s149",
+   "line": "人が渡れば渡るほど、木と木は互いに押し合い、締まっていくのである。",
+   "t0": 674.185,
+   "t1": 679.598,
+   "voice": 674.385,
+   "vdur": 5.013
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "強さの理由がわかっても",
+    "始まりの謎は解けない"
+   ],
+   "bg": {
+    "clip": "clip_bridge_yura1946_log_trestle",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s150",
+   "line": "だが、強さの理由がわかっても、始まりの謎は解けない。",
+   "t0": 679.598,
+   "t1": 684.425,
+   "voice": 679.798,
+   "vdur": 4.427
+  },
+  {
+   "layout": "timeline",
+   "kicker": "錦帯橋のはじまり",
+   "axis": [
+    1630,
+    1710
+   ],
+   "step": 10,
+   "events": [
+    {
+     "y": 1639,
+     "label": "橋があった記録",
+     "sub": "岩国市の記録",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1659,
+     "label": "架けた橋が流される",
+     "sub": "1657年に架橋",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1673,
+     "label": "錦帯橋が完成",
+     "sub": "6月着工・10月完成",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1674,
+     "label": "洪水で流され架け直す",
+     "sub": "",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1699,
+     "label": "最も古い構造の図面",
+     "sub": "",
+     "side": -1,
+     "hi": true,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "id": "s151",
+   "line": "残っている最も古い構造の図面は1699年のものだ。",
+   "t0": 684.425,
+   "t1": 689.518,
+   "voice": 684.625,
+   "vdur": 4.693
+  },
+  {
+   "layout": "timeline",
+   "kicker": "錦帯橋のはじまり",
+   "axis": [
+    1630,
+    1710
+   ],
+   "step": 10,
+   "events": [
+    {
+     "y": 1639,
+     "label": "橋があった記録",
+     "sub": "岩国市の記録",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1659,
+     "label": "架けた橋が流される",
+     "sub": "1657年に架橋",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1673,
+     "label": "錦帯橋が完成",
+     "sub": "6月着工・10月完成",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1674,
+     "label": "洪水で流され架け直す",
+     "sub": "",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1699,
+     "label": "最も古い構造の図面",
+     "sub": "",
+     "side": -1,
+     "hi": true,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "cont": true,
+   "id": "s152",
+   "line": "最初の橋から26年もあとになる。",
+   "t0": 689.518,
+   "t1": 693.049,
+   "voice": 689.718,
+   "vdur": 2.731
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "どんな話し合いがあり",
+    "何度失敗したのか"
+   ],
+   "bg": {
+    "clip": "clip_bridge_yura1946_log_trestle",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s153",
+   "line": "創建のころにどんな話し合いがあり、何度失敗したのか。",
+   "t0": 693.049,
+   "t1": 697.684,
+   "voice": 693.249,
+   "vdur": 4.235
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "それを語る紙は",
+    "見つかっていない"
+   ],
+   "bg": {
+    "clip": "clip_carp_japan1943_logs_timber_work",
+    "a": 0.34
+   },
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "id": "s154",
+   "line": "それを語る紙は見つかっていない。",
+   "t0": 697.684,
+   "t1": 700.809,
+   "voice": 697.884,
+   "vdur": 2.325
+  },
+  {
+   "layout": "theories",
+   "kicker": "木のアーチはどこから来たのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "湖に浮かぶ\n橋の絵"
+    },
+    {
+     "k": "説 2",
+     "name": "谷をまたぐ\n猿橋"
+    },
+    {
+     "k": "説 3",
+     "name": "長崎の\n眼鏡橋"
+    },
+    {
+     "k": "説 4",
+     "name": "岩国の\n大工の技"
+    }
+   ],
+   "id": "s155",
+   "line": "だから、いくつもの説が生まれた。",
+   "t0": 700.809,
+   "t1": 704.084,
+   "voice": 701.009,
+   "vdur": 2.475
+  },
+  {
+   "layout": "theories",
+   "kicker": "木のアーチはどこから来たのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "湖に浮かぶ\n橋の絵"
+    },
+    {
+     "k": "説 2",
+     "name": "谷をまたぐ\n猿橋"
+    },
+    {
+     "k": "説 3",
+     "name": "長崎の\n眼鏡橋"
+    },
+    {
+     "k": "説 4",
+     "name": "岩国の\n大工の技"
+    }
+   ],
+   "cont": true,
+   "id": "s156",
+   "line": "ここからは4つの見方を並べてみたい。",
+   "t0": 704.084,
+   "t1": 707.519,
+   "voice": 704.284,
+   "vdur": 2.635
+  },
+  {
+   "layout": "chapter",
+   "num": "04",
+   "title": "湖に浮かぶ橋の絵",
+   "sub": "説 1",
+   "bg": {
+    "clip": "clip_bridge_yura1946_log_trestle",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s157",
+   "line": "湖に浮かぶ橋の絵",
+   "t0": 707.519,
+   "t1": 710.143,
+   "voice": 707.719,
+   "vdur": 1.824
+  },
+  {
+   "layout": "theories",
+   "kicker": "木のアーチはどこから来たのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "湖に浮かぶ\n橋の絵"
+    },
+    {
+     "k": "説 2",
+     "name": "谷をまたぐ\n猿橋"
+    },
+    {
+     "k": "説 3",
+     "name": "長崎の\n眼鏡橋"
+    },
+    {
+     "k": "説 4",
+     "name": "岩国の\n大工の技"
+    }
+   ],
+   "hi": [
+    0
+   ],
+   "id": "s158",
+   "line": "第1の説は、中国の湖に架かる橋の絵がきっかけになったというものである。",
+   "t0": 710.143,
+   "t1": 716.426,
+   "voice": 710.343,
+   "vdur": 5.483
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_castle_nagoya1945_white_keep",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）",
+   "id": "s159",
+   "line": "領主の広嘉は体が弱く、治療を受けるために1人の僧を岩国へ招いた。",
+   "t0": 716.426,
+   "t1": 722.319,
+   "voice": 716.626,
+   "vdur": 5.493
+  },
+  {
+   "layout": "map",
+   "view": {
+    "c": [
+     31.5,
+     126.0
+    ],
+    "w": 24
+   },
+   "source": "出典：Natural Earth（地図データ、パブリックドメイン）",
+   "places": [
+    {
+     "at": [
+      30.25,
+      120.15
+     ],
+     "label": "杭州・西湖",
+     "side": 1
+    },
+    {
+     "at": [
+      32.75,
+      129.878
+     ],
+     "label": "長崎",
+     "side": 1
+    },
+    {
+     "at": [
+      34.166,
+      132.178
+     ],
+     "label": "岩国",
+     "side": 1,
+     "col": "gold"
+    }
+   ],
+   "note": "明から渡ってきた僧",
+   "say": "中国のミンから渡ってきた、ドクリュウという僧である。",
+   "id": "s160",
+   "line": "中国の明から渡ってきた、独立という僧である。",
+   "t0": 722.319,
+   "t1": 726.669,
+   "voice": 722.519,
+   "vdur": 3.84
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_xihu_zenzu",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "独立",
+    "title": "書にも医術にも通じた"
+   },
+   "source": "画像：清梁詩正奉敕撰・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s161",
+   "line": "書にも医術にも通じた人だった。",
+   "t0": 726.669,
+   "t1": 729.858,
+   "voice": 726.869,
+   "vdur": 2.389
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_torii_nikko1959_chuzenji",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s162",
+   "line": "広嘉は橋への思いを語っていたのだろう。",
+   "t0": 729.858,
+   "t1": 733.613,
+   "voice": 730.058,
+   "vdur": 2.955
+  },
+  {
+   "layout": "photo",
+   "img": "cma_westlake_pano1",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "中国の名勝",
+    "title": "西湖を紹介した書物"
+   },
+   "source": "画像：クリーブランド美術館（CC0）",
+   "say": "やがてドクリュウの縁で、中国の名勝であるセイコを紹介した書物が岩国に届いた。",
+   "id": "s163",
+   "line": "やがて独立の縁で、中国の名勝である西湖を紹介した書物が岩国に届いた。",
+   "t0": 733.613,
+   "t1": 739.901,
+   "voice": 733.813,
+   "vdur": 5.888
+  },
+  {
+   "layout": "timeline",
+   "kicker": "九郎右衛門がたどった年（伝えられる説）",
+   "axis": [
+    1660,
+    1676
+   ],
+   "step": 2,
+   "events": [
+    {
+     "y": 1664,
+     "label": "西湖の書物が届く",
+     "sub": "独立の縁で",
+     "side": -1,
+     "hi": true,
+     "dy": 0
+    },
+    {
+     "y": 1667,
+     "label": "九郎右衛門が猿橋を調べる",
+     "sub": "山梨",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1672,
+     "label": "九郎右衛門が長崎へ",
+     "sub": "",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1673,
+     "label": "錦帯橋が完成",
+     "sub": "",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "id": "s164",
+   "line": "1664年のことである。",
+   "t0": 739.901,
+   "t1": 743.186,
+   "voice": 740.101,
+   "vdur": 2.485
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_xihu_islands",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "title": "島から島へ渡された橋"
+   },
+   "source": "画像：清梁詩正奉敕撰・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s165",
+   "line": "その中に、湖に浮かぶ小さな島と、島から島へ渡された橋の絵があった。",
+   "t0": 743.186,
+   "t1": 749.602,
+   "voice": 743.386,
+   "vdur": 6.016
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_newengland1938_rain_river",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s166",
+   "line": "広い川を一度に越えようとするから難しい。",
+   "t0": 749.602,
+   "t1": 753.527,
+   "voice": 749.802,
+   "vdur": 3.125
+  },
+  {
+   "layout": "kintai",
+   "mode": "island",
+   "kicker": "考え方（模式図）",
+   "stage": 2,
+   "id": "s167",
+   "line": "川の中に小さな島をいくつも造り、そこへ順に橋を架ければいいのだ。",
+   "t0": 753.527,
+   "t1": 759.058,
+   "voice": 753.727,
+   "vdur": 5.131
+  },
+  {
+   "layout": "kintai",
+   "mode": "island",
+   "kicker": "考え方（模式図）",
+   "stage": 2,
+   "cont": true,
+   "id": "s168",
+   "line": "広嘉はそう気づいたと伝えられている。",
+   "t0": 759.058,
+   "t1": 762.429,
+   "voice": 759.258,
+   "vdur": 2.571
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_street_kyoto1959_shops",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "灯の下で本を開く"
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "say": "あかりのしたで、領主が本を開く場面を思い描いてみよう。",
+   "id": "s169",
+   "line": "灯の下で、領主が本を開く場面を思い描いてみよう。",
+   "t0": 762.429,
+   "t1": 767.085,
+   "voice": 762.629,
+   "vdur": 4.256
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_torii_nikko1959_chuzenji",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s170",
+   "line": "外では川の音がしている。",
+   "t0": 767.085,
+   "t1": 769.922,
+   "voice": 767.285,
+   "vdur": 2.037
+  },
+  {
+   "layout": "photo",
+   "img": "loc_westlake_hangchow",
+   "at": [
+    1200.0,
+    718.5,
+    0
+   ],
+   "span": [
+    2352,
+    2022
+   ],
+   "source": "画像：米国議会図書館（パブリックドメイン）",
+   "id": "s171",
+   "line": "紙の上の湖は静かで、橋は島から島へ、水を飛び越えるように弧を描いている。",
+   "t0": 769.922,
+   "t1": 776.551,
+   "voice": 770.122,
+   "vdur": 6.229
+  },
+  {
+   "layout": "photo",
+   "img": "loc_westlake_hangchow",
+   "at": [
+    1200.0,
+    718.5,
+    0
+   ],
+   "span": [
+    2352,
+    2022
+   ],
+   "source": "画像：米国議会図書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s172",
+   "line": "広嘉の指が、ある1枚の絵の上で止まる。",
+   "t0": 776.551,
+   "t1": 780.364,
+   "voice": 776.751,
+   "vdur": 3.413
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_street_kyoto1959_shops",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s173",
+   "line": "そのまま長いあいだ、動かなかったのかもしれない。",
+   "t0": 780.364,
+   "t1": 784.514,
+   "voice": 780.564,
+   "vdur": 3.584
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_xihu_zenzu",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "title": "本の写しは今も岩国に"
+   },
+   "source": "画像：清梁詩正奉敕撰・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s174",
+   "line": "この本の写しは、今も岩国に残されている。",
+   "t0": 784.514,
+   "t1": 788.781,
+   "voice": 784.714,
+   "vdur": 3.467
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "最もよく知られた説"
+   ],
+   "bg": {
+    "clip": "clip_flood_pennsylvania1936_raging_river",
+    "a": 0.34
+   },
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s175",
+   "line": "物語としても美しく、最もよく知られた説である。",
+   "t0": 788.781,
+   "t1": 793.581,
+   "voice": 788.981,
+   "vdur": 4.0
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "だが、この説にも",
+    "弱点がある"
+   ],
+   "bg": {
+    "clip": "clip_flood_pennsylvania1936_raging_river",
+    "a": 0.34
+   },
+   "kicker": "説 1 · 湖の橋の絵",
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s176",
+   "line": "だが、この説にも弱点がある。",
+   "t0": 793.581,
+   "t1": 797.026,
+   "voice": 793.781,
+   "vdur": 2.645
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_xihu_sudi",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "title": "描かれていたのは石の橋"
+   },
+   "source": "画像：清梁詩正奉敕撰・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s177",
+   "line": "絵に描かれていたのは石の橋だった。",
+   "t0": 797.026,
+   "t1": 800.354,
+   "voice": 797.226,
+   "vdur": 2.528
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "島を造る考えは説明できても",
+    "木でアーチを組む方法は",
+    "教えてくれない"
+   ],
+   "bg": {
+    "clip": "clip_forest_us1946_mountain_conifers",
+    "a": 0.34
+   },
+   "kicker": "説 1 · 湖の橋の絵",
+   "source": "映像：Vocational Guidance Films（1946年、パブリックドメイン）",
+   "id": "s178",
+   "line": "島を造るという考えは説明できても、木をどう組めばアーチになるのかまでは教えてくれない。",
+   "t0": 800.354,
+   "t1": 806.877,
+   "voice": 800.554,
+   "vdur": 6.123
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "錦帯橋のもとになった木の橋は",
+    "中国には見当たらない"
+   ],
+   "bg": {
+    "clip": "clip_forest_us1946_mountain_conifers",
+    "a": 0.34
+   },
+   "kicker": "説 1 · 湖の橋の絵",
+   "source": "映像：Vocational Guidance Films（1946年、パブリックドメイン）",
+   "id": "s179",
+   "line": "中国の橋の専門家も、錦帯橋のもとになった木の橋は中国には見当たらないと話している。",
+   "t0": 806.877,
+   "t1": 813.762,
+   "voice": 807.077,
+   "vdur": 6.485
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "絵は扉を開いた。"
+   ],
+   "bg": {
+    "clip": "clip_flood_pennsylvania1936_raging_river",
+    "a": 0.34
+   },
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s180",
+   "line": "絵は扉を開いた。",
+   "t0": 813.762,
+   "t1": 816.141,
+   "voice": 813.962,
+   "vdur": 1.579
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "扉の向こうの道までは",
+    "描かれていなかった"
+   ],
+   "bg": {
+    "clip": "clip_flood_pennsylvania1936_raging_river",
+    "a": 0.34
+   },
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s181",
+   "line": "しかし、扉の向こうの道までは描かれていなかったのである。",
+   "t0": 816.141,
+   "t1": 821.158,
+   "voice": 816.341,
+   "vdur": 4.341
+  },
+  {
+   "layout": "chapter",
+   "num": "05",
+   "title": "谷をまたぐ橋",
+   "sub": "説 2",
+   "bg": {
+    "clip": "clip_flood_pennsylvania1936_raging_river",
+    "a": 0.4
+   },
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s182",
+   "line": "谷をまたぐ橋",
+   "t0": 821.158,
+   "t1": 823.355,
+   "voice": 821.358,
+   "vdur": 1.397
+  },
+  {
+   "layout": "photo",
+   "img": "loc_saruhashi_hiroshige",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "山梨",
+    "title": "猿橋"
+   },
+   "source": "画像：歌川広重・米国議会図書館（パブリックドメイン）",
+   "say": "第2の説は、山梨にあるサルハシに手本を求める。",
+   "id": "s183",
+   "line": "第2の説は、山梨にある猿橋に手本を求める。",
+   "t0": 823.355,
+   "t1": 827.638,
+   "voice": 823.555,
+   "vdur": 3.883
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_hozu1900_boat_rapids",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "深い谷に架かる木の橋"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "サルハシは、深い谷に架かる木の橋である。",
+   "id": "s184",
+   "line": "猿橋は、深い谷に架かる木の橋である。",
+   "t0": 827.638,
+   "t1": 831.627,
+   "voice": 827.838,
+   "vdur": 3.189
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_hozu1900_boat_rapids",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s185",
+   "line": "谷が深すぎて、下から柱を立てることができない。",
+   "t0": 831.627,
+   "t1": 835.686,
+   "voice": 831.827,
+   "vdur": 3.659
+  },
+  {
+   "layout": "kintai",
+   "mode": "saruhashi",
+   "kicker": "猿橋（模式図）",
+   "id": "s186",
+   "line": "そこで両側の崖に穴をうがち、太い木を差し込んで突き出させる。",
+   "t0": 835.686,
+   "t1": 840.769,
+   "voice": 835.886,
+   "vdur": 4.683
+  },
+  {
+   "layout": "kintai",
+   "mode": "saruhashi",
+   "kicker": "猿橋（模式図）",
+   "cont": true,
+   "id": "s187",
+   "line": "その上に、もう少し長い木を重ねる。",
+   "t0": 840.769,
+   "t1": 844.566,
+   "voice": 840.969,
+   "vdur": 2.997
+  },
+  {
+   "layout": "kintai",
+   "mode": "saruhashi",
+   "kicker": "猿橋（模式図）",
+   "cont": true,
+   "id": "s188",
+   "line": "さらにその上へ、もっと長い木を重ねていく。",
+   "t0": 844.566,
+   "t1": 848.763,
+   "voice": 844.766,
+   "vdur": 3.797
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_hozu1900_boat_rapids",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "こうしてりょうぎしから少しずつ手を伸ばし、最後に真ん中へ橋を渡すのだ。",
+   "id": "s189",
+   "line": "こうして両岸から少しずつ手を伸ばし、最後に真ん中へ橋を渡すのだ。",
+   "t0": 848.763,
+   "t1": 854.24,
+   "voice": 848.963,
+   "vdur": 5.077
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 6,
+   "wedge": false,
+   "lab": false,
+   "id": "s190",
+   "line": "木を重ねて、前へ迫り出す。",
+   "t0": 854.24,
+   "t1": 857.568,
+   "voice": 854.44,
+   "vdur": 2.528
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 11,
+   "start": 0.1,
+   "per": 0.03,
+   "cont": true,
+   "id": "s191",
+   "line": "先ほど見た錦帯橋の組み方と、たしかによく似ている。",
+   "t0": 857.568,
+   "t1": 861.989,
+   "voice": 857.768,
+   "vdur": 4.021
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "手がかりもある"
+   ],
+   "bg": {
+    "clip": "clip_garden_kyoto1959_stepping_stones_pond",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s192",
+   "line": "手がかりもある。",
+   "t0": 861.989,
+   "t1": 863.941,
+   "voice": 862.189,
+   "vdur": 1.152
+  },
+  {
+   "layout": "timeline",
+   "kicker": "九郎右衛門がたどった年（伝えられる説）",
+   "axis": [
+    1660,
+    1676
+   ],
+   "step": 2,
+   "events": [
+    {
+     "y": 1664,
+     "label": "西湖の書物が届く",
+     "sub": "独立の縁で",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1667,
+     "label": "九郎右衛門が猿橋を調べる",
+     "sub": "山梨",
+     "side": 1,
+     "hi": true,
+     "dy": 0
+    },
+    {
+     "y": 1672,
+     "label": "九郎右衛門が長崎へ",
+     "sub": "",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1673,
+     "label": "錦帯橋が完成",
+     "sub": "",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "say": "橋造りを命じられた児玉九郎右衛門という人物が、1667年にサルハシを訪れて木組みを調べたとされているのだ。",
+   "id": "s193",
+   "line": "橋造りを命じられた児玉九郎右衛門という人物が、1667年に猿橋を訪れて木組みを調べたとされているのだ。",
+   "t0": 863.941,
+   "t1": 872.778,
+   "voice": 864.141,
+   "vdur": 8.437
+  },
+  {
+   "layout": "map",
+   "view": {
+    "c": [
+     34.3,
+     134.2
+    ],
+    "w": 13
+   },
+   "source": "出典：Natural Earth（地図データ、パブリックドメイン）",
+   "places": [
+    {
+     "at": [
+      35.68,
+      139.77
+     ],
+     "label": "江戸",
+     "side": 1
+    },
+    {
+     "at": [
+      35.615,
+      138.985
+     ],
+     "label": "猿橋",
+     "side": 1,
+     "col": "gold"
+    },
+    {
+     "at": [
+      34.166,
+      132.178
+     ],
+     "label": "岩国",
+     "side": 1
+    }
+   ],
+   "note": "甲斐の国",
+   "id": "s194",
+   "line": "領主の広嘉も、江戸からの帰り道に甲斐の国を通ったことがある。",
+   "t0": 872.778,
+   "t1": 877.818,
+   "voice": 872.978,
+   "vdur": 4.64
+  },
+  {
+   "layout": "photo",
+   "img": "cma_monkeybridge_taito",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "source": "画像：Katsushika Taito II・クリーブランド美術館（CC0）",
+   "say": "サルハシを見ていた可能性は十分にある。",
+   "id": "s195",
+   "line": "猿橋を見ていた可能性は十分にある。",
+   "t0": 877.818,
+   "t1": 881.087,
+   "voice": 878.018,
+   "vdur": 2.869
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nikko1959_valley_cedar_torii",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "谷底から見上げる"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s196",
+   "line": "谷底から見上げる男の姿を想像してみたい。",
+   "t0": 881.087,
+   "t1": 885.247,
+   "voice": 881.287,
+   "vdur": 3.36
+  },
+  {
+   "layout": "photo",
+   "img": "aic_monkeybridge_hokkei",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "source": "画像：魚屋北渓・シカゴ美術館（CC0）",
+   "id": "s197",
+   "line": "頭の上では、苔むした木が崖から突き出し、段を重ねて空へ伸びている。",
+   "t0": 885.247,
+   "t1": 891.375,
+   "voice": 885.447,
+   "vdur": 5.728
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_garden_nikko1959_pond_azaleas",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "男は筆を出し、木の数とかさなりを書き留める。",
+   "id": "s198",
+   "line": "男は筆を出し、木の数と重なりを書き留める。",
+   "t0": 891.375,
+   "t1": 895.759,
+   "voice": 891.575,
+   "vdur": 3.584
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_station_iwakuni1946_repatriates_platform",
+   "start": 0,
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s199",
+   "line": "渡っていく旅人は、足元の仕組みなど気にも留めない。",
+   "t0": 895.759,
+   "t1": 900.388,
+   "voice": 895.959,
+   "vdur": 3.829
+  },
+  {
+   "layout": "photo",
+   "img": "aic_monkeybridge_taito",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "source": "画像：Katsushika Taito II・シカゴ美術館（CC0）",
+   "id": "s200",
+   "line": "男だけがいつまでも橋の裏側を見つめている。",
+   "t0": 900.388,
+   "t1": 903.935,
+   "voice": 900.588,
+   "vdur": 3.147
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "だが、この説にも",
+    "弱点がある"
+   ],
+   "bg": {
+    "clip": "clip_garden_kyoto1959_stepping_stones_pond",
+    "a": 0.34
+   },
+   "kicker": "説 2 · 猿橋",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s201",
+   "line": "だが、この説にも弱点がある。",
+   "t0": 903.935,
+   "t1": 907.38,
+   "voice": 904.135,
+   "vdur": 2.645
+  },
+  {
+   "layout": "kintai",
+   "mode": "saruhashi",
+   "kicker": "猿橋（模式図）",
+   "hi": "rock",
+   "say": "サルハシの木は、かたい崖にしっかりと差し込まれている。",
+   "id": "s202",
+   "line": "猿橋の木は、かたい崖にしっかりと差し込まれている。",
+   "t0": 907.38,
+   "t1": 911.599,
+   "voice": 907.58,
+   "vdur": 3.819
+  },
+  {
+   "layout": "kintai",
+   "mode": "saruhashi",
+   "kicker": "猿橋（模式図）",
+   "hi": "rock",
+   "cont": true,
+   "id": "s203",
+   "line": "根元を岩が押さえてくれるから、先を伸ばすことができるのだ。",
+   "t0": 911.599,
+   "t1": 916.202,
+   "voice": 911.799,
+   "vdur": 4.203
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_stfrancis1928_scoured_valley",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "錦川の河原に岩はない"
+   },
+   "source": "映像：「Destruction of a Dam」（1928年頃、パブリックドメイン）",
+   "id": "s204",
+   "line": "錦川の河原に、そんな岩はない。",
+   "t0": 916.202,
+   "t1": 919.861,
+   "voice": 916.402,
+   "vdur": 2.859
+  },
+  {
+   "layout": "kintai",
+   "mode": "bridge",
+   "kicker": "錦帯橋のかたち（模式図）",
+   "names": false,
+   "note": "岩国では川の中で橋を何度もつなぐ（模式図）",
+   "say": "しかもサルハシは谷を1回またぐだけだが、岩国では川の中で橋を何度もつながなければならなかった。",
+   "id": "s205",
+   "line": "しかも猿橋は谷を1回またぐだけだが、岩国では川の中で橋を何度もつながなければならなかった。",
+   "t0": 919.861,
+   "t1": 927.344,
+   "voice": 920.061,
+   "vdur": 7.083
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "力の支え方を比べると",
+    "2つの橋は別のもの"
+   ],
+   "bg": {
+    "clip": "clip_nikko1959_valley_cedar_torii",
+    "a": 0.34
+   },
+   "kicker": "説 2 · 猿橋",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s206",
+   "line": "力の支え方を比べると、2つの橋は別のものだと専門家は説明している。",
+   "t0": 927.344,
+   "t1": 933.376,
+   "voice": 927.544,
+   "vdur": 5.632
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "似ているのは姿であって",
+    "仕組みではなかった"
+   ],
+   "bg": {
+    "clip": "clip_nikko1959_valley_cedar_torii",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s207",
+   "line": "似ているのは姿であって、仕組みではなかったのである。",
+   "t0": 933.376,
+   "t1": 937.941,
+   "voice": 933.576,
+   "vdur": 3.765
+  },
+  {
+   "layout": "chapter",
+   "num": "06",
+   "title": "長崎の石の弓",
+   "sub": "説 3",
+   "bg": {
+    "clip": "clip_hozu1900_boat_rapids",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s208",
+   "line": "長崎の石の弓",
+   "t0": 937.941,
+   "t1": 940.373,
+   "voice": 938.141,
+   "vdur": 1.632
+  },
+  {
+   "layout": "photo",
+   "img": "rk_nagasaki_bridges",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "長崎",
+    "title": "眼鏡橋"
+   },
+   "source": "画像：アムステルダム国立美術館（パブリックドメイン）",
+   "id": "s209",
+   "line": "第3の説は、長崎の眼鏡橋に注目する。",
+   "t0": 940.373,
+   "t1": 944.432,
+   "voice": 940.573,
+   "vdur": 3.659
+  },
+  {
+   "layout": "photo",
+   "img": "loc_nagasaki_map1801",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "kicker": "1634年",
+    "title": "石のアーチ橋"
+   },
+   "source": "画像：米国議会図書館（パブリックドメイン）",
+   "id": "s210",
+   "line": "長崎には、1634年に架けられた石のアーチ橋があった。",
+   "t0": 944.432,
+   "t1": 949.867,
+   "voice": 944.632,
+   "vdur": 5.035
+  },
+  {
+   "layout": "kintai",
+   "mode": "megane",
+   "kicker": "眼鏡橋（模式図）",
+   "stage": 1,
+   "id": "s211",
+   "line": "川面に映ると、2つの丸が眼鏡のように見える。",
+   "t0": 949.867,
+   "t1": 953.994,
+   "voice": 950.067,
+   "vdur": 3.712
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rome1900_arch_colosseum",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "中国から伝わった技"
+   },
+   "source": "映像：米国国立公文書館「Venice, Rome, Japan, etc.」1900（パブリックドメイン）",
+   "id": "s212",
+   "line": "中国から伝わった技で造られたといわれる橋だ。",
+   "t0": 953.994,
+   "t1": 958.122,
+   "voice": 954.194,
+   "vdur": 3.328
+  },
+  {
+   "layout": "timeline",
+   "kicker": "九郎右衛門がたどった年（伝えられる説）",
+   "axis": [
+    1660,
+    1676
+   ],
+   "step": 2,
+   "events": [
+    {
+     "y": 1664,
+     "label": "西湖の書物が届く",
+     "sub": "独立の縁で",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1667,
+     "label": "九郎右衛門が猿橋を調べる",
+     "sub": "山梨",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1672,
+     "label": "九郎右衛門が長崎へ",
+     "sub": "",
+     "side": -1,
+     "hi": true,
+     "dy": 0
+    },
+    {
+     "y": 1673,
+     "label": "錦帯橋が完成",
+     "sub": "",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "id": "s213",
+   "line": "錦帯橋ができる前の年、1672年に、あの九郎右衛門が長崎へ向かっている。",
+   "t0": 958.122,
+   "t1": 965.178,
+   "voice": 958.322,
+   "vdur": 6.656
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_harbor_hiroshima1946_boats",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "表向きの用事",
+    "title": "領主の薬を買う"
+   },
+   "source": "映像：米国国立公文書館「Hiroshima Way of Life」1946（パブリックドメイン）",
+   "id": "s214",
+   "line": "表向きの用事は、領主の薬を買うことだった。",
+   "t0": 965.178,
+   "t1": 969.551,
+   "voice": 965.378,
+   "vdur": 3.573
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "薬のためだけに",
+    "橋の技術者を送るとは",
+    "考えにくい"
+   ],
+   "bg": {
+    "clip": "clip_forest_japan1946_hillside_pines_logcart",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s215",
+   "line": "だが岩国市の解説は、薬のためだけに橋の技術者を送るとは考えにくいと見ている。",
+   "t0": 969.551,
+   "t1": 975.892,
+   "voice": 969.751,
+   "vdur": 5.941
+  },
+  {
+   "layout": "photo",
+   "img": "rk_nagasaki_bridges",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "stamp": "参考",
+   "source": "画像：アムステルダム国立美術館（パブリックドメイン）",
+   "id": "s216",
+   "line": "石のアーチを自分の目で確かめる旅だったのではないか、というのである。",
+   "t0": 975.892,
+   "t1": 980.921,
+   "voice": 976.092,
+   "vdur": 4.629
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "眼鏡橋には",
+    "猿橋にない特徴があった"
+   ],
+   "bg": {
+    "clip": "clip_forest_japan1946_hillside_pines_logcart",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "say": "眼鏡橋には、サルハシにない特徴があった。",
+   "id": "s217",
+   "line": "眼鏡橋には、猿橋にない特徴があった。",
+   "t0": 980.921,
+   "t1": 985.134,
+   "voice": 981.121,
+   "vdur": 3.413
+  },
+  {
+   "layout": "kintai",
+   "mode": "megane",
+   "kicker": "眼鏡橋（模式図）",
+   "stage": 1,
+   "id": "s218",
+   "line": "アーチが2つ並んでいるのだ。",
+   "t0": 985.134,
+   "t1": 987.939,
+   "voice": 985.334,
+   "vdur": 2.005
+  },
+  {
+   "layout": "kintai",
+   "mode": "megane",
+   "kicker": "眼鏡橋（模式図）",
+   "stage": 2,
+   "cont": true,
+   "id": "s219",
+   "line": "真ん中の橋脚の上で、左右の弓が互いに押し合い、力をつり合わせている。",
+   "t0": 987.939,
+   "t1": 994.355,
+   "voice": 988.139,
+   "vdur": 6.016
+  },
+  {
+   "layout": "kintai",
+   "mode": "megane",
+   "kicker": "眼鏡橋（模式図）",
+   "stage": 3,
+   "cont": true,
+   "id": "s220",
+   "line": "これを3つ、4つとつなげていけば、広い川も渡れる。",
+   "t0": 994.355,
+   "t1": 999.32,
+   "voice": 994.555,
+   "vdur": 4.565
+  },
+  {
+   "layout": "kintai",
+   "mode": "bridge",
+   "kicker": "錦帯橋のかたち（模式図）",
+   "names": false,
+   "id": "s221",
+   "line": "そう考えたとすれば、錦帯橋の姿にぐっと近づく。",
+   "t0": 999.32,
+   "t1": 1004.248,
+   "voice": 999.52,
+   "vdur": 4.128
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_sea_inlandsea1946_boats",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Hiroshima Way Of Life」1946（パブリックドメイン）",
+   "id": "s222",
+   "line": "薬の包みを懐に入れた男が、川べりにしゃがみ込んでいる。",
+   "t0": 1004.248,
+   "t1": 1009.192,
+   "voice": 1004.448,
+   "vdur": 4.544
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_sea_inlandsea1946_boats",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "異国の言葉が行き交う町"
+   },
+   "source": "映像：米国国立公文書館「Hiroshima Way Of Life」1946（パブリックドメイン）",
+   "cont": true,
+   "id": "s223",
+   "line": "潮の匂いのする風が吹き、異国の言葉が行き交う町である。",
+   "t0": 1009.192,
+   "t1": 1013.987,
+   "voice": 1009.392,
+   "vdur": 4.235
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_yura1946_washed_out_remains",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s224",
+   "line": "男は小石を拾い、指の間で弓の形に並べてみる。",
+   "t0": 1013.987,
+   "t1": 1018.937,
+   "voice": 1014.187,
+   "vdur": 4.384
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_yura1946_washed_out_remains",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "押せば締まる"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "cont": true,
+   "id": "s225",
+   "line": "押せば締まる。",
+   "t0": 1018.937,
+   "t1": 1020.825,
+   "voice": 1019.137,
+   "vdur": 1.088
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_aqueduct_mexico1921_guadalupe_old_arches",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード映画コレクション（1921年、パブリックドメイン）",
+   "id": "s226",
+   "line": "もう一度並べて、また押す。",
+   "t0": 1020.825,
+   "t1": 1023.961,
+   "voice": 1021.025,
+   "vdur": 2.336
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_torii_nikko1959_chuzenji",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s227",
+   "line": "日が傾いても、男は立ち上がろうとしなかった。",
+   "t0": 1023.961,
+   "t1": 1028.244,
+   "voice": 1024.161,
+   "vdur": 3.52
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "だが、この説にも",
+    "弱点がある"
+   ],
+   "bg": {
+    "clip": "clip_hozu1900_log_raft_rapids",
+    "a": 0.34
+   },
+   "kicker": "説 3 · 長崎の眼鏡橋",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s228",
+   "line": "だが、この説にも弱点がある。",
+   "t0": 1028.244,
+   "t1": 1031.689,
+   "voice": 1028.444,
+   "vdur": 2.645
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "何を見てきたのかを記した",
+    "報告は見つかっていない"
+   ],
+   "bg": {
+    "clip": "clip_hozu1900_log_raft_rapids",
+    "a": 0.34
+   },
+   "kicker": "説 3 · 長崎の眼鏡橋",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s229",
+   "line": "長崎での調査は推測であり、何を見てきたのかを記した報告は見つかっていない。",
+   "t0": 1031.689,
+   "t1": 1038.02,
+   "voice": 1031.889,
+   "vdur": 5.931
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rome1900_arch_colosseum",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "四角い石を隙間なく並べる"
+   },
+   "source": "映像：米国国立公文書館「Venice, Rome, Japan, etc.」1900（パブリックドメイン）",
+   "say": "それに石のアーチは、四角い石をすきまなくならべて造るものだ。",
+   "id": "s230",
+   "line": "それに石のアーチは、四角い石を隙間なく並べて造るものだ。",
+   "t0": 1038.02,
+   "t1": 1043.037,
+   "voice": 1038.22,
+   "vdur": 4.448
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rome1900_arch_colosseum",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "石は押す力に強い"
+   },
+   "source": "映像：米国国立公文書館「Venice, Rome, Japan, etc.」1900（パブリックドメイン）",
+   "cont": true,
+   "id": "s231",
+   "line": "石は押す力に強く、重さそのものが味方になる。",
+   "t0": 1043.037,
+   "t1": 1047.254,
+   "voice": 1043.237,
+   "vdur": 3.68
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "細くて軽い木を同じように並べても",
+    "橋にはならない"
+   ],
+   "bg": {
+    "clip": "clip_forest_japan1946_hillside_pines_logcart",
+    "a": 0.34
+   },
+   "kicker": "説 3 · 長崎の眼鏡橋",
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s232",
+   "line": "細くて軽い木を同じように並べても、橋にはならない。",
+   "t0": 1047.254,
+   "t1": 1051.915,
+   "voice": 1047.454,
+   "vdur": 3.861
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "弓の形は借りられても",
+    "木で弓を作る方法は",
+    "長崎にもなかった"
+   ],
+   "bg": {
+    "clip": "clip_forest_japan1946_hillside_pines_logcart",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍撮影、パブリックドメイン）",
+   "id": "s233",
+   "line": "弓の形は借りられても、木で弓を作る方法は長崎にもなかったのである。",
+   "t0": 1051.915,
+   "t1": 1057.595,
+   "voice": 1052.115,
+   "vdur": 5.28
+  },
+  {
+   "layout": "chapter",
+   "num": "07",
+   "title": "岩国の大工の手",
+   "sub": "説 4",
+   "bg": {
+    "clip": "clip_forest_us1946_pine_forest_vista",
+    "a": 0.4
+   },
+   "source": "映像：Vocational Guidance Films（1946年、パブリックドメイン）",
+   "id": "s234",
+   "line": "岩国の大工の手",
+   "t0": 1057.595,
+   "t1": 1059.878,
+   "voice": 1057.795,
+   "vdur": 1.483
+  },
+  {
+   "layout": "theories",
+   "kicker": "木のアーチはどこから来たのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "湖に浮かぶ\n橋の絵"
+    },
+    {
+     "k": "説 2",
+     "name": "谷をまたぐ\n猿橋"
+    },
+    {
+     "k": "説 3",
+     "name": "長崎の\n眼鏡橋"
+    },
+    {
+     "k": "説 4",
+     "name": "岩国の\n大工の技"
+    }
+   ],
+   "hi": [
+    3
+   ],
+   "id": "s235",
+   "line": "第4の説は、岩国の人々がもともと持っていた技に理由を見る。",
+   "t0": 1059.878,
+   "t1": 1065.435,
+   "voice": 1060.078,
+   "vdur": 4.757
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_carp_japan1943_logs_timber_work",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "足元の技を組み合わせた"
+   },
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "id": "s236",
+   "line": "手本は外にあったのではなく、足元の技を組み合わせた末に生まれたというものだ。",
+   "t0": 1065.435,
+   "t1": 1071.456,
+   "voice": 1065.635,
+   "vdur": 5.621
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_kochi1945_city_from_castle",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "江戸時代の初め",
+    "title": "城造りの技が熟したころ"
+   },
+   "source": "映像：米国国立公文書館「Geography of the Japanese Empire」1945（パブリックドメイン）",
+   "id": "s237",
+   "line": "江戸時代の初めは、城造りの技が熟したころである。",
+   "t0": 1071.456,
+   "t1": 1076.181,
+   "voice": 1071.656,
+   "vdur": 3.925
+  },
+  {
+   "layout": "kintai",
+   "mode": "skills",
+   "kicker": "当時の技（模式図）",
+   "hi": 0,
+   "id": "s238",
+   "line": "石を高く積む技は、流れに負けない橋脚に生かされた。",
+   "t0": 1076.181,
+   "t1": 1080.688,
+   "voice": 1076.381,
+   "vdur": 4.107
+  },
+  {
+   "layout": "kintai",
+   "mode": "skills",
+   "kicker": "当時の技（模式図）",
+   "hi": 1,
+   "cont": true,
+   "id": "s239",
+   "line": "細い木を鉄の帯で束ねて太い柱にする技も、すでに知られていた。",
+   "t0": 1080.688,
+   "t1": 1085.973,
+   "voice": 1080.888,
+   "vdur": 4.885
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_miyajima1946_torii_pagoda",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "短い木を迫り出して軒を支える"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s240",
+   "line": "寺を建てる大工は、軒を支えるために短い木を少しずつ迫り出して組む。",
+   "t0": 1085.973,
+   "t1": 1091.434,
+   "voice": 1086.173,
+   "vdur": 4.928
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_carp_japan1943_workshop_boards_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "船大工",
+    "title": "まっすぐな板から丸みを"
+   },
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "id": "s241",
+   "line": "船大工は、まっすぐな板から丸みのある船を造り出す。",
+   "t0": 1091.434,
+   "t1": 1096.341,
+   "voice": 1091.634,
+   "vdur": 4.107
+  },
+  {
+   "layout": "kintai",
+   "mode": "skills",
+   "kicker": "当時の技（模式図）",
+   "join": true,
+   "id": "s242",
+   "line": "どれも、別々の仕事の中で磨かれてきた知恵である。",
+   "t0": 1096.341,
+   "t1": 1100.691,
+   "voice": 1096.541,
+   "vdur": 3.819
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_newengland1938_rain_river",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s243",
+   "line": "そこへ、流されない橋がほしいという切実な願いが重なった。",
+   "t0": 1100.691,
+   "t1": 1105.944,
+   "voice": 1100.891,
+   "vdur": 4.853
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "当時の技術を組み合わせ",
+    "試行錯誤の末に考え出した",
+    "（山口県・岩国市の報告書）"
+   ],
+   "bg": {
+    "clip": "clip_harbor_hiroshima1946_boats",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Hiroshima Way of Life」1946（パブリックドメイン）",
+   "id": "s244",
+   "line": "山口県と岩国市の報告書も、当時のさまざまな技術を組み合わせ、試行錯誤の末に考え出したと見るのが妥当だとしている。",
+   "t0": 1105.944,
+   "t1": 1115.272,
+   "voice": 1106.144,
+   "vdur": 8.928
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_mill_us1940_woodworking_mill_machines",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "作業小屋の夜"
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s245",
+   "line": "作業小屋の夜を思い浮かべてみよう。",
+   "t0": 1115.272,
+   "t1": 1118.621,
+   "voice": 1115.472,
+   "vdur": 2.549
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_mill_us1940_woodworking_mill_machines",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "say": "床には短いきぎれが散らばっている。",
+   "cont": true,
+   "id": "s246",
+   "line": "床には短い木切れが散らばっている。",
+   "t0": 1118.621,
+   "t1": 1121.928,
+   "voice": 1118.821,
+   "vdur": 2.507
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 3,
+   "start": 0.1,
+   "per": 0.5,
+   "lab": false,
+   "wedge": false,
+   "id": "s247",
+   "line": "年老いた大工が、木片を1つ重ねては前へずらす。",
+   "t0": 1121.928,
+   "t1": 1126.317,
+   "voice": 1122.128,
+   "vdur": 3.989
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "3つ目で崩れた。"
+   ],
+   "bg": {
+    "clip": "clip_harbor_hiroshima1946_boats",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Hiroshima Way of Life」1946（パブリックドメイン）",
+   "id": "s248",
+   "line": "3つ目で崩れた。",
+   "t0": 1126.317,
+   "t1": 1128.525,
+   "voice": 1126.517,
+   "vdur": 1.408
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 5,
+   "start": 0.1,
+   "per": 0.5,
+   "lab": false,
+   "id": "s249",
+   "line": "若い弟子が拾い、今度はくさびを挟んでみる。",
+   "t0": 1128.525,
+   "t1": 1132.866,
+   "voice": 1128.725,
+   "vdur": 3.541
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 5,
+   "start": 0.0,
+   "per": 0.02,
+   "lab": false,
+   "cont": true,
+   "id": "s250",
+   "line": "5つ目まで伸びたところで、誰も口をきかなくなった。",
+   "t0": 1132.866,
+   "t1": 1137.216,
+   "voice": 1133.066,
+   "vdur": 3.893
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_street_kyoto1959_shops",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "say": "あかりがゆれて、小さな弓の影が壁に映っている。",
+   "id": "s251",
+   "line": "灯がゆれて、小さな弓の影が壁に映っている。",
+   "t0": 1137.216,
+   "t1": 1141.435,
+   "voice": 1137.416,
+   "vdur": 3.819
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "だが、この説にも",
+    "弱点がある"
+   ],
+   "bg": {
+    "clip": "clip_bridge_tokyo1957_palace_moat_stone_arch",
+    "a": 0.34
+   },
+   "kicker": "説 4 · 岩国の大工の技",
+   "source": "映像：米国国立公文書館（米陸軍、パブリックドメイン）",
+   "id": "s252",
+   "line": "だが、この説にも弱点がある。",
+   "t0": 1141.435,
+   "t1": 1144.88,
+   "voice": 1141.635,
+   "vdur": 2.645
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "城造りの技も大工の技も",
+    "岩国だけのものではなかった"
+   ],
+   "bg": {
+    "clip": "clip_bridge_tokyo1957_palace_moat_stone_arch",
+    "a": 0.34
+   },
+   "kicker": "説 4 · 岩国の大工の技",
+   "source": "映像：米国国立公文書館（米陸軍、パブリックドメイン）",
+   "id": "s253",
+   "line": "城造りの技も大工の技も、岩国だけのものではなかった。",
+   "t0": 1144.88,
+   "t1": 1150.085,
+   "voice": 1145.08,
+   "vdur": 4.405
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_frame_japan1946_lath_shed",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "日本中に腕のいい職人"
+   },
+   "source": "映像：米国国立公文書館「Japan: Miscellaneous Targets, Sports and Industry」1946（パブリックドメイン）",
+   "say": "にほんじゅうに腕のいい職人がいて、流される橋に悩む町もあったはずだ。",
+   "id": "s254",
+   "line": "日本中に腕のいい職人がいて、流される橋に悩む町もあったはずだ。",
+   "t0": 1150.085,
+   "t1": 1155.605,
+   "voice": 1150.285,
+   "vdur": 5.12
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "この形の橋は",
+    "ほかの土地に広まらなかった"
+   ],
+   "bg": {
+    "clip": "clip_harbor_hiroshima1946_boats",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Hiroshima Way of Life」1946（パブリックドメイン）",
+   "id": "s255",
+   "line": "それなのに、この形の橋はほかの土地に広まらなかったのである。",
+   "t0": 1155.605,
+   "t1": 1160.81,
+   "voice": 1155.805,
+   "vdur": 4.405
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "なぜ岩国にしか",
+    "現れなかったのか"
+   ],
+   "bg": {
+    "clip": "clip_harbor_hiroshima1946_boats",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Hiroshima Way of Life」1946（パブリックドメイン）",
+   "id": "s256",
+   "line": "技がそろえば生まれるというのなら、なぜ岩国にしか現れなかったのか。",
+   "t0": 1160.81,
+   "t1": 1166.021,
+   "voice": 1161.01,
+   "vdur": 4.811
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_newengland1938_rain_river",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s257",
+   "line": "その問いが残ってしまう。",
+   "t0": 1166.021,
+   "t1": 1168.656,
+   "voice": 1166.221,
+   "vdur": 1.835
+  },
+  {
+   "layout": "chapter",
+   "num": "08",
+   "title": "決着はついていない",
+   "sub": "4つの説",
+   "bg": {
+    "clip": "clip_bridge_tokyo1957_palace_moat_stone_arch",
+    "a": 0.4
+   },
+   "source": "映像：米国国立公文書館（米陸軍、パブリックドメイン）",
+   "id": "s258",
+   "line": "決着はついていない",
+   "t0": 1168.656,
+   "t1": 1171.141,
+   "voice": 1168.856,
+   "vdur": 1.685
+  },
+  {
+   "layout": "theories",
+   "kicker": "木のアーチはどこから来たのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "湖に浮かぶ\n橋の絵"
+    },
+    {
+     "k": "説 2",
+     "name": "谷をまたぐ\n猿橋"
+    },
+    {
+     "k": "説 3",
+     "name": "長崎の\n眼鏡橋"
+    },
+    {
+     "k": "説 4",
+     "name": "岩国の\n大工の技"
+    }
+   ],
+   "id": "s259",
+   "line": "4つの説を並べてみると、どれにもうなずける根拠があり、どれも決め手を欠いている。",
+   "t0": 1171.141,
+   "t1": 1177.738,
+   "voice": 1171.341,
+   "vdur": 6.197
+  },
+  {
+   "layout": "theories",
+   "kicker": "木のアーチはどこから来たのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "湖に浮かぶ\n橋の絵"
+    },
+    {
+     "k": "説 2",
+     "name": "谷をまたぐ\n猿橋"
+    },
+    {
+     "k": "説 3",
+     "name": "長崎の\n眼鏡橋"
+    },
+    {
+     "k": "説 4",
+     "name": "岩国の\n大工の技"
+    }
+   ],
+   "hi": [
+    0
+   ],
+   "cont": true,
+   "id": "s260",
+   "line": "湖の絵が、川の中に島を造る考えをもたらしたのか。",
+   "t0": 1177.738,
+   "t1": 1182.986,
+   "voice": 1177.938,
+   "vdur": 4.448
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nikko1959_valley_cedar_torii",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "谷をまたぐサルハシが、木を迫り出す方法を教えたのだろうか。",
+   "id": "s261",
+   "line": "谷をまたぐ猿橋が、木を迫り出す方法を教えたのだろうか。",
+   "t0": 1182.986,
+   "t1": 1187.695,
+   "voice": 1183.186,
+   "vdur": 4.309
+  },
+  {
+   "layout": "theories",
+   "kicker": "木のアーチはどこから来たのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "湖に浮かぶ\n橋の絵"
+    },
+    {
+     "k": "説 2",
+     "name": "谷をまたぐ\n猿橋"
+    },
+    {
+     "k": "説 3",
+     "name": "長崎の\n眼鏡橋"
+    },
+    {
+     "k": "説 4",
+     "name": "岩国の\n大工の技"
+    }
+   ],
+   "hi": [
+    2
+   ],
+   "id": "s262",
+   "line": "長崎の石の弓が形を示したのか。",
+   "t0": 1187.695,
+   "t1": 1191.343,
+   "voice": 1187.895,
+   "vdur": 2.848
+  },
+  {
+   "layout": "theories",
+   "kicker": "木のアーチはどこから来たのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "湖に浮かぶ\n橋の絵"
+    },
+    {
+     "k": "説 2",
+     "name": "谷をまたぐ\n猿橋"
+    },
+    {
+     "k": "説 3",
+     "name": "長崎の\n眼鏡橋"
+    },
+    {
+     "k": "説 4",
+     "name": "岩国の\n大工の技"
+    }
+   ],
+   "hi": [
+    3
+   ],
+   "cont": true,
+   "id": "s263",
+   "line": "それとも、岩国の大工の手がすべてを組み上げたのか。",
+   "t0": 1191.343,
+   "t1": 1195.994,
+   "voice": 1191.543,
+   "vdur": 3.851
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_carp_japan1943_workshop_boards_floor",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "id": "s264",
+   "line": "どれか1つではないのかもしれない。",
+   "t0": 1195.994,
+   "t1": 1199.034,
+   "voice": 1196.194,
+   "vdur": 2.24
+  },
+  {
+   "layout": "theories",
+   "kicker": "木のアーチはどこから来たのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "湖に浮かぶ\n橋の絵"
+    },
+    {
+     "k": "説 2",
+     "name": "谷をまたぐ\n猿橋"
+    },
+    {
+     "k": "説 3",
+     "name": "長崎の\n眼鏡橋"
+    },
+    {
+     "k": "説 4",
+     "name": "岩国の\n大工の技"
+    }
+   ],
+   "hi": [
+    0,
+    1,
+    2
+   ],
+   "say": "湖の絵からは橋脚を、サルハシからは迫り出しを、眼鏡橋からは弓の形を。",
+   "id": "s265",
+   "line": "湖の絵からは橋脚を、猿橋からは迫り出しを、眼鏡橋からは弓の形を。",
+   "t0": 1199.034,
+   "t1": 1205.738,
+   "voice": 1199.234,
+   "vdur": 6.304
+  },
+  {
+   "layout": "timeline",
+   "kicker": "九郎右衛門がたどった年（伝えられる説）",
+   "axis": [
+    1660,
+    1676
+   ],
+   "step": 2,
+   "events": [
+    {
+     "y": 1664,
+     "label": "西湖の書物が届く",
+     "sub": "独立の縁で",
+     "side": -1,
+     "hi": true,
+     "dy": 0
+    },
+    {
+     "y": 1667,
+     "label": "九郎右衛門が猿橋を調べる",
+     "sub": "山梨",
+     "side": 1,
+     "hi": true,
+     "dy": 0
+    },
+    {
+     "y": 1672,
+     "label": "九郎右衛門が長崎へ",
+     "sub": "",
+     "side": -1,
+     "hi": true,
+     "dy": 0
+    },
+    {
+     "y": 1673,
+     "label": "錦帯橋が完成",
+     "sub": "",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "id": "s266",
+   "line": "九郎右衛門が各地を歩いた年を順にたどると、1つずつ部品を集めていったようにも見えてくる。",
+   "t0": 1205.738,
+   "t1": 1212.31,
+   "voice": 1205.938,
+   "vdur": 6.112
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_saw_us1940_handsaw_bench",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "木と鉄で結び合わせる大工"
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s267",
+   "line": "そして最後に、それを木と鉄で結び合わせる大工がいた。",
+   "t0": 1212.31,
+   "t1": 1217.121,
+   "voice": 1212.51,
+   "vdur": 4.011
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_yura1946_log_trestle",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s268",
+   "line": "最初の橋が流されても、すぐに架け直せるだけの人と技が、この町にはそろっていたのである。",
+   "t0": 1217.121,
+   "t1": 1223.996,
+   "voice": 1217.321,
+   "vdur": 6.475
+  },
+  {
+   "layout": "photo",
+   "img": "ia_arch_pressure_lines",
+   "at": [
+    840.5,
+    498.5,
+    0
+   ],
+   "span": [
+    1647,
+    1416
+   ],
+   "stamp": "参考",
+   "text": {
+    "kicker": "ヨーロッパ",
+    "title": "1700年代の終わりごろ"
+   },
+   "source": "画像：Jerome Sondericker『Graphic Statics』1903年・Internet Archive（パブリックドメイン）",
+   "id": "s269",
+   "line": "ヨーロッパで低くなだらかな石のアーチ橋が造られるようになるのは、1700年代の終わりごろだとされる。",
+   "t0": 1223.996,
+   "t1": 1231.041,
+   "voice": 1224.196,
+   "vdur": 6.645
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "岩国の木のアーチは",
+    "100年ほど早い"
+   ],
+   "bg": {
+    "clip": "clip_drawknife_us1941_shaving_horse_froe",
+    "a": 0.34
+   },
+   "source": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）",
+   "id": "s270",
+   "line": "岩国の木のアーチは、それよりも100年ほど早い。",
+   "t0": 1231.041,
+   "t1": 1235.457,
+   "voice": 1231.241,
+   "vdur": 3.616
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_forest_us1946_mountain_conifers",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "川霧の向こうに"
+   },
+   "source": "映像：Vocational Guidance Films（1946年、パブリックドメイン）",
+   "id": "s271",
+   "line": "だが、その誇らしい一歩がどう踏み出されたのかは、川霧の向こうに隠れている。",
+   "t0": 1235.457,
+   "t1": 1241.692,
+   "voice": 1235.657,
+   "vdur": 5.835
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "諸説あり、",
+    "まだ解明されていない。"
+   ],
+   "bg": {
+    "clip": "clip_drawknife_us1941_shaving_horse_froe",
+    "a": 0.34
+   },
+   "source": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）",
+   "id": "s272",
+   "line": "諸説あり、まだ解明されていない。",
+   "t0": 1241.692,
+   "t1": 1245.287,
+   "voice": 1241.892,
+   "vdur": 2.795
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "これが今、誠実に言えることの全てである。"
+   ],
+   "bg": {
+    "clip": "clip_frame_japan1946_lath_shed",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Japan: Miscellaneous Targets, Sports and Industry」1946（パブリックドメイン）",
+   "id": "s273",
+   "line": "これが今、誠実に言えることの全てである。",
+   "t0": 1245.287,
+   "t1": 1249.34,
+   "voice": 1245.487,
+   "vdur": 3.253
+  },
+  {
+   "layout": "chapter",
+   "num": "09",
+   "title": "市民が選んだ木の橋",
+   "sub": "1950年・1953年・平成",
+   "bg": {
+    "clip": "clip_plane_us1940_bench_hand_plane",
+    "a": 0.4
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s274",
+   "line": "市民が選んだ木の橋",
+   "t0": 1249.34,
+   "t1": 1251.964,
+   "voice": 1249.54,
+   "vdur": 1.824
+  },
+  {
+   "layout": "timeline",
+   "kicker": "錦帯橋の歩み",
+   "axis": [
+    1650,
+    2070
+   ],
+   "step": 50,
+   "events": [
+    {
+     "y": 1673,
+     "label": "創建",
+     "sub": "江戸時代",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1950,
+     "label": "キジア台風で流失",
+     "sub": "276年目",
+     "side": 1,
+     "hi": true,
+     "dy": 0
+    },
+    {
+     "y": 1953,
+     "label": "木の橋で再建",
+     "sub": "",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 2001,
+     "label": "平成の架け替え",
+     "sub": "3年がかり",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 2050,
+     "label": "次の架け替え（見込み）",
+     "sub": "2050年代の初め",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "id": "s275",
+   "line": "1950年の9月、錦帯橋に最大の試練が訪れた。",
+   "t0": 1251.964,
+   "t1": 1257.292,
+   "voice": 1252.164,
+   "vdur": 4.928
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_newengland1938_rain_river",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "キジア台風",
+    "title": "錦川が激しく増水"
+   },
+   "source": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）",
+   "id": "s276",
+   "line": "キジア台風と呼ばれる大きな台風が、錦川を激しく増水させたのである。",
+   "t0": 1257.292,
+   "t1": 1263.1,
+   "voice": 1257.492,
+   "vdur": 5.408
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_stfrancis1928_wrecked_bridge",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "石の橋脚が崩れ、橋は濁流に"
+   },
+   "source": "映像：「Destruction of a Dam」（1928年頃、パブリックドメイン）",
+   "id": "s277",
+   "line": "276年耐えてきた石の橋脚が崩れ、橋は濁流にのまれていった。",
+   "t0": 1263.1,
+   "t1": 1269.004,
+   "voice": 1263.3,
+   "vdur": 5.504
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_ohio1937_aftermath_debris_clearing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "山が荒れ、川の砂利が採られた"
+   },
+   "source": "映像：米国公共事業促進局（1937年、パブリックドメイン）",
+   "id": "s278",
+   "line": "戦争の時代に山が荒れ、川の砂利も大量に採られていた。",
+   "t0": 1269.004,
+   "t1": 1274.135,
+   "voice": 1269.204,
+   "vdur": 4.331
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_yura1946_washed_out_remains",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s279",
+   "line": "それが橋の足元を弱らせたのではないかと、岩国市は説明している。",
+   "t0": 1274.135,
+   "t1": 1279.516,
+   "voice": 1274.335,
+   "vdur": 4.981
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_rebuild_japan_postwar_rubble_clearing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "町で議論が起きた"
+   },
+   "source": "映像：米国国立公文書館「Japan: Our Far East Partner」（米陸軍、パブリックドメイン）",
+   "id": "s280",
+   "line": "町では議論が起きた。",
+   "t0": 1279.516,
+   "t1": 1282.001,
+   "voice": 1279.716,
+   "vdur": 1.685
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_yura1946_cart_truck_crossing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "車の時代"
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s281",
+   "line": "これからは車の時代である。",
+   "t0": 1282.001,
+   "t1": 1284.732,
+   "voice": 1282.201,
+   "vdur": 1.931
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_ohio1937_aerial_submerged_town",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "コンクリートの橋に"
+   },
+   "source": "映像：米国公共事業促進局（1937年、パブリックドメイン）",
+   "id": "s282",
+   "line": "コンクリートの橋に変えたほうがいいという声も上がったという。",
+   "t0": 1284.732,
+   "t1": 1289.244,
+   "voice": 1284.932,
+   "vdur": 3.712
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "もっともな意見だった。"
+   ],
+   "bg": {
+    "clip": "clip_garden_kyoto1946_pond_walk",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s283",
+   "line": "もっともな意見だった。",
+   "t0": 1289.244,
+   "t1": 1291.708,
+   "voice": 1289.444,
+   "vdur": 1.664
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "木の橋を取り戻したい"
+   ],
+   "bg": {
+    "clip": "clip_garden_kyoto1946_pond_walk",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s284",
+   "line": "それでも、木の橋を取り戻したいと願う市民の思いは強かった。",
+   "t0": 1291.708,
+   "t1": 1296.684,
+   "voice": 1291.908,
+   "vdur": 4.576
+  },
+  {
+   "layout": "timeline",
+   "kicker": "錦帯橋の歩み",
+   "axis": [
+    1650,
+    2070
+   ],
+   "step": 50,
+   "events": [
+    {
+     "y": 1673,
+     "label": "創建",
+     "sub": "江戸時代",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1950,
+     "label": "キジア台風で流失",
+     "sub": "276年目",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1953,
+     "label": "木の橋で再建",
+     "sub": "",
+     "side": -1,
+     "hi": true,
+     "dy": 0
+    },
+    {
+     "y": 2001,
+     "label": "平成の架け替え",
+     "sub": "3年がかり",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 2050,
+     "label": "次の架け替え（見込み）",
+     "sub": "2050年代の初め",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "id": "s285",
+   "line": "1953年、錦帯橋は再び木の姿でよみがえる。",
+   "t0": 1296.684,
+   "t1": 1301.927,
+   "voice": 1296.884,
+   "vdur": 4.843
+  },
+  {
+   "layout": "kintai",
+   "mode": "pier53",
+   "kicker": "再建された橋脚（模式図）",
+   "id": "s286",
+   "line": "橋脚の内側はコンクリートで固められ、外には石が張られた。",
+   "t0": 1301.927,
+   "t1": 1306.944,
+   "voice": 1302.127,
+   "vdur": 4.587
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "守るために変えるところと",
+    "決して変えないところ"
+   ],
+   "bg": {
+    "clip": "clip_torii_nikko1959_chuzenji",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s287",
+   "line": "守るために変えるところと、決して変えないところ。",
+   "t0": 1306.944,
+   "t1": 1311.136,
+   "voice": 1307.144,
+   "vdur": 3.392
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_log_us1941_log_wall_notching",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）",
+   "id": "s288",
+   "line": "その線を、当時の人々は懸命に探したのだろう。",
+   "t0": 1311.136,
+   "t1": 1315.686,
+   "voice": 1311.336,
+   "vdur": 3.883
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_garden_kyoto1959_stepping_stones_pond",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "木の段を踏む音"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s289",
+   "line": "渡り初めの日、木の段を踏む音を聞いて、ようやく町が戻ってきたと感じた人もいたかもしれない。",
+   "t0": 1315.686,
+   "t1": 1322.795,
+   "voice": 1315.886,
+   "vdur": 6.709
+  },
+  {
+   "layout": "timeline",
+   "kicker": "錦帯橋の歩み",
+   "axis": [
+    1650,
+    2070
+   ],
+   "step": 50,
+   "events": [
+    {
+     "y": 1673,
+     "label": "創建",
+     "sub": "江戸時代",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1950,
+     "label": "キジア台風で流失",
+     "sub": "276年目",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1953,
+     "label": "木の橋で再建",
+     "sub": "",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 2001,
+     "label": "平成の架け替え",
+     "sub": "3年がかり",
+     "side": 1,
+     "hi": true,
+     "dy": 0
+    },
+    {
+     "y": 2050,
+     "label": "次の架け替え（見込み）",
+     "sub": "2050年代の初め",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "id": "s290",
+   "line": "それからおよそ50年後、平成の架け替えが行われた。",
+   "t0": 1322.795,
+   "t1": 1327.589,
+   "voice": 1322.995,
+   "vdur": 4.16
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_frame_us1940_house_framing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "kicker": "2001年から",
+    "title": "3年がかりの工事"
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s291",
+   "line": "2001年から3年がかりの工事である。",
+   "t0": 1327.589,
+   "t1": 1331.333,
+   "voice": 1327.789,
+   "vdur": 2.944
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_frame_us1940_house_framing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "cont": true,
+   "id": "s292",
+   "line": "前の工事を知る大工の多くは、すでに現場を離れていた。",
+   "t0": 1331.333,
+   "t1": 1335.957,
+   "voice": 1331.533,
+   "vdur": 4.224
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_carpenters1955_raising_frame",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "昭和の再建に加わった職人"
+   },
+   "source": "映像：米国国立公文書館「Impressions of Japan」1955（パブリックドメイン）",
+   "id": "s293",
+   "line": "だから、若いころに昭和の再建に加わった職人が心の支えになったという。",
+   "t0": 1335.957,
+   "t1": 1341.914,
+   "voice": 1336.157,
+   "vdur": 5.557
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_carpenters1955_raising_frame",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館「Impressions of Japan」1955（パブリックドメイン）",
+   "cont": true,
+   "id": "s294",
+   "line": "集められた地元の大工の年代は幅広い。",
+   "t0": 1341.914,
+   "t1": 1345.647,
+   "voice": 1342.114,
+   "vdur": 2.933
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_plane_us1940_bench_hand_plane",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "手から手へ技を渡す"
+   },
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s295",
+   "line": "経験のある者から修業中の者へ、手から手へ技を渡すためだった。",
+   "t0": 1345.647,
+   "t1": 1351.199,
+   "voice": 1345.847,
+   "vdur": 5.152
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_hiroshima1946_hillside_logs_clearing",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "木を観る"
+   },
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s296",
+   "line": "木を観る、という言葉がある。",
+   "t0": 1351.199,
+   "t1": 1354.346,
+   "voice": 1351.399,
+   "vdur": 2.347
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_hiroshima1946_hillside_logs_clearing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s297",
+   "line": "1本ずつ違う木の癖を見抜き、どこに使うかを決める力だ。",
+   "t0": 1354.346,
+   "t1": 1359.429,
+   "voice": 1354.546,
+   "vdur": 4.48
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_drawknife_us1941_shaving_horse_froe",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）",
+   "id": "s298",
+   "line": "図面には書けないから、並んで木に触れながら覚えるしかない。",
+   "t0": 1359.429,
+   "t1": 1364.346,
+   "voice": 1359.629,
+   "vdur": 4.117
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_iron_hopewell_furnace_molten_pour",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "鍛冶の職人も少なくなった"
+   },
+   "source": "映像：米国国立公園局「Hopewell Furnace; A Place of Opportunity」（パブリックドメイン）",
+   "say": "釘やカスガイを打つ鍛冶の職人も、今では少なくなっている。",
+   "id": "s299",
+   "line": "釘やかすがいを打つ鍛冶の職人も、今では少なくなっている。",
+   "t0": 1364.346,
+   "t1": 1369.349,
+   "voice": 1364.546,
+   "vdur": 4.203
+  },
+  {
+   "layout": "timeline",
+   "kicker": "錦帯橋の歩み",
+   "axis": [
+    1650,
+    2070
+   ],
+   "step": 50,
+   "events": [
+    {
+     "y": 1673,
+     "label": "創建",
+     "sub": "江戸時代",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1950,
+     "label": "キジア台風で流失",
+     "sub": "276年目",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 1953,
+     "label": "木の橋で再建",
+     "sub": "",
+     "side": -1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 2001,
+     "label": "平成の架け替え",
+     "sub": "3年がかり",
+     "side": 1,
+     "hi": false,
+     "dy": 0
+    },
+    {
+     "y": 2050,
+     "label": "次の架け替え（見込み）",
+     "sub": "2050年代の初め",
+     "side": -1,
+     "hi": true,
+     "dy": 0
+    }
+   ],
+   "fmt": "year",
+   "id": "s300",
+   "line": "岩国市の計画では、次の大きな架け替えは2050年代の初めごろと見込まれている。",
+   "t0": 1369.349,
+   "t1": 1375.669,
+   "voice": 1369.549,
+   "vdur": 5.92
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_forest_us1946_mountain_conifers",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "ヒノキやケヤキを植える"
+   },
+   "source": "映像：Vocational Guidance Films（1946年、パブリックドメイン）",
+   "id": "s301",
+   "line": "そのときのために、ヒノキやケヤキも植えられてきた。",
+   "t0": 1375.669,
+   "t1": 1379.85,
+   "voice": 1375.869,
+   "vdur": 3.381
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_forest_us1946_mountain_conifers",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "木が育つのを待つ時間まで"
+   },
+   "source": "映像：Vocational Guidance Films（1946年、パブリックドメイン）",
+   "cont": true,
+   "id": "s302",
+   "line": "木が育つのを待つ時間まで、橋造りのうちに入っているのである。",
+   "t0": 1379.85,
+   "t1": 1384.867,
+   "voice": 1380.05,
+   "vdur": 4.341
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 11,
+   "both": true,
+   "start": 0.05,
+   "per": 0.15,
+   "key": true,
+   "lab": false,
+   "id": "s303",
+   "line": "少しずつ木を迫り出し、くさびを挟み、鉄の帯で束ねる。",
+   "t0": 1384.867,
+   "t1": 1389.843,
+   "voice": 1385.067,
+   "vdur": 4.576
+  },
+  {
+   "layout": "photo",
+   "img": "ndl_kintai_tomie_1852",
+   "at": [
+    1280.0,
+    720.0,
+    0
+   ],
+   "span": [
+    2508,
+    2157
+   ],
+   "text": {
+    "title": "骨格は江戸の図面と変わらない"
+   },
+   "source": "画像：香蝶楼国貞,一寿斎国貞・国立国会図書館デジタルコレクション（パブリックドメイン）",
+   "id": "s304",
+   "line": "その骨格は、残された江戸の図面と変わっていない。",
+   "t0": 1389.843,
+   "t1": 1394.355,
+   "voice": 1390.043,
+   "vdur": 3.712
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_garden_kyoto1959_wisteria_pond_visitors",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s305",
+   "line": "私たちは、橋の上に立つとつい遠くの景色を眺める。",
+   "t0": 1394.355,
+   "t1": 1399.134,
+   "voice": 1394.555,
+   "vdur": 3.979
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_garden_kyoto1959_wisteria_pond_visitors",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s306",
+   "line": "けれども錦帯橋では、足元にも耳を澄ませてみたい。",
+   "t0": 1399.134,
+   "t1": 1404.062,
+   "voice": 1399.334,
+   "vdur": 4.128
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_procession_kyoto1946_bridge",
+   "start": 0,
+   "stamp": "参考映像",
+   "text": {
+    "title": "こつこつと乾いた音"
+   },
+   "source": "映像：米国国立公文書館「Japanese Religious Customs」1946（パブリックドメイン）",
+   "id": "s307",
+   "line": "木の段を踏むと、こつこつと乾いた音が返ってくる。",
+   "t0": 1404.062,
+   "t1": 1408.545,
+   "voice": 1404.262,
+   "vdur": 3.733
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nikko1959_valley_cedar_torii",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "上りでは空が近づき、頂を越えると川とまちがひらける。",
+   "id": "s308",
+   "line": "上りでは空が近づき、頂を越えると川と町が開ける。",
+   "t0": 1408.545,
+   "t1": 1413.329,
+   "voice": 1408.745,
+   "vdur": 4.384
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_tourists_nikko1959_school_group_families",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s309",
+   "line": "修学旅行や家族の旅で、この橋を渡ったというかたもいるだろう。",
+   "t0": 1413.329,
+   "t1": 1418.679,
+   "voice": 1413.529,
+   "vdur": 4.683
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 11,
+   "both": true,
+   "start": 0.05,
+   "per": 0.02,
+   "key": true,
+   "keyAt": 0.2,
+   "lab": false,
+   "id": "s310",
+   "line": "あのとき踏んだ板の下で、11段に重なった木が静かに押し合っていたのである。",
+   "t0": 1418.679,
+   "t1": 1424.348,
+   "voice": 1418.879,
+   "vdur": 5.269
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_kyoto1946_pedestrians_railing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s311",
+   "line": "橋の仕事は、人を向こう岸へ渡すことだ。",
+   "t0": 1424.348,
+   "t1": 1428.551,
+   "voice": 1424.548,
+   "vdur": 3.403
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_kyoto1946_pedestrians_railing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "cont": true,
+   "id": "s312",
+   "line": "渡り終えれば、誰も橋の裏側を振り返らない。",
+   "t0": 1428.551,
+   "t1": 1433.063,
+   "voice": 1428.751,
+   "vdur": 3.712
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nikko1959_valley_cedar_torii",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s313",
+   "line": "それでいいのかもしれない。",
+   "t0": 1433.063,
+   "t1": 1435.634,
+   "voice": 1433.263,
+   "vdur": 1.771
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nikko1959_valley_cedar_torii",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "cont": true,
+   "id": "s314",
+   "line": "すごいと声高に言う必要はないのだろう。",
+   "t0": 1435.634,
+   "t1": 1439.314,
+   "voice": 1435.834,
+   "vdur": 2.88
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_festival_japan1920_street_crowd",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館 フォード映画コレクション（1920年、パブリックドメイン）",
+   "id": "s315",
+   "line": "昨日と同じように今日も渡れることが、橋を造った人々の何よりの答えなのだから。",
+   "t0": 1439.314,
+   "t1": 1445.41,
+   "voice": 1439.514,
+   "vdur": 5.696
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_flood_ohio1937_river_overflow_fields",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国公共事業促進局（1937年、パブリックドメイン）",
+   "id": "s316",
+   "line": "流されても、架け直す。",
+   "t0": 1445.41,
+   "t1": 1448.407,
+   "voice": 1445.61,
+   "vdur": 2.197
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_frame_us1940_house_framing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）",
+   "id": "s317",
+   "line": "傷む前に、組み替える。",
+   "t0": 1448.407,
+   "t1": 1451.33,
+   "voice": 1448.607,
+   "vdur": 2.123
+  },
+  {
+   "layout": "kintai",
+   "mode": "stack",
+   "kicker": "迫り出し（模式図）",
+   "n": 11,
+   "both": true,
+   "start": 0.05,
+   "per": 0.2,
+   "key": true,
+   "lab": false,
+   "id": "s318",
+   "line": "1本では川を渡れない短い木が、少しずつ前の木に身を預けて、向こう岸へ届いていく。",
+   "t0": 1451.33,
+   "t1": 1458.322,
+   "voice": 1451.53,
+   "vdur": 6.592
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_carp_japan1943_logs_timber_work",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）",
+   "id": "s319",
+   "line": "どこか、技を受け継ぐ人の姿にも似ている。",
+   "t0": 1458.322,
+   "t1": 1462.461,
+   "voice": 1458.522,
+   "vdur": 3.339
+  },
+  {
+   "layout": "theories",
+   "kicker": "木のアーチはどこから来たのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "湖に浮かぶ\n橋の絵"
+    },
+    {
+     "k": "説 2",
+     "name": "谷をまたぐ\n猿橋"
+    },
+    {
+     "k": "説 3",
+     "name": "長崎の\n眼鏡橋"
+    },
+    {
+     "k": "説 4",
+     "name": "岩国の\n大工の技"
+    }
+   ],
+   "id": "s320",
+   "line": "さて、あなたはどの説が真実に近いと思うだろうか。",
+   "t0": 1462.461,
+   "t1": 1467.357,
+   "voice": 1462.661,
+   "vdur": 4.096
+  },
+  {
+   "layout": "theories",
+   "kicker": "木のアーチはどこから来たのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "湖に浮かぶ\n橋の絵"
+    },
+    {
+     "k": "説 2",
+     "name": "谷をまたぐ\n猿橋"
+    },
+    {
+     "k": "説 3",
+     "name": "長崎の\n眼鏡橋"
+    },
+    {
+     "k": "説 4",
+     "name": "岩国の\n大工の技"
+    }
+   ],
+   "hi": [
+    0
+   ],
+   "cont": true,
+   "id": "s321",
+   "line": "湖の橋の絵がきっかけだったのか。",
+   "t0": 1467.357,
+   "t1": 1470.728,
+   "voice": 1467.557,
+   "vdur": 2.571
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_hozu1900_boat_rapids",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "say": "サルハシの迫り出す木が手本になったのだろうか。",
+   "id": "s322",
+   "line": "猿橋の迫り出す木が手本になったのだろうか。",
+   "t0": 1470.728,
+   "t1": 1474.536,
+   "voice": 1470.928,
+   "vdur": 3.008
+  },
+  {
+   "layout": "theories",
+   "kicker": "木のアーチはどこから来たのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "湖に浮かぶ\n橋の絵"
+    },
+    {
+     "k": "説 2",
+     "name": "谷をまたぐ\n猿橋"
+    },
+    {
+     "k": "説 3",
+     "name": "長崎の\n眼鏡橋"
+    },
+    {
+     "k": "説 4",
+     "name": "岩国の\n大工の技"
+    }
+   ],
+   "hi": [
+    2
+   ],
+   "id": "s323",
+   "line": "長崎の石の弓が形を教えたのか。",
+   "t0": 1474.536,
+   "t1": 1478.205,
+   "voice": 1474.736,
+   "vdur": 2.869
+  },
+  {
+   "layout": "theories",
+   "kicker": "木のアーチはどこから来たのか",
+   "items": [
+    {
+     "k": "説 1",
+     "name": "湖に浮かぶ\n橋の絵"
+    },
+    {
+     "k": "説 2",
+     "name": "谷をまたぐ\n猿橋"
+    },
+    {
+     "k": "説 3",
+     "name": "長崎の\n眼鏡橋"
+    },
+    {
+     "k": "説 4",
+     "name": "岩国の\n大工の技"
+    }
+   ],
+   "hi": [
+    3
+   ],
+   "cont": true,
+   "id": "s324",
+   "line": "それとも、岩国の大工が自らの技で組み上げたのか。",
+   "t0": 1478.205,
+   "t1": 1483.069,
+   "voice": 1478.405,
+   "vdur": 4.064
+  },
+  {
+   "layout": "comment",
+   "text": "あなたのお考えをお聞かせください",
+   "sub": "よろしければコメント欄で",
+   "bg": {
+    "clip": "clip_bridge_kyoto1946_willow_brook_footbridge",
+    "a": 0.3
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s325",
+   "line": "よろしければコメント欄で、あなたのお考えをお聞かせください。",
+   "t0": 1483.069,
+   "t1": 1488.168,
+   "voice": 1483.269,
+   "vdur": 4.299
+  },
+  {
+   "layout": "comment",
+   "text": "錦帯橋を渡った思い出や",
+   "sub": "大工の仕事のお話も",
+   "bg": {
+    "clip": "clip_bridge_kyoto1946_willow_brook_footbridge",
+    "a": 0.3
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s326",
+   "line": "錦帯橋を渡った思い出や、大工の仕事に携わってこられたかたのお話も、楽しみにお待ちしています。",
+   "t0": 1488.168,
+   "t1": 1496.077,
+   "voice": 1488.368,
+   "vdur": 7.509
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_nikko1959_valley_cedar_torii",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（パブリックドメイン）",
+   "id": "s327",
+   "line": "いつか木の橋を渡ることがあれば、少しだけ足を止めて、橋の裏側ものぞいてみてください。",
+   "t0": 1496.077,
+   "t1": 1502.749,
+   "voice": 1496.277,
+   "vdur": 6.272
+  },
+  {
+   "layout": "clip",
+   "clip": "clip_bridge_kyoto1946_pedestrians_railing",
+   "start": 0,
+   "stamp": "参考映像",
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s328",
+   "line": "見えないところで支え合う木の姿に、出会えるかもしれません。",
+   "t0": 1502.749,
+   "t1": 1507.833,
+   "voice": 1502.949,
+   "vdur": 4.448
+  },
+  {
+   "layout": "comment",
+   "text": "高評価とチャンネル登録を",
+   "sub": "していただけると、次の物語をつむぐ力になります",
+   "bg": {
+    "clip": "clip_bridge_kyoto1946_willow_brook_footbridge",
+    "a": 0.3
+   },
+   "source": "映像：米国国立公文書館（米陸軍航空軍、パブリックドメイン）",
+   "id": "s329",
+   "line": "この動画が少しでも面白かったなら、高評価とチャンネル登録をしていただけると、次の物語をつむぐ力になります。",
+   "t0": 1507.833,
+   "t1": 1516.233,
+   "voice": 1508.033,
+   "vdur": 8.0
+  },
+  {
+   "layout": "card",
+   "lines": [
+    "それではまた、",
+    "次の謎でお会いしましょう。"
+   ],
+   "bg": {
+    "clip": "clip_torii_nikko1959_chuzenji",
+    "a": 0.34
+   },
+   "source": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）",
+   "id": "s330",
+   "line": "それではまた、次の謎でお会いしましょう。",
+   "t0": 1516.233,
+   "t1": 1520.28,
+   "voice": 1516.433,
+   "vdur": 2.997
+  }
+ ],
+ "end": {
+  "t0": 1520.28,
+  "t1": 1527.28
+ },
+ "subs": [
+  [
+   0.3,
+   4.921,
+   "木の橋なのに、なぜ下に柱が1本もないのだろうか。"
+  ],
+  [
+   5.121,
+   10.79,
+   "山口県岩国市を流れる錦川に、5つの橋が連なって架かっている。"
+  ],
+  [
+   10.79,
+   12.798,
+   "錦帯橋である。"
+  ],
+  [
+   12.998,
+   17.811,
+   "真ん中の3つは、虹のように大きく反り上がった木のアーチだ。"
+  ],
+  [
+   18.011,
+   22.931,
+   "石の橋脚から次の橋脚まで、およそ35メートル。"
+  ],
+  [
+   23.028,
+   27.457,
+   "その間には、支えになる柱がどこにも見当たらない。"
+  ],
+  [
+   27.657,
+   30.593,
+   "木は、まっすぐ伸びるものだ。"
+  ],
+  [
+   30.793,
+   33.068,
+   "長さにも限りがある。"
+  ],
+  [
+   33.268,
+   38.415,
+   "まして35メートルもの丸太など、そう簡単に手に入るものではない。"
+  ],
+  [
+   38.415,
+   44.084,
+   "ふつうなら川の中に何本も杭を打ち、その上に短い木を渡していく。"
+  ],
+  [
+   44.084,
+   47.948,
+   "長いあいだ、木の橋とはそういうものだった。"
+  ],
+  [
+   48.148,
+   51.585,
+   "石のアーチなら、世界の各地にある。"
+  ],
+  [
+   51.785,
+   56.932,
+   "古代ローマの人々は石を積み、谷をまたぐ水の道を築いた。"
+  ],
+  [
+   56.932,
+   61.204,
+   "日本でも、長崎に石の眼鏡橋が架けられている。"
+  ],
+  [
+   61.204,
+   65.954,
+   "ところが岩国の大工は、同じ弓の形を木で組み上げた。"
+  ],
+  [
+   65.954,
+   70.504,
+   "1673年、江戸時代の初めのことである。"
+  ],
+  [
+   70.504,
+   74.826,
+   "しかもこの橋は、一度流されたあとに架け直されてから、"
+  ],
+  [
+   74.826,
+   78.552,
+   "276年ものあいだ洪水に流されなかった。"
+  ],
+  [
+   78.552,
+   82.587,
+   "暴れ川と呼ばれた錦川の上で、である。"
+  ],
+  [
+   82.787,
+   87.87,
+   "では、いったい誰が何を見て、この形を思いついたのか。"
+  ],
+  [
+   87.87,
+   93.217,
+   "実は、木のアーチをどう考え出したのかを伝える記録は残っていない。"
+  ],
+  [
+   93.417,
+   98.009,
+   "今回は、岩国の川に架かる木の橋の謎に迫っていく。"
+  ],
+  [
+   98.009,
+   100.369,
+   "少し長い話になる。"
+  ],
+  [
+   100.569,
+   104.07,
+   "腰を据えてお聞きいただけると嬉しいです。"
+  ],
+  [
+   104.27,
+   108.614,
+   "気に入っていただけたら、チャンネル登録をお願いします。"
+  ],
+  [
+   108.814,
+   110.726,
+   "流される橋"
+  ],
+  [
+   110.926,
+   115.07,
+   "まず、この橋がなぜ必要だったのかを見ておきたい。"
+  ],
+  [
+   115.07,
+   119.499,
+   "岩国の町は、錦川によって2つに分かれていた。"
+  ],
+  [
+   119.699,
+   124.011,
+   "山の側には領主の館と上級の武士の屋敷がある。"
+  ],
+  [
+   124.211,
+   129.176,
+   "川を挟んだ向かい側には、ほかの武士や町の人々が暮らしていた。"
+  ],
+  [
+   129.176,
+   134.483,
+   "お城へ通うにも、用事を届けるにも、川を渡らなければならない。"
+  ],
+  [
+   134.483,
+   138.539,
+   "橋は、町を1つにつなぐ背骨だったのである。"
+  ],
+  [
+   138.739,
+   141.952,
+   "ところが、この川が手ごわかった。"
+  ],
+  [
+   142.152,
+   144.96,
+   "川幅はおよそ200メートル。"
+  ],
+  [
+   145.16,
+   149.312,
+   "山に大雨が降れば、水は一気にふくれ上がる。"
+  ],
+  [
+   149.512,
+   155.555,
+   "岩国市の記録によれば、1639年にはすでに橋があったことがわかる。"
+  ],
+  [
+   155.555,
+   158.811,
+   "だが、ほどなく流されてしまった。"
+  ],
+  [
+   159.011,
+   165.086,
+   "1657年に架けた橋も、わずか2年後の洪水で姿を消している。"
+  ],
+  [
+   165.086,
+   169.43,
+   "橋が流されるたびに、人々は渡し舟に頼った。"
+  ],
+  [
+   169.63,
+   173.291,
+   "2艘の舟だけで人々を運んでいた時期がある。"
+  ],
+  [
+   173.491,
+   176.811,
+   "水が増えれば、その舟も出せない。"
+  ],
+  [
+   177.011,
+   179.564,
+   "向こう岸の家の明かりは見えているのに、"
+  ],
+  [
+   179.564,
+   182.382,
+   "帰ることができない夜もあっただろう。"
+  ],
+  [
+   182.382,
+   187.689,
+   "流された大きな理由は、川の中に立てた柱にあったと考えられる。"
+  ],
+  [
+   187.689,
+   191.905,
+   "柱が多ければ、流れてきた木や枝がひっかかる。"
+  ],
+  [
+   192.105,
+   196.899,
+   "そこに水の力がかかり、やがて橋ごと持っていかれてしまう。"
+  ],
+  [
+   196.899,
+   200.166,
+   "どうすれば流されない橋を造れるのか。"
+  ],
+  [
+   200.366,
+   206.078,
+   "3代目の領主、吉川広嘉は長く頭を悩ませたと伝えられている。"
+  ],
+  [
+   206.078,
+   209.931,
+   "それなら、川の中の柱を減らせばいい。"
+  ],
+  [
+   210.131,
+   212.013,
+   "だが柱を減らせば、橋の木は"
+  ],
+  [
+   212.013,
+   215.798,
+   "そのぶん長い距離を渡らなければならなくなる。"
+  ],
+  [
+   215.998,
+   218.443,
+   "柱を立てれば流される。"
+  ],
+  [
+   218.643,
+   221.088,
+   "柱をなくせば届かない。"
+  ],
+  [
+   221.288,
+   225.963,
+   "岩国の人々は、この2つの間で長く苦しんでいた。"
+  ],
+  [
+   226.038,
+   228.985,
+   "1673年の秋"
+  ],
+  [
+   229.185,
+   233.758,
+   "答えが形になったのは、1673年である。"
+  ],
+  [
+   233.758,
+   239.353,
+   "この年の6月に橋脚の工事が始まり、10月には橋が完成した。"
+  ],
+  [
+   239.353,
+   242.257,
+   "わずか3か月あまりのことだった。"
+  ],
+  [
+   242.457,
+   246.993,
+   "広い川の中に、石を積んだ4つの橋脚が立つ。"
+  ],
+  [
+   247.193,
+   253.022,
+   "上から見ると舟のように先がとがり、流れを左右に受け流す形をしていた。"
+  ],
+  [
+   253.022,
+   257.131,
+   "その間に、3つの木のアーチが架かったのである。"
+  ],
+  [
+   257.331,
+   262.347,
+   "両側の岸に近い2つは、柱で支える反り橋になっている。"
+  ],
+  [
+   262.347,
+   265.112,
+   "どれほどの喜びだったことだろう。"
+  ],
+  [
+   265.312,
+   269.133,
+   "だが、その喜びは長く続かなかった。"
+  ],
+  [
+   269.333,
+   273.72,
+   "翌年の5月、洪水が橋を押し流したのである。"
+  ],
+  [
+   273.906,
+   277.45,
+   "完成から8か月ほどしかたっていなかった。"
+  ],
+  [
+   277.65,
+   281.29,
+   "ふつうなら、ここであきらめてもおかしくない。"
+  ],
+  [
+   281.49,
+   284.554,
+   "無謀な思いつきだったと言われただろう。"
+  ],
+  [
+   284.754,
+   289.813,
+   "ところが岩国の人々は、同じ年のうちに橋を架け直している。"
+  ],
+  [
+   289.837,
+   293.52,
+   "もちろん、ただ元に戻したわけではない。"
+  ],
+  [
+   293.72,
+   298.803,
+   "橋脚のまわりの川底が水にえぐられないように、石を敷き詰めた。"
+  ],
+  [
+   298.803,
+   304.803,
+   "さらに、石積みの技を学ばせるため、2人の家臣を近江へ送り出している。"
+  ],
+  [
+   304.803,
+   306.939,
+   "今の滋賀県である。"
+  ],
+  [
+   307.139,
+   312.272,
+   "2人は免状を得て戻り、川底の守りはいっそう固められた。"
+  ],
+  [
+   312.472,
+   317.555,
+   "この橋が、276年のあいだ流されることなく立ち続けた。"
+  ],
+  [
+   317.555,
+   321.509,
+   "江戸の世が終わり、明治から昭和へと時代が移っても、"
+  ],
+  [
+   321.509,
+   324.44,
+   "錦帯橋は川の上にあったのである。"
+  ],
+  [
+   324.44,
+   328.485,
+   "ただし、同じ木がずっと残っていたわけではない。"
+  ],
+  [
+   328.685,
+   331.166,
+   "岩国市と山口県の報告書によれば、"
+  ],
+  [
+   331.166,
+   336.061,
+   "アーチの橋はおよそ20年に一度の割合で架け替えられてきた。"
+  ],
+  [
+   336.061,
+   339.658,
+   "木は雨に濡れ、日に焼かれて傷んでいく。"
+  ],
+  [
+   339.858,
+   343.797,
+   "だから傷みきる前に、人の手で新しくする。"
+  ],
+  [
+   343.997,
+   350.712,
+   "276年とは、木の寿命ではなく、橋を守り続けた人々の時間なのである。"
+  ],
+  [
+   350.712,
+   356.173,
+   "江戸時代にこの橋を渡れたのは、武士や許された商人に限られていた。"
+  ],
+  [
+   356.173,
+   361.437,
+   "町の人々は川岸から、あの反り上がった木の弓を見上げていたのだろう。"
+  ],
+  [
+   361.437,
+   366.528,
+   "誰もが渡れるようになったのは、武士の時代が終わってからのことである。"
+  ],
+  [
+   366.728,
+   371.093,
+   "やがて橋は、買い物や通学の道になっていった。"
+  ],
+  [
+   371.293,
+   374.944,
+   "では、その木はどのように組まれているのか。"
+  ],
+  [
+   375.144,
+   377.781,
+   "橋の裏側へ回ってみよう。"
+  ],
+  [
+   377.981,
+   380.17,
+   "少しずつ迫り出す木"
+  ],
+  [
+   380.37,
+   385.869,
+   "錦帯橋を下から見上げると、太い弓のような骨組みが5本並んでいる。"
+  ],
+  [
+   385.869,
+   390.106,
+   "太い弓といっても、1本の木を曲げたものではない。"
+  ],
+  [
+   390.306,
+   394.01,
+   "使われているのは、まっすぐな角材である。"
+  ],
+  [
+   394.21,
+   397.381,
+   "太さは一辺が17センチあまり。"
+  ],
+  [
+   397.581,
+   400.837,
+   "長さは6メートルから8メートルほど。"
+  ],
+  [
+   401.037,
+   405.928,
+   "人が抱えて見上げるような巨木ではなく、思いのほか細い木だ。"
+  ],
+  [
+   405.928,
+   408.971,
+   "主にアカマツとケヤキが使われている。"
+  ],
+  [
+   409.171,
+   413.728,
+   "この短い木で、どうやって35メートルを渡るのか。"
+  ],
+  [
+   413.928,
+   416.928,
+   "工夫は、重ね方にあった。"
+  ],
+  [
+   417.128,
+   422.413,
+   "まず橋脚の石の上から、最初の木を川の中央に向かって突き出す。"
+  ],
+  [
+   422.413,
+   425.488,
+   "その上に、2本目を重ねる。"
+  ],
+  [
+   425.688,
+   428.453,
+   "ぴたりとそろえて重ねるのではない。"
+  ],
+  [
+   428.653,
+   432.805,
+   "長さの3ぶんの1ほど、前へずらすのである。"
+  ],
+  [
+   433.005,
+   438.066,
+   "3本目も、4本目も、同じように少しずつ迫り出していく。"
+  ],
+  [
+   438.066,
+   442.416,
+   "ただ重ねるだけなら、木はまっすぐ斜め上へ伸びてしまう。"
+  ],
+  [
+   442.416,
+   445.949,
+   "そこで木と木の間に、くさびを挟む。"
+  ],
+  [
+   446.149,
+   448.904,
+   "薄い三角形の木片だ。"
+  ],
+  [
+   449.104,
+   452.061,
+   "これで上の木の角度がわずかに寝る。"
+  ],
+  [
+   452.261,
+   455.447,
+   "1段ごとに少しずつ傾きがゆるやかになり、"
+  ],
+  [
+   455.447,
+   459.829,
+   "11段目まで重ねると、なめらかな弓の線が生まれる。"
+  ],
+  [
+   459.829,
+   463.981,
+   "まっすぐな木だけで、曲線を作り出しているのである。"
+  ],
+  [
+   464.181,
+   468.205,
+   "同じことを、反対側の橋脚からも行う。"
+  ],
+  [
+   468.405,
+   472.056,
+   "両側から伸びてきた木が川の真ん中で近づいたとき、"
+  ],
+  [
+   472.056,
+   474.586,
+   "その間に大きな棟木を入れる。"
+  ],
+  [
+   474.586,
+   478.791,
+   "ここで初めて、左右の木は1つのアーチになる。"
+  ],
+  [
+   478.936,
+   481.947,
+   "重ねた木がすべっては元も子もない。"
+  ],
+  [
+   482.147,
+   486.888,
+   "だから木と木の間には、だぼと呼ばれる小さな木の栓を仕込む。"
+  ],
+  [
+   486.888,
+   489.385,
+   "外側は鉄の帯でぐるりと巻いて束ね、"
+  ],
+  [
+   489.385,
+   492.429,
+   "かすがいという鉄の金具で縫いとめる。"
+  ],
+  [
+   492.429,
+   494.643,
+   "木だけの橋だと思われがちだが、"
+  ],
+  [
+   494.643,
+   498.141,
+   "鉄もまた陰で大切な役目を果たしているのだ。"
+  ],
+  [
+   498.141,
+   501.0,
+   "平成の架け替えで使われた釘とかすがいは、"
+  ],
+  [
+   501.0,
+   504.973,
+   "5つの橋を合わせて2万8000本あまりにもなった。"
+  ],
+  [
+   504.973,
+   509.629,
+   "さらに、橋の横腹にはV字の形をした木が並んでいる。"
+  ],
+  [
+   509.629,
+   513.162,
+   "鞍のように見えるため、鞍木と呼ばれる。"
+  ],
+  [
+   513.362,
+   516.607,
+   "細い木を骨組みに沿わせた助木もある。"
+  ],
+  [
+   516.807,
+   520.042,
+   "どちらも最初の橋にはなかったとされる。"
+  ],
+  [
+   520.242,
+   525.762,
+   "創建からおよそ10年後に考え出され、次の架け替えで加えられたものだ。"
+  ],
+  [
+   525.762,
+   529.029,
+   "作業には、狂いが許されない。"
+  ],
+  [
+   529.229,
+   533.412,
+   "岩国市の資料には、のこぎりの刃1枚の厚みが違うだけで、"
+  ],
+  [
+   533.412,
+   536.136,
+   "橋の高さが5ミリ変わるとある。"
+  ],
+  [
+   536.136,
+   541.496,
+   "大工は木が沈むぶんまで見込んで、ほんのわずかに長く作っておくという。"
+  ],
+  [
+   541.496,
+   544.421,
+   "川の上でいきなり組むわけでもない。"
+  ],
+  [
+   544.621,
+   548.602,
+   "まず陸の上で、すべての木を一度組んでみる。"
+  ],
+  [
+   548.802,
+   551.247,
+   "陸組みと呼ばれる作業だ。"
+  ],
+  [
+   551.447,
+   556.508,
+   "木と木がきちんとかみ合うかを確かめ、鉄の帯の長さもここで測る。"
+  ],
+  [
+   556.508,
+   560.671,
+   "それから解いて川へ運び、もう一度組み上げる。"
+  ],
+  [
+   560.871,
+   563.742,
+   "手間を惜しめば、川の真ん中で木が届かないと"
+  ],
+  [
+   563.742,
+   566.466,
+   "いう取り返しのつかないことになる。"
+  ],
+  [
+   566.466,
+   570.309,
+   "迫り出して傾け、くさびを挟んで束ねる。"
+  ],
+  [
+   570.509,
+   575.24,
+   "どれか1つが欠けても、川の真ん中で木と木が出会うことはない。"
+  ],
+  [
+   575.24,
+   578.493,
+   "これほどの仕組みを、はたして1人の頭の中だけで"
+  ],
+  [
+   578.493,
+   580.589,
+   "思い描けるものだろうか。"
+  ],
+  [
+   580.589,
+   585.296,
+   "現代の技術者たちも、この橋の強さに引きつけられてきた。"
+  ],
+  [
+   585.496,
+   588.733,
+   "昭和の半ばから、岩国市は大学の研究者と"
+  ],
+  [
+   588.733,
+   591.859,
+   "ともに橋の強さを調べ続けている。"
+  ],
+  [
+   591.859,
+   595.648,
+   "今は5年に一度、たわみや揺れを測る。"
+  ],
+  [
+   595.848,
+   600.021,
+   "面白いのは、重りの役目を人が務めることだ。"
+  ],
+  [
+   600.221,
+   606.456,
+   "地元の高校生およそ120人が橋の上に並び、歩き、立ち止まる。"
+  ],
+  [
+   606.456,
+   611.419,
+   "そのとき橋がどれだけ沈み、どう揺れるのかを確かめるのである。"
+  ],
+  [
+   611.619,
+   615.174,
+   "土を詰めた袋を載せる試験も行われた。"
+  ],
+  [
+   615.374,
+   620.457,
+   "1つのアーチが、60トンの重さに耐えられることが確かめられている。"
+  ],
+  [
+   620.457,
+   625.081,
+   "平成の架け替えでは、さらに踏み込んだ実験が行われた。"
+  ],
+  [
+   625.081,
+   630.409,
+   "鞍木と助木を外し、創建のころの姿に近づけて比べたのである。"
+  ],
+  [
+   630.409,
+   635.502,
+   "すると、同じ重さをかけたときの変形が2倍から3倍に増えた。"
+  ],
+  [
+   635.502,
+   639.43,
+   "橋はやわらかくなり、揺れやすくなってしまう。"
+  ],
+  [
+   639.63,
+   644.531,
+   "加えられた木の重さは、全体のおよそ12パーセントにすぎない。"
+  ],
+  [
+   644.531,
+   649.548,
+   "江戸の大工は、太い木に替えて力任せに固めたのではなかった。"
+  ],
+  [
+   649.548,
+   653.049,
+   "細い木を、効くところにだけ足したのである。"
+  ],
+  [
+   653.249,
+   655.849,
+   "コンピューターも計算書もない時代に、"
+  ],
+  [
+   655.849,
+   660.582,
+   "足の裏で感じた揺れを頼りに、ここまでたどり着いたのだろうか。"
+  ],
+  [
+   660.582,
+   665.742,
+   "模型を使った早稲田大学の研究では、錦帯橋が力の伝わり方から見ても、"
+  ],
+  [
+   665.742,
+   669.27,
+   "まぎれもないアーチであることが示された。"
+  ],
+  [
+   669.27,
+   674.385,
+   "橋の上から押す力は、木の中を伝わって橋脚へ流れていく。"
+  ],
+  [
+   674.385,
+   679.798,
+   "人が渡れば渡るほど、木と木は互いに押し合い、締まっていくのである。"
+  ],
+  [
+   679.798,
+   684.625,
+   "だが、強さの理由がわかっても、始まりの謎は解けない。"
+  ],
+  [
+   684.625,
+   689.718,
+   "残っている最も古い構造の図面は1699年のものだ。"
+  ],
+  [
+   689.718,
+   693.049,
+   "最初の橋から26年もあとになる。"
+  ],
+  [
+   693.249,
+   697.884,
+   "創建のころにどんな話し合いがあり、何度失敗したのか。"
+  ],
+  [
+   697.884,
+   700.809,
+   "それを語る紙は見つかっていない。"
+  ],
+  [
+   701.009,
+   704.084,
+   "だから、いくつもの説が生まれた。"
+  ],
+  [
+   704.284,
+   707.519,
+   "ここからは4つの見方を並べてみたい。"
+  ],
+  [
+   707.719,
+   710.143,
+   "湖に浮かぶ橋の絵"
+  ],
+  [
+   710.343,
+   713.163,
+   "第1の説は、中国の湖に架かる橋の絵が"
+  ],
+  [
+   713.163,
+   716.426,
+   "きっかけになったというものである。"
+  ],
+  [
+   716.626,
+   722.519,
+   "領主の広嘉は体が弱く、治療を受けるために1人の僧を岩国へ招いた。"
+  ],
+  [
+   722.519,
+   726.869,
+   "中国の明から渡ってきた、独立という僧である。"
+  ],
+  [
+   726.869,
+   729.858,
+   "書にも医術にも通じた人だった。"
+  ],
+  [
+   730.058,
+   733.613,
+   "広嘉は橋への思いを語っていたのだろう。"
+  ],
+  [
+   733.813,
+   740.101,
+   "やがて独立の縁で、中国の名勝である西湖を紹介した書物が岩国に届いた。"
+  ],
+  [
+   740.101,
+   743.186,
+   "1664年のことである。"
+  ],
+  [
+   743.386,
+   749.802,
+   "その中に、湖に浮かぶ小さな島と、島から島へ渡された橋の絵があった。"
+  ],
+  [
+   749.802,
+   753.527,
+   "広い川を一度に越えようとするから難しい。"
+  ],
+  [
+   753.727,
+   759.258,
+   "川の中に小さな島をいくつも造り、そこへ順に橋を架ければいいのだ。"
+  ],
+  [
+   759.258,
+   762.429,
+   "広嘉はそう気づいたと伝えられている。"
+  ],
+  [
+   762.629,
+   767.285,
+   "灯の下で、領主が本を開く場面を思い描いてみよう。"
+  ],
+  [
+   767.285,
+   769.922,
+   "外では川の音がしている。"
+  ],
+  [
+   770.122,
+   773.237,
+   "紙の上の湖は静かで、橋は島から島へ、"
+  ],
+  [
+   773.237,
+   776.751,
+   "水を飛び越えるように弧を描いている。"
+  ],
+  [
+   776.751,
+   780.564,
+   "広嘉の指が、ある1枚の絵の上で止まる。"
+  ],
+  [
+   780.564,
+   784.714,
+   "そのまま長いあいだ、動かなかったのかもしれない。"
+  ],
+  [
+   784.714,
+   788.781,
+   "この本の写しは、今も岩国に残されている。"
+  ],
+  [
+   788.981,
+   793.581,
+   "物語としても美しく、最もよく知られた説である。"
+  ],
+  [
+   793.781,
+   797.026,
+   "だが、この説にも弱点がある。"
+  ],
+  [
+   797.226,
+   800.354,
+   "絵に描かれていたのは石の橋だった。"
+  ],
+  [
+   800.554,
+   802.975,
+   "島を造るという考えは説明できても、"
+  ],
+  [
+   802.975,
+   807.077,
+   "木をどう組めばアーチになるのかまでは教えてくれない。"
+  ],
+  [
+   807.077,
+   809.766,
+   "中国の橋の専門家も、錦帯橋のもとに"
+  ],
+  [
+   809.766,
+   813.962,
+   "なった木の橋は中国には見当たらないと話している。"
+  ],
+  [
+   813.962,
+   816.141,
+   "絵は扉を開いた。"
+  ],
+  [
+   816.341,
+   821.282,
+   "しかし、扉の向こうの道までは描かれていなかったのである。"
+  ],
+  [
+   821.358,
+   823.355,
+   "谷をまたぐ橋"
+  ],
+  [
+   823.555,
+   827.838,
+   "第2の説は、山梨にある猿橋に手本を求める。"
+  ],
+  [
+   827.838,
+   831.627,
+   "猿橋は、深い谷に架かる木の橋である。"
+  ],
+  [
+   831.827,
+   835.886,
+   "谷が深すぎて、下から柱を立てることができない。"
+  ],
+  [
+   835.886,
+   840.969,
+   "そこで両側の崖に穴をうがち、太い木を差し込んで突き出させる。"
+  ],
+  [
+   840.969,
+   844.566,
+   "その上に、もう少し長い木を重ねる。"
+  ],
+  [
+   844.766,
+   848.963,
+   "さらにその上へ、もっと長い木を重ねていく。"
+  ],
+  [
+   848.963,
+   854.44,
+   "こうして両岸から少しずつ手を伸ばし、最後に真ん中へ橋を渡すのだ。"
+  ],
+  [
+   854.44,
+   857.568,
+   "木を重ねて、前へ迫り出す。"
+  ],
+  [
+   857.768,
+   862.189,
+   "先ほど見た錦帯橋の組み方と、たしかによく似ている。"
+  ],
+  [
+   862.189,
+   863.989,
+   "手がかりもある。"
+  ],
+  [
+   864.141,
+   867.946,
+   "橋造りを命じられた児玉九郎右衛門という人物が、"
+  ],
+  [
+   867.946,
+   872.978,
+   "1667年に猿橋を訪れて木組みを調べたとされているのだ。"
+  ],
+  [
+   872.978,
+   878.018,
+   "領主の広嘉も、江戸からの帰り道に甲斐の国を通ったことがある。"
+  ],
+  [
+   878.018,
+   881.287,
+   "猿橋を見ていた可能性は十分にある。"
+  ],
+  [
+   881.287,
+   885.247,
+   "谷底から見上げる男の姿を想像してみたい。"
+  ],
+  [
+   885.447,
+   891.575,
+   "頭の上では、苔むした木が崖から突き出し、段を重ねて空へ伸びている。"
+  ],
+  [
+   891.575,
+   895.759,
+   "男は筆を出し、木の数と重なりを書き留める。"
+  ],
+  [
+   895.959,
+   900.388,
+   "渡っていく旅人は、足元の仕組みなど気にも留めない。"
+  ],
+  [
+   900.588,
+   904.135,
+   "男だけがいつまでも橋の裏側を見つめている。"
+  ],
+  [
+   904.135,
+   907.38,
+   "だが、この説にも弱点がある。"
+  ],
+  [
+   907.58,
+   911.799,
+   "猿橋の木は、かたい崖にしっかりと差し込まれている。"
+  ],
+  [
+   911.799,
+   916.402,
+   "根元を岩が押さえてくれるから、先を伸ばすことができるのだ。"
+  ],
+  [
+   916.402,
+   919.861,
+   "錦川の河原に、そんな岩はない。"
+  ],
+  [
+   920.061,
+   922.894,
+   "しかも猿橋は谷を1回またぐだけだが、"
+  ],
+  [
+   922.894,
+   927.544,
+   "岩国では川の中で橋を何度もつながなければならなかった。"
+  ],
+  [
+   927.544,
+   933.576,
+   "力の支え方を比べると、2つの橋は別のものだと専門家は説明している。"
+  ],
+  [
+   933.576,
+   937.941,
+   "似ているのは姿であって、仕組みではなかったのである。"
+  ],
+  [
+   938.141,
+   940.373,
+   "長崎の石の弓"
+  ],
+  [
+   940.573,
+   944.632,
+   "第3の説は、長崎の眼鏡橋に注目する。"
+  ],
+  [
+   944.632,
+   950.067,
+   "長崎には、1634年に架けられた石のアーチ橋があった。"
+  ],
+  [
+   950.067,
+   954.194,
+   "川面に映ると、2つの丸が眼鏡のように見える。"
+  ],
+  [
+   954.194,
+   958.122,
+   "中国から伝わった技で造られたといわれる橋だ。"
+  ],
+  [
+   958.322,
+   961.65,
+   "錦帯橋ができる前の年、1672年に、"
+  ],
+  [
+   961.65,
+   965.378,
+   "あの九郎右衛門が長崎へ向かっている。"
+  ],
+  [
+   965.378,
+   969.551,
+   "表向きの用事は、領主の薬を買うことだった。"
+  ],
+  [
+   969.751,
+   972.409,
+   "だが岩国市の解説は、薬のためだけに"
+  ],
+  [
+   972.409,
+   976.092,
+   "橋の技術者を送るとは考えにくいと見ている。"
+  ],
+  [
+   976.092,
+   981.121,
+   "石のアーチを自分の目で確かめる旅だったのではないか、というのである。"
+  ],
+  [
+   981.121,
+   985.134,
+   "眼鏡橋には、猿橋にない特徴があった。"
+  ],
+  [
+   985.334,
+   987.939,
+   "アーチが2つ並んでいるのだ。"
+  ],
+  [
+   988.139,
+   994.555,
+   "真ん中の橋脚の上で、左右の弓が互いに押し合い、力をつり合わせている。"
+  ],
+  [
+   994.555,
+   999.52,
+   "これを3つ、4つとつなげていけば、広い川も渡れる。"
+  ],
+  [
+   999.52,
+   1004.248,
+   "そう考えたとすれば、錦帯橋の姿にぐっと近づく。"
+  ],
+  [
+   1004.448,
+   1009.392,
+   "薬の包みを懐に入れた男が、川べりにしゃがみ込んでいる。"
+  ],
+  [
+   1009.392,
+   1014.187,
+   "潮の匂いのする風が吹き、異国の言葉が行き交う町である。"
+  ],
+  [
+   1014.187,
+   1019.137,
+   "男は小石を拾い、指の間で弓の形に並べてみる。"
+  ],
+  [
+   1019.137,
+   1020.937,
+   "押せば締まる。"
+  ],
+  [
+   1021.025,
+   1023.961,
+   "もう一度並べて、また押す。"
+  ],
+  [
+   1024.161,
+   1028.281,
+   "日が傾いても、男は立ち上がろうとしなかった。"
+  ],
+  [
+   1028.444,
+   1031.689,
+   "だが、この説にも弱点がある。"
+  ],
+  [
+   1031.889,
+   1033.973,
+   "長崎での調査は推測であり、"
+  ],
+  [
+   1033.973,
+   1038.22,
+   "何を見てきたのかを記した報告は見つかっていない。"
+  ],
+  [
+   1038.22,
+   1043.237,
+   "それに石のアーチは、四角い石を隙間なく並べて造るものだ。"
+  ],
+  [
+   1043.237,
+   1047.454,
+   "石は押す力に強く、重さそのものが味方になる。"
+  ],
+  [
+   1047.454,
+   1051.915,
+   "細くて軽い木を同じように並べても、橋にはならない。"
+  ],
+  [
+   1052.115,
+   1057.795,
+   "弓の形は借りられても、木で弓を作る方法は長崎にもなかったのである。"
+  ],
+  [
+   1057.795,
+   1059.878,
+   "岩国の大工の手"
+  ],
+  [
+   1060.078,
+   1065.435,
+   "第4の説は、岩国の人々がもともと持っていた技に理由を見る。"
+  ],
+  [
+   1065.635,
+   1067.705,
+   "手本は外にあったのではなく、"
+  ],
+  [
+   1067.705,
+   1071.656,
+   "足元の技を組み合わせた末に生まれたというものだ。"
+  ],
+  [
+   1071.656,
+   1076.181,
+   "江戸時代の初めは、城造りの技が熟したころである。"
+  ],
+  [
+   1076.381,
+   1080.888,
+   "石を高く積む技は、流れに負けない橋脚に生かされた。"
+  ],
+  [
+   1080.888,
+   1086.173,
+   "細い木を鉄の帯で束ねて太い柱にする技も、すでに知られていた。"
+  ],
+  [
+   1086.173,
+   1091.634,
+   "寺を建てる大工は、軒を支えるために短い木を少しずつ迫り出して組む。"
+  ],
+  [
+   1091.634,
+   1096.341,
+   "船大工は、まっすぐな板から丸みのある船を造り出す。"
+  ],
+  [
+   1096.541,
+   1100.891,
+   "どれも、別々の仕事の中で磨かれてきた知恵である。"
+  ],
+  [
+   1100.891,
+   1106.144,
+   "そこへ、流されない橋がほしいという切実な願いが重なった。"
+  ],
+  [
+   1106.144,
+   1110.927,
+   "山口県と岩国市の報告書も、当時のさまざまな技術を組み合わせ、"
+  ],
+  [
+   1110.927,
+   1115.472,
+   "試行錯誤の末に考え出したと見るのが妥当だとしている。"
+  ],
+  [
+   1115.472,
+   1118.621,
+   "作業小屋の夜を思い浮かべてみよう。"
+  ],
+  [
+   1118.821,
+   1121.928,
+   "床には短い木切れが散らばっている。"
+  ],
+  [
+   1122.128,
+   1126.517,
+   "年老いた大工が、木片を1つ重ねては前へずらす。"
+  ],
+  [
+   1126.517,
+   1128.525,
+   "3つ目で崩れた。"
+  ],
+  [
+   1128.725,
+   1132.866,
+   "若い弟子が拾い、今度はくさびを挟んでみる。"
+  ],
+  [
+   1133.066,
+   1137.416,
+   "5つ目まで伸びたところで、誰も口をきかなくなった。"
+  ],
+  [
+   1137.416,
+   1141.635,
+   "灯がゆれて、小さな弓の影が壁に映っている。"
+  ],
+  [
+   1141.635,
+   1144.88,
+   "だが、この説にも弱点がある。"
+  ],
+  [
+   1145.08,
+   1150.085,
+   "城造りの技も大工の技も、岩国だけのものではなかった。"
+  ],
+  [
+   1150.285,
+   1155.805,
+   "日本中に腕のいい職人がいて、流される橋に悩む町もあったはずだ。"
+  ],
+  [
+   1155.805,
+   1160.81,
+   "それなのに、この形の橋はほかの土地に広まらなかったのである。"
+  ],
+  [
+   1161.01,
+   1166.221,
+   "技がそろえば生まれるというのなら、なぜ岩国にしか現れなかったのか。"
+  ],
+  [
+   1166.221,
+   1168.656,
+   "その問いが残ってしまう。"
+  ],
+  [
+   1168.856,
+   1171.141,
+   "決着はついていない"
+  ],
+  [
+   1171.341,
+   1175.524,
+   "4つの説を並べてみると、どれにもうなずける根拠があり、"
+  ],
+  [
+   1175.524,
+   1177.938,
+   "どれも決め手を欠いている。"
+  ],
+  [
+   1177.938,
+   1182.986,
+   "湖の絵が、川の中に島を造る考えをもたらしたのか。"
+  ],
+  [
+   1183.186,
+   1187.895,
+   "谷をまたぐ猿橋が、木を迫り出す方法を教えたのだろうか。"
+  ],
+  [
+   1187.895,
+   1191.343,
+   "長崎の石の弓が形を示したのか。"
+  ],
+  [
+   1191.543,
+   1195.994,
+   "それとも、岩国の大工の手がすべてを組み上げたのか。"
+  ],
+  [
+   1196.194,
+   1199.034,
+   "どれか1つではないのかもしれない。"
+  ],
+  [
+   1199.234,
+   1205.938,
+   "湖の絵からは橋脚を、猿橋からは迫り出しを、眼鏡橋からは弓の形を。"
+  ],
+  [
+   1205.938,
+   1208.855,
+   "九郎右衛門が各地を歩いた年を順にたどると、"
+  ],
+  [
+   1208.855,
+   1212.51,
+   "1つずつ部品を集めていったようにも見えてくる。"
+  ],
+  [
+   1212.51,
+   1217.121,
+   "そして最後に、それを木と鉄で結び合わせる大工がいた。"
+  ],
+  [
+   1217.321,
+   1221.387,
+   "最初の橋が流されても、すぐに架け直せるだけの人と技が、"
+  ],
+  [
+   1221.387,
+   1224.196,
+   "この町にはそろっていたのである。"
+  ],
+  [
+   1224.196,
+   1228.449,
+   "ヨーロッパで低くなだらかな石のアーチ橋が造られるようになるのは、"
+  ],
+  [
+   1228.449,
+   1231.241,
+   "1700年代の終わりごろだとされる。"
+  ],
+  [
+   1231.241,
+   1235.457,
+   "岩国の木のアーチは、それよりも100年ほど早い。"
+  ],
+  [
+   1235.657,
+   1239.442,
+   "だが、その誇らしい一歩がどう踏み出されたのかは、"
+  ],
+  [
+   1239.442,
+   1241.892,
+   "川霧の向こうに隠れている。"
+  ],
+  [
+   1241.892,
+   1245.287,
+   "諸説あり、まだ解明されていない。"
+  ],
+  [
+   1245.487,
+   1249.34,
+   "これが今、誠実に言えることの全てである。"
+  ],
+  [
+   1249.54,
+   1251.964,
+   "市民が選んだ木の橋"
+  ],
+  [
+   1252.164,
+   1257.492,
+   "1950年の9月、錦帯橋に最大の試練が訪れた。"
+  ],
+  [
+   1257.492,
+   1263.3,
+   "キジア台風と呼ばれる大きな台風が、錦川を激しく増水させたのである。"
+  ],
+  [
+   1263.3,
+   1269.204,
+   "276年耐えてきた石の橋脚が崩れ、橋は濁流にのまれていった。"
+  ],
+  [
+   1269.204,
+   1274.135,
+   "戦争の時代に山が荒れ、川の砂利も大量に採られていた。"
+  ],
+  [
+   1274.335,
+   1279.716,
+   "それが橋の足元を弱らせたのではないかと、岩国市は説明している。"
+  ],
+  [
+   1279.716,
+   1282.001,
+   "町では議論が起きた。"
+  ],
+  [
+   1282.201,
+   1284.732,
+   "これからは車の時代である。"
+  ],
+  [
+   1284.932,
+   1289.244,
+   "コンクリートの橋に変えたほうがいいという声も上がったという。"
+  ],
+  [
+   1289.444,
+   1291.708,
+   "もっともな意見だった。"
+  ],
+  [
+   1291.908,
+   1296.884,
+   "それでも、木の橋を取り戻したいと願う市民の思いは強かった。"
+  ],
+  [
+   1296.884,
+   1302.127,
+   "1953年、錦帯橋は再び木の姿でよみがえる。"
+  ],
+  [
+   1302.127,
+   1307.144,
+   "橋脚の内側はコンクリートで固められ、外には石が張られた。"
+  ],
+  [
+   1307.144,
+   1311.136,
+   "守るために変えるところと、決して変えないところ。"
+  ],
+  [
+   1311.336,
+   1315.819,
+   "その線を、当時の人々は懸命に探したのだろう。"
+  ],
+  [
+   1315.886,
+   1318.718,
+   "渡り初めの日、木の段を踏む音を聞いて、"
+  ],
+  [
+   1318.718,
+   1322.995,
+   "ようやく町が戻ってきたと感じた人もいたかもしれない。"
+  ],
+  [
+   1322.995,
+   1327.755,
+   "それからおよそ50年後、平成の架け替えが行われた。"
+  ],
+  [
+   1327.789,
+   1331.333,
+   "2001年から3年がかりの工事である。"
+  ],
+  [
+   1331.533,
+   1336.157,
+   "前の工事を知る大工の多くは、すでに現場を離れていた。"
+  ],
+  [
+   1336.157,
+   1342.114,
+   "だから、若いころに昭和の再建に加わった職人が心の支えになったという。"
+  ],
+  [
+   1342.114,
+   1345.647,
+   "集められた地元の大工の年代は幅広い。"
+  ],
+  [
+   1345.847,
+   1351.399,
+   "経験のある者から修業中の者へ、手から手へ技を渡すためだった。"
+  ],
+  [
+   1351.399,
+   1354.346,
+   "木を観る、という言葉がある。"
+  ],
+  [
+   1354.546,
+   1359.626,
+   "1本ずつ違う木の癖を見抜き、どこに使うかを決める力だ。"
+  ],
+  [
+   1359.629,
+   1364.346,
+   "図面には書けないから、並んで木に触れながら覚えるしかない。"
+  ],
+  [
+   1364.546,
+   1369.349,
+   "釘やかすがいを打つ鍛冶の職人も、今では少なくなっている。"
+  ],
+  [
+   1369.549,
+   1372.433,
+   "岩国市の計画では、次の大きな架け替えは"
+  ],
+  [
+   1372.433,
+   1375.869,
+   "2050年代の初めごろと見込まれている。"
+  ],
+  [
+   1375.869,
+   1379.85,
+   "そのときのために、ヒノキやケヤキも植えられてきた。"
+  ],
+  [
+   1380.05,
+   1384.991,
+   "木が育つのを待つ時間まで、橋造りのうちに入っているのである。"
+  ],
+  [
+   1385.067,
+   1390.043,
+   "少しずつ木を迫り出し、くさびを挟み、鉄の帯で束ねる。"
+  ],
+  [
+   1390.043,
+   1394.355,
+   "その骨格は、残された江戸の図面と変わっていない。"
+  ],
+  [
+   1394.555,
+   1399.134,
+   "私たちは、橋の上に立つとつい遠くの景色を眺める。"
+  ],
+  [
+   1399.334,
+   1404.062,
+   "けれども錦帯橋では、足元にも耳を澄ませてみたい。"
+  ],
+  [
+   1404.262,
+   1408.595,
+   "木の段を踏むと、こつこつと乾いた音が返ってくる。"
+  ],
+  [
+   1408.745,
+   1413.529,
+   "上りでは空が近づき、頂を越えると川と町が開ける。"
+  ],
+  [
+   1413.529,
+   1418.812,
+   "修学旅行や家族の旅で、この橋を渡ったというかたもいるだろう。"
+  ],
+  [
+   1418.879,
+   1420.588,
+   "あのとき踏んだ板の下で、"
+  ],
+  [
+   1420.588,
+   1424.548,
+   "11段に重なった木が静かに押し合っていたのである。"
+  ],
+  [
+   1424.548,
+   1428.551,
+   "橋の仕事は、人を向こう岸へ渡すことだ。"
+  ],
+  [
+   1428.751,
+   1433.063,
+   "渡り終えれば、誰も橋の裏側を振り返らない。"
+  ],
+  [
+   1433.263,
+   1435.634,
+   "それでいいのかもしれない。"
+  ],
+  [
+   1435.834,
+   1439.314,
+   "すごいと声高に言う必要はないのだろう。"
+  ],
+  [
+   1439.514,
+   1442.212,
+   "昨日と同じように今日も渡れることが、"
+  ],
+  [
+   1442.212,
+   1445.61,
+   "橋を造った人々の何よりの答えなのだから。"
+  ],
+  [
+   1445.61,
+   1448.407,
+   "流されても、架け直す。"
+  ],
+  [
+   1448.607,
+   1451.33,
+   "傷む前に、組み替える。"
+  ],
+  [
+   1451.53,
+   1454.002,
+   "1本では川を渡れない短い木が、"
+  ],
+  [
+   1454.002,
+   1458.522,
+   "少しずつ前の木に身を預けて、向こう岸へ届いていく。"
+  ],
+  [
+   1458.522,
+   1462.461,
+   "どこか、技を受け継ぐ人の姿にも似ている。"
+  ],
+  [
+   1462.661,
+   1467.357,
+   "さて、あなたはどの説が真実に近いと思うだろうか。"
+  ],
+  [
+   1467.557,
+   1470.728,
+   "湖の橋の絵がきっかけだったのか。"
+  ],
+  [
+   1470.928,
+   1474.536,
+   "猿橋の迫り出す木が手本になったのだろうか。"
+  ],
+  [
+   1474.736,
+   1478.205,
+   "長崎の石の弓が形を教えたのか。"
+  ],
+  [
+   1478.405,
+   1483.069,
+   "それとも、岩国の大工が自らの技で組み上げたのか。"
+  ],
+  [
+   1483.269,
+   1488.168,
+   "よろしければコメント欄で、あなたのお考えをお聞かせください。"
+  ],
+  [
+   1488.368,
+   1491.307,
+   "錦帯橋を渡った思い出や、大工の仕事に"
+  ],
+  [
+   1491.307,
+   1496.277,
+   "携わってこられたかたのお話も、楽しみにお待ちしています。"
+  ],
+  [
+   1496.277,
+   1498.667,
+   "いつか木の橋を渡ることがあれば、"
+  ],
+  [
+   1498.667,
+   1502.949,
+   "少しだけ足を止めて、橋の裏側ものぞいてみてください。"
+  ],
+  [
+   1502.949,
+   1507.997,
+   "見えないところで支え合う木の姿に、出会えるかもしれません。"
+  ],
+  [
+   1508.033,
+   1510.599,
+   "この動画が少しでも面白かったなら、"
+  ],
+  [
+   1510.599,
+   1513.769,
+   "高評価とチャンネル登録をしていただけると、"
+  ],
+  [
+   1513.769,
+   1516.433,
+   "次の物語をつむぐ力になります。"
+  ],
+  [
+   1516.433,
+   1520.03,
+   "それではまた、次の謎でお会いしましょう。"
+  ]
+ ],
+ "style": {
+  "_about": "Single source of truth for the channel look (handbook 5-4: measured values turned into conditions). The page, the checks and the mix read this file; do not hard-code these values elsewhere. Measurements: config/style_measurements.json.",
+  "style": "lamplit-archive",
+  "frame": {
+   "w": 1920,
+   "h": 1080,
+   "fps": 30,
+   "margin": 80,
+   "content_bottom": 900,
+   "subtitle_baseline": 1000
+  },
+  "palette": {
+   "ground": "#2B2926",
+   "panel": "#17140F",
+   "hairline": "#4A4236",
+   "text": "#FFFCF5",
+   "dim": "#E8E0D2",
+   "faint": "#8E8473",
+   "gold": "#F7D47E",
+   "red": "#F07A5C",
+   "teal": "#8FE0E2",
+   "paper": "#CBBE9E",
+   "paper_edge": "#5E5444",
+   "ink": "#2A2118"
+  },
+  "grade": {
+   "photo": "saturate(0.82) contrast(1.08) brightness(0.8) sepia(0.14)",
+   "map": "grayscale(1) invert(1) brightness(0.55) contrast(1.2) sepia(0.3)",
+   "vignette_edge_alpha": 0.65,
+   "grain_alpha": 0.16,
+   "lamp_alpha": 0.2,
+   "lamp_rgb": [
+    214,
+    170,
+    104
+   ],
+   "terrain": "grayscale(1) brightness(0.48) contrast(1.15) sepia(0.4)",
+   "old_photo": "grayscale(1) contrast(1.1) brightness(0.72) sepia(0.22)",
+   "exposure": 1.35,
+   "backdrop_alpha": 0.38
+  },
+  "type": {
+   "heading": "SerifJP",
+   "body": "SansJP",
+   "mono": "PlexMono",
+   "subtitle_px": 44,
+   "text_scale": 1.15,
+   "text_min_px": 26,
+   "subtitle_safe_width": 1500
+  },
+  "motion": {
+   "transition": "lamp-dim dissolve: the outgoing layout dims toward the ground while the incoming one rises from it",
+   "transition_s": 0.7,
+   "photo_push_max": 1.06,
+   "map_push_max": 1.6,
+   "lead_in_s": 0.35,
+   "tail_s": 0.45,
+   "gap_in_paragraph_s": 0.4,
+   "readable_hold": true
+  },
+  "sound": {
+   "music_below_voice_db": 14,
+   "transition_sound": false,
+   "voice_speaker": "青山龍星",
+   "voice_style": "ノーマル",
+   "speed_scale": 1.0,
+   "credit": "VOICEVOX:青山龍星"
+  },
+  "conditions": {
+   "_from": "measurements (51 reference frames, 17 videos): luma mean 34.5, dark 82.4 %, light 2.0 %, bright 0 %, warm 55 % / cool 42 % of coloured pixels, coloured share 15 %, vignette 2.68",
+   "frame_luma_mean_max": 75,
+   "light_frame_ratio_max": 0.4,
+   "bright_frame_ratio_max": 0.05,
+   "warm_over_cool_min": 1.0,
+   "coloured_share_range": [
+    0.05,
+    0.7
+   ],
+   "vignette_range": [
+    1.3,
+    4.0
+   ],
+   "scene_chars_range": [
+    10,
+    70
+   ],
+   "subtitle_always_on": true,
+   "frame_luma_mean_min": 45,
+   "_brighter": "2026-11-28: the owner found the Izumo film too dark (mean luma 33). Grade raised (photo brightness 0.62→0.8, vignette edge 0.85→0.65, exposure 1.3→1.35, backdrop under cards 0.24→0.38); test frames went from 36–76 to 56–109. Conditions below follow. 2026-11-28 otoshiana: diagram/card scenes were too dark (mean luma 34) → palette.ground #0D0C0B→#2B2926, lamp_alpha 0.12→0.2 (mean 58). The warm lamp over a lighter ground makes most pixels count as coloured, so conditions.coloured_share_range max 0.3→0.7 (measured 0.63)."
+  }
+ },
+ "chapter_label": "CHAPTER",
+ "credits": [
+  "地図　Natural Earth",
+  "数値　岩国市・山口県の報告書、岩国市の資料ほか（台本による）",
+  "写真・絵画・版画　Jerome Sondericker『Graphic Statics』1903年、Katsushika Taito II、Underwood & Underwood、広重、歌川広重、歌川広重 II (Shigenobu)、清梁詩正奉敕撰、香蝶楼国貞,一寿斎国貞ほか",
+  "　（パブリックドメイン・CC0）",
+  "映像　Vocational Guidance Films（1946年）、「Destruction of a Dam」（1928年頃）、「The City」1939（インターネット・アーカイブ）、プレリンガー・アーカイブス「Kentucky Pioneers」1941、プレリンガー・アーカイブス「Redwood Saga」、プレリンガー・アーカイブス「The Woodworker」1940、米国公共事業促進局（1937年）、米国公共事業促進局（U.S. Works Progress Administration）、米国国立公園局「Hopewell Furnace; A Place of Opportunity」、米国国立公文書館 フォード映画コレクション（1920年）、米国国立公文書館 フォード映画コレクション（1921年）、米国国立公文書館「Geography of the Japanese Empire」1945、米国国立公文書館「Hiroshima Way Of Life」1946、米国国立公文書館「Hiroshima Way of Life」1946、米国国立公文書館「Impressions of Japan」1955、米国国立公文書館「Japan Today」1959、米国国立公文書館「Japan: Miscellaneous Targets, Sports and Industry」1946、米国国立公文書館「Japan: Our Far East Partner」（米陸軍）、米国国立公文書館「Japanese Religious Customs」1946、米国国立公文書館「Kyoto, General Views」1946、米国国立公文書館「Venice, Rome, Japan, etc.」1900、米国国立公文書館、米国国立公文書館（米陸軍）、米国国立公文書館（米陸軍航空軍）、米国国立公文書館（米陸軍航空軍撮影）、米国戦時情報局「Our Enemy: The Japanese」1943",
+  "　（いずれもパブリックドメイン）",
+  "　写真・映像は参考の資料で、台本が名指しする品や場所そのものではないものを含みます",
+  "音声　VOICEVOX:青山龍星",
+  "橋の側面・橋脚・迫り出し・部材・鞍木・力の流れ・猿橋・眼鏡橋などの図は、",
+  "台本の説明をもとにした模式図です。",
+  "色や形、寸法の一部は目安です。"
+ ]
+}
