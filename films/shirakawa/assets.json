@@ -1,0 +1,875 @@
+{
+ "loc_grass_cutting": {
+  "f": "assets/loc_grass_cutting.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_mountain_village_thatch": {
+  "f": "assets/loc_mountain_village_thatch.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：ゼイダ・ベン＝ユーセフ撮影（The Architectural Record 1906）・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_chalet_davos": {
+  "f": "assets/loc_chalet_davos.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：米国議会図書館（パブリックドメイン）"
+ },
+ "loc_chalet_oberland": {
+  "f": "assets/loc_chalet_oberland.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：フォトクローム・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_mulberry_gathering": {
+  "f": "assets/loc_mulberry_gathering.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_silkworm_feeding2": {
+  "f": "assets/loc_silkworm_feeding2.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Keystone View Company・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_farmhouse_miyanoshita": {
+  "f": "assets/loc_farmhouse_miyanoshita.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Griffith & Griffith・米国議会図書館（パブリックドメイン）"
+ },
+ "loc_silkworm_feeding": {
+  "f": "assets/loc_silkworm_feeding.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：Standard Scenic Company・米国議会図書館（パブリックドメイン）"
+ },
+ "ndl_minka_attic": {
+  "f": "assets/ndl_minka_attic.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：緑草会『民家図集 第四輯 岐阜縣』1930年・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_minka_irori_room": {
+  "f": "assets/ndl_minka_irori_room.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：緑草会『民家図集 第四輯 岐阜縣』1930年・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_minka_house_hill": {
+  "f": "assets/ndl_minka_house_hill.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：緑草会『民家図集 第四輯 岐阜縣』1930年・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_minka_house_tall": {
+  "f": "assets/ndl_minka_house_tall.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：緑草会『民家図集 第四輯 岐阜縣』1930年・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_minka_ogimachi_house1": {
+  "f": "assets/ndl_minka_ogimachi_house1.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：緑草会『民家図集 第四輯 岐阜縣』1930年・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_minka_house_gable": {
+  "f": "assets/ndl_minka_house_gable.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：緑草会『民家図集 第四輯 岐阜縣』1930年・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_minka_house_field": {
+  "f": "assets/ndl_minka_house_field.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：緑草会『民家図集 第四輯 岐阜縣』1930年・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_minka_house_long": {
+  "f": "assets/ndl_minka_house_long.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：緑草会『民家図集 第四輯 岐阜縣』1930年・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_minka_village_view": {
+  "f": "assets/ndl_minka_village_view.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：緑草会『民家図集 第四輯 岐阜縣』1930年・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_minka_valley": {
+  "f": "assets/ndl_minka_valley.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：緑草会『民家図集 第四輯 岐阜縣』1930年・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_minka_house_side": {
+  "f": "assets/ndl_minka_house_side.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：緑草会『民家図集 第四輯 岐阜縣』1930年・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_minka_house_pair": {
+  "f": "assets/ndl_minka_house_pair.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：緑草会『民家図集 第四輯 岐阜縣』1930年・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_minka_section": {
+  "f": "assets/ndl_minka_section.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：緑草会『民家図集 第四輯 岐阜縣』1930年・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_hokuetsu_mountain_pass": {
+  "f": "assets/ndl_hokuetsu_mountain_pass.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：鈴木牧之『北越雪譜』（岩瀬京水 画）・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_hokuetsu_avalanche": {
+  "f": "assets/ndl_hokuetsu_avalanche.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：鈴木牧之『北越雪譜』（岩瀬京水 画）・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_hokuetsu_town_snow": {
+  "f": "assets/ndl_hokuetsu_town_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：鈴木牧之『北越雪譜』（岩瀬京水 画）・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_hokuetsu_buried_house": {
+  "f": "assets/ndl_hokuetsu_buried_house.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：鈴木牧之『北越雪譜』（岩瀬京水 画）・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_hokuetsu_snowflakes": {
+  "f": "assets/ndl_hokuetsu_snowflakes.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：鈴木牧之『北越雪譜』（岩瀬京水 画）・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_hokuetsu_tools": {
+  "f": "assets/ndl_hokuetsu_tools.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：鈴木牧之『北越雪譜』（岩瀬京水 画）・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "aic_utamaro_silk1": {
+  "f": "assets/aic_utamaro_silk1.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：喜多川歌麿・シカゴ美術館（CC0）"
+ },
+ "aic_utamaro_silk3": {
+  "f": "assets/aic_utamaro_silk3.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：喜多川歌麿・シカゴ美術館（CC0）"
+ },
+ "aic_utamaro_silk4": {
+  "f": "assets/aic_utamaro_silk4.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：喜多川歌麿・シカゴ美術館（CC0）"
+ },
+ "aic_utamaro_silk5": {
+  "f": "assets/aic_utamaro_silk5.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：喜多川歌麿・シカゴ美術館（CC0）"
+ },
+ "aic_utamaro_silk7": {
+  "f": "assets/aic_utamaro_silk7.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：喜多川歌麿・シカゴ美術館（CC0）"
+ },
+ "aic_hiroshige_hida_ferry": {
+  "f": "assets/aic_hiroshige_hida_ferry.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：歌川広重・シカゴ美術館（CC0）"
+ },
+ "aic_shunsho_cocoons": {
+  "f": "assets/aic_shunsho_cocoons.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：勝川春章・シカゴ美術館（CC0）"
+ },
+ "ndl_hida_map": {
+  "f": "assets/ndl_hida_map.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：岐阜日日新聞社・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_hida_snow_table": {
+  "f": "assets/ndl_hida_snow_table.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：岐阜県高山測候所 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_furukawa_ogimachi": {
+  "f": "assets/ndl_furukawa_ogimachi.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：岐阜県古川町 編・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "met_hiroshige_kanbara_snow": {
+  "f": "assets/met_hiroshige_kanbara_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：歌川広重・メトロポリタン美術館（CC0）"
+ },
+ "aic_kiso_snow": {
+  "f": "assets/aic_kiso_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：二代歌川広重・シカゴ美術館（CC0）"
+ },
+ "met_hiroshige_otsuki_susuki": {
+  "f": "assets/met_hiroshige_otsuki_susuki.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：歌川広重・メトロポリタン美術館（CC0）"
+ },
+ "met_hiroshige_kiso_snow": {
+  "f": "assets/met_hiroshige_kiso_snow.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2400,
+  "h": 1181,
+  "layer": "seamlessphoto",
+  "credit": "画像：歌川広重・メトロポリタン美術館（CC0）"
+ },
+ "ndl_hokuetsu_snow_stage": {
+  "f": "assets/ndl_hokuetsu_snow_stage.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：鈴木牧之『北越雪譜』（岩瀬京水 画）・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "ndl_hokuetsu_snow_market": {
+  "f": "assets/ndl_hokuetsu_snow_market.jpg",
+  "z": null,
+  "gx0": 0,
+  "gy0": 0,
+  "mpp": 1,
+  "w": 2560,
+  "h": 1440,
+  "layer": "seamlessphoto",
+  "credit": "画像：鈴木牧之『北越雪譜』（岩瀬京水 画）・国立国会図書館デジタルコレクション（パブリックドメイン）"
+ },
+ "clip:clip_village_japan1943_thatching": {
+  "fps": 30,
+  "n": 1290,
+  "credit": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_farm_japan1943_thatched_houses": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：プレリンガー・アーカイブス「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_japan1943_thatched_village_timber": {
+  "fps": 30,
+  "n": 1314,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_carp_japan1943_logs_timber_work": {
+  "fps": 30,
+  "n": 750,
+  "credit": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_carpenters1955_raising_frame": {
+  "fps": 30,
+  "n": 720,
+  "credit": "映像：米国国立公文書館「Impressions of Japan」1955（パブリックドメイン）"
+ },
+ "clip:clip_farm_japan1946_farmhouse_kura": {
+  "fps": 30,
+  "n": 570,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_straw_japan1946_ricks": {
+  "fps": 30,
+  "n": 510,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1946_terraces_straw": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1946_sunset_fields": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1946_family_planting": {
+  "fps": 30,
+  "n": 1320,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1946_group_planting": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1946_threshing": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Japanese Agricultural Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1959_ox_plow_planting": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_straw_japan1959_sheaves_drying": {
+  "fps": 30,
+  "n": 1425,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_field_japan1959_hillside_terrace_plots": {
+  "fps": 30,
+  "n": 781,
+  "credit": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）"
+ },
+ "clip:clip_rope_usa1942_hand_twisting_fiber": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館「Hemp for Victory」1942（米国農務省）（パブリックドメイン）"
+ },
+ "clip:clip_rope_usa1942_ropewalk": {
+  "fps": 30,
+  "n": 1380,
+  "credit": "映像：米国国立公文書館「Hemp for Victory」1942（米国農務省）（パブリックドメイン）"
+ },
+ "clip:clip_snow_yellowstone_falling_branch": {
+  "fps": 30,
+  "n": 539,
+  "credit": "映像：米国国立公園局（イエローストーン国立公園）（パブリックドメイン）"
+ },
+ "clip:clip_snow_vallescaldera_forest_snowfall": {
+  "fps": 30,
+  "n": 629,
+  "credit": "映像：米国国立公園局（バイエス・カルデラ国立保護区）（パブリックドメイン）"
+ },
+ "clip:clip_snow_glacier1930_buried_cabin": {
+  "fps": 30,
+  "n": 570,
+  "credit": "映像：米国国立公園局「Winter Scenes in Glacier, 1920s-1930s」（パブリックドメイン）"
+ },
+ "clip:clip_mountain_nikko1959_snow_lake": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：米国国立公文書館「Japan Today」1959（パブリックドメイン）"
+ },
+ "clip:clip_family_japan1960_hearth_grandmother_child": {
+  "fps": 30,
+  "n": 1260,
+  "credit": "映像：米国国立公文書館（National Archives (CIA collection, RG 263)、CC0）"
+ },
+ "clip:clip_meal_japan1940_family_dinner_floor": {
+  "fps": 30,
+  "n": 762,
+  "credit": "映像：ERPI Classroom Films／Prelinger Archives（ERPI Classroom Films、パブリックドメイン）"
+ },
+ "clip:clip_family_japan1930s_home_meal": {
+  "fps": 30,
+  "n": 419,
+  "credit": "映像：米国戦時情報局「Our Enemy: The Japanese」1943（パブリックドメイン）"
+ },
+ "clip:clip_food_family_meal": {
+  "fps": 30,
+  "n": 1620,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_meal_japan1940_grandmother_boy_low_table": {
+  "fps": 30,
+  "n": 511,
+  "credit": "映像：ERPI Classroom Films／Prelinger Archives（ERPI Classroom Films、パブリックドメイン）"
+ },
+ "clip:clip_futon_japan1940_bedtime_family": {
+  "fps": 30,
+  "n": 931,
+  "credit": "映像：ERPI Classroom Films／Prelinger Archives（ERPI Classroom Films、パブリックドメイン）"
+ },
+ "clip:clip_firemen_kyoto1946_pump_drill": {
+  "fps": 30,
+  "n": 1260,
+  "credit": "映像：米国国立公文書館「Kyoto Home and City Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_firemen_kyoto1946_hose_wall": {
+  "fps": 30,
+  "n": 870,
+  "credit": "映像：米国国立公文書館「Kyoto Home and City Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_flood_newengland1938_rain_river": {
+  "fps": 30,
+  "n": 901,
+  "credit": "映像：米国公共事業促進局（U.S. Works Progress Administration、パブリックドメイン）"
+ },
+ "clip:clip_frame_us1940_house_framing": {
+  "fps": 30,
+  "n": 1140,
+  "credit": "映像：プレリンガー・アーカイブス「The Woodworker」1940（パブリックドメイン）"
+ },
+ "clip:clip_log_us1941_log_wall_notching": {
+  "fps": 30,
+  "n": 1020,
+  "credit": "映像：プレリンガー・アーカイブス「Kentucky Pioneers」1941（パブリックドメイン）"
+ },
+ "clip:clip_hiroshima1946_tree_felling_saw": {
+  "fps": 30,
+  "n": 736,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_nagano1955_basin_town": {
+  "fps": 30,
+  "n": 615,
+  "credit": "映像：米国国立公文書館「Impressions of Japan」1955 USIS（パブリックドメイン）"
+ },
+ "clip:clip_forest_nikko1959_valley_cedar_avenue": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_hozu1900_boat_rapids": {
+  "fps": 30,
+  "n": 1801,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_vats_japan1946_charging_pot": {
+  "fps": 30,
+  "n": 1350,
+  "credit": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_saltpans_japan1946_boiling_seawater": {
+  "fps": 30,
+  "n": 1500,
+  "credit": "映像：米国国立公文書館「Japanese Industrial Life」1946（パブリックドメイン）"
+ },
+ "clip:clip_fire_japan1941_bath_stove_flames": {
+  "fps": 30,
+  "n": 600,
+  "credit": "映像：Prelinger Archives（パブリックドメイン）"
+ },
+ "clip:clip_embers_valleyforge_hearth_glow": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公園局「Valley Forge Yule Log」（パブリックドメイン）"
+ },
+ "clip:clip_kitchen_stove_pot": {
+  "fps": 30,
+  "n": 1110,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_dry_grain_sun": {
+  "fps": 30,
+  "n": 900,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_fire_chopping_wood": {
+  "fps": 30,
+  "n": 930,
+  "credit": "映像：米国国立公文書館（パブリックドメイン）"
+ },
+ "clip:clip_silk_japan1934_mulberry_picking": {
+  "fps": 30,
+  "n": 811,
+  "credit": "映像：1934年の日本農村記録映画『TAMBO』（ハーモン財団、パブリックドメイン）"
+ },
+ "clip:clip_silk_japan1934_leaves_basket_trays": {
+  "fps": 30,
+  "n": 946,
+  "credit": "映像：1934年の日本農村記録映画『TAMBO』（ハーモン財団、パブリックドメイン）"
+ },
+ "clip:clip_silk_japan1934_silkworms_feeding_trays": {
+  "fps": 30,
+  "n": 634,
+  "credit": "映像：1934年の日本農村記録映画『TAMBO』（ハーモン財団、パブリックドメイン）"
+ },
+ "clip:clip_silk_japan1934_worms_spinning_straw": {
+  "fps": 30,
+  "n": 541,
+  "credit": "映像：1934年の日本農村記録映画『TAMBO』（ハーモン財団、パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1934_ox_harrow_paddy": {
+  "fps": 30,
+  "n": 1057,
+  "credit": "映像：1934年の日本農村記録映画『TAMBO』（ハーモン財団、パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1934_seedlings_bundling": {
+  "fps": 30,
+  "n": 931,
+  "credit": "映像：1934年の日本農村記録映画『TAMBO』（ハーモン財団、パブリックドメイン）"
+ },
+ "clip:clip_rice_japan1934_sowing_thatched_barn": {
+  "fps": 30,
+  "n": 382,
+  "credit": "映像：1934年の日本農村記録映画『TAMBO』（ハーモン財団、パブリックドメイン）"
+ },
+ "clip:clip_thatch_japan1934_farmhouse_family": {
+  "fps": 30,
+  "n": 391,
+  "credit": "映像：1934年の日本農村記録映画『TAMBO』（ハーモン財団、パブリックドメイン）"
+ },
+ "clip:clip_silk_china1937_silkworm_closeup": {
+  "fps": 30,
+  "n": 406,
+  "credit": "映像：1937年の記録映画『SERICULTURE』（中国、ハーモン財団、パブリックドメイン）"
+ },
+ "clip:clip_silk_china1937_spinning_cocoons": {
+  "fps": 30,
+  "n": 634,
+  "credit": "映像：1937年の記録映画『SERICULTURE』（中国、ハーモン財団、パブリックドメイン）"
+ },
+ "clip:clip_silk_china1937_cocoons_rack": {
+  "fps": 30,
+  "n": 361,
+  "credit": "映像：1937年の記録映画『SERICULTURE』（中国、ハーモン財団、パブリックドメイン）"
+ },
+ "clip:clip_silk_china1937_cocoon_steaming_reeling": {
+  "fps": 30,
+  "n": 919,
+  "credit": "映像：1937年の記録映画『SERICULTURE』（中国、ハーモン財団、パブリックドメイン）"
+ },
+ "clip:clip_silk_china1937_reeling_room": {
+  "fps": 30,
+  "n": 646,
+  "credit": "映像：1937年の記録映画『SERICULTURE』（中国、ハーモン財団、パブリックドメイン）"
+ },
+ "clip:clip_harvest_england1908_binder_sheaves": {
+  "fps": 30,
+  "n": 580,
+  "credit": "映像：1908年のカラー映画『The Harvest』（ナチュラル・カラー・キネマトグラフ社、パブリックドメイン）"
+ },
+ "clip:clip_harvest_england1908_pitching_sheaves_cart": {
+  "fps": 30,
+  "n": 857,
+  "credit": "映像：1908年のカラー映画『The Harvest』（ナチュラル・カラー・キネマトグラフ社、パブリックドメイン）"
+ },
+ "clip:clip_harvest_england1908_carts_thatched_barn": {
+  "fps": 30,
+  "n": 840,
+  "credit": "映像：1908年のカラー映画『The Harvest』（ナチュラル・カラー・キネマトグラフ社、パブリックドメイン）"
+ },
+ "clip:clip_harvest_england1908_rick_threshing": {
+  "fps": 30,
+  "n": 960,
+  "credit": "映像：1908年のカラー映画『The Harvest』（ナチュラル・カラー・キネマトグラフ社、パブリックドメイン）"
+ },
+ "clip:clip_thatch_pacific1945_palm_thatch_huts": {
+  "fps": 30,
+  "n": 521,
+  "credit": "映像：米海軍撮影の南洋の村（1945年頃、パブリックドメイン）"
+ },
+ "clip:clip_log_alaska_carrying_logs": {
+  "fps": 30,
+  "n": 562,
+  "credit": "映像：米国国立公園局（クロンダイク・ゴールドラッシュ国立歴史公園）（パブリックドメイン）"
+ },
+ "clip:clip_log_alaska_raising_wall": {
+  "fps": 30,
+  "n": 517,
+  "credit": "映像：米国国立公園局（クロンダイク・ゴールドラッシュ国立歴史公園）（パブリックドメイン）"
+ },
+ "clip:clip_log_alaska_roof_frame": {
+  "fps": 30,
+  "n": 598,
+  "credit": "映像：米国国立公園局（クロンダイク・ゴールドラッシュ国立歴史公園）（パブリックドメイン）"
+ },
+ "clip:clip_hearth_colonial_kitchen_fire": {
+  "fps": 30,
+  "n": 827,
+  "credit": "映像：米国国立公園局（ジョージ・ワシントン生誕地国定記念物）（パブリックドメイン）"
+ },
+ "clip:clip_snow_glacier1930_chalet_buried_roof": {
+  "fps": 30,
+  "n": 294,
+  "credit": "映像：米国国立公園局（グレイシャー国立公園）（パブリックドメイン）"
+ },
+ "clip:clip_snow_glacier1930_clearing_roofs_roads": {
+  "fps": 30,
+  "n": 790,
+  "credit": "映像：米国国立公園局（グレイシャー国立公園）（パブリックドメイン）"
+ },
+ "clip:clip_snow_rainier_plow_night": {
+  "fps": 30,
+  "n": 327,
+  "credit": "映像：米国国立公園局（マウント・レーニア国立公園）（パブリックドメイン）"
+ },
+ "clip:clip_snow_rainier_storm_forest": {
+  "fps": 30,
+  "n": 245,
+  "credit": "映像：米国国立公園局（マウント・レーニア国立公園）（パブリックドメイン）"
+ },
+ "clip:clip_snow_rainier_branch_drips": {
+  "fps": 30,
+  "n": 352,
+  "credit": "映像：米国国立公園局（マウント・レーニア国立公園）（パブリックドメイン）"
+ },
+ "clip:clip_snow_rainier_avalanche_slopes": {
+  "fps": 30,
+  "n": 438,
+  "credit": "映像：米国国立公園局（マウント・レーニア国立公園）（パブリックドメイン）"
+ },
+ "clip:clip_snow_grandcanyon_storm_moves_in": {
+  "fps": 30,
+  "n": 1200,
+  "credit": "映像：米国国立公園局（グランドキャニオン国立公園）（パブリックドメイン）"
+ },
+ "clip:clip_snow_grandcanyon_snowy_trees": {
+  "fps": 30,
+  "n": 768,
+  "credit": "映像：米国国立公園局（グランドキャニオン国立公園）（パブリックドメイン）"
+ },
+ "clip:clip_grass_ohio_tall_grass_wind": {
+  "fps": 30,
+  "n": 661,
+  "credit": "映像：米国国立公園局（ホープウェル文化国立歴史公園）（パブリックドメイン）"
+ },
+ "clip:clip_snow_rockcreek_snowy_stream": {
+  "fps": 30,
+  "n": 270,
+  "credit": "映像：米国国立公園局（ロッククリーク公園）（パブリックドメイン）"
+ },
+ "clip:clip_snow_yellowstone_wind_drift": {
+  "fps": 30,
+  "n": 598,
+  "credit": "映像：米国国立公園局（イエローストーン国立公園）（パブリックドメイン）"
+ },
+ "clip:clip_snow_yellowstone_trees_snowfall": {
+  "fps": 30,
+  "n": 508,
+  "credit": "映像：米国国立公園局（イエローストーン国立公園）（パブリックドメイン）"
+ },
+ "clip:clip_forest_natchez_trail_woods": {
+  "fps": 30,
+  "n": 398,
+  "credit": "映像：米国国立公園局（ナチェズ・トレース・パークウェイ）（パブリックドメイン）"
+ },
+ "clip:clip_snow_alaska1950_wading_deep_snow": {
+  "fps": 30,
+  "n": 471,
+  "credit": "映像：米陸軍訓練映画（1950年、パブリックドメイン）"
+ },
+ "clip:clip_snow_alaska1950_drifts_forest_march": {
+  "fps": 30,
+  "n": 923,
+  "credit": "映像：米陸軍訓練映画（1950年、パブリックドメイン）"
+ }
+}

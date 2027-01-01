@@ -1,0 +1,322 @@
+{
+ "clip_village_japan1943_thatching": {
+  "ss": 0,
+  "dur": 43.0
+ },
+ "clip_farm_japan1943_thatched_houses": {
+  "ss": 0,
+  "dur": 32.0
+ },
+ "clip_japan1943_thatched_village_timber": {
+  "ss": 0,
+  "dur": 43.81
+ },
+ "clip_carp_japan1943_logs_timber_work": {
+  "ss": 0,
+  "dur": 25
+ },
+ "clip_carpenters1955_raising_frame": {
+  "ss": 0,
+  "dur": 24
+ },
+ "clip_farm_japan1946_farmhouse_kura": {
+  "ss": 0,
+  "dur": 19.0
+ },
+ "clip_straw_japan1946_ricks": {
+  "ss": 0,
+  "dur": 17.0
+ },
+ "clip_rice_japan1946_terraces_straw": {
+  "ss": 0,
+  "dur": 38.0
+ },
+ "clip_rice_japan1946_sunset_fields": {
+  "ss": 0,
+  "dur": 30
+ },
+ "clip_rice_japan1946_family_planting": {
+  "ss": 0,
+  "dur": 44.0
+ },
+ "clip_rice_japan1946_group_planting": {
+  "ss": 0,
+  "dur": 50.0
+ },
+ "clip_rice_japan1946_threshing": {
+  "ss": 0,
+  "dur": 50.0
+ },
+ "clip_rice_japan1959_ox_plow_planting": {
+  "ss": 0,
+  "dur": 50.0
+ },
+ "clip_straw_japan1959_sheaves_drying": {
+  "ss": 0,
+  "dur": 47.5
+ },
+ "clip_field_japan1959_hillside_terrace_plots": {
+  "ss": 0,
+  "dur": 26.026
+ },
+ "clip_rope_usa1942_hand_twisting_fiber": {
+  "ss": 0,
+  "dur": 30.0
+ },
+ "clip_rope_usa1942_ropewalk": {
+  "ss": 0,
+  "dur": 46.0
+ },
+ "clip_snow_yellowstone_falling_branch": {
+  "ss": 0,
+  "dur": 17.97
+ },
+ "clip_snow_vallescaldera_forest_snowfall": {
+  "ss": 0,
+  "dur": 20.97
+ },
+ "clip_snow_glacier1930_buried_cabin": {
+  "ss": 1.0,
+  "dur": 19
+ },
+ "clip_mountain_nikko1959_snow_lake": {
+  "ss": 0,
+  "dur": 38
+ },
+ "clip_family_japan1960_hearth_grandmother_child": {
+  "ss": 0,
+  "dur": 42.009
+ },
+ "clip_meal_japan1940_family_dinner_floor": {
+  "ss": 0.6,
+  "dur": 25.4
+ },
+ "clip_family_japan1930s_home_meal": {
+  "ss": 0,
+  "dur": 13.96
+ },
+ "clip_food_family_meal": {
+  "ss": 0,
+  "dur": 54
+ },
+ "clip_meal_japan1940_grandmother_boy_low_table": {
+  "ss": 0,
+  "dur": 17.017
+ },
+ "clip_futon_japan1940_bedtime_family": {
+  "ss": 0,
+  "dur": 31.031
+ },
+ "clip_firemen_kyoto1946_pump_drill": {
+  "ss": 0,
+  "dur": 42
+ },
+ "clip_firemen_kyoto1946_hose_wall": {
+  "ss": 0,
+  "dur": 29
+ },
+ "clip_flood_newengland1938_rain_river": {
+  "ss": 0,
+  "dur": 30.03
+ },
+ "clip_frame_us1940_house_framing": {
+  "ss": 0,
+  "dur": 38
+ },
+ "clip_log_us1941_log_wall_notching": {
+  "ss": 0,
+  "dur": 34
+ },
+ "clip_hiroshima1946_tree_felling_saw": {
+  "ss": 0,
+  "dur": 24.52
+ },
+ "clip_nagano1955_basin_town": {
+  "ss": 0,
+  "dur": 20.5
+ },
+ "clip_forest_nikko1959_valley_cedar_avenue": {
+  "ss": 0,
+  "dur": 30
+ },
+ "clip_hozu1900_boat_rapids": {
+  "ss": 0,
+  "dur": 60.02
+ },
+ "clip_vats_japan1946_charging_pot": {
+  "ss": 0,
+  "dur": 45
+ },
+ "clip_saltpans_japan1946_boiling_seawater": {
+  "ss": 0,
+  "dur": 50
+ },
+ "clip_fire_japan1941_bath_stove_flames": {
+  "ss": 0,
+  "dur": 20
+ },
+ "clip_embers_valleyforge_hearth_glow": {
+  "ss": 0,
+  "dur": 40
+ },
+ "clip_kitchen_stove_pot": {
+  "ss": 0,
+  "dur": 37
+ },
+ "clip_dry_grain_sun": {
+  "ss": 0,
+  "dur": 30
+ },
+ "clip_fire_chopping_wood": {
+  "ss": 0,
+  "dur": 31
+ },
+ "clip_silk_japan1934_mulberry_picking": {
+  "ss": 0,
+  "dur": 27.03
+ },
+ "clip_silk_japan1934_leaves_basket_trays": {
+  "ss": 0,
+  "dur": 31.53
+ },
+ "clip_silk_japan1934_silkworms_feeding_trays": {
+  "ss": 0,
+  "dur": 21.13
+ },
+ "clip_silk_japan1934_worms_spinning_straw": {
+  "ss": 0,
+  "dur": 18.03
+ },
+ "clip_rice_japan1934_ox_harrow_paddy": {
+  "ss": 0,
+  "dur": 35.23
+ },
+ "clip_rice_japan1934_seedlings_bundling": {
+  "ss": 0,
+  "dur": 31.03
+ },
+ "clip_rice_japan1934_sowing_thatched_barn": {
+  "ss": 0,
+  "dur": 12.73
+ },
+ "clip_thatch_japan1934_farmhouse_family": {
+  "ss": 0,
+  "dur": 13.03
+ },
+ "clip_silk_china1937_silkworm_closeup": {
+  "ss": 0,
+  "dur": 13.53
+ },
+ "clip_silk_china1937_spinning_cocoons": {
+  "ss": 0,
+  "dur": 21.13
+ },
+ "clip_silk_china1937_cocoons_rack": {
+  "ss": 0,
+  "dur": 12.03
+ },
+ "clip_silk_china1937_cocoon_steaming_reeling": {
+  "ss": 0,
+  "dur": 30.63
+ },
+ "clip_silk_china1937_reeling_room": {
+  "ss": 0,
+  "dur": 21.53
+ },
+ "clip_harvest_england1908_binder_sheaves": {
+  "ss": 0,
+  "dur": 19.32
+ },
+ "clip_harvest_england1908_pitching_sheaves_cart": {
+  "ss": 0,
+  "dur": 28.56
+ },
+ "clip_harvest_england1908_carts_thatched_barn": {
+  "ss": 0,
+  "dur": 28.0
+ },
+ "clip_harvest_england1908_rick_threshing": {
+  "ss": 0,
+  "dur": 32.0
+ },
+ "clip_thatch_pacific1945_palm_thatch_huts": {
+  "ss": 0,
+  "dur": 17.35
+ },
+ "clip_log_alaska_carrying_logs": {
+  "ss": 0,
+  "dur": 18.73
+ },
+ "clip_log_alaska_raising_wall": {
+  "ss": 0,
+  "dur": 17.23
+ },
+ "clip_log_alaska_roof_frame": {
+  "ss": 0,
+  "dur": 19.94
+ },
+ "clip_hearth_colonial_kitchen_fire": {
+  "ss": 0,
+  "dur": 27.56
+ },
+ "clip_snow_glacier1930_chalet_buried_roof": {
+  "ss": 0,
+  "dur": 9.8
+ },
+ "clip_snow_glacier1930_clearing_roofs_roads": {
+  "ss": 0,
+  "dur": 26.32
+ },
+ "clip_snow_rainier_plow_night": {
+  "ss": 0,
+  "dur": 10.91
+ },
+ "clip_snow_rainier_storm_forest": {
+  "ss": 0,
+  "dur": 8.15
+ },
+ "clip_snow_rainier_branch_drips": {
+  "ss": 0,
+  "dur": 11.75
+ },
+ "clip_snow_rainier_avalanche_slopes": {
+  "ss": 0,
+  "dur": 14.61
+ },
+ "clip_snow_grandcanyon_storm_moves_in": {
+  "ss": 0,
+  "dur": 40.0
+ },
+ "clip_snow_grandcanyon_snowy_trees": {
+  "ss": 0,
+  "dur": 25.61
+ },
+ "clip_grass_ohio_tall_grass_wind": {
+  "ss": 0,
+  "dur": 22.02
+ },
+ "clip_snow_rockcreek_snowy_stream": {
+  "ss": 0,
+  "dur": 9.01
+ },
+ "clip_snow_yellowstone_wind_drift": {
+  "ss": 0,
+  "dur": 19.92
+ },
+ "clip_snow_yellowstone_trees_snowfall": {
+  "ss": 0,
+  "dur": 16.92
+ },
+ "clip_forest_natchez_trail_woods": {
+  "ss": 0,
+  "dur": 13.26
+ },
+ "clip_snow_alaska1950_wading_deep_snow": {
+  "ss": 0,
+  "dur": 15.72
+ },
+ "clip_snow_alaska1950_drifts_forest_march": {
+  "ss": 0,
+  "dur": 30.76
+ }
+}

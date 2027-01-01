@@ -73,8 +73,8 @@ def th4(kicker='型紙の技はどこから来たのか', hi=None, **kw): return
 N4 = ['虫が食った桜の葉', '奈良の世の孫七', '都から逃れた職人', '紀州藩の後ろ盾']
 def WK(n, *lines): return CARD(*lines, kicker=f'説 {n} · {N4[n - 1]}')
 def TLX(axis, step, events, fmt='year', note=None, kicker='白子の型紙'): return {'layout': 'timeline', 'kicker': kicker, 'axis': axis, 'step': step, 'events': events, 'fmt': fmt, 'note': note}
-def e(y, label, sub, side, hi=False): return {'y': y, 'label': label, 'sub': sub, 'side': side, 'hi': hi}
-TA = [e(1467, '応仁の乱', '京都', -1), e(1595, '型紙業者127人', '白子と寺家', 1), e(1600, '関ヶ原の戦い', '', -1), e(1619, '紀州藩の領地に', '', 1), e(1753, '商いを許された家 130軒あまり', '', -1), e(1823, '彫る職人 200人超', '', 1)]
+def e(y, label, sub, side, hi=False, dy=0): return {'y': y, 'label': label, 'sub': sub, 'side': side, 'hi': hi, 'dy': dy}
+TA = [e(1467, '応仁の乱', '京都', -1), e(1595, '型紙業者127人', '白子と寺家', 1, dy=10), e(1600, '関ヶ原の戦い', '', -1), e(1619, '紀州藩の領地に', '', 1, dy=-150), e(1753, '商いを許された家 130軒あまり', '', -1), e(1823, '彫る職人 200人超', '', 1)]
 def tla(*hi, note=None): return TLX([1450, 1850], 50, [dict(x, hi=True) if x['y'] in hi else x for x in TA], note=note)
 TB = [e(1921, '絹の網を漆で貼る', '補強の工夫', -1), e(1946, '業界が動き出す', '戦争のあと', 1), e(1955, '6人が重要無形文化財の保持者に', '', -1), e(2018, '組合の職人 14人', '平均70歳', 1)]
 def tlb(*hi, note=None): return TLX([1900, 2030], 10, [dict(x, hi=True) if x['y'] in hi else x for x in TB], note=note, kicker='近代の伊勢型紙')
@@ -189,7 +189,7 @@ S = [
  ly(press=True, ply=True),
  stp(1),
  CL('persimmon', text=T('柿渋', '青い柿をしぼり、寝かせる')),
- PH('persimmon', text=T(None, '渋柿の、あの成分')),
+ PH('persimmon_pic', text=T(None, '渋柿の、あの成分')),
  KG('tannin', '柿渋（模式図）', title='繊維の間にしみ込み、膜になる', sub='乾くと水に溶けにくい'),
  CL('fishing_net', text=T(None, '漁の網にも塗って守った')),
  stp(2),

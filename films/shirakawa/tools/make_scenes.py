@@ -73,10 +73,10 @@ def th4(kicker='なぜ急で大きな屋根なのか', hi=None, **kw): return TH
 N4 = ['雪を落とす屋根', '蚕の眠る場所', '床の下の仕事', '大きな家族の家']
 def WK(n, *lines): return CARD(*lines, kicker=f'説 {n} · {N4[n - 1]}')
 def TLX(axis, step, events, fmt='year', note=None, kicker='合掌造りの年月'): return {'layout': 'timeline', 'kicker': kicker, 'axis': axis, 'step': step, 'events': events, 'fmt': fmt, 'note': note}
-def e(y, label, sub, side, hi=False): return {'y': y, 'label': label, 'sub': sub, 'side': side, 'hi': hi}
+def e(y, label, sub, side, hi=False, dy=0): return {'y': y, 'label': label, 'sub': sub, 'side': side, 'hi': hi, 'dy': dy}
 TA = [e(1690, '最も古い家（推定）', '1600年代の終わり', -1), e(1750, '家が大きくなっていく', '〜1800年代の中ごろ', 1), e(1792, '葺き替えの帳面', '結の記録', -1), e(1870, '養蚕が主な産業に', '1800年代の後半', 1), e(1930, '「合掌造り」の呼び名', '1930年前後', -1)]
 def tla(*hi, note=None): return TLX([1650, 1950], 50, [dict(x, hi=True) if x['y'] in hi else x for x in TA], note=note)
-TB = [e(1935, 'タウトが訪れる', '', -1), e(1971, '売らない・貸さない・壊さない', '荻町の住民', 1), e(1976, '国の保存地区に', '', -1), e(1995, '世界遺産に登録', '白川郷・五箇山', 1), e(2020, 'ユネスコ無形文化遺産', '茅葺きの技', -1)]
+TB = [e(1935, 'タウトが訪れる', '', -1), e(1971, '売らない・貸さない・壊さない', '荻町の住民', 1), e(1976, '国の保存地区に', '', -1), e(1995, '世界遺産に登録', '白川郷・五箇山', 1, dy=-130), e(2020, 'ユネスコ無形文化遺産', '茅葺きの技', -1)]
 def tlb(*hi, note=None): return TLX([1930, 2030], 10, [dict(x, hi=True) if x['y'] in hi else x for x in TB], note=note, kicker='守られてきた村')
 JPV = {'c': [36.0, 137.5], 'w': 7}
 HOKU = {'c': [36.35, 136.9], 'w': 2.2}
@@ -134,7 +134,7 @@ S = [
  CL('gassho_village'),
  pit(),
  pit(),
- CL('gassho_tall', text=T(None, '草の壁がそびえる')),
+ PH('gassho_tallp', text=T(None, '草の壁がそびえる')),
  CARD('家の大きさも', '並外れている'),
  sec(),
  sec('silk'),
@@ -242,7 +242,7 @@ S = [
  CARD('だが、ここで', '新しい問いが生まれる'),
  CARD('雨を防ぐだけなら', '薄い屋根でも足りる'),
  CL('farmhouse2', text=T(None, '緩やかな茅葺きは日本中に')),
- CL('gassho_tall', text=T(None, 'なぜこれほど急で大きな屋根を')),
+ PH('gassho_tallp', text=T(None, 'なぜこれほど急で大きな屋根を')),
  th4(),
  th4(),
  # 05 雪を落とす屋根 (158-179)
@@ -252,7 +252,7 @@ S = [
  GS('snow', '屋根と雪（模式図）'),
  GS('snow', '屋根と雪（模式図）'),
  CL('snow_village'),
- CL('gassho_village', text=T(None, '多くが同じ方向を向いて建つ')),
+ PH('gassho_pair', text=T(None, '多くが同じ方向を向いて建つ')),
  GS('orient', '家の向き（模式図）'),
  GS('orient', '家の向き（模式図）', title='日の力で両側の雪をむらなく解かす'),
  GS('orient', '家の向き（模式図）', wind=True, title='谷の風を正面から受けない向き'),
@@ -271,7 +271,7 @@ S = [
  # 06 蚕の眠る場所 (180-202)
  CH('06', '蚕の眠る場所', '説 2'),
  th4(hi=1),
- CL('mountain_valley', text=T(None, '米を作れる平らな土地が少ない')),
+ PH('valley', text=T(None, '米を作れる平らな土地が少ない')),
  CL('mulberry', text=T(None, '桑はよく育った')),
  CL('silk_cocoon', text=T(None, '繭から絹糸')),
  CL('silk_reel', text=T(None, '軽くて高く売れる品')),
@@ -282,7 +282,7 @@ S = [
  sec('smoke'),
  CARD('合掌造りが広まった主な理由は', '養蚕に適していたこと', '（国の解説資料）'),
  pit(trend=True, trendText='養蚕が盛んになった流れとよく合う'),
- CL('silkworm2', text=T(None, '初夏の屋根裏')),
+ PH('attic', text=T(None, '初夏の屋根裏')),
  CL('silkworm2'),
  CL('silkworm', text=T(None, '桑の葉を食べる音')),
  PH('silk_print2'),
